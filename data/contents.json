@@ -4744,33 +4744,6 @@
     "summary_zh": "按首尔、首都圈和外地介绍KBO棒球场，包括蚕室、高尺、仁川、社稷等，并讲解应援文化、炸鸡啤酒和购票方法。"
   },
   {
-    "id": "241",
-    "slug": "korea-esports",
-    "title_kr": "한국 e스포츠 풀가이드",
-    "title_en": "Korea Esports & LCK Full Guide",
-    "category": "G",
-    "tags": [
-      "foreigner",
-      "esports",
-      "lck",
-      "lol-park",
-      "t1",
-      "gen-g"
-    ],
-    "summary_kr": "LCK 경기장 LoL Park, T1·Gen.G·DRX 등 LoL 구단, PC방과 e스포츠 문화까지 한국 e스포츠 12곳을 정리하고, 경기 티켓 예매 방법을 안내한다.",
-    "summary_en": "Twelve Korean esports stops: LoL Park, the home of the LCK, League of Legends teams such as T1, Gen.G and DRX, and PC bang culture, plus how to book match tickets.",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "image": "assets/og/korea-esports.jpg",
-    "date_published": "2026-05-19",
-    "title_ja": "韓国eスポーツ完全ガイド",
-    "title_zh": "韩国电子竞技完全指南",
-    "summary_ja": "LCKの本拠地LoL Park、T1・Gen.G・DRXなどのLoLチーム、PC房文化まで、韓国eスポーツの12カ所と、試合チケットの買い方を紹介します。",
-    "summary_zh": "整理韩国电竞12处去处：LCK主场LoL Park、T1、Gen.G、DRX等英雄联盟战队，以及网吧文化，并介绍比赛购票方法。"
-  },
-  {
     "id": "242",
     "slug": "medical-tourism",
     "title_kr": "한국 의료 관광 풀가이드",
@@ -8148,38 +8121,6 @@
     "title_zh": "韩国博物馆美术馆指南",
     "summary_zh": "按官网信息(2026-10-06确认)整理首尔11座博物馆·美术馆和原州SAN美术馆。国立中央博物馆·国立民俗博物馆·国立古宫博物馆的常设展，以及首尔历史博物馆·首尔工艺博物馆·首尔市立美术馆均免费，Leeum只有常设展免费。收录各馆不同的休馆日、涧松美术馆预约制、周三·周六开放到21点的夜间参观、提供英语讲解的场馆，以及3条一日路线。",
     "summary_ja": "ソウルの博物館・美術館11館と原州のミュージアムSANを、公式サイト(2026-10-06確認)に基づいて整理した。国立中央博物館・国立民俗博物館・国立古宮博物館の常設展、ソウル歴史博物館・ソウル工芸博物館・ソウル市立美術館は無料で、リウムは常設展のみ無料。館ごとに違う休館日、澗松美術館の事前予約制、水・土曜21時までの夜間観覧、英語ガイドのある館、1日コース3つを収録。"
-  },
-  {
-    "id": "378",
-    "slug": "kdrama-filming",
-    "title_kr": "한국 K-드라마 영화 촬영지 풀가이드",
-    "title_en": "Korea K-Drama & Movie Filming Locations Full Guide",
-    "category": "D",
-    "tags": [
-      "foreigner",
-      "kdrama",
-      "filming-location",
-      "parasite",
-      "squid-game",
-      "goblin",
-      "itaewon-class",
-      "crash-landing",
-      "mr-sunshine",
-      "bts",
-      "blackpink",
-      "sky-castle"
-    ],
-    "summary_kr": "영화 기생충의 자하문 계단, 오징어게임의 쌍문동, 도깨비와 올드보이의 인천 차이나타운 등 K-드라마·영화 촬영지를 찾아가는 방법과 대중교통 정보를 담았다.",
-    "summary_en": "Filming locations of Korean dramas and films, from the Jahamun stairs in Parasite and Ssangmun-dong in Squid Game to Incheon Chinatown in Goblin, with directions by public transport.",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-25",
-    "title_ja": "韓国Kドラマ・映画ロケ地フルガイド",
-    "title_zh": "韩国K-drama电影拍摄地指南",
-    "summary_zh": "介绍韩剧与电影取景地：《寄生虫》的紫霞门台阶、《鱿鱼游戏》的双门洞、《孤单又灿烂的神：鬼怪》的仁川唐人街等，并附公共交通到达方式。",
-    "summary_ja": "『パラサイト』の紫霞門の階段、『イカゲーム』の双門洞、『トッケビ』の仁川チャイナタウンなど、韓国ドラマ・映画のロケ地と公共交通での行き方を紹介します。"
   },
   {
     "id": "379",
@@ -21950,31 +21891,6 @@
     "title_zh": "首尔白日酒葡萄酒吧 9选",
     "summary_ja": "ソウルの昼飲みワインバー9選 + ペアリング・ソムリエ・外国人エチケット",
     "summary_zh": "首尔日间小酌葡萄酒吧9处精选，附餐酒搭配、侍酒师和外国人礼仪。"
-  },
-  {
-    "id": "1076",
-    "slug": "korea-hanok-stay-7-route",
-    "title_kr": "한국 한옥스테이 7곳 + 동선",
-    "title_en": "Korea Hanok Stay 7 Spots + Foreign Route Guide",
-    "category": "I",
-    "tags": [
-      "foreign-tourist",
-      "hanok",
-      "meta-guide"
-    ],
-    "summary_kr": "한국 한옥스테이 7선 (북촌·전주·경주·안동·하회·양동) + 동선·예약·etiquette",
-    "summary_en": "Korea hanok stay 7 spots (Bukchon Jeonju Gyeongju Andong Hahoe Yangdong) + route·booking·etiquette",
-    "en_available": true,
-    "cn_available": true,
-    "jp_available": true,
-    "instagram_posted": false,
-    "image": "",
-    "image_credit": "",
-    "date_published": "2026-06-14",
-    "title_ja": "韓国韓屋ステイ7選＋おすすめルート",
-    "title_zh": "外国游客韩国韩屋住宿7选附路线",
-    "summary_ja": "韓国の韓屋ステイ7選（北村・全州・慶州・安東・河回・良洞） + 動線・予約・エチケット",
-    "summary_zh": "韩国韩屋住宿7处精选（北村、全州、庆州、安东、河回、良洞），附路线、预订和礼仪。"
   },
   {
     "id": "1077",
