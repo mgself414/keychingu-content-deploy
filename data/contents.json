@@ -10016,33 +10016,6 @@
     "summary_zh": "整理12家适合外国游客的照相馆：人生四格照与自拍馆、签证护照证件照、韩服写真和清潭的高端影棚，并介绍价位、英语服务等常见误区。"
   },
   {
-    "id": "448",
-    "slug": "meditation-yoga",
-    "title_kr": "명상 요가 필라테스 심층 가이드",
-    "title_en": "Meditation·Yoga·Pilates Deep Dive",
-    "category": "E",
-    "tags": [
-      "foreigner",
-      "meditation",
-      "yoga",
-      "pilates",
-      "temple",
-      "jinkwansa",
-      "wellness"
-    ],
-    "summary_kr": "진관사·봉은사·길상사의 사찰 명상부터 필라테스 스튜디오, 요가원, 호텔 웰니스까지 서울의 명상·요가·필라테스 12곳을 분야별로 소개한다.",
-    "summary_en": "Twelve Seoul spots for meditation, yoga and Pilates, from temple meditation at Jingwansa, Bongeunsa and Gilsangsa to Pilates studios, yoga schools and hotel wellness programs.",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-26",
-    "title_ja": "瞑想・ヨガ・ピラティス徹底解説",
-    "title_zh": "外国游客冥想瑜伽普拉提深度体验",
-    "summary_ja": "ソウルの瞑想・ヨガ・ピラティス12か所を紹介。真観寺・奉恩寺・吉祥寺の寺院瞑想から、ピラティススタジオ、ヨガ教室、ホテルのウェルネスまで分野別にまとめました。",
-    "summary_zh": "整理首尔12处冥想、瑜伽、普拉提去处，涵盖真观寺、奉恩寺、吉祥寺的寺庙冥想、普拉提工作室、瑜伽馆与酒店养生。"
-  },
-  {
     "id": "449",
     "slug": "seoul-shopping-mall-map",
     "title_kr": "서울 백화점·쇼핑몰·아울렛 가이드 — 롯데백화점 본점·신세계 본점·더현대 서울·스타필드 코엑스몰·여주 아울렛 등 12곳",
@@ -11445,33 +11418,6 @@
     "summary_zh": "整理首尔夜生活场所12处，涵盖江南、梨泰院、弘大的俱乐部、高端酒吧和酒店露台，并附着装要求与礼仪说明。"
   },
   {
-    "id": "514",
-    "slug": "museum-expanded",
-    "title_kr": "한국 박물관 미술관 심층 가이드 확장",
-    "title_en": "Korea Museum·Art Gallery Deep Dive Expanded",
-    "category": "D",
-    "tags": [
-      "foreigner",
-      "museum",
-      "mmca",
-      "leeum",
-      "d-museum",
-      "ddp",
-      "free"
-    ],
-    "summary_kr": "국립 무료 박물관, 사립 미술관, 시립 무료 전시관, 외곽 미술관까지 한국 박물관·미술관 12곳을 유형별로 정리하고 영어 도슨트 정보도 담았다.",
-    "summary_en": "Twelve museums and art galleries in Korea by type, from free national museums and private art museums to city-run venues and galleries outside the center, with English docent information.",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-27",
-    "title_zh": "韩国博物馆美术馆深度探索拓展",
-    "title_ja": "韓国博物館・美術館 深掘りガイド拡大版",
-    "summary_ja": "無料の国立博物館、私立美術館、市立の無料展示施設、郊外の美術館まで、韓国の博物館・美術館12か所を種類別に紹介。英語ガイドの情報も載せています。",
-    "summary_zh": "按类型整理韩国12处博物馆与美术馆，涵盖免费的国立博物馆、私立美术馆、市立免费展馆和郊外美术馆，并介绍英语讲解信息。"
-  },
-  {
     "id": "516",
     "slug": "korean-sns",
     "title_kr": "한국식 SNS 소통법 심층 가이드",
@@ -11601,32 +11547,6 @@
     "title_ja": "韓国人の友達作り 深掘りガイド",
     "summary_zh": "用12项内容介绍结交韩国朋友的方法，涵盖语言交换应用、线上社群、线下兴趣小组以及语言与文化小贴士。",
     "summary_ja": "言語交換アプリやオンライン交流、オフラインのサークル、言葉と文化のコツまで、韓国人の友達の作り方を12項目で整理しました。"
-  },
-  {
-    "id": "521",
-    "slug": "vegan-halal-deep",
-    "title_kr": "비건 할랄 식당 심층 가이드",
-    "title_en": "Vegan·Halal Restaurant Deep Dive",
-    "category": "C",
-    "tags": [
-      "foreigner",
-      "vegan",
-      "halal",
-      "muslim",
-      "itaewon",
-      "mosque"
-    ],
-    "summary_kr": "할랄 식당과 비건 식당, 서울 시내 비건 식당 등 무슬림과 채식 여행자를 위한 식당 12곳을 유형별로 정리했다.",
-    "summary_en": "Twelve restaurants for Muslim and vegetarian travelers in Korea, covering halal restaurants, vegan restaurants and vegan options in central Seoul.",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-28",
-    "title_zh": "素食清真餐厅深度探索",
-    "title_ja": "ヴィーガン・ハラルレストラン 深掘りガイド",
-    "summary_zh": "整理12家适合穆斯林和素食旅行者的餐厅，包括清真餐厅、素食餐厅和首尔市区的素食店。",
-    "summary_ja": "ムスリムやベジタリアンの旅行者向けに、ハラール食堂、ヴィーガン食堂、ソウル市内のヴィーガン店など12か所を種類別に紹介します。"
   },
   {
     "id": "522",
@@ -12428,35 +12348,6 @@
     "title_ja": "韓国博覧会・EXPO・MICE 深掘りガイド",
     "summary_ja": "KINTEX・COEXなどのコンベンションセンター、ゲーム・IT関連イベント、美容・フード・K-コンテンツ・K-POPの博覧会、通訳情報まで、12件で案内します。",
     "summary_zh": "分12项介绍韩国博览会与会展：KINTEX、COEX等会展中心，游戏与IT活动，美妆、美食、K-内容和K-pop展会，以及翻译信息。"
-  },
-  {
-    "id": "555",
-    "slug": "meditation-retreat-deep",
-    "title_kr": "한국 명상센터·요가 리트리트 심층 가이드",
-    "title_en": "Korea Meditation Center·Yoga Retreat Deep Dive",
-    "category": "E",
-    "tags": [
-      "foreigner",
-      "meditation",
-      "yoga",
-      "retreat",
-      "jogyesa",
-      "bongeunsa",
-      "templestay",
-      "klook",
-      "wellness"
-    ],
-    "summary_kr": "조계사 같은 사찰의 명상센터와 템플스테이, 짧은 인텐시브 과정, 요가 스튜디오와 도심 명상, 한방을 곁들인 프로그램까지 12곳을 소개한다.",
-    "summary_en": "Twelve places to meditate or do yoga in Korea: temple meditation centers and temple stays, short intensive courses, yoga studios, city meditation and programs paired with traditional medicine.",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-30",
-    "title_zh": "韩国冥想中心·瑜伽静修深度探索",
-    "title_ja": "韓国瞑想センター・ヨガリトリート 深掘りガイド",
-    "summary_ja": "寺院の瞑想センターとテンプルステイ、短期集中コース、ヨガスタジオと都心の瞑想、韓方を組み合わせたプログラムまで12か所を紹介します。",
-    "summary_zh": "介绍12处冥想与瑜伽静修去处：寺庙冥想中心与寺院住宿、短期集训、瑜伽馆、都市冥想，以及结合韩医的项目。"
   },
   {
     "id": "556",
@@ -16819,30 +16710,6 @@
     "title_zh": "首尔日票健身房·运动9处 — 在弘大·梨泰院·江南·圣水只运动一天",
     "summary_ja": "ホンデイック駅・梨泰院・カンナム駅・ソンスで、長期会員にならず1日分の料金だけ払って使えるジム6軒、クライミングジム2軒、K-popダンススタジオ1軒。1日券₩15,000~30,000と、運動着・タオル・シャワー、入り方、営業時間を、出典・日付とともにまとめた。",
     "summary_zh": "在弘大入口站·梨泰院·江南站·圣水，不办长期会员、只付一天费用就能用的健身房6家、攀岩馆2家、K-pop舞蹈工作室1家。把日票15,000~30,000韩元和运动服·毛巾·淋浴、入场方式、营业时间连同出处·日期一起整理了出来。"
-  },
-  {
-    "id": "770",
-    "slug": "k-wellness-retreat-1day",
-    "title_kr": "한국 wellness 1day retreat 12선",
-    "title_en": "Korea Wellness 1day Retreat Top 12",
-    "category": "E",
-    "tags": [
-      "foreign",
-      "tourist",
-      "wellness",
-      "retreat"
-    ],
-    "summary_kr": "wellness retreat 12선·사찰 + 스파 + 다도 fusion",
-    "summary_en": "Wellness Retreat Top 12",
-    "en_available": true,
-    "cn_available": true,
-    "jp_available": true,
-    "instagram_posted": false,
-    "date_published": "2026-06-06",
-    "title_ja": "ウェルネス1日リトリート12選",
-    "title_zh": "韩国养生一日游12精选",
-    "summary_ja": "ウェルネスリトリート厳選12。寺院、スパ、茶道が融合した体験を提供します。",
-    "summary_zh": "韩国康养度假12精选，融合寺庙、水疗和茶道体验。"
   },
   {
     "id": "771",
