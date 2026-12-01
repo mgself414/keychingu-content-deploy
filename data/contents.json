@@ -8809,37 +8809,6 @@
     "summary_ja": "英語メニューと韓国観光公社の認証を備えた外国人にやさしいレストラン12軒。広蔵市場や里門ソルロンタンの老舗から梨泰院・明洞・江南まで、価格帯とよくある失敗も掲載。"
   },
   {
-    "id": "401",
-    "slug": "medical-tourism-deep",
-    "title_kr": "의료관광 심층 가이드",
-    "title_en": "Medical Tourism Deep Dive",
-    "category": "E",
-    "tags": [
-      "foreigner",
-      "medical-tourism",
-      "k-medical",
-      "apgujeong",
-      "cheongdam",
-      "plastic-surgery",
-      "dermatology",
-      "dental",
-      "hanbang",
-      "luxury",
-      "middle-east"
-    ],
-    "summary_kr": "압구정·청담을 중심으로 이태원과 한방 병원, 안과·종합검진, 호텔·통역 패키지까지 외국인 의료관광 12곳을 정리하고 의료 비자와 비용 등 자주 하는 실수를 짚는다.",
-    "summary_en": "Twelve medical tourism picks centered on Apgujeong and Cheongdam, plus Itaewon, hanbang hospitals, eye care, checkups and hotel-interpreter packages, with visa and cost mistakes to avoid.",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-26",
-    "title_ja": "医療観光 深掘りガイド",
-    "title_zh": "医疗旅游深度探索",
-    "summary_zh": "整理12处外国游客医疗旅游选择，以狎鸥亭、清潭为中心，涵盖梨泰院、韩方医院、眼科、综合体检和酒店口译套餐，并说明医疗签证与费用等常见误区。",
-    "summary_ja": "狎鷗亭・清潭を中心に、梨泰院、韓方病院、眼科、総合健診、ホテル・通訳付きパッケージまで、外国人向け医療観光12か所を紹介。医療ビザや費用などのよくある失敗も解説します。"
-  },
-  {
     "id": "402",
     "slug": "kpop-concert-ticket",
     "title_kr": "K-pop 콘서트 예매 티켓 외국인 풀가이드",
@@ -12564,33 +12533,6 @@
     "title_ja": "韓国ゲーム・eスポーツ・LCK 深掘りガイド",
     "summary_zh": "分12项介绍韩国游戏与电竞现场：LCK赛场与战队、游戏展会、网吧与VR体验、游戏公司与直播，以及酒店和翻译提示。",
     "summary_ja": "LCKの会場とチーム、ゲーム博覧会、PC房とVR体験、ゲーム会社と配信、ホテル・通訳のヒントまで、韓国のゲーム・eスポーツ現場12件を紹介します。"
-  },
-  {
-    "id": "563",
-    "slug": "medical-tourism-full",
-    "title_kr": "한국 의료관광 심층 가이드",
-    "title_en": "Korea Medical Tourism Deep Dive",
-    "category": "E",
-    "tags": [
-      "foreigner",
-      "medical-tourism",
-      "samsung",
-      "k-beauty",
-      "plastic-surgery",
-      "dental",
-      "oriental-medicine"
-    ],
-    "summary_kr": "강남세브란스 같은 대형병원, 뷰티·성형·치과·안과, 한방 진료와 건강검진, 통역과 숙박 연계까지 외국인이 한국에서 진료받는 과정을 12가지로 정리했다.",
-    "summary_en": "How foreign patients get treated in Korea, in twelve parts: large hospitals, beauty, plastic surgery, dental and eye care, traditional medicine, checkups, interpretation and lodging.",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-30",
-    "title_zh": "韩国医疗旅游深度探索",
-    "title_ja": "韓国医療観光 深掘りガイド",
-    "summary_ja": "大病院、美容・整形・歯科・眼科、韓方診療と健康診断、通訳や宿泊との連携まで、外国人が韓国で診療を受ける流れを12件で整理します。",
-    "summary_zh": "分12项整理外国人在韩国就医的流程：大型医院、美容、整形、牙科与眼科、韩医与体检，以及翻译和住宿配套。"
   },
   {
     "id": "564",
@@ -16511,7 +16453,7 @@
       "tourist",
       "medical"
     ],
-    "summary_kr": "K-medical 의료관광 12선·60만/년·CMC·아산·세브란스·다국어·CPHI 2026",
+    "summary_kr": "K-medical 의료관광 12선·2025년 외국인 환자 201만 명·삼성서울·아산·세브란스·다국어·CPHI 2026",
     "summary_en": "K-Medical Tourism Top 12",
     "en_available": true,
     "cn_available": true,
@@ -16520,8 +16462,8 @@
     "date_published": "2026-06-06",
     "title_ja": "Kメディカルツーリズム12選",
     "title_zh": "韩国K-医疗旅游12选",
-    "summary_ja": "年間60万人以上が訪れるK-メディカル医療観光。CMC、アサン、セブランスなど多言語対応の施設が人気で、CPHI 2026にも注目。",
-    "summary_zh": "K-医疗旅游12强，每年吸引60万人次。天主教医疗中心、峨山医院、延世大学附属医院等提供多语服务，并关注CPHI 2026。"
+    "summary_ja": "2025年の外国人患者は約201万人。K-メディカル医療観光。サムスンソウル、峨山、セブランスなど多言語対応の施設が人気で、CPHI 2026にも注目。",
+    "summary_zh": "K-医疗旅游12强，2025年外国患者约201万人。三星首尔医院、峨山医院、世福兰斯医院等提供多语服务，并关注CPHI 2026。"
   },
   {
     "id": "762",

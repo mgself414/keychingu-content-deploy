@@ -2,7 +2,7 @@
 
 > Comprehensive curated Korea travel guides for foreign MZ travelers, covering 1,200+ topics across 60+ cities (Seoul·Busan·Jeju·Gyeongju·Andong·Jeonju·etc), 4 languages (KR·EN·CN·JP), covering food, culture, K-content, shopping, seasons, transport, sports and practical essentials for solo, couple, family and budget travelers. Updated 2026-12-01.
 
-> Total guides: **1215** | EN: 1215 | CN: 1215 | JP: 1215 | og:image: 1,241 | sitemap URLs: 4,750
+> Total guides: **1213** | EN: 1213 | CN: 1213 | JP: 1213 | og:image: 1,239 | sitemap URLs: 4,742
 
 
 ## A (400)
@@ -243,7 +243,7 @@
 - [Korea K-content OTT Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/kcontent-ott-deep.en.html): Twelve ways to watch Korean content: global services like Netflix, homegrown platforms such as TVING and Wavve, YouTube, caption settings, d (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kcontent-ott-deep.html)
   - ... and 16 more
 
-## E (42)
+## E (40)
 
 - [Personal Color & Beauty Consulting](https://mgself414.github.io/keychingu-content-deploy/content/personal-color.en.html): Why personal color analysis is so popular in Korea, where to get one in Seoul, how to book, what the session involves, and how to use your r (Korean: https://mgself414.github.io/keychingu-content-deploy/content/personal-color.html)
 - [Korea K-beauty Spa Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/kbeauty-spa-full.en.html): Ten Korean beauty stops: Myeongdong cosmetics, Olive Young, Amorepacific HQ and flagships, duty-free, jjimjilbang spas, massage and personal (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kbeauty-spa-full.html)
@@ -257,7 +257,6 @@
 - [Seoul Hotel Spa & Wellness Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/hotel-spa-wellness.en.html): Seoul hotel spas at Banyan Tree, Shilla's Guerlain, Signiel and Four Seasons, with day passes for non-guests and booking tips, set beside a  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/hotel-spa-wellness.html)
 - [Korea Korean Medicine·Herbal Pharmacy·Traditional Medicine Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/korean-medicine.en.html): Korean medicine for visitors: foreigner-friendly clinics like Kyung Hee, Gyeongdong Market herb stalls and Cheongdam herbal spas, with Engli (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korean-medicine.html)
 - [K-Beauty Hair Salon Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/k-beauty-salon.en.html): Twelve K-beauty hair salons, from big chains such as Juno Hair and Chahong to trendy shops in Cheongdam and Hongdae and English-friendly opt (Korean: https://mgself414.github.io/keychingu-content-deploy/content/k-beauty-salon.html)
-- [Medical Tourism Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/medical-tourism-deep.en.html): Twelve medical tourism picks centered on Apgujeong and Cheongdam, plus Itaewon, hanbang hospitals, eye care, checkups and hotel-interpreter  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/medical-tourism-deep.html)
 - [Photo Studio·Selfie·Visa Photo Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/photo-studio-selfie.en.html): Twelve photo studio picks: Life Four Cuts booths and selfie studios, visa and passport photos, hanbok portraits and luxury studios in Cheong (Korean: https://mgself414.github.io/keychingu-content-deploy/content/photo-studio-selfie.html)
 - [Gym·Fitness·Boxing Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/gym-fitness-boxing.en.html): Twelve places to work out in Seoul, from gym chains and hotel fitness centers in Gangnam, Hongdae and Itaewon to boxing gyms and taekwondo o (Korean: https://mgself414.github.io/keychingu-content-deploy/content/gym-fitness-boxing.html)
 - [Korea Tea·Tea Ceremony·Teahouse Experience Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/tea-ceremony-deep.en.html): Eleven tea places and experiences in Korea, from traditional teas of Boseong, Hadong and Jeju to tea rooms, hanok teahouses in Bukchon and S (Korean: https://mgself414.github.io/keychingu-content-deploy/content/tea-ceremony-deep.html)
@@ -266,7 +265,6 @@
 - [Korea Travel Health Guide — Where to Go When It's Not an Emergency: Out of Prescription Meds, Toothache, Lost Contacts, Morning-After Pill, Struggling Mentally — Numbers by Counter and Links to Detailed Guides](https://mgself414.github.io/keychingu-content-deploy/content/pharmacy-healthcare.en.html): A hub of counters for non-emergency health problems: if your prescription runs out, get a new one at a clinic (search the active ingredient  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/pharmacy-healthcare.html)
 - [Korea Oriental·Traditional Medicine Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/oriental-medicine-deep.en.html): A twelve-part tour of Korean traditional medicine: hospitals for foreign patients, acupuncture, herbal remedies, beauty and family care, con (Korean: https://mgself414.github.io/keychingu-content-deploy/content/oriental-medicine-deep.html)
 - [Korea Taekwondo·Martial Arts Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/taekwondo-martial-arts.en.html): Twelve places to learn taekwondo and traditional martial arts in Korea: Kukkiwon, the Muju Taekwondowon, hapkido, kumdo, taekkyeon, camps, f (Korean: https://mgself414.github.io/keychingu-content-deploy/content/taekwondo-martial-arts.html)
-- [Korea Medical Tourism Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/medical-tourism-full.en.html): How foreign patients get treated in Korea, in twelve parts: large hospitals, beauty, plastic surgery, dental and eye care, traditional medic (Korean: https://mgself414.github.io/keychingu-content-deploy/content/medical-tourism-full.html)
 - [Korea Perfume Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/perfume-deep.en.html): Twelve ways to choose perfume in Korea: homegrown brands, luxury and premium labels, duty-free shops, drugstores, boutiques and fragrance-ma (Korean: https://mgself414.github.io/keychingu-content-deploy/content/perfume-deep.html)
 - [Korea Hanbang Korean Medicine Top 12 Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/hanbang-clinic-deep.en.html): Twelve places for Korean medicine, from herbal medicine markets and Gangnam clinics to hospitals and visitor experiences, with common mistak (Korean: https://mgself414.github.io/keychingu-content-deploy/content/hanbang-clinic-deep.html)
 - [Golf in Korea — 4 Capital-Region Courses Foreigners Can Play as Non-Members: Official Green Fees, Caddie and Cart (October 2026)](https://mgself414.github.io/keychingu-content-deploy/content/golf-round-deep.en.html): Golf rounds in Korea on official fee tables checked Oct 8, 2026, four courses: Pine Creek (Anseong, public) October weekday 180,000–215,000  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/golf-round-deep.html)
@@ -275,7 +273,9 @@
 - [Korea Plastic Surgery K-Beauty Top 12](https://mgself414.github.io/keychingu-content-deploy/content/k-medical-plastic-surgery.en.html): Twelve picks on plastic surgery and K-beauty medical tourism centered on Gangnam: costs for eye, nose and jaw procedures, recovery hotels, t (Korean: https://mgself414.github.io/keychingu-content-deploy/content/k-medical-plastic-surgery.html)
 - [Korea K-Dental Tourism Top 12](https://mgself414.github.io/keychingu-content-deploy/content/k-medical-dental.en.html): Twelve picks on dental tourism in Korea: costs for implants, whitening and veneers, and braces, clinics, the medical visa, recovery hotels i (Korean: https://mgself414.github.io/keychingu-content-deploy/content/k-medical-dental.html)
 - [Korea Dermatology K-Skincare Top 12](https://mgself414.github.io/keychingu-content-deploy/content/k-medical-skincare-dermatology.en.html): Dermatology K-Skincare Top 12 (Korean: https://mgself414.github.io/keychingu-content-deploy/content/k-medical-skincare-dermatology.html)
-  - ... and 12 more
+- [Korea Health Checkup K-Checkup Top 12](https://mgself414.github.io/keychingu-content-deploy/content/k-medical-checkup.en.html): Twelve picks on health checkups in Korea: comprehensive exams at Samsung Seoul, Asan and Severance hospitals, PET-CT cancer and CTA heart sc (Korean: https://mgself414.github.io/keychingu-content-deploy/content/k-medical-checkup.html)
+- [11 Korean Jjimjilbang and Hot Spring Spas — From Seoul's 24-Hour Jjimjilbang to Icheon, Asan, Sokcho, and Busan Hot Springs](https://mgself414.github.io/keychingu-content-deploy/content/k-spa-jjimjilbang-cluster.en.html): 4 Seoul jjimjilbang, Aquafield Hanam, Termeden in Icheon, 2 Onyang hot springs in Asan, Seorak Waterpia in Sokcho, and Spaland Centum and Hu (Korean: https://mgself414.github.io/keychingu-content-deploy/content/k-spa-jjimjilbang-cluster.html)
+  - ... and 10 more
 
 ## I (17)
 
@@ -300,7 +300,7 @@
 
 ## Metadata
 
-- **Coverage**: 1215 curated guides as of 2026-12-01
+- **Coverage**: 1213 curated guides as of 2026-12-01
 - **Languages**: KR (full), EN (full), CN (full), JP (full)
 - **Update frequency**: Weekly
 - **Data sources**: Korea Tourism Organization (VisitKorea), Seoul Tourism Foundation (Visit Seoul), Cultural Heritage Administration, UNESCO World Heritage, Korea Open Government License (KOGL), Naver Maps, Reddit r/koreatravel + user curation
