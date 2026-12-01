@@ -2,7 +2,7 @@
 
 > Comprehensive curated Korea travel guides for foreign MZ travelers, covering 1,200+ topics across 60+ cities (Seoul·Busan·Jeju·Gyeongju·Andong·Jeonju·etc), 4 languages (KR·EN·CN·JP), covering food, culture, K-content, shopping, seasons, transport, sports and practical essentials for solo, couple, family and budget travelers. Updated 2026-12-01.
 
-> Total guides: **1204** | EN: 1204 | CN: 1204 | JP: 1204 | og:image: 1,230 | sitemap URLs: 4,706
+> Total guides: **1198** | EN: 1198 | CN: 1198 | JP: 1198 | og:image: 1,224 | sitemap URLs: 4,682
 
 
 ## A (397)
@@ -39,7 +39,7 @@
 - [Magok Gimpo Airport Guide](https://mgself414.github.io/keychingu-content-deploy/content/magok-gimpo.en.html): Twelve stops from Gimpo Airport transit and duty-free to Seoul Botanic Park, LG Arts Center and Magok's cafes and restaurants. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/magok-gimpo.html)
   - ... and 367 more
 
-## D (208)
+## D (206)
 
 - [Korea 7-Day Complete Guide for Foreigners](https://mgself414.github.io/keychingu-content-deploy/content/seoul-7day-guide.en.html): Optimal 7-day Korea itinerary for first-time foreign visitors. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-7day-guide.html)
 - [K-pop Fan 1-Day Complete Itinerary Guide](https://mgself414.github.io/keychingu-content-deploy/content/kpop-fan-day-tour.en.html): Perfect 1-day K-pop fan itinerary — label districts, shrines & merch shops. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kpop-fan-day-tour.html)
@@ -71,7 +71,7 @@
 - [Casino Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/casino.en.html): Foreigner-only casinos such as Walker Hill, Paradise City and Inspire: Koreans cannot enter, a passport is required, plus currency exchange, (Korean: https://mgself414.github.io/keychingu-content-deploy/content/casino.html)
 - [Korea Instagram Spots: Instagram Photo Spots for Foreign Visitors — 12 Picks Including DDP and Starfield Library](https://mgself414.github.io/keychingu-content-deploy/content/instagram-spots.en.html): Twelve Instagram photo spots in four groups, city architecture, night views, nature viewpoints and trendy alleys, including DDP, Starfield L (Korean: https://mgself414.github.io/keychingu-content-deploy/content/instagram-spots.html)
 - [Noraebang·Coin Karaoke Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/noraebang-coin.en.html): Twelve karaoke picks: big chains like Su Noraebang, coin karaoke at around 500 to 1,000 won per song, K-pop sing-along rooms and English-fri (Korean: https://mgself414.github.io/keychingu-content-deploy/content/noraebang-coin.html)
-  - ... and 178 more
+  - ... and 176 more
 
 ## C (164)
 
@@ -243,7 +243,7 @@
 - [Korea Sports Tourism Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/sports-tourism-deep.en.html): Twelve ways to watch sports in Korea: KBO baseball, K League football, KBL basketball, V-League volleyball and esports, with guides, hotels  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/sports-tourism-deep.html)
   - ... and 15 more
 
-## E (40)
+## E (36)
 
 - [Personal Color & Beauty Consulting](https://mgself414.github.io/keychingu-content-deploy/content/personal-color.en.html): Why personal color analysis is so popular in Korea, where to get one in Seoul, how to book, what the session involves, and how to use your r (Korean: https://mgself414.github.io/keychingu-content-deploy/content/personal-color.html)
 - [Korea K-beauty Spa Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/kbeauty-spa-full.en.html): Ten Korean beauty stops: Myeongdong cosmetics, Olive Young, Amorepacific HQ and flagships, duty-free, jjimjilbang spas, massage and personal (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kbeauty-spa-full.html)
@@ -269,13 +269,13 @@
 - [Korea Hanbang Korean Medicine Top 12 Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/hanbang-clinic-deep.en.html): Twelve places for Korean medicine, from herbal medicine markets and Gangnam clinics to hospitals and visitor experiences, with common mistak (Korean: https://mgself414.github.io/keychingu-content-deploy/content/hanbang-clinic-deep.html)
 - [Golf in Korea — 4 Capital-Region Courses Foreigners Can Play as Non-Members: Official Green Fees, Caddie and Cart (October 2026)](https://mgself414.github.io/keychingu-content-deploy/content/golf-round-deep.en.html): Golf rounds in Korea on official fee tables checked Oct 8, 2026, four courses: Pine Creek (Anseong, public) October weekday 180,000–215,000  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/golf-round-deep.html)
 - [Korea Winter Jjimjilbang Hot Spring Top 9](https://mgself414.github.io/keychingu-content-deploy/content/jjimjilbang-winter.en.html): Winter jjimjilbang and hot springs rewritten on official values (Oct 12, 2026) — Riverside Spa Land (Seoul, 24h), Supsok Hanbang Land (06:30 (Korean: https://mgself414.github.io/keychingu-content-deploy/content/jjimjilbang-winter.html)
-- [Korea K-Medical Tourism Top 12](https://mgself414.github.io/keychingu-content-deploy/content/k-medical-overview.en.html): K-Medical Tourism Top 12 (Korean: https://mgself414.github.io/keychingu-content-deploy/content/k-medical-overview.html)
-- [Korea Plastic Surgery K-Beauty Top 12](https://mgself414.github.io/keychingu-content-deploy/content/k-medical-plastic-surgery.en.html): Twelve picks on plastic surgery and K-beauty medical tourism centered on Gangnam: costs for eye, nose and jaw procedures, recovery hotels, t (Korean: https://mgself414.github.io/keychingu-content-deploy/content/k-medical-plastic-surgery.html)
-- [Korea K-Dental Tourism Top 12](https://mgself414.github.io/keychingu-content-deploy/content/k-medical-dental.en.html): Twelve picks on dental tourism in Korea: costs for implants, whitening and veneers, and braces, clinics, the medical visa, recovery hotels i (Korean: https://mgself414.github.io/keychingu-content-deploy/content/k-medical-dental.html)
-- [Korea Dermatology K-Skincare Top 12](https://mgself414.github.io/keychingu-content-deploy/content/k-medical-skincare-dermatology.en.html): Dermatology K-Skincare Top 12 (Korean: https://mgself414.github.io/keychingu-content-deploy/content/k-medical-skincare-dermatology.html)
-- [Korea Health Checkup K-Checkup Top 12](https://mgself414.github.io/keychingu-content-deploy/content/k-medical-checkup.en.html): Twelve picks on health checkups in Korea: comprehensive exams at Samsung Seoul, Asan and Severance hospitals, PET-CT cancer and CTA heart sc (Korean: https://mgself414.github.io/keychingu-content-deploy/content/k-medical-checkup.html)
+- [Getting Medical Care and Treatment in Korea — Registered Institutions, Medical Visas, the Medical Korea Support Center, and Disputes](https://mgself414.github.io/keychingu-content-deploy/content/k-medical-overview.en.html): No hospital picks, just the public systems: the Medical Korea registration lookup, medical visas C-3-3 and G-1-10, the Medical Korea Support (Korean: https://mgself414.github.io/keychingu-content-deploy/content/k-medical-overview.html)
 - [11 Korean Jjimjilbang and Hot Spring Spas — From Seoul's 24-Hour Jjimjilbang to Icheon, Asan, Sokcho, and Busan Hot Springs](https://mgself414.github.io/keychingu-content-deploy/content/k-spa-jjimjilbang-cluster.en.html): 4 Seoul jjimjilbang, Aquafield Hanam, Termeden in Icheon, 2 Onyang hot springs in Asan, Seorak Waterpia in Sokcho, and Spaland Centum and Hu (Korean: https://mgself414.github.io/keychingu-content-deploy/content/k-spa-jjimjilbang-cluster.html)
-  - ... and 10 more
+- [8 Seoul Yoga & Pilates Studios — Places You Can Try Just Once on a Trip: English Classes, How to Book, Single-Class Prices](https://mgself414.github.io/keychingu-content-deploy/content/k-yoga-pilates-cluster.en.html): Six Seoul yoga studios you can join for a single class without a membership, including The Flow Room in Itaewon (English classes, 25,000 won (Korean: https://mgself414.github.io/keychingu-content-deploy/content/k-yoga-pilates-cluster.html)
+- [8 Seoul Meditation Places — From Seon Sitting in Temples to One-Day Classes at City Centers: English Classes, Single-Visit Prices, How to Book](https://mgself414.github.io/keychingu-content-deploy/content/k-meditation-mindfulness.en.html): A free Saturday English vipassana meditation at the Lotus Lantern International Meditation Center, a Sunday Seon sitting at Hwagyesa's inter (Korean: https://mgself414.github.io/keychingu-content-deploy/content/k-meditation-mindfulness.html)
+- [9 Day-Pass Gyms and Workouts in Seoul — Train for Just One Day in Hongdae, Itaewon, Gangnam, and Seongsu](https://mgself414.github.io/keychingu-content-deploy/content/k-fitness-gym-cluster.en.html): 6 gyms, 2 climbing gyms, and 1 K-pop dance studio near Hongik Univ. Station, Itaewon, Gangnam Station, and Seongsu where you pay only a one- (Korean: https://mgself414.github.io/keychingu-content-deploy/content/k-fitness-gym-cluster.html)
+- [Daejeon Yuseong Hot Springs](https://mgself414.github.io/keychingu-content-deploy/content/korea-daejeon-yuseong-hot-springs.en.html): Yuseong Hot Springs, 1500 years old: the mildly alkaline radium water, hotel baths versus public bathhouses, and a stroll along the Gapcheon (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-daejeon-yuseong-hot-springs.html)
+  - ... and 6 more
 
 ## I (16)
 
@@ -299,7 +299,7 @@
 
 ## Metadata
 
-- **Coverage**: 1204 curated guides as of 2026-12-01
+- **Coverage**: 1198 curated guides as of 2026-12-01
 - **Languages**: KR (full), EN (full), CN (full), JP (full)
 - **Update frequency**: Weekly
 - **Data sources**: Korea Tourism Organization (VisitKorea), Seoul Tourism Foundation (Visit Seoul), Cultural Heritage Administration, UNESCO World Heritage, Korea Open Government License (KOGL), Naver Maps, Reddit r/koreatravel + user curation
