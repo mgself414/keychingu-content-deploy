@@ -6834,32 +6834,6 @@
     "summary_zh": "介绍制铁之城浦项：虎尾串日出与相生之手、Jukdo市场、迎日台、内延山和浦项制铁，首尔乘KTX约2.5小时，可与庆州合并成两天一夜。"
   },
   {
-    "id": "332",
-    "slug": "templestay-deep",
-    "title_kr": "사찰 템플스테이 심층 가이드",
-    "title_en": "Korea Temple Stay Deep Dive",
-    "category": "D",
-    "tags": [
-      "foreigner",
-      "templestay",
-      "unesco",
-      "jinkwansa",
-      "seoul",
-      "wellness"
-    ],
-    "summary_kr": "통도사·해인사·송광사 등 유네스코 산사와 진관사·봉은사 같은 서울 도심 사찰의 템플스테이를 정리하고, 외국인이 참여하기 좋은 영어 프로그램을 소개한다.",
-    "summary_en": "A deep guide to Korean temple stays: UNESCO mountain temples such as Tongdosa, Haeinsa and Songgwangsa, Seoul temples like Jingwansa and Bongeunsa, and English-friendly programs.",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-20",
-    "title_ja": "寺院テンプルステイ 深掘りガイド",
-    "title_zh": "寺庙寄宿深度体验",
-    "summary_ja": "通度寺・海印寺・松広寺などユネスコ世界遺産の山寺と、津寛寺・奉恩寺などソウル都心の寺院でのテンプルステイを詳しく紹介。英語対応プログラムも載せています。",
-    "summary_zh": "深入介绍韩国寺院寄宿：通度寺、海印寺、松广寺等联合国教科文组织世界遗产山寺，津宽寺、奉恩寺等首尔市区寺院，以及英语友好的体验项目。"
-  },
-  {
     "id": "333",
     "slug": "jungnang-meokgol-life",
     "title_kr": "중랑 먹골·면목·상봉 라이프스타일 심층 가이드",
@@ -11077,8 +11051,8 @@
   {
     "id": "509",
     "slug": "temple-experience-deep",
-    "title_kr": "사찰 체험 템플스테이 심층 가이드",
-    "title_en": "Temple Experience·Templestay Deep Dive",
+    "title_kr": "서울 밖 템플스테이 8곳 — 영어 프로그램이 있는 통도사·법주사·마곡사·대흥사·월정사·골굴사, 한국어로 예약하는 봉정사·선암사",
+    "title_en": "8 Temple Stays Outside Seoul — Tongdosa, Beopjusa, Magoksa, Daeheungsa, Woljeongsa and Golgulsa Have English Programs; Bongjeongsa and Seonamsa Book in Korean",
     "category": "E",
     "tags": [
       "foreigner",
@@ -11092,17 +11066,17 @@
       "meditation",
       "wellness"
     ],
-    "summary_kr": "서울 사찰과 UNESCO 사찰, 발우공양·새벽 예불 같은 사찰 체험, 1박 템플스테이를 소개하고 사찰별로 즐기는 방법을 안내한다.",
-    "summary_en": "A guide to Korean temple experiences and one-night Templestay, covering Seoul temples, UNESCO-listed temples, and activities like monastic meals and dawn chanting.",
+    "summary_kr": "산사에서 하룻밤 묵는 서울 밖 템플스테이 8곳. templestay.com에 영어 프로그램이 있는 통도사·법주사·마곡사·대흥사·월정사·골굴사(선무도)와 한국어 프로그램만 있는 유네스코 산사 봉정사·선암사의 1박 요금(50,000~120,000원), 휴식형·체험형, 새벽 예불 시간, 서울에서 가는 길, 이번 겨울 운영 기간을 적고 처음 가는 사람의 복장·식사 예절을 붙였다.",
+    "summary_en": "8 temple stays outside Seoul where you spend a night in a mountain temple. For Tongdosa, Beopjusa, Magoksa, Daeheungsa, Woljeongsa and Golgulsa (Seonmudo), which have English programs on templestay.com, and the UNESCO mountain temples Bongjeongsa and Seonamsa, which have only Korean programs, we list the price for 1 night (50,000~120,000 won), rest type or experience type, dawn chanting service time, how to get there from Seoul, and the operating period this winter, plus clothing and meal etiquette for first-timers.",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
     "jp_available": true,
     "date_published": "2026-05-27",
-    "title_zh": "寺庙寄宿体验深度探索",
-    "title_ja": "寺院体験・テンプルステイ 深掘りガイド",
-    "summary_zh": "介绍韩国寺庙体验与一晚寺庙寄宿，涵盖首尔寺庙、联合国教科文组织世界遗产寺庙，以及钵盂供养、凌晨礼佛等体验。",
-    "summary_ja": "ソウルの寺院やUNESCO登録寺院、鉢盂供養・早朝の礼拝といった寺院体験、1泊のテンプルステイを紹介し、寺院ごとの楽しみ方を案内します。"
+    "title_zh": "首尔以外的8处寺庙留宿 — 通度寺·法住寺·麻谷寺·大兴寺·月精寺·骨窟寺有英语项目，凤停寺·仙岩寺用韩语预约",
+    "title_ja": "ソウルの外のテンプルステイ8か所 — 英語プログラムがある通度寺・法住寺・麻谷寺・大興寺・月精寺・骨窟寺、韓国語で予約する鳳停寺・仙巌寺",
+    "summary_zh": "在山寺住一晚的首尔以外8处寺庙留宿。写了templestay.com上有英语项目的通度寺·法住寺·麻谷寺·大兴寺·月精寺·骨窟寺(禅武道)，以及只有韩语项目的联合国教科文组织山寺凤停寺·仙岩寺的1晚费用(50,000~120,000韩元)、休息型·体验型、凌晨礼佛时间、从首尔怎么去、这个冬天的运营期间，并附上第一次去的人要注意的服装和用餐礼仪。",
+    "summary_ja": "山のお寺で一晩泊まるソウルの外のテンプルステイ8か所。templestay.comに英語プログラムがある通度寺・法住寺・麻谷寺・大興寺・月精寺・骨窟寺(禅武道)と、韓国語のプログラムしかないユネスコ世界遺産の山寺・鳳停寺・仙巌寺について、1泊の料金(50,000~120,000ウォン)、休息型・体験型、早朝の礼拝の時間、ソウルからの行き方、この冬の運営期間を書き、はじめての人の服装と食事の作法を添えました。"
   },
   {
     "id": "510",

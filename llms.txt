@@ -2,7 +2,7 @@
 
 > Comprehensive curated Korea travel guides for foreign MZ travelers, covering 1,200+ topics across 60+ cities (Seoul·Busan·Jeju·Gyeongju·Andong·Jeonju·etc), 4 languages (KR·EN·CN·JP), covering food, culture, K-content, shopping, seasons, transport, sports and practical essentials for solo, couple, family and budget travelers. Updated 2026-12-01.
 
-> Total guides: **1198** | EN: 1198 | CN: 1198 | JP: 1198 | og:image: 1,224 | sitemap URLs: 4,682
+> Total guides: **1197** | EN: 1197 | CN: 1197 | JP: 1197 | og:image: 1,223 | sitemap URLs: 4,678
 
 
 ## A (397)
@@ -39,7 +39,7 @@
 - [Magok Gimpo Airport Guide](https://mgself414.github.io/keychingu-content-deploy/content/magok-gimpo.en.html): Twelve stops from Gimpo Airport transit and duty-free to Seoul Botanic Park, LG Arts Center and Magok's cafes and restaurants. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/magok-gimpo.html)
   - ... and 367 more
 
-## D (206)
+## D (205)
 
 - [Korea 7-Day Complete Guide for Foreigners](https://mgself414.github.io/keychingu-content-deploy/content/seoul-7day-guide.en.html): Optimal 7-day Korea itinerary for first-time foreign visitors. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-7day-guide.html)
 - [K-pop Fan 1-Day Complete Itinerary Guide](https://mgself414.github.io/keychingu-content-deploy/content/kpop-fan-day-tour.en.html): Perfect 1-day K-pop fan itinerary — label districts, shrines & merch shops. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kpop-fan-day-tour.html)
@@ -56,7 +56,6 @@
 - [Seoul Hidden Galleries & Art](https://mgself414.github.io/keychingu-content-deploy/content/hidden-galleries.en.html): Twelve commercial galleries in Seoul — official sites checked Oct 8, 2026: Samcheong (Kukje Mon–Sat 10–18, Sun to 17; PKM Tue–Sun; Arario Tu (Korean: https://mgself414.github.io/keychingu-content-deploy/content/hidden-galleries.html)
 - [Seoul Hidden Hanok Pavilions Seowons](https://mgself414.github.io/keychingu-content-deploy/content/hidden-hanok.en.html): Seoul Hidden Hanok 12-pick — Buam-dong + Pyeongchang-dong + Jeongneung + Naksungdae outskirts hanok + Changdeokgung Secret Garden (UNESCO Pa (Korean: https://mgself414.github.io/keychingu-content-deploy/content/hidden-hanok.html)
 - [Hanok Stay Price Tiers: 3 Price Levels for Hanok Stays — Guesthouse, Standard, Premium](https://mgself414.github.io/keychingu-content-deploy/content/hanokstay-tiers.en.html): Hanok stays in three price levels, guesthouse, standard and premium, comparing Bukchon, Ikseon-dong, Jeonju and Gyeongju Yangdong with the S (Korean: https://mgself414.github.io/keychingu-content-deploy/content/hanokstay-tiers.html)
-- [Korea Temple Stay Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/templestay-deep.en.html): A deep guide to Korean temple stays: UNESCO mountain temples such as Tongdosa, Haeinsa and Songgwangsa, Seoul temples like Jingwansa and Bon (Korean: https://mgself414.github.io/keychingu-content-deploy/content/templestay-deep.html)
 - [Seoul Photo Spots: Seoul Photo Spots Guide for Foreign Visitors — 16 Picks](https://mgself414.github.io/keychingu-content-deploy/content/seoul-photo-spots.en.html): Sixteen photogenic spots in Seoul in eight themes, from hanbok, palaces and hanok alleys to night views and trendy areas like Seongsu and Ho (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-photo-spots.html)
 - [Seoul Couple Map: Seoul Couple Travel Guide for Foreign Visitors — 12 Picks](https://mgself414.github.io/keychingu-content-deploy/content/seoul-couple.en.html): Twelve Seoul spots for couples and honeymooners: N Seoul Tower and Lotte Tower night views, Han River dates, Bukchon and Ikseon hanok, fine  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-couple.html)
 - [Seoul Museum Guide — MMCA, Seoul Museum of Art, Leeum, Amorepacific, National Museum of Korea and Craft Museum, Official Info as of October 2026](https://mgself414.github.io/keychingu-content-deploy/content/seoul-art-map.en.html): Eight Seoul art museums — official values checked Oct 8, 2026: MMCA Seoul (open Mondays, Wed/Sat to 21:00 with free entry 18–21, combined ti (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-art-map.html)
@@ -71,7 +70,8 @@
 - [Casino Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/casino.en.html): Foreigner-only casinos such as Walker Hill, Paradise City and Inspire: Koreans cannot enter, a passport is required, plus currency exchange, (Korean: https://mgself414.github.io/keychingu-content-deploy/content/casino.html)
 - [Korea Instagram Spots: Instagram Photo Spots for Foreign Visitors — 12 Picks Including DDP and Starfield Library](https://mgself414.github.io/keychingu-content-deploy/content/instagram-spots.en.html): Twelve Instagram photo spots in four groups, city architecture, night views, nature viewpoints and trendy alleys, including DDP, Starfield L (Korean: https://mgself414.github.io/keychingu-content-deploy/content/instagram-spots.html)
 - [Noraebang·Coin Karaoke Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/noraebang-coin.en.html): Twelve karaoke picks: big chains like Su Noraebang, coin karaoke at around 500 to 1,000 won per song, K-pop sing-along rooms and English-fri (Korean: https://mgself414.github.io/keychingu-content-deploy/content/noraebang-coin.html)
-  - ... and 176 more
+- [Korea Theme Park Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/theme-park.en.html): Twelve Korean theme parks, from Lotte World and Everland to Caribbean Bay and Seoul Land, split by city and suburb, plus bus 4105 from Seoul (Korean: https://mgself414.github.io/keychingu-content-deploy/content/theme-park.html)
+  - ... and 175 more
 
 ## C (164)
 
@@ -261,7 +261,7 @@
 - [Gym·Fitness·Boxing Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/gym-fitness-boxing.en.html): Twelve places to work out in Seoul, from gym chains and hotel fitness centers in Gangnam, Hongdae and Itaewon to boxing gyms and taekwondo o (Korean: https://mgself414.github.io/keychingu-content-deploy/content/gym-fitness-boxing.html)
 - [Korea Tea·Tea Ceremony·Teahouse Experience Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/tea-ceremony-deep.en.html): Eleven tea places and experiences in Korea, from traditional teas of Boseong, Hadong and Jeju to tea rooms, hanok teahouses in Bukchon and S (Korean: https://mgself414.github.io/keychingu-content-deploy/content/tea-ceremony-deep.html)
 - [K-Beauty Procedure·Risk·Recovery Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/kbeauty-risk-recovery.en.html): What to know before a K-Beauty procedure, in 12 items: recovery time and risks for skin, cosmetic surgery, dental and Korean medicine treatm (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kbeauty-risk-recovery.html)
-- [Temple Experience·Templestay Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/temple-experience-deep.en.html): A guide to Korean temple experiences and one-night Templestay, covering Seoul temples, UNESCO-listed temples, and activities like monastic m (Korean: https://mgself414.github.io/keychingu-content-deploy/content/temple-experience-deep.html)
+- [8 Temple Stays Outside Seoul — Tongdosa, Beopjusa, Magoksa, Daeheungsa, Woljeongsa and Golgulsa Have English Programs; Bongjeongsa and Seonamsa Book in Korean](https://mgself414.github.io/keychingu-content-deploy/content/temple-experience-deep.en.html): 8 temple stays outside Seoul where you spend a night in a mountain temple. For Tongdosa, Beopjusa, Magoksa, Daeheungsa, Woljeongsa and Golgu (Korean: https://mgself414.github.io/keychingu-content-deploy/content/temple-experience-deep.html)
 - [Korea Travel Health Guide — Where to Go When It's Not an Emergency: Out of Prescription Meds, Toothache, Lost Contacts, Morning-After Pill, Struggling Mentally — Numbers by Counter and Links to Detailed Guides](https://mgself414.github.io/keychingu-content-deploy/content/pharmacy-healthcare.en.html): A hub of counters for non-emergency health problems: if your prescription runs out, get a new one at a clinic (search the active ingredient  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/pharmacy-healthcare.html)
 - [Korea Oriental·Traditional Medicine Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/oriental-medicine-deep.en.html): A twelve-part tour of Korean traditional medicine: hospitals for foreign patients, acupuncture, herbal remedies, beauty and family care, con (Korean: https://mgself414.github.io/keychingu-content-deploy/content/oriental-medicine-deep.html)
 - [Korea Taekwondo·Martial Arts Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/taekwondo-martial-arts.en.html): Twelve places to learn taekwondo and traditional martial arts in Korea: Kukkiwon, the Muju Taekwondowon, hapkido, kumdo, taekkyeon, camps, f (Korean: https://mgself414.github.io/keychingu-content-deploy/content/taekwondo-martial-arts.html)
@@ -299,7 +299,7 @@
 
 ## Metadata
 
-- **Coverage**: 1198 curated guides as of 2026-12-01
+- **Coverage**: 1197 curated guides as of 2026-12-01
 - **Languages**: KR (full), EN (full), CN (full), JP (full)
 - **Update frequency**: Weekly
 - **Data sources**: Korea Tourism Organization (VisitKorea), Seoul Tourism Foundation (Visit Seoul), Cultural Heritage Administration, UNESCO World Heritage, Korea Open Government License (KOGL), Naver Maps, Reddit r/koreatravel + user curation
