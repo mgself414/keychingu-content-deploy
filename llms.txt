@@ -2,7 +2,7 @@
 
 > Comprehensive curated Korea travel guides for foreign MZ travelers, covering 1,200+ topics across 60+ cities (Seoul·Busan·Jeju·Gyeongju·Andong·Jeonju·etc), 4 languages (KR·EN·CN·JP), covering food, culture, K-content, shopping, seasons, transport, sports and practical essentials for solo, couple, family and budget travelers. Updated 2026-12-02.
 
-> Total guides: **1194** | EN: 1194 | CN: 1194 | JP: 1194 | og:image: 1,220 | sitemap URLs: 4,666
+> Total guides: **1192** | EN: 1192 | CN: 1192 | JP: 1192 | og:image: 1,218 | sitemap URLs: 4,658
 
 
 ## A (397)
@@ -39,7 +39,7 @@
 - [Magok Gimpo Airport Guide](https://mgself414.github.io/keychingu-content-deploy/content/magok-gimpo.en.html): Twelve stops from Gimpo Airport transit and duty-free to Seoul Botanic Park, LG Arts Center and Magok's cafes and restaurants. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/magok-gimpo.html)
   - ... and 367 more
 
-## D (203)
+## D (201)
 
 - [Korea 7-Day Complete Guide for Foreigners](https://mgself414.github.io/keychingu-content-deploy/content/seoul-7day-guide.en.html): Optimal 7-day Korea itinerary for first-time foreign visitors. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-7day-guide.html)
 - [K-pop Fan 1-Day Complete Itinerary Guide](https://mgself414.github.io/keychingu-content-deploy/content/kpop-fan-day-tour.en.html): Perfect 1-day K-pop fan itinerary — label districts, shrines & merch shops. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kpop-fan-day-tour.html)
@@ -71,7 +71,7 @@
 - [Noraebang·Coin Karaoke Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/noraebang-coin.en.html): Twelve karaoke picks: big chains like Su Noraebang, coin karaoke at around 500 to 1,000 won per song, K-pop sing-along rooms and English-fri (Korean: https://mgself414.github.io/keychingu-content-deploy/content/noraebang-coin.html)
 - [Korea Theme Park Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/theme-park.en.html): Twelve Korean theme parks, from Lotte World and Everland to Caribbean Bay and Seoul Land, split by city and suburb, plus bus 4105 from Seoul (Korean: https://mgself414.github.io/keychingu-content-deploy/content/theme-park.html)
 - [7 Seoul Animal Cafes — Cats, Dogs, and Sheep, with Entry Fees and Touch Rules](https://mgself414.github.io/keychingu-content-deploy/content/animal-cafe.en.html): Four cat cafes, two dog cafes, and one sheep cafe in Myeongdong, Gangnam, Hongdae, and Hapjeong. Entry fees, whether a drink is included, ho (Korean: https://mgself414.github.io/keychingu-content-deploy/content/animal-cafe.html)
-  - ... and 173 more
+  - ... and 171 more
 
 ## C (164)
 
@@ -136,7 +136,7 @@
 - [Seoul Senior 60+ Friendly Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/senior-friendly.en.html): Seoul Senior 60+ 12-pick — Free NMK + Hangul Museum + 4 Joseon palaces (free hanbok) + Seoul Forest flat walking + Olympic Park + Yangjae +  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/senior-friendly.html)
 - [Seoul Honeymoon & Couples Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/honeymoon.en.html): Seoul Honeymoon 12-pick — Banpo Moonlight Rainbow Fountain (Korea's #1 night view) + N Seoul Tower + Love Locks + Namsan night walk + Eungbo (Korean: https://mgself414.github.io/keychingu-content-deploy/content/honeymoon.html)
 - [6 Digital Nomad Coworking Spaces in Seoul — Work on a Day Pass, and Sort Out the Visa, eSIM and Payments](https://mgself414.github.io/keychingu-content-deploy/content/digital-nomad.en.html): 6 Seoul coworking spaces (Gongdeok, Wangsimni, Hongdae, Hapjeong, Seongsu) where you pay only a one-day fee with no monthly contract: day-pa (Korean: https://mgself414.github.io/keychingu-content-deploy/content/digital-nomad.html)
-- [Korean Holidays Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/korean-holidays.en.html): Korean Holidays 12-pick — Seollal Lunar New Year (tteokguk + sebae + hanbok + minsok-nori) + Chuseok harvest festival (songpyeon + charye +  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korean-holidays.html)
+- [Traveling in Korea During the Holidays — 2027 Seollal and Chuseok Dates, Palace and Museum Closures, Holiday Train Tickets, Hospitals and Pharmacies](https://mgself414.github.io/keychingu-content-deploy/content/korean-holidays.en.html): The 2027 Seollal holiday runs February 6–9 (4 days including a substitute holiday) and Chuseok runs September 14–16 (Korea AeroSpace Adminis (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korean-holidays.html)
 - [Seoul Rainy Day Indoor Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/rainy-day.en.html): Ten indoor places for a rainy day in Seoul (official info, Oct 2026) — three free museums (National Museum of Korea open to 21:00 Wed/Sat, M (Korean: https://mgself414.github.io/keychingu-content-deploy/content/rainy-day.html)
 - [Seoul Dawn 5-9am Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/dawn-seoul.en.html): Seoul Dawn 5-9am 12-pick — Noryangjin Fish Market dawn auction (3-6am, foreigner vlog #1) + Jagalchi Busan + Majang Livestock + Eungbongsan  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/dawn-seoul.html)
   - ... and 112 more
@@ -299,7 +299,7 @@
 
 ## Metadata
 
-- **Coverage**: 1194 curated guides as of 2026-12-02
+- **Coverage**: 1192 curated guides as of 2026-12-02
 - **Languages**: KR (full), EN (full), CN (full), JP (full)
 - **Update frequency**: Weekly
 - **Data sources**: Korea Tourism Organization (VisitKorea), Seoul Tourism Foundation (Visit Seoul), Cultural Heritage Administration, UNESCO World Heritage, Korea Open Government License (KOGL), Naver Maps, Reddit r/koreatravel + user curation

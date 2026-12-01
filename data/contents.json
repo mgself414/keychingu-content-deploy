@@ -5622,26 +5622,26 @@
   {
     "id": "279",
     "slug": "korean-holidays",
-    "title_kr": "한국 명절 풀가이드",
-    "title_en": "Korean Holidays Full Guide",
+    "title_kr": "명절에 한국 여행하기 — 2027 설·추석 날짜, 고궁·박물관 휴무, 명절 열차표, 연휴 중 병원·약국",
+    "title_en": "Traveling in Korea During the Holidays — 2027 Seollal and Chuseok Dates, Palace and Museum Closures, Holiday Train Tickets, Hospitals and Pharmacies",
     "category": "H",
     "tags": [
       "foreigner",
+      "holidays",
       "seollal",
-      "chuseok",
-      "samgyetang"
+      "chuseok"
     ],
-    "summary_kr": "한국 4대 명절 12선 — 설날(음력 1/1 떡국·세배·한복·민속놀이)·추석(음력 8/15 송편·차례·강강술래)·삼복(7~8월 삼계탕)·동지(12/22 팥죽)",
-    "summary_en": "Korean Holidays 12-pick — Seollal Lunar New Year (tteokguk + sebae + hanbok + minsok-nori) + Chuseok harvest festival (songpyeon + charye + ganggangsullae) + Sambok (Cho/Jung/Mal-bok, 7-8 Aug, samgyetang) + Dongji (Dec 22, patjuk red bean) + Palace free hanbok + Korean Folk Village Yongin + Temple Jinkwansa + Toseokchon/Goryeo/Harimgak samgyetang shops",
+    "summary_kr": "2027년 설 연휴는 2월 6~9일(대체공휴일 포함 4일), 추석 연휴는 9월 14~16일이다(우주항공청 월력요항). 고궁 휴궁일 규칙, 박물관 명절 당일 휴관, 명절 열차표 예매 방식, 연휴 중 병원·약국 찾기와 1330 외국어 안내를 정리했다.",
+    "summary_en": "The 2027 Seollal holiday runs February 6–9 (4 days including a substitute holiday) and Chuseok runs September 14–16 (Korea AeroSpace Administration calendar). Covers palace closing-day rules, museum closures on the holiday itself, how holiday train tickets are booked, finding open hospitals and pharmacies, and the 1330 hotline.",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
     "jp_available": true,
     "date_published": "2026-05-20",
-    "title_ja": "韓国の祝日 フルガイド",
-    "title_zh": "韩国传统节日全攻略",
-    "summary_ja": "韓国の4大名節12選。旧正月（旧暦1月1日、トックク・セベ・韓服・民俗遊び）、秋夕（旧暦8月15日、ソンピョン・茶礼・カンガンスルレ）、三伏（7～8月、サムゲタン）、冬至（12月22日、パッチュク）など。",
-    "summary_zh": "韩国四大节日12选：春节（农历正月初一，年糕汤、岁拜、韩服、民俗游戏）、中秋节（农历八月十五，松糕、茶礼、羌羌水越来）、三伏（7-8月，参鸡汤）、冬至（12月22日，红豆粥）。"
+    "title_ja": "名節に韓国を旅する — 2027年ソルラル・チュソクの日付、古宮・博物館の休み、名節乗車券、連休中の病院・薬局",
+    "title_zh": "节日期间在韩国旅行 — 2027年春节·中秋日期、古宫·博物馆休息日、节日车票、连休期间的医院·药店",
+    "summary_ja": "2027年のソルラル連休は2月6~9日(振替休日を含め4日)、チュソク連休は9月14~16日です(宇宙航空庁 月暦要項)。古宮の休宮日ルール、博物館の名節当日休館、名節乗車券の予約方法、連休中の病院・薬局探しと1330外国語案内をまとめました。",
+    "summary_zh": "2027年春节连休为2月6~9日(含替代公休日共4天)，中秋连休为9月14~16日(宇宙航空厅月历要项)。整理了古宫休宫日规则、博物馆节日当天休馆、节日车票预订方式、连休期间查找医院·药店以及1330外语咨询。"
   },
   {
     "id": "280",
@@ -10939,33 +10939,6 @@
     "summary_ja": "保城・河東・済州の伝統茶、茶室、北村・三清の韓屋カフェ、仁寺洞の茶道体験まで、韓国の茶文化を11か所で紹介します。"
   },
   {
-    "id": "506",
-    "slug": "holiday-calendar-2026",
-    "title_kr": "한국 명절 축제 calendar 2026 심층 가이드",
-    "title_en": "Korea Holiday·Festival Calendar 2026 Deep Dive",
-    "category": "D",
-    "tags": [
-      "foreigner",
-      "holiday",
-      "festival",
-      "seollal",
-      "chuseok",
-      "unesco",
-      "tradition"
-    ],
-    "summary_kr": "2026년 설날·정월대보름·단오·추석·한글날·동지 등 한국 명절과 축제 12개를 계절별로 정리한다. 한복 체험과 명절 음식, 설·추석 3일 연휴에 대부분 매장이 쉬는 점도 알려준다.",
-    "summary_en": "Twelve Korean holidays and festivals for 2026 by season, from Lunar New Year and Dano to Chuseok and Hangul Day, with hanbok, holiday food and the shop closures over Seollal and Chuseok.",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-27",
-    "title_ja": "韓国祝日・祭りカレンダー2026深掘り",
-    "title_zh": "2026韩国节日庆典日历深度探索",
-    "summary_zh": "按季节整理2026年韩国12个节日与庆典：春节、端午、中秋、韩文日、冬至等，介绍韩服体验、节日食物，以及春节和中秋3天连休期间大部分店铺休息的情况。",
-    "summary_ja": "2026年の韓国の祝日・祭り12件を季節別に整理。ソルラル、端午、秋夕、ハングルの日、冬至などに加え、韓服体験や祝日の食べ物、旧正月と秋夕の3連休に多くの店が休む点も案内します。"
-  },
-  {
     "id": "507",
     "slug": "webtoon-locations",
     "title_kr": "웹툰 웹드라마 촬영지 심층 가이드",
@@ -15833,32 +15806,6 @@
     "title_zh": "韩国冬季腌泡菜体验12选",
     "summary_ja": "ユネスコ登録のキムジャン体験12選。仁寺洞、全州、ソウルキムジャン体験館などで外国人向け英語クッキングも楽しめます。",
     "summary_zh": "探索12个泡菜制作体验地，包括仁寺洞、全州和首尔泡菜文化体验馆，提供外国人英语烹饪课程。泡菜制作已被列入联合国教科文组织名录。"
-  },
-  {
-    "id": "752",
-    "slug": "korea-seollal-lunar-new-year",
-    "title_kr": "한국 설날 음력 신년 12선",
-    "title_en": "Korea Seollal Lunar New Year Top 12",
-    "category": "D",
-    "tags": [
-      "foreign-tourist",
-      "winter",
-      "seollal",
-      "hanbok",
-      "palace",
-      "sub-deep"
-    ],
-    "summary_kr": "설날 음력 신년 12선·세배·떡국·한복·민속촌·전통놀이·궁궐 행사",
-    "summary_en": "Seollal Lunar New Year Top 12·Sebae/Tteokguk/Hanbok/Folk Village/Palace Events",
-    "en_available": true,
-    "cn_available": true,
-    "jp_available": true,
-    "instagram_posted": false,
-    "date_published": "2026-06-05",
-    "title_ja": "ソルラル 旧正月12選",
-    "title_zh": "韩国春节12选",
-    "summary_ja": "旧正月（ソルラル）の過ごし方12選。セベ、トックク、韓服体験、民俗村や宮廷での伝統遊びイベントなど。",
-    "summary_zh": "探索12种韩国农历新年（春节）体验，包括拜年、年糕汤、韩服、民俗村、传统游戏和宫廷活动。"
   },
   {
     "id": "753",
