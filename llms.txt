@@ -2,10 +2,10 @@
 
 > Comprehensive curated Korea travel guides for foreign MZ travelers, covering 1,200+ topics across 60+ cities (Seoul·Busan·Jeju·Gyeongju·Andong·Jeonju·etc), 4 languages (KR·EN·CN·JP), covering food, culture, K-content, shopping, seasons, transport, sports and practical essentials for solo, couple, family and budget travelers. Updated 2026-12-01.
 
-> Total guides: **1210** | EN: 1210 | CN: 1210 | JP: 1210 | og:image: 1,236 | sitemap URLs: 4,730
+> Total guides: **1208** | EN: 1208 | CN: 1208 | JP: 1208 | og:image: 1,234 | sitemap URLs: 4,722
 
 
-## A (400)
+## A (399)
 
 - [Gangnam Cafe Phase 2 Guide](https://mgself414.github.io/keychingu-content-deploy/content/gangnam-cafe-phase2.en.html): Gangnam Phase 2 cafes — specialty coffee, desserts & atmosphere. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/gangnam-cafe-phase2.html)
 - [Seongsu Pop-Up Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/seongsu.en.html): How to find pop-ups in Seongsu, a district of converted factories, using Instagram, with five-plus-one must-visit spots, a three-hour route, (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seongsu.html)
@@ -37,7 +37,7 @@
 - [Seocho Seorae Maeul Guide](https://mgself414.github.io/keychingu-content-deploy/content/seocho-seorae.en.html): Twelve Seocho places around Seorae Village, home to Korea's largest French community: expat spots, Korean food, bakeries and cafes, and the  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seocho-seorae.html)
 - [SNU Sharosu-gil Guide](https://mgself414.github.io/keychingu-content-deploy/content/snu-sharosu.en.html): Seoul National University and the 1.5 km Sharosu-gil toward Nakseongdae in 12 picks: Korean BBQ, cafes, pubs and campus sites, plus Gwanaksa (Korean: https://mgself414.github.io/keychingu-content-deploy/content/snu-sharosu.html)
 - [Magok Gimpo Airport Guide](https://mgself414.github.io/keychingu-content-deploy/content/magok-gimpo.en.html): Twelve stops from Gimpo Airport transit and duty-free to Seoul Botanic Park, LG Arts Center and Magok's cafes and restaurants. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/magok-gimpo.html)
-  - ... and 370 more
+  - ... and 369 more
 
 ## D (209)
 
@@ -107,7 +107,7 @@
 - [Seoul Hongdae Brunch Guide](https://mgself414.github.io/keychingu-content-deploy/content/hongdae-brunch.en.html): Twelve brunch spots in Hongdae, Yeonnam, Hapjeong and Mangwon: Yeonnam, modern Hapjeong cafes, pancakes and bagels, Mangwon neighborhood pla (Korean: https://mgself414.github.io/keychingu-content-deploy/content/hongdae-brunch.html)
   - ... and 135 more
 
-## H (143)
+## H (142)
 
 - [Transport & Navigation Guide](https://mgself414.github.io/keychingu-content-deploy/content/transport.en.html): How to get around Korea: T-money vs Climate Card, metro and bus rides, taxis, navigation apps such as Naver Map and KakaoMap, Ttareungi bike (Korean: https://mgself414.github.io/keychingu-content-deploy/content/transport.html)
 - [9 Seoul Running Courses — Hangang Parks, City Streams and Forest Paths Chosen by Public Vote, with Distances and How to Get There](https://mgself414.github.io/keychingu-content-deploy/content/running-course.en.html): Nine Seoul running courses that placed in the top 33 of the Korea Tourism Organization's 100×100 public vote on running courses, grouped int (Korean: https://mgself414.github.io/keychingu-content-deploy/content/running-course.html)
@@ -120,7 +120,6 @@
 - [Seoul with Kids Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/family-kids-full.en.html): Twelve Seoul spots for families, including Lotte World, Children's Grand Park, Seoul Forest, Seoul Botanic Park, N Seoul Tower and a childre (Korean: https://mgself414.github.io/keychingu-content-deploy/content/family-kids-full.html)
 - [Seoul Subway Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/seoul-subway.en.html): Seoul's 24 subway lines in three groups, main, regional and transfer, and special lines, explaining transfer fares, express and regular airp (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-subway.html)
 - [Korea T-money Guide — One Card, Start to Finish: Where to Buy and What It Costs (Travel Card 4,000 won), Top-Up (Cash, 1,000~90,000 won per Top-Up, Max Balance 500,000 won), Tap Rules (Tap Off, 30-Minute Transfer, 4 Transfers), Where to Use It, Refunds (500 won Fee, Convenience Store Limits), Lost Cards](https://mgself414.github.io/keychingu-content-deploy/content/tmoney-payment.en.html): One T-money card from start to finish — buying (Travel Card 4,000 won, WOWPASS combo card 6,000 won, card price not refunded), topping up (c (Korean: https://mgself414.github.io/keychingu-content-deploy/content/tmoney-payment.html)
-- [Korea KTX & Intercity Transport Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/ktx-intercity.en.html): Twelve ways to travel long distances in Korea, from KTX high-speed rail to express buses, rental cars and trips to outlying cities, includin (Korean: https://mgself414.github.io/keychingu-content-deploy/content/ktx-intercity.html)
 - [Korea Visa & K-ETA Guide — Which Side Is My Passport On: 22 Countries with a Temporary K-ETA Exemption (Through 2026-12-31) · Visa-Free Days by Country · Countries That Need a Visa](https://mgself414.github.io/keychingu-content-deploy/content/foreigner-visa.en.html): A one-page decision table for entering Korea as a tourist: whether your passport is K-ETA-exempt (22 countries on the Ministry of Justice li (Korean: https://mgself414.github.io/keychingu-content-deploy/content/foreigner-visa.html)
 - [Korea Driving & Car Rental Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/foreigner-driving.en.html): Driving in Korea in twelve parts: international driving permits and converting to a Korean license, choosing a rental car, insurance, traffi (Korean: https://mgself414.github.io/keychingu-content-deploy/content/foreigner-driving.html)
 - [Korea SIM eSIM WiFi Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/foreigner-sim.en.html): Twelve ways to get data in Korea compared: SIM cards from KT, SKT and LG U+, SIMs for foreigners, eSIMs such as Airalo, and pocket WiFi rent (Korean: https://mgself414.github.io/keychingu-content-deploy/content/foreigner-sim.html)
@@ -139,7 +138,8 @@
 - [6 Digital Nomad Coworking Spaces in Seoul — Work on a Day Pass, and Sort Out the Visa, eSIM and Payments](https://mgself414.github.io/keychingu-content-deploy/content/digital-nomad.en.html): 6 Seoul coworking spaces (Gongdeok, Wangsimni, Hongdae, Hapjeong, Seongsu) where you pay only a one-day fee with no monthly contract: day-pa (Korean: https://mgself414.github.io/keychingu-content-deploy/content/digital-nomad.html)
 - [Korean Holidays Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/korean-holidays.en.html): Korean Holidays 12-pick — Seollal Lunar New Year (tteokguk + sebae + hanbok + minsok-nori) + Chuseok harvest festival (songpyeon + charye +  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korean-holidays.html)
 - [Seoul Rainy Day Indoor Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/rainy-day.en.html): Ten indoor places for a rainy day in Seoul (official info, Oct 2026) — three free museums (National Museum of Korea open to 21:00 Wed/Sat, M (Korean: https://mgself414.github.io/keychingu-content-deploy/content/rainy-day.html)
-  - ... and 113 more
+- [Seoul Dawn 5-9am Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/dawn-seoul.en.html): Seoul Dawn 5-9am 12-pick — Noryangjin Fish Market dawn auction (3-6am, foreigner vlog #1) + Jagalchi Busan + Majang Livestock + Eungbongsan  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/dawn-seoul.html)
+  - ... and 112 more
 
 ## B (117)
 
@@ -299,7 +299,7 @@
 
 ## Metadata
 
-- **Coverage**: 1210 curated guides as of 2026-12-01
+- **Coverage**: 1208 curated guides as of 2026-12-01
 - **Languages**: KR (full), EN (full), CN (full), JP (full)
 - **Update frequency**: Weekly
 - **Data sources**: Korea Tourism Organization (VisitKorea), Seoul Tourism Foundation (Visit Seoul), Cultural Heritage Administration, UNESCO World Heritage, Korea Open Government License (KOGL), Naver Maps, Reddit r/koreatravel + user curation

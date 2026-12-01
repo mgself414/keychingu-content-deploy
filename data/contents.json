@@ -4687,32 +4687,6 @@
     "summary_zh": "一张T-money卡从头到尾——购买（旅行卡4,000韩元·WOWPASS结合型6,000韩元，卡片费用不退）、充值（现金，每次1,000~90,000韩元·余额最高50万韩元，银行卡充值仅限友利银行发行的卡）、刷卡规则（上车、下车都要刷，换乘30分钟·夜间60分钟·最多4次，漏刷下车会多收基本票价）、使用范围（全国地铁·公交·高速巴士·出租车·便利店·咖啡店，市外巴士不可用）、余额查询、退款（手续费500韩元，便利店限额GS25未满2万韩元·7-Eleven 2万韩元以下·CU和Emart24 3万韩元以下，超过5万韩元去Tmoney Town）、挂失（未事先登记则不返还余额）·客服中心1644-0088——选卡、售票机、乘公交请看专门篇目的链接。"
   },
   {
-    "id": "239",
-    "slug": "ktx-intercity",
-    "title_kr": "한국 KTX 고속버스 외곽 교통 풀가이드",
-    "title_en": "Korea KTX & Intercity Transport Full Guide",
-    "category": "H",
-    "tags": [
-      "foreigner",
-      "ktx",
-      "ferry",
-      "gangneung",
-      "busan",
-      "jeju"
-    ],
-    "summary_kr": "KTX 고속철도, 일반 철도와 고속버스, 환승과 렌터카, 외곽 도시 이동까지 한국 장거리 교통 12가지를 정리하고, KTX 좌석 등급과 예약 방법을 안내한다.",
-    "summary_en": "Twelve ways to travel long distances in Korea, from KTX high-speed rail to express buses, rental cars and trips to outlying cities, including KTX seat classes and how to book.",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-19",
-    "title_ja": "韓国KTX・高速バス郊外交通完全ガイド",
-    "title_zh": "韩国KTX高速巴士城际交通完全指南",
-    "summary_ja": "KTX高速鉄道、一般鉄道と高速バス、乗り継ぎとレンタカー、郊外の都市への移動まで、韓国の長距離交通12種と、KTXの座席等級や予約方法を紹介します。",
-    "summary_zh": "整理韩国12种长途交通方式：KTX高速铁路、普通铁路与高速巴士、换乘与租车、前往外地城市，并介绍KTX座位等级和预订方法。"
-  },
-  {
     "id": "240",
     "slug": "korea-baseball",
     "title_kr": "한국 야구 풀가이드",
@@ -11267,34 +11241,6 @@
     "title_ja": "ソウルジャズバー・ラウンジ 深掘りガイド",
     "summary_ja": "1976年創業の老舗から高級クラブ、外国人にも入りやすいトレンディなラウンジまで、ソウルのジャズバー12か所を世代と雰囲気別に紹介します。",
     "summary_zh": "按年代与氛围介绍首尔12家爵士酒吧与酒廊，从1976年开业的老店、高端爵士俱乐部，到对游客友好的时尚酒廊。"
-  },
-  {
-    "id": "512",
-    "slug": "gyeonggi-daytrip",
-    "title_kr": "경기도 당일치기 12곳 (Gyeonggi Day Trips) — 수원·용인 등 외국인 근교 여행",
-    "title_en": "Gyeonggi Day Trips: Gyeonggi-do Day Trips for Foreign Visitors — 12 Picks Including Suwon and Yongin",
-    "category": "A",
-    "tags": [
-      "foreigner",
-      "gyeonggi",
-      "day-trip",
-      "suwon",
-      "ktx",
-      "everland",
-      "unesco",
-      "dmz"
-    ],
-    "summary_kr": "수원·용인을 비롯한 경기도 근교 당일치기 12곳을 수원 화성 같은 역사 유적, 테마파크, 북부 외곽, 서해·동부로 나누어 소개한다.",
-    "summary_en": "Twelve Gyeonggi day trips from Seoul including Suwon and Yongin, grouped into historic sites such as Suwon Hwaseong, theme parks, the northern outskirts, and the west coast and east.",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-27",
-    "title_zh": "京畿道一日游 (Gyeonggi Day Trips) — 水原·龙仁等外国游客近郊游12处",
-    "title_ja": "京畿道日帰り旅行 (Gyeonggi Day Trips) — 水原・龍仁など外国人向け近郊12か所",
-    "summary_ja": "水原・龍仁をはじめ、ソウル近郊の京畿道日帰り旅行12か所を紹介。水原華城などの史跡、テーマパーク、北部、西海岸・東部に分けて案内します。",
-    "summary_zh": "整理从首尔出发的京畿道12处一日游目的地，含水原、龙仁，按水原华城等历史古迹、主题乐园、北部郊外、西海岸与东部分类。"
   },
   {
     "id": "513",
@@ -20812,28 +20758,30 @@
   {
     "id": "1034",
     "slug": "korea-gyeonggi-dmz-panmunjom",
-    "title_kr": "경기도 DMZ + 판문점 + 임진각",
-    "title_en": "Gyeonggi DMZ + Panmunjom",
+    "title_kr": "DMZ 하루 — 임진각에서 타는 파주 DMZ 평화관광, 매표 09:00~14:30과 여권 원본, 판문점은 지금 갈 수 없다",
+    "title_en": "DMZ in a Day — The Paju DMZ Peace Tour from Imjingak, Ticket Sales 09:00~14:30 and the Original Passport, and Panmunjom You Cannot Visit Now",
     "category": "D",
     "tags": [
-      "foreign-tourist",
-      "city",
-      "gyeonggi",
+      "foreigner",
       "dmz",
-      "history"
+      "paju",
+      "imjingak",
+      "panmunjom",
+      "day-trip",
+      "gyeonggi"
     ],
-    "summary_kr": "정전협정이 서명된 판문점부터 임진각 자유의 다리, 평화 곤돌라, 제3땅굴까지 DMZ 하루 투어 코스와 사전 예약·여권 지참 등 방문 준비를 알려준다.",
-    "summary_en": "A one-day DMZ tour covering Panmunjom, where the 1953 armistice was signed, Imjingak's Freedom Bridge, the Peace Gondola and the Third Tunnel, with booking and passport rules.",
+    "summary_kr": "서울에서 하루로 DMZ에 다녀오는 법을 정리했다. 판문점(JSA) 일반 견학은 2023-07-18부터 멈춰 있다. 혼자 가는 길은 임진각에서 출발하는 파주 DMZ 평화관광(제3땅굴·도라전망대·통일촌, 약 3시간)이고, 매표는 09:00~14:30, 외국인은 여권 원본이 필요하며 월요일·주중 공휴일·설·추석 당일은 쉰다. 2027년 1월 방문은 요금 체계 개편으로 현장 발권만 한다. 임진각 평화곤돌라 요금·시간과 가는 법을 파주시·통일부·경기도 공식 안내(2026-12-01 열람) 기준으로 적었다.",
+    "summary_en": "How to visit the DMZ in a day from Seoul. General tours of Panmunjom (JSA) have been suspended since 2023-07-18. The way to go on your own is the Paju DMZ Peace Tour from Imjingak (Third Infiltration Tunnel, Dora Observatory, Tongil Village, about 3 hours): tickets are sold 09:00~14:30, foreigners need their original passport, and it is closed on Mondays, public holidays that fall on weekdays, and the day of Seollal and Chuseok. Visits in January 2027 are on-site ticketing only because of a fare system overhaul. Also covers the Imjingak Peace Gondola and how to get there, based on official Paju City, Ministry of Unification and Gyeonggi Province guidance read on 2026-12-01.",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
     "instagram_posted": false,
     "image_credit": "Korea Tourism Organization (공공누리 1유형)",
     "date_published": "2026-06-12",
-    "title_ja": "京畿道 DMZ・板門店・臨津閣",
-    "title_zh": "京畿道DMZ+板门店+临津阁",
-    "summary_ja": "1953年に休戦協定が結ばれた板門店から、臨津閣の自由の橋、平和ゴンドラ、第3トンネルまで巡るDMZ日帰りツアー。事前予約とパスポートの注意点も解説します。",
-    "summary_zh": "一日DMZ行程：签署1953年停战协定的板门店，以及临津阁的自由之桥、和平缆车和第三地道，并说明提前预约与携带护照的要求。"
+    "title_ja": "DMZ一日 — 臨津閣から乗る坡州DMZ平和観光、チケット販売09:00~14:30とパスポートの原本、板門店は今は行けない",
+    "title_zh": "DMZ一日游 — 从临津阁出发的坡州DMZ和平观光，售票09:00~14:30与护照原件，板门店现在去不了",
+    "summary_ja": "ソウルから日帰りでDMZへ行く方法をまとめました。板門店(JSA)の一般見学は2023-07-18から止まっています。個人で行く方法は臨津閣から出る坡州DMZ平和観光(第3トンネル・都羅展望台・統一村、約3時間)で、チケット販売は09:00~14:30、外国人はパスポートの原本が必要、月曜・平日の祝日・ソルラルとチュソクの当日は休みです。2027年1月の訪問は料金体系の改編で現地発券のみです。臨津閣平和ゴンドラの料金・時間と行き方を、坡州市・統一部・京畿道の公式案内(2026-12-01閲覧)で書きました。",
+    "summary_zh": "整理从首尔一日往返DMZ的方法。板门店(JSA)一般参观自2023-07-18起暂停。自己去的方式是从临津阁出发的坡州DMZ和平观光(第三地道、都罗瞭望台、统一村，约3小时)，售票09:00~14:30，外国人需带护照原件，周一、工作日的公休日、春节·中秋节当天休息。2027年1月的参观因收费体系调整只能现场购票。另含临津阁和平缆车的票价、时间与交通方式，依据坡州市、统一部、京畿道官方指南(2026-12-01查阅)。"
   },
   {
     "id": "1035",
