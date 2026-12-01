@@ -1,8 +1,8 @@
 # KeyChinGu — Korea Travel Guides for Foreign Tourists
 
-> Comprehensive curated Korea travel guides for foreign MZ travelers, covering 1,200+ topics across 60+ cities (Seoul·Busan·Jeju·Gyeongju·Andong·Jeonju·etc), 4 languages (KR·EN·CN·JP), covering food, culture, K-content, shopping, seasons, transport, sports and practical essentials for solo, couple, family and budget travelers. Updated 2026-12-01.
+> Comprehensive curated Korea travel guides for foreign MZ travelers, covering 1,200+ topics across 60+ cities (Seoul·Busan·Jeju·Gyeongju·Andong·Jeonju·etc), 4 languages (KR·EN·CN·JP), covering food, culture, K-content, shopping, seasons, transport, sports and practical essentials for solo, couple, family and budget travelers. Updated 2026-12-02.
 
-> Total guides: **1197** | EN: 1197 | CN: 1197 | JP: 1197 | og:image: 1,223 | sitemap URLs: 4,678
+> Total guides: **1194** | EN: 1194 | CN: 1194 | JP: 1194 | og:image: 1,220 | sitemap URLs: 4,666
 
 
 ## A (397)
@@ -39,7 +39,7 @@
 - [Magok Gimpo Airport Guide](https://mgself414.github.io/keychingu-content-deploy/content/magok-gimpo.en.html): Twelve stops from Gimpo Airport transit and duty-free to Seoul Botanic Park, LG Arts Center and Magok's cafes and restaurants. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/magok-gimpo.html)
   - ... and 367 more
 
-## D (205)
+## D (203)
 
 - [Korea 7-Day Complete Guide for Foreigners](https://mgself414.github.io/keychingu-content-deploy/content/seoul-7day-guide.en.html): Optimal 7-day Korea itinerary for first-time foreign visitors. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-7day-guide.html)
 - [K-pop Fan 1-Day Complete Itinerary Guide](https://mgself414.github.io/keychingu-content-deploy/content/kpop-fan-day-tour.en.html): Perfect 1-day K-pop fan itinerary — label districts, shrines & merch shops. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kpop-fan-day-tour.html)
@@ -64,14 +64,14 @@
 - [Korea Museum & Art Gallery Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/museum-art.en.html): Eleven Seoul museums plus Museum SAN in Wonju, checked against official websites (2026-10-06). The permanent galleries at the National Museu (Korean: https://mgself414.github.io/keychingu-content-deploy/content/museum-art.html)
 - [Korea Hanbok & Palace Experience Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/hanbok-palace.en.html): Five royal palaces and hanbok rental: free Gyeongbokgung entry in hanbok, the guard ceremony, reservations for Changdeokgung's Secret Garden (Korean: https://mgself414.github.io/keychingu-content-deploy/content/hanbok-palace.html)
 - [K-pop 4 Agencies Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/kpop-agencies.en.html): Areas around Korea's four big K-pop agencies: HYBE in Yongsan, SM in Seongsu, YG in Hapjeong, JYP in Gangdong. Headquarters are exterior-onl (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kpop-agencies.html)
-- [K-Pop Dance Class Experience Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/kpop-dance-class.en.html): K-pop dance studios that teach in English, such as 1Million, JustJerk and Won Million, with class packages bookable on Klook and KKday and i (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kpop-dance-class.html)
 - [K-pop Concerts·Tickets·Festivals Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/kpop-concert-ticket.en.html): K-pop venues like KSPO Dome, Gocheok Sky Dome and Olympic Hall, booking via Interpark, Melon Ticket and Weverse Shop, and events like KCON a (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kpop-concert-ticket.html)
 - [Korea Festivals Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/korea-festivals.en.html): Korea's major festivals by type: KCON and MAMA, the Busan film festival, Seoul fireworks and Jinhae cherry blossoms, plus timing for Andong  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-festivals.html)
 - [Casino Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/casino.en.html): Foreigner-only casinos such as Walker Hill, Paradise City and Inspire: Koreans cannot enter, a passport is required, plus currency exchange, (Korean: https://mgself414.github.io/keychingu-content-deploy/content/casino.html)
 - [Korea Instagram Spots: Instagram Photo Spots for Foreign Visitors — 12 Picks Including DDP and Starfield Library](https://mgself414.github.io/keychingu-content-deploy/content/instagram-spots.en.html): Twelve Instagram photo spots in four groups, city architecture, night views, nature viewpoints and trendy alleys, including DDP, Starfield L (Korean: https://mgself414.github.io/keychingu-content-deploy/content/instagram-spots.html)
 - [Noraebang·Coin Karaoke Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/noraebang-coin.en.html): Twelve karaoke picks: big chains like Su Noraebang, coin karaoke at around 500 to 1,000 won per song, K-pop sing-along rooms and English-fri (Korean: https://mgself414.github.io/keychingu-content-deploy/content/noraebang-coin.html)
 - [Korea Theme Park Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/theme-park.en.html): Twelve Korean theme parks, from Lotte World and Everland to Caribbean Bay and Seoul Land, split by city and suburb, plus bus 4105 from Seoul (Korean: https://mgself414.github.io/keychingu-content-deploy/content/theme-park.html)
-  - ... and 175 more
+- [7 Seoul Animal Cafes — Cats, Dogs, and Sheep, with Entry Fees and Touch Rules](https://mgself414.github.io/keychingu-content-deploy/content/animal-cafe.en.html): Four cat cafes, two dog cafes, and one sheep cafe in Myeongdong, Gangnam, Hongdae, and Hapjeong. Entry fees, whether a drink is included, ho (Korean: https://mgself414.github.io/keychingu-content-deploy/content/animal-cafe.html)
+  - ... and 173 more
 
 ## C (164)
 
@@ -191,7 +191,7 @@
 - [32 Hongdae (홍대) Vintage Shop Tour](https://mgself414.github.io/keychingu-content-deploy/content/hongdae-vintage.en.html): Vintage and second-hand shops across the Hongdae area, from Yeonnam to Hapjeong and Mangwon, in eight categories, with price ranges, sizing  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/hongdae-vintage.html)
 - [Hanbok Experience – Complete Guide to Gyeongbokgung (경복궁)](https://mgself414.github.io/keychingu-content-deploy/content/hanbok-guide.en.html): How to enter Gyeongbokgung, Changdeokgung and Deoksugung free in hanbok, with rental shops, guard-changing ceremony times and photo spots in (Korean: https://mgself414.github.io/keychingu-content-deploy/content/hanbok-guide.html)
 - [Jjimjilbang Etiquette (For Foreign Visitors)](https://mgself414.github.io/keychingu-content-deploy/content/jjimjilbang-etiquette.en.html): The usual jjimjilbang sequence from bath to sauna rooms and sikhye, the etiquette that surprises visitors such as nude bathing and tattoo ru (Korean: https://mgself414.github.io/keychingu-content-deploy/content/jjimjilbang-etiquette.html)
-- [K-pop Dance Class](https://mgself414.github.io/keychingu-content-deploy/content/kpop-dance.en.html): Eight K-pop dance studios including 1Million and Just Jerk, with how to book choreography classes for BTS and BLACKPINK songs, check class l (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kpop-dance.html)
+- [6 One-Day K-pop Dance Classes in Seoul — How to Take Just One on a Trip: 1MILLION, Real K-Pop Dance, World K-Pop Center, YN Company, ANA DANCE and Ktown4u COEX](https://mgself414.github.io/keychingu-content-deploy/content/kpop-dance.en.html): 6 K-pop dance classes in Seoul you can take once during a trip with no membership. We list the 1MILLION regular-class single ticket (30,000  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kpop-dance.html)
 - [Templestay Beginner's Guide](https://mgself414.github.io/keychingu-content-deploy/content/templestay.en.html): Templestay at eight foreigner-friendly temples, grouped as city, mountain and UNESCO temples, including Jogyesa and Bongeunsa, with notes on (Korean: https://mgself414.github.io/keychingu-content-deploy/content/templestay.html)
 - [Gyeongbokgung Palace Guide](https://mgself414.github.io/keychingu-content-deploy/content/gyeongbokgung.en.html): Changing of the Guard, free hanbok admission, 5 highlights, free English tours — comprehensive 'Gyeongbokgung Palace' guide (Korean: https://mgself414.github.io/keychingu-content-deploy/content/gyeongbokgung.html)
 - [Bukchon Hanok Village + Samcheong-dong 1-Day Guide](https://mgself414.github.io/keychingu-content-deploy/content/bukchon-samcheong-1day.en.html): A day route through Bukchon's eight scenic spots and Samcheong-dong's galleries and cafes, tied to Gyeongbokgung, Changdeokgung and Insadong (Korean: https://mgself414.github.io/keychingu-content-deploy/content/bukchon-samcheong-1day.html)
@@ -209,7 +209,7 @@
 - [Seoul Stationery Destinations](https://mgself414.github.io/keychingu-content-deploy/content/stationery-destinations.en.html): Eight Seoul stationery destinations for diaries and pens, from Kyobo, Youngpoong and 10x10 to Morris, Homi Hwabang and MUJI, compared, with  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/stationery-destinations.html)
   - ... and 44 more
 
-## G (45)
+## G (44)
 
 - [K-Drama Filming Spots Tour](https://mgself414.github.io/keychingu-content-deploy/content/kdrama.en.html): Filming locations by drama, with addresses, directions and photo tips for recreating scenes, plus visiting etiquette and where to buy drama  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kdrama.html)
 - [K-POP Fan Ultimate Guide](https://mgself414.github.io/keychingu-content-deploy/content/kpop-fan.en.html): A K-POP fan guide: the big four agency buildings including HYBE, official and fan shop merchandise, fan signings and music shows, K-POP cafe (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kpop-fan.html)
@@ -233,7 +233,6 @@
 - [Jongmyo Daeje Viewing Guide: Twice a Year, Chunhyang in May and Chuhyang in November, Next Up Is the May 2027 Chunhyang (By Custom May 2), Plus Regular English Tour Times](https://mgself414.github.io/keychingu-content-deploy/content/jongmyo-jerye-map.en.html): Official values checked Oct 21, 2026: The Jongmyo Jerye rites are held on the first Sunday of May and the first Saturday of November each ye (Korean: https://mgself414.github.io/keychingu-content-deploy/content/jongmyo-jerye-map.html)
 - [7 Places to Watch Korean Films in Seoul and Busan — English-Subtitle Screenings, Cinematheques, Film Museums](https://mgself414.github.io/keychingu-content-deploy/content/korean-cinema-deep.en.html): Free Cinematheque KOFA, which tags English-subtitle screenings with an 'E', the free Korean Film Museum in the same building, Emu Cinema wit (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korean-cinema-deep.html)
 - [Korea Music Fans Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/music-mania-deep.en.html): A 12-item guide to enjoying Korean music, covering indie music and jazz clubs, trot and gugak, and K-pop, plus music museums and record shop (Korean: https://mgself414.github.io/keychingu-content-deploy/content/music-mania-deep.html)
-- [K-pop Dance Academy Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/kpop-dance-academy.en.html): Twelve places to learn K-pop dance in Korea: famous studios like 1Million and JustJerk, agency classes, academies, camps and short intensive (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kpop-dance-academy.html)
 - [How Korean Brand Collabs Come Together — Convenience Store × Idols and Music, Beauty × K-pop and Characters: 4 Types, Plus Past Cases from Official Press Releases](https://mgself414.github.io/keychingu-content-deploy/content/brand-collab-deep.en.html): How Korean brand collabs are built: convenience store × idols, convenience store × music, beauty × K-pop, characters × beauty and snacks, wi (Korean: https://mgself414.github.io/keychingu-content-deploy/content/brand-collab-deep.html)
 - [How to Find Korean Collab Products — Permanent Stores (KWANGYA@SEOUL, K-Pop Square Hongdae, Ktown4u COEX, Olive Young Myeongdong) and How to Read Pop-Ups and Official Channels](https://mgself414.github.io/keychingu-content-deploy/content/korea-collab-cluster.en.html): Official values checked Oct 21, 2026: KWANGYA@SEOUL daily 10:30–20:00, free admission (VisitSeoul) · K-Pop Square Hongdae daily 11:00–22:00  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-collab-cluster.html)
 - [Korea EDM Festival Guide — EDC Korea, S2O Korea, and Waterbomb Happening Now, Plus the Recent Track Record of Ultra Korea and World DJ Festival (Summer and Autumn Seasons)](https://mgself414.github.io/keychingu-content-deploy/content/korea-edm-festivals.en.html): Official values checked Oct 21, 2026: EDC Korea 2026 was held October 3–4 at Inspire Resort in Incheon · S2O Korea 2026 was July 11–12 at Se (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-edm-festivals.html)
@@ -241,7 +240,8 @@
 - [7 K-pop Music Video Filming Locations — MV Scenes Confirmed by the Press, and How to Get There Now](https://mgself414.github.io/keychingu-content-deploy/content/kpop-mv-locations.en.html): Ilyeong Station in Yangju for BTS "Spring Day", Jecheon Airfield for "Young Forever", Cheongju's Munhwa Jejochang for "Not Today", Saemangeu (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kpop-mv-locations.html)
 - [Korea K-content OTT Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/kcontent-ott-deep.en.html): Twelve ways to watch Korean content: global services like Netflix, homegrown platforms such as TVING and Wavve, YouTube, caption settings, d (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kcontent-ott-deep.html)
 - [Korea Sports Tourism Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/sports-tourism-deep.en.html): Twelve ways to watch sports in Korea: KBO baseball, K League football, KBL basketball, V-League volleyball and esports, with guides, hotels  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/sports-tourism-deep.html)
-  - ... and 15 more
+- [Korea Jazz and Blues Festival Guide: Gwacheon Jazz Picnic, Gunsan Craft Beer & Blues Festival, Yuseong Jazz & Beer Festa, Suwon Jazz Festival, and Gapyeong Jara Island](https://mgself414.github.io/keychingu-content-deploy/content/jazz-blues-sub-deep.en.html): Dates, hours, fees and lineups of 4 outdoor jazz and blues festivals held in 2026, plus Jara Island, home of a jazz festival, from Korea Tou (Korean: https://mgself414.github.io/keychingu-content-deploy/content/jazz-blues-sub-deep.html)
+  - ... and 14 more
 
 ## E (36)
 
@@ -299,7 +299,7 @@
 
 ## Metadata
 
-- **Coverage**: 1197 curated guides as of 2026-12-01
+- **Coverage**: 1194 curated guides as of 2026-12-02
 - **Languages**: KR (full), EN (full), CN (full), JP (full)
 - **Update frequency**: Weekly
 - **Data sources**: Korea Tourism Organization (VisitKorea), Seoul Tourism Foundation (Visit Seoul), Cultural Heritage Administration, UNESCO World Heritage, Korea Open Government License (KOGL), Naver Maps, Reddit r/koreatravel + user curation
