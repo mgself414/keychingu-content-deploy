@@ -2,7 +2,7 @@
 
 > Comprehensive curated Korea travel guides for foreign MZ travelers, covering 1,200+ topics across 60+ cities (Seoul·Busan·Jeju·Gyeongju·Andong·Jeonju·etc), 4 languages (KR·EN·CN·JP), covering food, culture, K-content, shopping, seasons, transport, sports and practical essentials for solo, couple, family and budget travelers. Updated 2026-12-02.
 
-> Total guides: **1193** | EN: 1193 | CN: 1193 | JP: 1193 | og:image: 1,219 | sitemap URLs: 4,662
+> Total guides: **1195** | EN: 1195 | CN: 1195 | JP: 1195 | og:image: 1,221 | sitemap URLs: 4,670
 
 
 ## A (398)
@@ -141,7 +141,7 @@
 - [Seoul Dawn 5-9am Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/dawn-seoul.en.html): Seoul Dawn 5-9am 12-pick — Noryangjin Fish Market dawn auction (3-6am, foreigner vlog #1) + Jagalchi Busan + Majang Livestock + Eungbongsan  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/dawn-seoul.html)
   - ... and 112 more
 
-## B (118)
+## B (119)
 
 - [Free Night View Spots TOP 10](https://mgself414.github.io/keychingu-content-deploy/content/night-views.en.html): Ten free night-view spots in Seoul, including Eungbongsan, with how to get there and photo tips, plus seasonal picks, night-hiking safety ad (Korean: https://mgself414.github.io/keychingu-content-deploy/content/night-views.html)
 - [Namsan Trail & Night View](https://mgself414.github.io/keychingu-content-deploy/content/namsan.en.html): Namsan Trail walking + N Seoul Tower night view — foreigner 1st-priority night course with Myeongdong/Itaewon access (Korean: https://mgself414.github.io/keychingu-content-deploy/content/namsan.html)
@@ -173,9 +173,9 @@
 - [Korea Language Map: Korean Language Guide for Foreign Visitors — 12 Essentials](https://mgself414.github.io/keychingu-content-deploy/content/korea-language-map.en.html): Twelve Korean-language essentials: learning the 24 Hangul letters in a day, 50 survival phrases, translation apps like Papago, TOPIK and Kin (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-language-map.html)
 - [Korea Emergency and Safety Guide: Where to Turn in a Hurry — 112, 119 and 1330, Finding ER and Pharmacies, Lost Items, Disaster Alerts](https://mgself414.github.io/keychingu-content-deploy/content/korea-emergency-map.en.html): Who to call and where to go in an emergency, in five parts: police 112, fire and ambulance 119 (1339 is for infectious diseases), the 1330 t (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-emergency-map.html)
 - [Korea Entry, Customs & Tax Refund Checklist: Before Departure, On Arrival and Before Leaving, Settled by the Numbers](https://mgself414.github.io/keychingu-content-deploy/content/korea-practical-map.en.html): K-ETA exemption through 2026-12-31 (KRW 10,000), e-Arrival 3 days before arrival, 42 automated-clearance countries, USD 800 duty-free allowa (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-practical-map.html)
-  - ... and 88 more
+  - ... and 89 more
 
-## F (74)
+## F (75)
 
 - [Seoul Shopping Day Itinerary](https://mgself414.github.io/keychingu-content-deploy/content/shopping-day.en.html): Seoul shopping 1-day itinerary — Myeongdong, Gangnam, Hongdae, Dongdaemun 4-area route + duty-free & tax refund guide (Korean: https://mgself414.github.io/keychingu-content-deploy/content/shopping-day.html)
 - [Gangnam Fine Dining: 8 Michelin-Starred Picks (2026)](https://mgself414.github.io/keychingu-content-deploy/content/gangnam-finedine.en.html): Seven of Seoul's ten Michelin 2-star restaurants are in Gangnam. Eight picks you can actually book: 3-star Mingles; 2-star Jungsik, Kwonsook (Korean: https://mgself414.github.io/keychingu-content-deploy/content/gangnam-finedine.html)
@@ -207,7 +207,7 @@
 - [48 · Korea Essential Buys TOP 20](https://mgself414.github.io/keychingu-content-deploy/content/essentials-top20.en.html): The top 20 things worth buying in Korea because they are cheaper or unavailable at home, by category, with channel price comparisons, VAT re (Korean: https://mgself414.github.io/keychingu-content-deploy/content/essentials-top20.html)
 - [Where to Buy Korean Souvenirs](https://mgself414.github.io/keychingu-content-deploy/content/souvenir-destinations.en.html): Eight souvenir spots compared, from Olive Young and Daiso to Insadong, Namdaemun, duty-free and The Hyundai Seoul, with picks by category. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/souvenir-destinations.html)
 - [Seoul Stationery Destinations](https://mgself414.github.io/keychingu-content-deploy/content/stationery-destinations.en.html): Eight Seoul stationery destinations for diaries and pens, from Kyobo, Youngpoong and 10x10 to Morris, Homi Hwabang and MUJI, compared, with  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/stationery-destinations.html)
-  - ... and 44 more
+  - ... and 45 more
 
 ## G (44)
 
@@ -299,7 +299,7 @@
 
 ## Metadata
 
-- **Coverage**: 1193 curated guides as of 2026-12-02
+- **Coverage**: 1195 curated guides as of 2026-12-02
 - **Languages**: KR (full), EN (full), CN (full), JP (full)
 - **Update frequency**: Weekly
 - **Data sources**: Korea Tourism Organization (VisitKorea), Seoul Tourism Foundation (Visit Seoul), Cultural Heritage Administration, UNESCO World Heritage, Korea Open Government License (KOGL), Naver Maps, Reddit r/koreatravel + user curation
