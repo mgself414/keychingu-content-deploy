@@ -1220,29 +1220,6 @@
     "summary_zh": "介绍首尔24小时无人自助洗衣房：与海外的差别、4大连锁品牌、各区域推荐门店、首次使用的6步流程，以及价格和时长参考表。"
   },
   {
-    "id": "46",
-    "slug": "sim-roaming",
-    "title_kr": "46 · 한국 유심·이심·로밍 완전 가이드",
-    "title_en": "46 · Korea SIM · eSIM · Roaming Complete Guide",
-    "category": "F",
-    "tags": [
-      "foreigner",
-      "seoul",
-      "guide"
-    ],
-    "summary_kr": "이심(eSIM), 유심, 포켓 와이파이, 로밍 네 가지 한국 모바일 데이터 옵션을 가격·편의성으로 비교하고, 옵션별 개통 방법과 출국 하루 전 체크리스트를 정리했다.",
-    "summary_en": "Four ways to get mobile data in Korea, eSIM, physical SIM, pocket Wi-Fi and roaming, compared on price and convenience, with setup steps for each and a checklist for the day before departure.",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-14",
-    "title_ja": "46・韓国SIM・eSIM・ローミング徹底ガイド",
-    "title_zh": "韩国SIM卡·eSIM卡·漫游完全指南",
-    "summary_ja": "eSIM、物理SIM、ポケットWi-Fi、ローミングの4つの韓国モバイルデータ手段を、料金と手軽さで比較。それぞれの開通方法と、出発前日のチェックリストをまとめました。",
-    "summary_zh": "按价格和便利性比较eSIM、实体SIM卡、随身Wi-Fi和漫游四种韩国手机流量方案，说明各自的开通方法，并附出发前一天的检查清单。"
-  },
-  {
     "id": "47",
     "slug": "oliveyoung",
     "title_kr": "47 · 올리브영 실구매 완전 가이드",
@@ -4908,52 +4885,6 @@
     "title_zh": "韩国签证·K-ETA指南——我的护照属于哪一类：K-ETA临时免除22国(至2026-12-31)·各国免签天数·需要办签证的国家",
     "summary_ja": "K-ETAはビザではなく、ビザなしで入国する人が搭乗前に取る許可です。法務部リストの22の国・地域は2026-12-31まで免除、その他の対象国は10,000ウォン・有効期間3年。無査証の日数は国ごとに異なり(米・日・英90日、カナダ6か月、サウジ30日)、中国本土・インドネシア・フィリピン・ベトナム・インドの一般旅券はビザが必要です。団体一時免除・済州免除・e-Arrival・1345も収録。",
     "summary_zh": "K-ETA不是签证，而是免签入境者登机前须取得的许可：法务部名单中的22个国家·地区至2026-12-31免除，其他适用国家需缴10,000韩元、有效期3年。各国免签天数不同(美·日·英90天，加拿大6个月，沙特30天)，中国大陆·印度尼西亚·菲律宾·越南·印度的普通护照需办签证；另附中国·印尼团体临时免签、济州免签、e-Arrival入境申报与1345咨询处。"
-  },
-  {
-    "id": "249",
-    "slug": "foreigner-driving",
-    "title_kr": "운전 렌터카 풀가이드",
-    "title_en": "Korea Driving & Car Rental Full Guide",
-    "category": "H",
-    "tags": [
-      "foreigner"
-    ],
-    "summary_kr": "국제운전면허증과 한국 면허 전환, 렌터카 선택, 자동차 보험과 교통법규, 제주·강릉 등 외곽 운전 요령을 12가지로 정리한다.",
-    "summary_en": "Driving in Korea in twelve parts: international driving permits and converting to a Korean license, choosing a rental car, insurance, traffic rules and Jeju or Gangneung trips.",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-19",
-    "title_ja": "運転・レンタカー完全ガイド",
-    "title_zh": "驾驶租车完全指南",
-    "summary_ja": "国際運転免許証と韓国免許への切り替え、レンタカーの選び方、自動車保険と交通ルール、済州・江陵など郊外の運転を12項目で紹介します。",
-    "summary_zh": "分12项整理韩国驾驶要点：国际驾照与换领韩国驾照、租车选择、车险与交通法规，以及济州、江陵等外地驾驶。"
-  },
-  {
-    "id": "250",
-    "slug": "foreigner-sim",
-    "title_kr": "SIM eSIM WiFi 풀가이드",
-    "title_en": "Korea SIM eSIM WiFi Full Guide",
-    "category": "H",
-    "tags": [
-      "foreigner",
-      "sim",
-      "esim",
-      "wifi",
-      "kt"
-    ],
-    "summary_kr": "KT·SKT·LG U+ 유심, 외국인용 유심, 에어알로 같은 eSIM, 와이파이 도시락까지 한국 데이터 연결 방법 12가지를 비교하고 일 5,000원 요금 같은 가격도 안내한다.",
-    "summary_en": "Twelve ways to get data in Korea compared: SIM cards from KT, SKT and LG U+, SIMs for foreigners, eSIMs such as Airalo, and pocket WiFi rentals with daily and weekly prices.",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-19",
-    "title_ja": "SIM・eSIM・WiFi完全ガイド",
-    "title_zh": "SIM eSIM WiFi 全攻略",
-    "summary_ja": "KT・SKT・LG U+のSIM、外国人向けSIM、Airaloなどのeシム、ポケットWiFiまで、韓国でのデータ通信12種を比較し、1日・1週間の料金も紹介します。",
-    "summary_zh": "比较韩国12种上网方式：KT、SKT、LG U+的SIM卡，外国人专用SIM卡，Airalo等eSIM，以及随身WiFi，并附日租、周租价格。"
   },
   {
     "id": "251",
@@ -8923,8 +8854,8 @@
   {
     "id": "414",
     "slug": "sim-comm-wifi",
-    "title_kr": "SIM 통신 WiFi 심층 가이드",
-    "title_en": "SIM·Communication·WiFi Deep Dive",
+    "title_kr": "한국에서 인터넷 쓰는 법 고르기 — 유심·eSIM·포켓 와이파이, 통신 3사 외국인 선불 상품 비교",
+    "title_en": "Choosing Internet in Korea — USIM, eSIM and Pocket Wi-Fi, Comparing the Three Carriers' Prepaid Plans for Foreigners",
     "category": "H",
     "tags": [
       "foreigner",
@@ -8935,17 +8866,17 @@
       "klook",
       "first-visit"
     ],
-    "summary_kr": "KT·SKT·LG U+ 통신 3사와 알뜰폰, Klook·Airalo eSIM, WiFi 도시락 등 외국인 SIM·통신·WiFi 12가지를 정리하고 여권 등록과 장기 체류 요금제 등 자주 하는 실수를 짚는다.",
-    "summary_en": "Twelve SIM, mobile and WiFi options: KT, SKT and LG U+, budget MVNO plans, Klook and Airalo eSIMs and pocket WiFi rental, with passport registration, long-stay plans and common mistakes.",
+    "summary_kr": "짧게 한국을 여행하는 사람이 유심·eSIM·포켓 와이파이 가운데 무엇을 쓸지 고르는 편. KT·SKT·LG U+ 외국인 선불 상품의 기간별 요금(예: 3일 18,000원·7일 35,000원)과 데이터 규칙, 한국 번호가 붙는지와 문자 인증 한계, 인천공항 로밍센터 위치·운영 시간, 포켓 와이파이 반납, 자국 통신사 로밍이 맞는 경우, 서울 공공 와이파이까지 2026-12-02 공식 누리집 기준으로 정리했다.",
+    "summary_en": "A piece for short-stay travelers choosing among USIM, eSIM and pocket Wi-Fi. It covers the duration-based prices of the KT, SKT and LG U+ prepaid plans for foreigners (for example 3 days 18,000 won, 7 days 35,000 won) and their data rules, whether a Korean number comes with the plan and the limits of text verification, Incheon Airport roaming center locations and opening hours, returning a pocket Wi-Fi, when your home carrier's roaming makes sense, and Seoul public Wi-Fi, all as of 2026-12-02 from the official websites.",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
     "jp_available": true,
     "date_published": "2026-05-26",
-    "title_ja": "SIM・通信・WiFi 深掘りガイド",
-    "title_zh": "SIM卡·通信·WiFi深度探索",
-    "summary_ja": "KT・SKT・LG U+の3社、格安SIM、KlookやAiraloのeSIM、ポケットWiFiなど外国人向けSIM・通信・WiFiの12項目を紹介。パスポート登録や長期滞在プランなどよくある失敗も解説。",
-    "summary_zh": "整理12种SIM、通信与WiFi方案：KT、SKT、LG U+三大运营商、虚拟运营商、Klook与Airalo的eSIM和随身WiFi，并说明护照登记、长期套餐等常见误区。"
+    "title_ja": "韓国でインターネットを使う方法の選び方 — SIM・eSIM・ポケットWi-Fi、通信3社の外国人向けプリペイド商品の比較",
+    "title_zh": "在韩国怎么上网 — SIM卡·eSIM·随身Wi-Fi，电信3家外国人预付费套餐对比",
+    "summary_ja": "短く韓国を旅行する人が、USIM・eSIM・ポケットWi-Fiのうち何を使うかを選ぶ回です。KT・SKT・LG U+の外国人向けプリペイド商品の日数ごとの料金(例: 3日18,000ウォン・7日35,000ウォン)とデータのルール、韓国の番号が付くかどうかとSMS認証の限界、仁川空港のローミングセンターの場所・営業時間、ポケットWi-Fiの返却、自国の通信会社のローミングが合うケース、ソウルの公共Wi-Fiまで、2026-12-02の公式サイトにもとづいてまとめました。",
+    "summary_zh": "写给短期来韩国旅行、要在USIM·eSIM·随身Wi-Fi中做选择的人。以2026-12-02官方网站为准，整理了KT·SKT·LG U+外国人预付费套餐按天数的价格(例如3天18,000韩元·7天35,000韩元)和流量规则、有没有韩国号码以及短信验证的限制、仁川机场漫游中心的位置·营业时间、随身Wi-Fi的归还、什么时候用本国运营商漫游更合适，还有首尔公共Wi-Fi。"
   },
   {
     "id": "415",
@@ -9543,25 +9474,25 @@
   {
     "id": "439",
     "slug": "rental-car-driving",
-    "title_kr": "운전 렌터카 자유여행 심층 가이드",
-    "title_en": "Driving·Rental Car·Freedom Travel Deep Dive",
+    "title_kr": "한국에서 렌터카 빌리기 전에 — 면허(IDP 협약국)·예약 조건·자차 면책·우회전 일시정지·통행료·사고 신고까지, 순서대로",
+    "title_en": "Before You Rent a Car in Korea — Licenses (IDP Convention Countries), Booking Terms, Collision Damage Waiver, Stopping Before a Right Turn, Tolls and Accident Reporting, in Order",
     "category": "H",
     "tags": [
       "foreigner",
       "jeju",
       "outskirts"
     ],
-    "summary_kr": "국제운전면허 요건, 롯데·SK·KT금호 렌터카, 하이패스와 영어 내비, 외곽 1박 2일 코스까지 외국인 운전·렌터카 자유여행 12가지를 정리하고 렌터카 보험 등 자주 하는 실수를 짚는다.",
-    "summary_en": "Twelve driving essentials: international permit rules, Lotte, SK and KT Kumho rental cars, Hi-pass and English navigation, overnight trips outside Seoul, and rental insurance mistakes.",
+    "summary_kr": "한국에서 렌터카로 직접 운전하려는 여행자가 출발 전에 볼 일곱 가지를 순서대로 정리했다. 제네바·비엔나 협약국 국제운전면허증으로 입국일부터 1년 운전(도로교통법 제96조), 롯데렌터카 외국인 조건(만 21~79세·여권과 IDP 원본·카드 결제·면책금 0원 CDW 필수), 빨간불 우회전 일시정지·어린이 보호구역 30km·음주 0.03%·전 좌석 안전띠, 하이패스 없는 렌터카의 통행료, 사고 때 112·119 신고 순서와 제주 렌터카의 다른 점을 담았다.",
+    "summary_en": "Seven things to check before you drive a rental car yourself in Korea, in order. Driving for 1 year from the date of entry on an International Driving Permit from a Geneva or Vienna convention country (Road Traffic Act Article 96), Lotte Rent-a-car terms for foreigners (aged 21~79, passport and original IDP, card payment, zero-excess CDW required), stopping on a red light before a right turn, 30km/h in child protection zones, the 0.03% alcohol limit and seat belts in every seat, tolls with a rental car that has no Hi-Pass, the order of calls to 112 and 119 after an accident, and what is different about Jeju car rental.",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
     "jp_available": true,
     "date_published": "2026-05-26",
-    "title_ja": "運転・レンタカー・自由旅行徹底解説",
-    "title_zh": "驾驶·租车·自由行深度探索",
-    "summary_ja": "国際運転免許の条件、ロッテ・SK・KT錦湖のレンタカー、ハイパスと英語ナビ、郊外1泊2日コースなど、運転・レンタカー自由旅行の12項目を整理。レンタカー保険などの失敗も解説。",
-    "summary_zh": "整理12项自驾与租车要点：国际驾照要求、乐天、SK、KT锦湖租车、Hi-pass与英文导航、郊外2天1夜路线，并说明租车保险等常见误区。"
+    "title_ja": "韓国でレンタカーを借りる前に — 免許(IDP条約加盟国)・予約条件・自車免責・右折時の一時停止・通行料・事故の通報まで、順番に",
+    "title_zh": "在韩国租车之前 — 驾照(IDP协约国)·预约条件·自车免责·右转先停·过路费·事故报警，按顺序讲清楚",
+    "summary_ja": "韓国でレンタカーを借りて自分で運転したい旅行者が出発前に見る7つのことを、順番にまとめました。ジュネーブ・ウィーン条約加盟国の国際運転免許証で入国日から1年間運転できること(道路交通法第96条)、ロッテレンタカーの外国人向け条件(21~79歳・パスポートとIDP原本・カード払い・免責額0ウォンのCDW加入が必須)、赤信号での一時停止後の右折・子ども保護区域の30km/h・飲酒0.03%・全座席のシートベルト、ハイパスがないレンタカーの通行料、事故のときの112・119への通報の順番、そして済州のレンタカーの違いを書きました。",
+    "summary_zh": "按顺序整理了在韩国租车自己开的游客出发前要看的七件事。凭日内瓦·维也纳协约国的国际驾照从入境之日起1年内可以开车(道路交通法第96条)，乐天租车的外国人条件(21~79岁·护照和IDP原件·刷卡付款·必须投保免责金0韩元的CDW)，红灯时先停再右转·儿童保护区30km/h·酒驾0.03%·所有座位系安全带，没有Hi-Pass的租来的车的过路费，出事故时打112·119的顺序，以及济州租车的不同之处。"
   },
   {
     "id": "440",
