@@ -31172,5 +31172,30 @@
     "title_ja": "釜山の宿エリア選び — 釜山駅・南浦は1号線、海雲台・広安里は2号線、西面で2路線が交わる",
     "summary_zh": "从交通结构比较海云台、广安里、西面、南浦、釜山站5个街区, 帮你决定釜山住哪里。内容包括线路与换乘站、机场大巴停靠站、2026年海水浴场开放期间与烟花节交通管制、各区旅游住宿业登记企业数。",
     "summary_ja": "釜山の宿を海雲台・広安里・西面・南浦・釜山駅の5つのエリアのどこに取るかを、交通の構造で比べる。路線と乗換駅、空港リムジンの停留所、2026年の海水浴場の開場期間と花火祭りの交通規制、区別の観光宿泊業登録業者数をまとめた。"
+  },
+  {
+    "id": "1453",
+    "slug": "busan-rainy-day",
+    "title_kr": "비 오는 날 부산 — 역으로 묶은 실내 7묶음 20곳: 월요일엔 박물관이 쉬고, 해변열차는 비가 와도 달린다",
+    "title_en": "Busan on a Rainy Day — 20 Indoor Places in 7 Groups by Station: Museums Close on Mondays, and the Beach Train Runs Even in the Rain",
+    "category": "A",
+    "tags": [
+      "foreigner",
+      "busan",
+      "busan-series",
+      "rainy-day",
+      "indoor"
+    ],
+    "summary_kr": "비·강풍으로 해변을 못 걷는 날 부산에서 실내로 하루를 보내는 법이다. 역으로 묶은 일곱 묶음 스무 곳의 시간·휴무·요금, 비 올 때 멈추는 것과 다니는 것, 월요일·화요일에 짜는 법, 하루·반나절 코스를 적었다.",
+    "summary_en": "How to spend a day indoors in Busan when rain or strong wind keeps you off the beach. It covers hours, closed days and prices for 20 places in seven groups by station, what stops and what keeps running in the rain, how to plan on Mondays and Tuesdays, and one-day and half-day courses.",
+    "date_published": "2026-12-03",
+    "en_available": true,
+    "cn_available": true,
+    "jp_available": true,
+    "instagram_posted": false,
+    "title_zh": "下雨天的釜山 — 按地铁站分成7组的20处室内去处：周一博物馆休息，海岸列车下雨也照常开",
+    "title_ja": "雨の日の釜山 — 駅ごとにまとめた屋内7グループ20か所：月曜は博物館が休み、海辺列車は雨でも走る",
+    "summary_zh": "因下雨或强风没法逛海边的日子，在釜山怎样在室内过一天。写了按地铁站分成七组的20处的时间、休息日和费用，下雨时停运的和照常运行的，周一·周二怎么安排，以及一日和半日路线。",
+    "summary_ja": "雨や強風で海辺を歩けない日に、釜山で屋内で1日を過ごす方法。駅ごとにまとめた7グループ20か所の時間・休み・料金、雨のときに止まるものと動くもの、月曜・火曜の組み方、1日・半日コースをまとめた。"
   }
 ]
