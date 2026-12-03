@@ -6401,54 +6401,6 @@
     "summary_zh": "为K-movie粉丝整理12个去处：《寄生虫》《老男孩》《釜山行》《出租车司机》等影片的取景地，BIFF、JIFF、BFFC电影节，以及奉俊昊、朴赞郁、李沧东导演的作品。"
   },
   {
-    "id": "317",
-    "slug": "daegu",
-    "title_kr": "대구 풀가이드",
-    "title_en": "Daegu Full Guide",
-    "category": "A",
-    "tags": [
-      "foreigner",
-      "daegu",
-      "palgongsan",
-      "kia"
-    ],
-    "summary_kr": "대구 12선 — 동성로(한국 #3 도심)·서문시장(한국 #3 시장)·근대문화골목·김광석길·앞산·팔공산·삼성 라이온즈 파크·이월드·대구치맥페스티벌(7월)",
-    "summary_en": "Daegu Full Guide 12-pick (Korea's #3 city, KTX 1h40m from Seoul): Dongseongno (Korea's #3 downtown shopping) + Seomun Market (Korea's #3 traditional market) + Modern Culture Alley + Kim Kwang-seok Memorial Street + Suseongmot + Apsan Cable Car + Palgongsan + Samsung Lions Park (KBO) + Eworld + Chimaek Festival (July) + Dakgalbi + Tteokgalbi",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-20",
-    "title_ja": "大邱フルガイド",
-    "title_zh": "大邱完整攻略",
-    "summary_ja": "大邱12選 — 東城路（韓国3大繁華街）・西門市場（韓国3大市場）・近代文化通り・金光石通り・アプサン・八公山・サムスン・ライオンズ・パーク・E-WORLD・大邱チメクフェスティバル（7月）",
-    "summary_zh": "大邱12选：东城路（韩国第三大市中心）、西门市场（韩国第三大市场）、近代文化胡同、金光石街、前山、八公山、三星狮子公园、E-World、大邱炸鸡啤酒节（7月）。"
-  },
-  {
-    "id": "318",
-    "slug": "incheon-city",
-    "title_kr": "인천 도심 풀가이드",
-    "title_en": "Incheon City Full Guide",
-    "category": "A",
-    "tags": [
-      "foreigner",
-      "incheon",
-      "songdo",
-      "chinatown"
-    ],
-    "summary_kr": "인천공항에서 도심으로 들어와 송도 센트럴파크, 1884년 개항 이후의 차이나타운과 자장면, 월미도, 강화도까지 이어 보는 인천 여행 코스를 12곳으로 정리했다.",
-    "summary_en": "Twelve stops across Incheon beyond the airport: Songdo Central Park, Chinatown and its jajangmyeon, Wolmido and Ganghwa Island, with routes from Incheon Airport by KTX and airport rail.",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-20",
-    "title_ja": "仁川都心フルガイド",
-    "title_zh": "仁川市区完整攻略",
-    "summary_ja": "空港だけではない仁川の見どころ12か所。松島セントラルパーク、チャイナタウンとジャージャー麺、月尾島、江華島を、仁川空港からの行き方とあわせて紹介します。",
-    "summary_zh": "超越机场的仁川12处游览点：松岛中央公园、唐人街与炸酱面发源地、月尾岛和江华岛，并附从仁川机场出发的交通路线。"
-  },
-  {
     "id": "319",
     "slug": "gwangju",
     "title_kr": "광주 풀가이드",
@@ -6690,29 +6642,6 @@
     "title_zh": "清州完整攻略",
     "summary_ja": "清州12選。直指博物館（ユネスコ2001、世界No.1金属活字1377年）、青南台（大統領別荘）、上党山城、清州空港、俗離山法住寺（ユネスコ7大山寺）、丹陽島潭三峰、忠州湖。",
     "summary_zh": "清州12精选：直指博物馆 (联合国教科文组织2001年世界第一金属活字1377年)、青南台 (总统别墅)、上党山城、清州机场、俗离山法住寺 (联合国教科文组织七大山寺)、丹阳岛潭三峰、忠州湖。"
-  },
-  {
-    "id": "329",
-    "slug": "ulsan",
-    "title_kr": "울산 풀가이드",
-    "title_en": "Ulsan Full Guide",
-    "category": "A",
-    "tags": [
-      "foreigner",
-      "ulsan",
-      "whale"
-    ],
-    "summary_kr": "울산 12선 — 태화강 국가정원(2019)·십리대숲·반구대 암각화(BC 5000 UNESCO 잠정)·간절곶(한국 #1 해돋이 남쪽)·대왕암·장생포 고래박물관·영남알프스·현대 산업",
-    "summary_en": "Ulsan Full Guide 12-pick (Korea's #1 industrial city, KTX 2h10m): Taehwagang National Garden (Korea's 2nd national garden 2019) + 10-Li Bamboo Forest + Bangudae Petroglyphs (BC 5000 Korea's #1 prehistoric, UNESCO tentative) + Ganjeolgot (Korea's #1 sunrise south) + Daewangam + Jangsaengpo Whale Museum + Yeongnam Alps + Hyundai Heavy Industries + Hyundai Motor",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-20",
-    "title_ja": "蔚山フルガイド",
-    "title_zh": "蔚山完整攻略",
-    "summary_ja": "蔚山12選。太和江国家庭園（2019年）、十里竹林、盤亀台岩刻画（紀元前5000年、ユネスコ暫定）、艮絶串（韓国No.1日の出、南部）、大王岩、長生浦クジラ博物館、嶺南アルプス、現代産業。",
-    "summary_zh": "蔚山12精选：太和江国家园林 (2019年)、十里竹林、盘龟台岩刻画 (公元前5000年联合国教科文组织暂定)、艮绝岬 (韩国第一日出地，南部)、大王岩、长生浦鲸鱼博物馆、岭南阿尔卑斯、现代产业。"
   },
   {
     "id": "330",
@@ -8378,60 +8307,6 @@
     "summary_ja": "1週間3コース、2週間3コース、郊外1泊2日3コース、新婚・家族・一人旅などの特別3コースの計12コース。ソウル7日に釜山・全州・済州を加えた14日間の行程なども紹介します。"
   },
   {
-    "id": "393",
-    "slug": "daegu-travel-map",
-    "title_kr": "대구 여행 가이드 (Daegu Travel Map) — 외국인 관광객 대구 12곳",
-    "title_en": "Daegu Travel Map: Daegu Travel Guide for Foreign Visitors — 12 Picks",
-    "category": "A",
-    "tags": [
-      "foreigner",
-      "daegu",
-      "yangnyeongsi",
-      "chimaek",
-      "palgongsan",
-      "non-seoul",
-      "meta-category"
-    ],
-    "summary_kr": "동성로와 서문시장 야시장, 근대골목과 약령시, 김광석 길, 팔공산 갓바위·동화사까지 대구 12곳을 담았다. 서울에서 KTX 1.5시간, 막창·납작만두 등 먹거리와 2박 3일 일정을 안내한다.",
-    "summary_en": "Twelve Daegu picks: Dongseongno, Seomun Market night market, modern-history alleys, the herbal medicine street, Kim Kwang-seok Road and Gatbawi on Palgongsan, with local food and a three-day plan.",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-26",
-    "title_ja": "大邱旅行ガイド (Daegu Travel Map) — 外国人観光客向け大邱 12か所",
-    "title_zh": "大邱旅行指南 (Daegu Travel Map) — 外国游客大邱 12处",
-    "summary_zh": "整理大邱12处：东城路、西门市场夜市、近代胡同、药令市、金光石路，以及八公山冠峰石佛和桐华寺，附当地美食与3天行程，首尔乘KTX约1.5小时。",
-    "summary_ja": "東城路、西門市場の夜市、近代路地、薬令市、キム・グァンソク通り、八公山の冠峰石仏・桐華寺など大邱12か所を紹介。ソウルからKTXで約1.5時間、グルメと3日間の行程も掲載。"
-  },
-  {
-    "id": "394",
-    "slug": "incheon-travel-map",
-    "title_kr": "인천 여행 가이드 (Incheon Travel Map) — 외국인 관광객 인천 12곳",
-    "title_en": "Incheon Travel Map: Incheon Travel Guide for Foreign Visitors — 12 Picks",
-    "category": "A",
-    "tags": [
-      "foreigner",
-      "incheon",
-      "airport",
-      "chinatown",
-      "songdo",
-      "non-seoul",
-      "meta-category"
-    ],
-    "summary_kr": "한국 #1 입국 관문 — 인천공항 환승투어 (무료 4·6·9h) + 파라다이스시티·인스파이어 카지노·복합리조트 + 차이나타운 한국 #1 (도깨비) + 송도 센트럴파크·G타워 + 강화도 UNESCO 고인돌·마니산·전등사. 2박3일 풀/환승 1일/강화 1박. 서울 외 #7.",
-    "summary_en": "Korea #1 entry gateway — Incheon Airport transit tour (free 4·6·9h) + Paradise City·Inspire casino·resort + Korea #1 Chinatown (Goblin K-drama) + Songdo Central Park·G-Tower + Ganghwa UNESCO Dolmen·Manisan·Jeondeungsa. 2N3D + transit 1D + Ganghwa 1N. Non-Seoul #7.",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-26",
-    "title_ja": "仁川旅行ガイド (Incheon Travel Map) — 外国人観光客向け仁川 12か所",
-    "title_zh": "仁川旅行指南 (Incheon Travel Map) — 外国游客仁川 12处",
-    "summary_zh": "韩国第一入境门户仁川，提供免费4/6/9小时转机游，拥有百乐达斯城、迎仕柏度假村赌场及综合度假村、韩国第一唐人街、松岛中央公园·G塔，以及江华岛的联合国教科文组织支石墓、摩尼山和传灯寺。可选择2晚3天完整行程、1日转机游或江华岛1晚住宿。",
-    "summary_ja": "仁川空港の無料トランジットツアー、韓国最大の中華街、松島セントラルパーク、江華島の世界遺産支石墓まで。2泊3日プラン。"
-  },
-  {
     "id": "395",
     "slug": "gwangju-travel-map",
     "title_kr": "광주 여행 가이드 (Gwangju Travel Map) — 외국인 관광객 광주 12곳",
@@ -8724,32 +8599,6 @@
     "title_zh": "浦项旅行指南 (Pohang Travel Map) — 外国游客浦项 12处",
     "summary_ja": "ポスコ浦項製鉄所、チュクト市場、虎尾串の日の出と相生の手、迎日台海水浴場、内延山の宝鏡寺まで浦項12か所を紹介。ソウルからKTXで約2時間30分、慶州にも近い街です。",
     "summary_zh": "浦项12处：浦项制铁厂、Jukdo市场、虎尾串日出与相生之手、迎日台海滩、内延山宝镜寺，首尔乘KTX约2.5小时，离庆州也近。"
-  },
-  {
-    "id": "409",
-    "slug": "ulsan-travel-map",
-    "title_kr": "울산 여행 가이드 (Ulsan Travel Map) — 외국인 관광객 울산 12곳",
-    "title_en": "Ulsan Travel Map: Ulsan Travel Guide for Foreign Visitors — 12 Picks",
-    "category": "A",
-    "tags": [
-      "foreigner",
-      "ulsan",
-      "whale",
-      "hyundai",
-      "non-seoul",
-      "meta-category"
-    ],
-    "summary_kr": "대왕암공원의 해안 절벽, 간절곶 일출, 태화강 국가정원, 장생포 고래박물관, 영남알프스까지 울산 12곳을 담았다. 자동차와 조선의 산업도시이며 서울에서 KTX로 2.5시간이다.",
-    "summary_en": "Twelve Ulsan stops: Daewangam Park's sea cliffs, sunrise at Ganjeolgot, Taehwagang National Garden, the Jangsaengpo Whale Museum and the Yeongnam Alps, 2.5 hours from Seoul by KTX.",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-26",
-    "title_ja": "蔚山旅行ガイド (Ulsan Travel Map) — 外国人観光客向け蔚山 12か所",
-    "title_zh": "蔚山旅行指南 (Ulsan Travel Map) — 外国游客蔚山 12处",
-    "summary_ja": "大王岩公園の海岸絶壁、干支串の日の出、太和江国家庭園、長生浦クジラ博物館、嶺南アルプスまで蔚山12か所を掲載。現代自動車などの産業都市で、ソウルからKTXで約2.5時間です。",
-    "summary_zh": "蔚山12处：大王岩公园的海岸悬崖、艮絶串日出、太和江国家庭园、长生浦鲸鱼博物馆和岭南阿尔卑斯，首尔乘KTX约2.5小时。"
   },
   {
     "id": "410",
@@ -19369,8 +19218,8 @@
   {
     "id": "1001",
     "slug": "korea-daegu-1day-essential",
-    "title_kr": "대구 1일 가이드",
-    "title_en": "Daegu 1-Day Essential",
+    "title_kr": "대구 처음 가는 날 — 동대구역에서 1호선을 타고, 약령시·근대골목·서문시장은 한 번에 걸어서 도는 구간, 김광석길·동성로·팔공산은 따로 잡는다: 하루 코스와 이틀 코스",
+    "title_en": "Your First Day in Daegu — Take Line 1 from Dongdaegu Station; Yangnyeongsi, the Modern Alleys and Seomun Market Are One Walkable Stretch, While Kim Kwang-seok Road, Dongseongno and Palgongsan Get Their Own Time: A One-Day Course and a Two-Day Course",
     "category": "A",
     "tags": [
       "foreign-tourist",
@@ -19379,8 +19228,8 @@
       "meta-guide",
       "regional"
     ],
-    "summary_kr": "약령시 한약 거리, 청라언덕·계산성당의 근대골목, 서문시장 야시장, 팔공산 갓바위를 하루 동선으로 엮은 대구 가이드로, 서울·부산에 가려 덜 알려진 도시를 소개한다.",
-    "summary_en": "A one-day Daegu route: Yakryeong herbal medicine street, modern alleys around Cheongna Hill and Gyesan Cathedral, Seomun night market and Gat Bawi on Palgongsan.",
+    "summary_kr": "대구에 처음 가는 여행자가 하루나 이틀을 나누는 안내판. 서울역·수서역에서 KTX로 동대구역(2026-09 통합 후 코레일+ 앱 하나), 시내는 도시철도 1·2·3호선(교통카드 1,500원·T-money 사용), 약령시·근대골목·서문시장은 한 번에 걸어서 도는 구간, 김광석 다시그리기길·동성로·팔공산은 따로. 묶음마다 깊게 다룬 키친구 편을 걸고, 하루 코스와 이틀 코스, 월요일 휴관·야시장 요일 같은 함정을 적었다.",
+    "summary_en": "A signboard for first-time visitors to Daegu who need to split one or two days. KTX from Seoul Station and Suseo Station to Dongdaegu Station (one Korail+ app after the September 2026 merger), Daegu Metro Lines 1, 2 and 3 in the city (1,500 won with a transit card, T-money works), Yangnyeongsi, the modern alleys and Seomun Market as one walkable stretch, and Kim Kwang-seok Dasi-geurigi Road, Dongseongno and Palgongsan separately. Each group links the KeyChinGu piece that goes deep, with a one-day course, a two-day course, and traps such as the Monday museum closure and the night market days.",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
@@ -19388,10 +19237,10 @@
     "image": "assets/og/korea-daegu-1day-essential.jpg",
     "image_credit": "Korea Tourism Organization (공공누리 1유형)",
     "date_published": "2026-06-12",
-    "title_zh": "大邱一日游攻略",
-    "title_ja": "大邱1日必須",
-    "summary_ja": "薬令市の韓方薬通り、青蘿の丘と桂山聖堂の近代路地、西門市場の夜市、八公山の冠岩を1日でめぐる大邱コース。ソウルや釜山の陰に隠れがちな街を紹介します。",
-    "summary_zh": "大邱一日路线，串联药令市韩药街、青罗丘与桂山圣堂一带的近代小巷、西门市场夜市和八公山冠岩，介绍这座常被首尔、釜山掩盖的城市。"
+    "title_zh": "第一次去大邱的一天 — 在东大邱站乘1号线，药令市·近代胡同·西门市场是一次步行走完的路段，金光石路·东城路·八公山另外安排：一日路线和两日路线",
+    "title_ja": "大邱はじめての日 — 東大邱駅から1号線に乗り、薬令市・近代路地・西門市場は一度に歩いて回る区間、金光石通り・東城路・八公山は別に組む：1日コースと2日コース",
+    "summary_ja": "はじめて大邱に行く旅行者が1日か2日を分けるための案内板。ソウル駅・水西駅からKTXで東大邱駅(2026-09の統合後はコレイル+アプリひとつ)、市内は都市鉄道1・2・3号線(交通カード1,500ウォン、T-moneyが使えます)、薬令市・近代路地・西門市場は一度に歩いて回る区間、金光石ダシ・クリギ通り・東城路・八公山は別に。まとまりごとに深く扱ったキチングの回を付け、1日コースと2日コース、月曜休館や夜市の曜日といった落とし穴を書きました。",
+    "summary_zh": "写给第一次去大邱、要分配一两天的游客的指路牌。从首尔站·水西站乘KTX到东大邱站(2026-09合并后只用韩铁+ App一个)，市内乘城市轨道交通1·2·3号线(交通卡1,500韩元，可用T-money)，药令市·近代胡同·西门市场是一次步行走完的路段，金光石再画路·东城路·八公山另外安排。每个组合都链接了深入介绍的KeyChinGu文章，并写了一日路线、两日路线，以及周一博物馆闭馆、夜市营业日这类容易踩的坑。"
   },
   {
     "id": "1002",
@@ -19630,8 +19479,8 @@
   {
     "id": "1011",
     "slug": "korea-incheon-1day-essential",
-    "title_kr": "인천 1일 가이드",
-    "title_en": "Incheon 1-Day Essential",
+    "title_kr": "인천 처음 가는 날 — 서울에서 당일치기, 공항에서 반나절: 가는 법과 동네 여섯 묶음, 반나절·하루 코스",
+    "title_en": "Your First Day in Incheon — Day Trip from Seoul, Half Day from the Airport: How to Get There, Six Neighborhood Groups, Half-Day and Full-Day Courses",
     "category": "A",
     "tags": [
       "foreign-tourist",
@@ -19640,8 +19489,8 @@
       "meta-guide",
       "regional"
     ],
-    "summary_kr": "인천 차이나타운, 송도 국제업무지구, 월미도와 소래포구 해안을 하루에 돌아보는 인천 가이드. 공항 환승이 6시간 이상일 때 시내로 나가는 법도 짚는다.",
-    "summary_en": "A one-day Incheon route through Chinatown, the Songdo business district, and the Wolmido and Soraepogu waterfront, including how to head out during a layover of six hours or more.",
+    "summary_kr": "인천에 처음 가는 여행자가 반나절이나 하루를 나누는 안내판. 서울역에서 1호선으로 인천역까지 68분·2,150원, 인천역에서 송도 34분·소래포구 22분, 인천공항1터미널에서 인천역 약 70~90분(환승 2회)과 공항철도 직통 43분·13,000원을 공식 조회값으로 적고, 개항장·차이나타운·신포시장, 월미도, 송도, 소래포구, 강화도, 공항 섬 영종 여섯 묶음을 깊게 다룬 편으로 이었다. 반나절·하루 코스와 환승 대기 여행자가 볼 편, 2026년 7월 바뀐 구 이름(제물포구·영종구)도 담았다.",
+    "summary_en": "A guide board for first-time visitors deciding how to split a half day or a full day in Incheon. It lists official lookup values: 68 minutes and 2,150 won on Line 1 from Seoul Station to Incheon Station, 34 minutes to Songdo and 22 minutes to Sorae Port from Incheon Station, about 70~90 minutes (2 transfers) from Incheon Airport Terminal 1 to Incheon Station, and 43 minutes and 13,000 won on the Airport Railroad express train. It links six groups — the Open Port District, Chinatown and Sinpo Market, Wolmido, Songdo, Sorae Port, Ganghwa Island and Yeongjong, the airport island — to pieces that cover each in depth, and adds a half-day course, a full-day course, pieces for layover travelers, and the district names that changed in July 2026 (Jemulpo-gu and Yeongjong-gu).",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
@@ -19649,10 +19498,10 @@
     "image": "assets/og/korea-incheon-1day-essential.jpg",
     "image_credit": "Korea Tourism Organization (공공누리 1유형)",
     "date_published": "2026-06-12",
-    "title_zh": "仁川一日游攻略",
-    "title_ja": "仁川1日必須",
-    "summary_ja": "仁川の中華街、松島国際業務地区、月尾島と蘇来浦口の海岸を1日でめぐるコース。空港での乗り継ぎが6時間以上のときの外出の目安にもなります。",
-    "summary_zh": "仁川一日路线：中华街、松岛国际商务区，以及月尾岛和苏莱浦口海岸；转机停留6小时以上时也可参考。"
+    "title_zh": "第一次去仁川 — 从首尔当天往返、从机场玩半天：去的方法、六个街区组合、半天和一天路线",
+    "title_ja": "仁川はじめての日 — ソウルから日帰り、空港から半日: 行き方と街の6つのまとまり、半日・1日コース",
+    "summary_ja": "仁川にはじめて行く旅行者が、半日か1日をどう分けるかを決めるための案内板です。ソウル駅から1号線で仁川駅まで68分・2,150ウォン、仁川駅から松島34分・ソレポグ22分、仁川空港第1ターミナルから仁川駅まで約70~90分(乗り換え2回)、空港鉄道の直通列車43分・13,000ウォンを、公式の照会値として載せました。開港場・チャイナタウン・新浦市場、月尾島、松島、ソレポグ、江華島、空港の島・永宗の6つのまとまりを、深く扱った回につなぎ、半日コースと1日コース、トランジットの待ち時間がある旅行者が読む回、2026年7月に変わった区の名前(済物浦区・永宗区)も入れました。",
+    "summary_zh": "写给第一次去仁川的游客，帮你决定半天或一天怎么分配的指路牌。列出官方查询数值：从首尔站坐1号线到仁川站68分钟·2,150韩元，从仁川站到松岛34分钟、到莱浦口22分钟，从仁川机场1号航站楼到仁川站约70~90分钟(换乘2次)，以及机场铁路直达列车43分钟·13,000韩元。把开港场·唐人街·新浦市场、月尾岛、松岛、莱浦口、江华岛、机场岛永宗这六个组合连到各自深入介绍的文章，并附上半天路线、一天路线、中转等待游客可以看的文章，以及2026年7月改变的区名(济物浦区·永宗区)。"
   },
   {
     "id": "1012",
@@ -19761,8 +19610,8 @@
   {
     "id": "1016",
     "slug": "korea-ulsan-1day-essential",
-    "title_kr": "울산 1일 가이드",
-    "title_en": "Ulsan 1-Day Essential",
+    "title_kr": "울산 하루·이틀 나누는 법 — 서울에서 KTX, 부산에서 동해선, 태화강·장생포·반구천의 암각화·대왕암공원·간절곶·산업관광 6묶음",
+    "title_en": "How to Split One or Two Days in Ulsan — KTX from Seoul, the Donghae Line from Busan, and 6 Bundles: Taehwagang, Jangsaengpo, the Bangucheon Petroglyphs, Daewangam Park, Ganjeolgot and Industrial Tourism",
     "category": "A",
     "tags": [
       "foreign-tourist",
@@ -19771,8 +19620,8 @@
       "meta-guide",
       "regional"
     ],
-    "summary_kr": "태화강과 십리대숲, 장생포 고래 박물관, 반구대 암각화, 간절곶 일출, 현대중공업 등 산업 관광까지 하루에 엮은 울산 가이드로 산업도시 이미지 너머를 보여 준다.",
-    "summary_en": "A one-day Ulsan route: Taehwa River and the Sipni bamboo grove, Jangsaengpo Whale Museum, Bangudae petroglyphs, Ganjeolgot sunrise and sights like Hyundai Heavy Industries.",
+    "summary_kr": "울산에 처음 가는 여행자를 위한 일정 안내판. 서울에서는 KTX 울산역(시청까지 22.3km), 부산에서는 동해선 광역전철로 도심 태화강역에 내리고, 지하철이 없는 시내는 버스·택시로 다닌다. 태화강 국가정원·장생포·반구천의 암각화(2025 세계유산)·대왕암공원·간절곶·현대차 울산공장 견학 여섯 묶음을 쉬는 날과 함께 정리하고 자세한 편을 이었다. 서울 출발 하루 코스, 부산 출발 당일 코스, 이틀 나누는 법을 붙였다.",
+    "summary_en": "A day-planning signpost for first-time travelers to Ulsan. From Seoul take the KTX to Ulsan Station (22.3km to City Hall), from Busan take the Donghae Line commuter train to Taehwagang Station in the city center, and get around the city, which has no subway, by bus and taxi. It sorts six bundles, Taehwagang National Garden, Jangsaengpo, the Bangucheon Petroglyphs (2025 World Heritage), Daewangam Park, Ganjeolgot and the Hyundai Motor Ulsan Plant tour, with their closed days and links to detailed pieces. It adds a one-day course from Seoul, a day-trip course from Busan, and how to split two days.",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
@@ -19780,10 +19629,10 @@
     "image": "assets/og/korea-ulsan-1day-essential.jpg",
     "image_credit": "Korea Tourism Organization (공공누리 1유형)",
     "date_published": "2026-06-12",
-    "title_zh": "蔚山一日精华",
-    "title_ja": "蔚山1日必須",
-    "summary_ja": "太和江と十里竹林、長生浦のクジラ博物館、盤亀台の岩刻画、艮絶串の日の出、現代重工業などの産業観光を1日でめぐる蔚山コース。産業都市のイメージを超える魅力を紹介します。",
-    "summary_zh": "蔚山一日路线：太和江与十里竹林、长生浦鲸鱼博物馆、盘龟台岩刻、艮绝串日出，以及现代重工等产业观光，展现工业城市之外的一面。"
+    "title_zh": "蔚山一天·两天怎么分 — 从首尔坐KTX，从釜山坐东海线，太和江·长生浦·盘龟川岩刻画·大王岩公园·艮绝串·产业观光6个组合",
+    "title_ja": "蔚山の1日・2日の分け方 — ソウルからKTX、釜山から東海線、太和江・長生浦・盤亀川の岩刻画・大王岩公園・カンジョルゴッ・産業観光の6つのまとまり",
+    "summary_ja": "蔚山にはじめて行く旅行者のための日程の案内板です。ソウルからはKTXで蔚山駅(市役所まで22.3km)、釜山からは東海線の広域電鉄で都心の太和江駅に着き、地下鉄がない市内はバスとタクシーで回ります。太和江国家庭園・長生浦・盤亀川の岩刻画(2025年の世界遺産)・大王岩公園・カンジョルゴッ・現代自動車蔚山工場の見学の6つのまとまりを、休みの日とともに整理し、詳しい回をつなぎました。ソウル発の1日コース、釜山発の日帰りコース、2日の分け方も付けました。",
+    "summary_zh": "写给第一次去蔚山的游客的行程指示牌。从首尔坐KTX到蔚山站(到市政厅22.3km)，从釜山坐东海线城际电车到市中心的太和江站，没有地铁的市内靠公交车·出租车出行。按休息日整理了太和江国家庭园·长生浦·盘龟川岩刻画(2025年世界遗产)·大王岩公园·艮绝串·现代汽车蔚山工厂参观六个组合，并接上详细的篇目。另附首尔出发的一日路线、釜山出发的当日往返路线，以及两天怎么分。"
   },
   {
     "id": "1017",
