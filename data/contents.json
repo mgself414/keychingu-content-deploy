@@ -16237,35 +16237,10 @@
     "summary_zh": "介绍夏季露营与豪华露营12处,从江原道营地、雪岳与平昌豪华露营到杨平、泰安、南海、丽水和济州,附每晚100,000至500,000韩元的费用。"
   },
   {
-    "id": "789",
-    "slug": "korea-seasonal-sashimi",
-    "title_kr": "한국 제철 회 월별 가이드 — 지금 가면 뭐가 맛있나",
-    "title_en": "Korean Seasonal Sashimi Monthly Guide",
-    "category": "A",
-    "tags": [
-      "foreign-tourist",
-      "food",
-      "seasonal",
-      "meta-guide",
-      "sashimi"
-    ],
-    "summary_kr": "방어·전어·민어·도다리·주꾸미 등 월별 제철 회를 12개월 순서로 짚고, 활어회와 숙성회의 차이, 시장 추천 5곳, 외국인이 자주 하는 실수를 안내한다.",
-    "summary_en": "A month-by-month guide to Korean seasonal sashimi, from yellowtail, croaker and gizzard shad to flounder and webfoot octopus, with live-versus-aged fish, five market picks and common visitor mistakes.",
-    "en_available": true,
-    "cn_available": true,
-    "jp_available": true,
-    "instagram_posted": false,
-    "date_published": "2026-06-07",
-    "title_ja": "韓国旬の刺身月別ガイド",
-    "title_zh": "韩国时令生鱼片月度指南",
-    "summary_ja": "ブリ、コノシロ、ニベ、ヒラメ、イイダコなど、韓国の旬の刺身を月ごとに紹介。活魚と熟成の違い、おすすめ市場5カ所、外国人がよくする失敗も解説します。",
-    "summary_zh": "按月份介绍韩国时令生鱼片,涵盖鰤鱼、黄花鱼、鲦鱼、比目鱼和章鱼,说明活鱼与熟成鱼的区别,并附5个市场推荐与外国游客常犯的错误。"
-  },
-  {
     "id": "790",
     "slug": "korea-sashimi-market-workflow",
-    "title_kr": "회 시장→상차림 워크플로우 — 시장에서 회 떠서 식당으로",
-    "title_en": "Sashimi Market-to-Restaurant Workflow Guide",
+    "title_kr": "수산시장에서 회 사 먹는 법 — 1층에서 고르고, 손질 맡기고, 위층 식당에서 상차림: 시장·횟집·일식집 고르기와 노량진·자갈치·소래포구·통영 중앙시장",
+    "title_en": "How to Buy Raw Fish at a Fish Market and Eat It — Pick on the 1st Floor, Have It Cut, Sit Down Upstairs: Choosing Between a Market, a Hoe Restaurant and a Japanese Restaurant, and Noryangjin, Jagalchi, Sorae Port and Tongyeong Jungang Market",
     "category": "A",
     "tags": [
       "foreign-tourist",
@@ -16275,44 +16250,18 @@
       "sashimi",
       "market"
     ],
-    "summary_kr": "4-step 워크플로우 + 시장 5곳 매장·가격·외국인 친화도 + 회 입문자 가이드",
-    "summary_en": "4-step market-to-restaurant workflow + Top 5 markets pricing + foreigner-friendly tips",
+    "summary_kr": "한국 수산시장에서 회를 사서 먹는 순서를 따라가는 편. 매대에서 고르고 kg당·마리당 가격표와 저울 숫자를 확인한 뒤 회를 떠 달라고 맡기고, 위층·근처 식당(초장집)에서 상차림비를 따로 내고 먹은 뒤 서더리 매운탕으로 끝낸다. 시장·횟집·일식집 고르는 기준, 원산지 표시(음식점 20종·신고 1899-2112)와 저울 확인, 노량진수산물도매시장(판매 연중무휴, 노량진역 1호선 9번·9호선 7번 출구)·부산 자갈치시장(05:00~22:00, 매월 첫째·셋째·다섯째 화요일 휴무)·소래포구 종합어시장(07:00~01:00)·통영중앙전통시장의 시간·가는 법을 공식 안내와 카카오맵에서 옮겼다. 상차림비·회 값은 공식 요금이 없어 앉기 전에 묻는 법과 노량진 식당 두 곳의 가게 메뉴판 예시(1인 5,000원·탕 포함 10,000원)만 실었다.",
+    "summary_en": "A piece that follows the order of buying raw fish at a Korean fish market and eating it. You pick at a stall, check the per-kg or per-fish price tag and the scale number, have the fish cut into hoe, pay a separate table-setting fee at an upstairs or nearby restaurant (chojang-jip), and finish with seodeori spicy fish stew. It covers how to choose between a market, a hoe restaurant and a Japanese restaurant, the country-of-origin label (20 species at restaurants, report line 1899-2112) and scale checks, and the hours and directions of Noryangjin Fisheries Wholesale Market (sales open year-round, Noryangjin Station Line 1 Exit 9 and Line 9 Exit 7), Jagalchi Market (05:00~22:00, closed the first, third and fifth Tuesday of each month), Sorae Port Comprehensive Fish Market (07:00~01:00) and Tongyeong Jungang Traditional Market, copied from official notices and Kakao Map. There is no official price list for the table-setting fee or for hoe, so it gives how to ask before you sit down and only shop menu examples from two Noryangjin restaurants (5,000 won for one person, 10,000 won with stew included).",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
     "instagram_posted": false,
     "image": "assets/og/korea-sashimi-market-workflow.jpg",
     "date_published": "2026-06-07",
-    "title_ja": "刺身市場活用ガイド",
-    "title_zh": "生鱼片市场到餐桌流程",
-    "summary_ja": "4ステップのワークフロー、市場5箇所の店舗・価格・外国人向け情報、刺身初心者ガイド。",
-    "summary_zh": "四步工作流程，5个市场商店价格及外国人友好度，生鱼片入门指南。"
-  },
-  {
-    "id": "791",
-    "slug": "korea-hoe-channel-comparison",
-    "title_kr": "회집 vs 일식집 vs 시장 비교 — 어디서 회 먹을까?",
-    "title_en": "Korean Hoe Restaurant vs Sushi vs Market Comparison",
-    "category": "A",
-    "tags": [
-      "foreign-tourist",
-      "food",
-      "comparison",
-      "meta-guide",
-      "sashimi"
-    ],
-    "summary_kr": "회집, 일식집, 시장 세 곳을 가격(30,000원~200,000원)·분위기·회 스타일로 비교하고, 혼자·커플·가족·비즈니스 등 상황별 추천과 시간·예산별 선택법을 안내한다.",
-    "summary_en": "Compares Korean raw fish at a hoe restaurant, a Japanese-style sushi restaurant and a market by price (30,000 to 200,000 won), mood and style, with picks for solo, couple, family and business diners.",
-    "en_available": true,
-    "cn_available": true,
-    "jp_available": true,
-    "instagram_posted": false,
-    "image": "assets/og/korea-hoe-channel-comparison.jpg",
-    "date_published": "2026-06-07",
-    "title_ja": "刺身店・寿司店・市場比較",
-    "title_zh": "生鱼片店、日料店与市场比较",
-    "summary_ja": "刺身店・寿司店・市場の3つを価格(30,000〜200,000ウォン)、雰囲気、刺身のスタイルで比較。一人旅、カップル、家族、ビジネスなど状況別のおすすめも紹介します。",
-    "summary_zh": "比较生鱼片店、日料店和市场三种去处的价格(30,000至200,000韩元)、氛围与风格,并按独行、情侣、家庭、商务等情形给出推荐。"
+    "title_ja": "水産市場で刺身を買って食べる方法 — 1階で選び、さばいてもらい、上の階の食堂で席につく：市場・刺身店・和食店の選び方と、鷺梁津・チャガルチ・ソレポグ・統営中央市場",
+    "title_zh": "在水产市场买生鱼片来吃的方法 — 一楼挑鱼、请店家切好、到楼上餐馆摆桌：市场·生鱼片店·日料店怎么选，以及鹭梁津·札嘎其·莱浦口·统营中央市场",
+    "summary_ja": "韓国の水産市場で刺身を買って食べる順番をたどる回です。売り場で選び、kg単位・一匹単位の値札とはかりの数字を確認し、刺身にしてもらい、上の階か近くの食堂(チョジャンチプ)で席料を別に払って食べ、アラのメウンタンで締めます。市場・刺身店・和食店の選ぶ基準、原産地表示(食堂20種・申告1899-2112)とはかりの確認、そして公式の案内とカカオマップから書き写した鷺梁津水産物卸売市場(販売は年中無休、鷺梁津駅1号線9番・9号線7番出口)・チャガルチ市場(05:00~22:00、毎月第一・第三・第五火曜日は休み)・ソレポグ総合魚市場(07:00~01:00)・統営中央伝統市場の時間と行き方をまとめました。席料と刺身の値段は公式の料金がないので、座る前に聞く方法と、鷺梁津の食堂二軒の店のメニューの例(1人5,000ウォン・鍋込み10,000ウォン)だけを載せました。",
+    "summary_zh": "跟着走一遍在韩国水产市场买生鱼片来吃的顺序的文章。在摊位挑鱼，确认按公斤或按条的价签和秤上的数字，请店家切成生鱼片，到楼上或附近的餐馆(代加工餐馆)另付摆桌费来吃，最后以鱼头鱼骨煮的辣鱼汤收尾。内容包括市场·生鱼片店·日料店怎么选，原产地标示(餐馆20种·举报电话1899-2112)和看秤的方法，以及从官方说明和Kakao地图抄来的鹭梁津水产批发市场(销售全年无休，鹭梁津站1号线9号出口·9号线7号出口)·札嘎其市场(05:00~22:00，每月第一·第三·第五个星期二休息)·莱浦口综合鱼市(07:00~01:00)·统营中央传统市场的时间和去的方法。摆桌费和生鱼片价格没有官方价格，所以写了坐下之前怎么问，并只放了鹭梁津两家餐馆的菜单示例(一人5,000韩元·含汤10,000韩元)。"
   },
   {
     "id": "792",
@@ -18062,8 +18011,8 @@
   {
     "id": "864",
     "slug": "korea-sashimi-live-aged-matrix",
-    "title_kr": "한국 회 6가지 (Korean Sashimi) — 활어 vs 숙성, 광어·방어·참치·연어·도미·전어",
-    "title_en": "Korean Sashimi: 6 Types of Hoe — Live vs Aged: Flatfish, Amberjack, Tuna, Salmon, Sea Bream, Gizzard Shad",
+    "title_kr": "한국에서 회 고르는 법 — 활어회와 숙성회의 차이, 메뉴판에 자주 나오는 생선 11가지와 영어 이름, 계절별 제철, 원산지 표시 읽기",
+    "title_en": "How to Choose Hoe in Korea — The Difference Between Live-Fish and Aged Hoe, 11 Fish Often on the Menu with Their English Names, Seasons by Month, and Reading Country-of-Origin Labels",
     "category": "A",
     "tags": [
       "foreign-tourist",
@@ -18072,42 +18021,17 @@
       "matrix",
       "meta-guide"
     ],
-    "summary_kr": "활어회와 숙성회의 차이, 초장과 쌈으로 먹는 한국식 회 문화를 설명하고 광어·방어·참치·연어·도미·전어 여섯 가지를 제철과 함께 소개한다.",
-    "summary_en": "Explains live versus aged sashimi and the Korean way of eating it with chojang and wraps, then introduces six fish, flatfish, amberjack, tuna, salmon, sea bream and gizzard shad, with their seasons.",
+    "summary_kr": "한국 횟집·수산시장 메뉴판에서 회를 고르는 법. 활어회와 숙성회의 차이(해양수산부: 참돔은 활어회·숙성회 모두, 민어는 냉장 2~3일 숙성), 광어·우럭·참돔·감성돔·방어·숭어·도다리·농어·전어·민어·참치 11가지의 맛과 로마자 읽기, FishBase 영어 이름, 해양수산부 '이달의 수산물'에서 제철이라고 적은 것만 옮긴 계절표(봄 도다리·4~5월 숭어·여름 농어·가을 전어·10월 감성돔·12~1월 방어·사계절 광어, 우럭은 겨울에 살이 오른다고 했으나 발표마다 계절이 다름), 메뉴판과 수조의 원산지 표시 읽는 법, 모둠·세꼬시·서더리·kg당 같은 주문 말과 가격 단위 묻는 법, 식약처의 고래회충·비브리오패혈증 고위험군·임신·수유 여성과 어린이 생선 섭취량 안내를 담았다. 시장에서 사 먹는 순서는 #790으로 넘긴다.",
+    "summary_en": "How to choose hoe on a Korean hoe restaurant or fish market menu. It covers the difference between live-fish hoe (활어회) and aged hoe (숙성회) (Ministry of Oceans and Fisheries: red seabream as both live-fish and aged hoe, croaker aged 2~3 days in a refrigerator), the taste, romanized reading and FishBase English name of 11 fish (flat fish, rockfish, red seabream, black seabream, amberjack, mullet, flounder, seabass, gizzard shad, croaker and tuna), a season table copying only what the Ministry of Oceans and Fisheries \"Seafood of the Month\" calls in season (spring flounder, months 4~5 mullet, summer seabass, autumn gizzard shad, month 10 black seabream, months 12~1 amberjack, all-year flat fish; rockfish is said to put on flesh in winter but the season differs by announcement), how to read origin labels on menus and tanks, ordering words such as mixed platter, sekkosi, seodeori and per kg and how to ask about price units, and the Ministry of Food and Drug Safety guidance on whale worm, the Vibrio vulnificus high-risk groups, and fish intake for pregnant and breastfeeding women and children. The order for buying at a market and eating is left to #790.",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
     "instagram_posted": false,
     "date_published": "2026-06-09",
-    "title_ja": "韓国刺身6種 (Korean Sashimi) — 活魚 vs 熟成、ヒラメ・ブリ・マグロ・サーモン・タイ・コノシロ",
-    "title_zh": "韩国生鱼片6种 (Korean Sashimi) — 活鱼 vs 熟成，牙鲆·鰤鱼·金枪鱼·三文鱼·鲷鱼·鰶鱼",
-    "summary_ja": "活魚と熟成の刺身の違い、チョジャンと包み野菜で食べる韓国式の刺身文化を解説。ヒラメ、ブリ、マグロ、サーモン、タイ、コノシロの6種を旬とともに紹介します。",
-    "summary_zh": "讲解活鱼生鱼片与熟成鱼片的区别，以及蘸辣酱、用生菜包着吃的韩式吃法，并介绍牙鲆、鰤鱼、金枪鱼、三文鱼、鲷鱼、鰶鱼6种鱼的时令。"
-  },
-  {
-    "id": "866",
-    "slug": "korea-sashimi-market-channel-comparison",
-    "title_kr": "한국 회 노량진 vs 자갈치 vs 통영 vs 소래포구 비교",
-    "title_en": "Korean Sashimi Markets Comparison",
-    "category": "A",
-    "tags": [
-      "foreign-tourist",
-      "food",
-      "sashimi",
-      "comparison",
-      "meta-guide"
-    ],
-    "summary_kr": "서울 노량진수산시장, 부산 자갈치시장, 통영중앙활어시장, 인천 소래포구 네 곳을 접근성과 제철 생선, 분위기로 비교해 여행 유형별로 추천한다.",
-    "summary_en": "Compares four fish markets by access, seasonal catch and atmosphere, Seoul Noryangjin, Busan Jagalchi, Tongyeong Central and Incheon Sorae Port, with a pick for each type of traveler.",
-    "en_available": true,
-    "cn_available": true,
-    "jp_available": true,
-    "instagram_posted": false,
-    "date_published": "2026-06-09",
-    "title_ja": "韓国刺身 鷺梁津・チャガルチ・統営・蘇来浦口 比較",
-    "title_zh": "韩国生鱼片市场比较",
-    "summary_ja": "ソウルの鷺梁津水産市場、釜山のチャガルチ市場、統営中央活魚市場、仁川の蘇莱浦口。アクセス、旬の魚、雰囲気を比べ、旅行タイプ別におすすめします。",
-    "summary_zh": "从交通便利度、时令鱼和氛围对比四处海鲜市场：首尔鹭梁津水产市场、釜山札嘎其市场、统营中央活鱼市场、仁川苏莱浦口，并按旅行类型推荐。"
+    "title_ja": "韓国で刺身を選ぶ方法 — 活魚の刺身と熟成刺身の違い、メニューによく出る魚11種と英語名、季節ごとの旬、原産地表示の読み方",
+    "title_zh": "在韩国怎么挑生鱼片 — 活鱼生鱼片和熟成生鱼片的区别、菜单上常见的11种鱼和英文名、按季节看当季、看懂产地标示",
+    "summary_ja": "韓国の刺身店・水産市場のメニューで刺身を選ぶ方法です。活魚の刺身と熟成刺身の違い(海洋水産部：マダイは活魚・熟成のどちらも、ニベは冷蔵で2~3日熟成)、ヒラメ・クロソイ・マダイ・クロダイ・ブリ・ボラ・カレイ・スズキ・コノシロ・ニベ・マグロ11種の味とローマ字の読み、FishBaseの英語名、海洋水産部の「今月の水産物」で旬と書いたものだけを写した季節表(春はカレイ・4~5月はボラ・夏はスズキ・秋はコノシロ・10月はクロダイ・12~1月はブリ・四季はヒラメ、クロソイは冬に身が太るとあるが発表ごとに季節が違う)、メニューと水槽の原産地表示の読み方、盛り合わせ・セコシ・アラ・kgあたりなどの注文の言葉と値段の単位の聞き方、食品医薬品安全処のアニサキス・ビブリオ敗血症の高リスク群・妊娠・授乳中の女性と子どもの魚の摂取量の案内を載せました。市場で買って食べる順番は#790に譲ります。",
+    "summary_zh": "在韩国生鱼片店·水产市场的菜单上挑生鱼片的方法。内容包括活鱼生鱼片和熟成生鱼片的区别(海洋水产部：真鲷活鱼·熟成都有，鮸鱼冷藏熟成2~3天)，牙鲆·许氏平鲉·真鲷·黑鲷·五条鰤·鲻鱼·木叶鲽·花鲈·斑鰶·鮸鱼·金枪鱼11种鱼的味道、罗马字读法和FishBase英文名，只抄录海洋水产部\"本月水产品\"写着当季内容的季节表(春天木叶鲽·4~5月鲻鱼·夏天花鲈·秋天斑鰶·10月黑鲷·12~1月五条鰤·四季牙鲆，许氏平鲉说冬天长肉但每次公告季节不同)，菜单和水箱上产地标示的看法，拼盘·带骨生鱼片·鱼头鱼骨·按公斤等点菜用语和询问价格单位的方法，以及食品医药品安全处关于异尖线虫·创伤弧菌败血症高危人群·怀孕哺乳期女性和儿童鱼类摄入量的提示。在市场买来吃的顺序交给#790。"
   },
   {
     "id": "867",
@@ -18314,32 +18238,6 @@
     "title_zh": "韩国海鲜点餐烹饪搭配流程",
     "summary_ja": "5ステップ、4チャンネル、5つの調理法、英語での発話、サンナクチのマナー。",
     "summary_zh": "5步、4通道、5种烹饪方法、英语口语和活章鱼礼仪。"
-  },
-  {
-    "id": "875",
-    "slug": "korea-seafood-channel-comparison",
-    "title_kr": "한국 해산물 통영 vs 자갈치 vs 서해 vs 마포 비교",
-    "title_en": "Korean Seafood Venue Comparison",
-    "category": "A",
-    "tags": [
-      "foreign-tourist",
-      "food",
-      "seafood",
-      "comparison",
-      "meta-guide"
-    ],
-    "summary_kr": "통영의 겨울 굴, 부산 자갈치시장, 소래포구·강화·태안 등 서해의 가을 꽃게, 마포·강남의 간장게장집을 시기와 접근성으로 비교한다.",
-    "summary_en": "Compares seafood spots by season and access: winter oysters in Tongyeong, Jagalchi Market in Busan, autumn blue crab on the West Sea, and soy-marinated crab in Mapo and Gangnam.",
-    "en_available": true,
-    "cn_available": true,
-    "jp_available": true,
-    "instagram_posted": false,
-    "image": "assets/og/korea-seafood-channel-comparison.jpg",
-    "date_published": "2026-06-09",
-    "title_ja": "韓国海鮮 統営・チャガルチ・西海・麻浦 比較",
-    "title_zh": "韩国海鲜场所比较",
-    "summary_ja": "統営の冬のカキ、釜山のチャガルチ市場、蘇莱浦口・江華・泰安など西海の秋のワタリガニ、麻浦・江南のカンジャンケジャン店を、時期とアクセスで比較します。",
-    "summary_zh": "从时令与交通对比海鲜去处：统营的冬季牡蛎、釜山札嘎其市场、苏莱浦口、江华、泰安等西海的秋季花蟹，以及麻浦、江南的酱油腌蟹店。"
   },
   {
     "id": "876",
