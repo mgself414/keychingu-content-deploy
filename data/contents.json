@@ -7975,34 +7975,6 @@
     "summary_zh": "步行圣水、延南、益善洞、安国·三清、望远、汉南、文来七个街区的指南。每个街区都写了下车的站和出口、步行范围、人多的时段，并配上VisitSeoul·VisitKorea收录或出现在Korea JoongAng Daily报道里的17家咖啡馆。每家咖啡馆都有Kakao地图登记的地址·营业时间·休息日·价格和纯素牛奶提示，包括Onion·Dongbaek Yanggwajeom·Blue Bottle Samcheong·Anthracite·Passion 5·Rust Bakery等。"
   },
   {
-    "id": "382",
-    "slug": "busan-travel-map",
-    "title_kr": "부산 여행 가이드 (Busan Travel Map) — 외국인 관광객 부산 12곳",
-    "title_en": "Busan Travel Map: Busan Travel Guide for Foreign Visitors — 12 Picks",
-    "category": "A",
-    "tags": [
-      "foreigner",
-      "busan",
-      "haeundae",
-      "jagalchi",
-      "biff",
-      "beach",
-      "non-seoul",
-      "meta-category"
-    ],
-    "summary_kr": "해운대·광안리·송정 해변, 자갈치시장·국제시장 미식, 감천문화마을·태종대, BIFF와 해동용궁사·간절곶까지 부산 12곳을 담고 3박 4일 일정과 흔한 실수 3가지를 짚는다.",
-    "summary_en": "Twelve Busan picks: Haeundae, Gwangalli and Songjeong beaches, Jagalchi and Gukje markets, Gamcheon Culture Village, Taejongdae and BIFF, with a four-day plan and three common mistakes.",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-25",
-    "title_ja": "釜山旅行ガイド (Busan Travel Map) — 外国人観光客向け釜山 12か所",
-    "title_zh": "釜山旅行指南 (Busan Travel Map) — 外国游客釜山 12处",
-    "summary_ja": "海雲台・広安里・松亭のビーチ、チャガルチ市場・国際市場のグルメ、甘川文化村、太宗台、BIFF、海東龍宮寺など釜山12か所を紹介。3泊4日の行程とよくある失敗3つも掲載。",
-    "summary_zh": "整理釜山12处：海云台、广安里、松亭海滩，札嘎其与国际市场美食，甘川文化村、太宗台、釜山国际电影节和海东龙宫寺，附3晚4天行程与3个常见误区。"
-  },
-  {
     "id": "383",
     "slug": "jeju-travel-map",
     "title_kr": "제주 여행 가이드 (Jeju Travel Map) — 외국인 관광객 제주 12곳",
@@ -19638,8 +19610,8 @@
   {
     "id": "1021",
     "slug": "korea-busan-1day-essential",
-    "title_kr": "부산 1일 가이드",
-    "title_en": "Busan 1-Day Essential",
+    "title_kr": "부산 처음 가는 날 — 부산역은 1호선, 해운대·광안리는 서면에서 2호선으로 갈아탄다: 원도심·감천·해운대·광안리·서면·센텀시티 여섯 묶음, 하루 코스와 2박3일 코스",
+    "title_en": "Your First Day in Busan — From Busan Station Take Line 1, and for Haeundae and Gwangalli Change at Seomyeon to Line 2: Six Groups — Old Downtown, Gamcheon, Haeundae, Gwangalli, Seomyeon and Centum City — Plus a One-Day Course and a 2-Night, 3-Day Course",
     "category": "A",
     "tags": [
       "foreign-tourist",
@@ -19648,8 +19620,8 @@
       "meta-guide",
       "regional"
     ],
-    "summary_kr": "자갈치·국제시장, 감천문화마을, 해동용궁사 등 부산의 바다·항구·시장을 하루 동선으로 엮은 가이드. 해운대만으로는 알 수 없는 부산을 소개하고 10월 BIFF도 짚는다.",
-    "summary_en": "A one-day Busan route through Jagalchi and Gukje markets, Gamcheon Culture Village and Haedong Yonggungsa, showing a side of the port city beyond Haeundae, plus October's BIFF.",
+    "summary_kr": "부산에 처음 가는 여행자가 하루나 2박3일을 나누는 안내판. 서울역·수서역에서 KTX로 부산역(일반실 54,400원·52,900원, 2026-09 통합 후 코레일+ 앱 하나), 김해공항에서는 경전철로 사상 환승 또는 리무진(서면 6,000원·해운대 9,500원), 시내는 도시철도 1·2호선(교통카드 1,600원·1일권 6,000원, T-money 사용). 원도심·감천·해운대·광안리·서면·센텀시티 여섯 묶음과 묶음별 키친구 편, 하루 코스와 2박3일 코스, 흔한 실수 3과 FAQ 3.",
+    "summary_en": "A signboard for first-time visitors to Busan splitting one day or 2 nights and 3 days. KTX from Seoul Station or Suseo Station to Busan Station (standard class 54,400 KRW / 52,900 KRW; one KORAIL+ app since the September 2026 merger), from Gimhae Airport the light rail with a change at Sasang or the limousine bus (Seomyeon 6,000 KRW, Haeundae 9,500 KRW), and Busan Metro Lines 1 and 2 in the city (1,600 KRW by transit card, 1-day pass 6,000 KRW, T-money works). Six groups — old downtown, Gamcheon, Haeundae, Gwangalli, Seomyeon and Centum City — with the KeyChinGu guide for each, a one-day course, a 2-night 3-day course, three common mistakes and three FAQs.",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
@@ -19657,10 +19629,10 @@
     "image": "assets/og/korea-busan-1day-essential.jpg",
     "image_credit": "Korea Tourism Organization (공공누리 1유형)",
     "date_published": "2026-06-12",
-    "title_zh": "釜山一日精华",
-    "title_ja": "釜山1日必須",
-    "summary_ja": "チャガルチ・国際市場、甘川文化村、海東龍宮寺など、釜山の海・港・市場を1日でめぐるコース。海雲台だけではない釜山と、10月のBIFFも紹介します。",
-    "summary_zh": "釜山一日路线：札嘎其与国际市场、甘川文化村、海东龙宫寺，展现海云台之外的港口城市，并介绍10月的釜山国际电影节(BIFF)。"
+    "title_zh": "第一次去釜山的一天 — 釜山站是1号线，海云台·广安里要在西面换乘2号线：老城区·甘川·海云台·广安里·西面·Centum City六个组合，一日路线和三天两晚路线",
+    "title_ja": "釜山はじめての日 — 釜山駅は1号線、海雲台・広安里は西面で2号線に乗り換える：旧市街・甘川・海雲台・広安里・西面・センタムシティの6つのグループ、1日コースと2泊3日コース",
+    "summary_ja": "はじめて釜山に行く旅行者が1日か2泊3日を分けるための案内板。ソウル駅・水西駅からKTXで釜山駅(一般室54,400ウォン・52,900ウォン、2026-09の統合後はKORAIL+アプリひとつ)、金海空港からは軽電鉄で沙上乗り換えかリムジン(西面6,000ウォン・海雲台9,500ウォン)、市内は都市鉄道1・2号線(交通カード1,600ウォン・1日券6,000ウォン、T-moneyが使える)。旧市街・甘川・海雲台・広安里・西面・センタムシティの6グループとグループごとのKeyChinGuガイド、1日コースと2泊3日コース、よくある失敗3つとFAQ 3つ。",
+    "summary_zh": "写给第一次去釜山、要分配一天或三天两晚的游客的指路牌。从首尔站·水西站乘KTX到釜山站(普通座54,400韩元·52,900韩元，2026-09合并后只用KORAIL+ App一个)，从金海机场乘轻轨在沙上换乘或坐机场大巴(西面6,000韩元·海云台9,500韩元)，市内乘地铁1·2号线(交通卡1,600韩元·1日券6,000韩元，可用T-money)。老城区·甘川·海云台·广安里·西面·Centum City六个组合及各组合的KeyChinGu指南，一日路线和三天两晚路线，3个常见错误和3个常见问题。"
   },
   {
     "id": "1026",
@@ -21880,33 +21852,6 @@
     "title_ja": "龍山区 総合ガイド",
     "summary_ja": "梨泰院・漢南・解放村・後岩洞・龍山公園・東氷庫の6エリアで龍山区を紹介。街ごとの雰囲気、1日コース、龍山を拠点にした宿泊情報をまとめました。",
     "summary_zh": "按梨泰院、汉南、解放村、后岩洞、龙山公园、东冰库六个区域介绍龙山区各街区的特色，并附一日路线与住宿建议。"
-  },
-  {
-    "id": "1114",
-    "slug": "busan-ktx-3day",
-    "title_kr": "부산 KTX 2박3일 풀가이드",
-    "title_en": "Busan KTX 3-Day Full Guide",
-    "category": "B",
-    "tags": [
-      "busan",
-      "ktx",
-      "beach",
-      "haeundae",
-      "jagalchi",
-      "foreigner-friendly",
-      "regional"
-    ],
-    "summary_kr": "부산 2박3일 - 해운대·감천문화마을·자갈치·광안리·태종대",
-    "summary_en": "Busan KTX 3-day - beach, market, culture village",
-    "en_available": true,
-    "cn_available": true,
-    "jp_available": true,
-    "instagram_posted": false,
-    "date_published": "2026-06-20",
-    "title_zh": "釜山KTX 3天2夜完全攻略",
-    "title_ja": "釜山KTX 2泊3日フルガイド",
-    "summary_ja": "釜山2泊3日のおすすめは、海雲台、甘川文化村、チャガルチ、広安里、太宗台。",
-    "summary_zh": "釜山3天2夜行程：海云台、甘川文化村、札嘎其市场、广安里、太宗台。"
   },
   {
     "id": "1115",
