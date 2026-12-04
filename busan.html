@@ -65,7 +65,7 @@
   <nav class="site-nav">
     <a href="index.html">홈</a>
     <a href="meta-guides.html">📚 메타 210편 🎉</a>
-    <a href="deep-dives.html">🔍 Deep Dive 1175편</a>
+    <a href="deep-dives.html">🔍 Deep Dive 1177편</a>
     <a href="culture.html">🎭 문화</a>
     <a href="seasons.html">🍂 시즌</a>
     <a href="howto.html">🧭 처음 한국</a>
@@ -132,7 +132,7 @@
 // 부산 허브 — contents.json 동적 렌더. 섹션 순서는 SECTIONS(slug)로 고정, 내려간 편은 자동으로 빠지고
 // 목록에 없는 새 부산 편(slug에 busan)은 '더 보기'에 자동으로 붙는다.
 (function() {
-  var SECTIONS = [["start", ["korea-busan-1day-essential", "busan-where-to-stay", "busan-rainy-day", "golden-route-seoul-gyeongju-busan", "golden-route-gyeongju-transfer-day", "golden-route-three-tickets"]], ["area", ["busan-haeundae", "korea-busan-haeundae-gwangalli", "busan-suyeong-dongnae", "busan-jagalchi", "busan-yeongdo-huinnyeoul", "busan-cluster-sub-deep", "jagalchi-market-deep", "korea-busan-jagalchi-gukje-biff", "busan-gamcheon", "korea-busan-gamcheon-bosudong", "busan-seomyeon", "busan-dongnae", "busan-gijang", "korea-busan-haedong-yonggungsa-beomeosa", "busan-songdo", "busan-dadaepo"]], ["food", ["busan-signature-food", "busan-nakgopsae-gomjangeo-gopchang", "busan-chinatown-dumplings", "busan-fine-dining-pilgrimage", "local-picks-busan-ulsan-gyeongnam", "busan-coffee-road", "busan-foreign-review-cafes", "busan-gwangalli-namcheon-cafes", "busan-dessert-road", "busan-bar-hopping", "busan-foreign-review-bars"]], ["move", ["busan-gimhae-airport", "busan-transit-guide", "busan-japan-ferry-cruise"]], ["play", ["busan-night-view", "busan-shopping-guide", "busan-kpop-pilgrimage", "busan-sajik", "busan-biff", "biff-map", "korea-biff-busan-film-festival"]], ["season", ["busan-winter-christmas-2026", "busan-fireworks-festival"]]];
+  var SECTIONS = [["start", ["korea-busan-1day-essential", "busan-where-to-stay", "busan-rainy-day", "golden-route-seoul-gyeongju-busan", "golden-route-gyeongju-transfer-day", "golden-route-three-tickets"]], ["area", ["busan-haeundae", "busan-blueline-park", "korea-busan-haeundae-gwangalli", "busan-suyeong-dongnae", "busan-jagalchi", "busan-yeongdo-huinnyeoul", "busan-cluster-sub-deep", "jagalchi-market-deep", "korea-busan-jagalchi-gukje-biff", "busan-gamcheon", "korea-busan-gamcheon-bosudong", "busan-seomyeon", "busan-dongnae", "busan-gijang", "korea-busan-haedong-yonggungsa-beomeosa", "busan-songdo", "busan-dadaepo"]], ["food", ["busan-signature-food", "busan-nakgopsae-gomjangeo-gopchang", "busan-chinatown-dumplings", "busan-fine-dining-pilgrimage", "local-picks-busan-ulsan-gyeongnam", "busan-coffee-road", "busan-foreign-review-cafes", "busan-gwangalli-namcheon-cafes", "busan-dessert-road", "busan-bar-hopping", "busan-foreign-review-bars"]], ["move", ["busan-gimhae-airport", "busan-transit-guide", "busan-day-trips", "busan-japan-ferry-cruise"]], ["play", ["busan-night-view", "busan-shopping-guide", "busan-kpop-pilgrimage", "busan-sajik", "busan-biff", "biff-map", "korea-biff-busan-film-festival"]], ["season", ["busan-winter-christmas-2026", "busan-fireworks-festival"]]];
   var TK = 'title_kr', SK = 'summary_kr', EXT = '', AVAIL = '', PRE = '', COUNT = '({n}편)';
   function card(x) {
     return '<a href="' + PRE + 'content/' + x.slug + EXT + '.html" class="meta-card">' +

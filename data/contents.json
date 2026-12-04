@@ -31095,5 +31095,62 @@
     "title_ja": "雨の日の釜山 — 駅ごとにまとめた屋内7グループ20か所：月曜は博物館が休み、海辺列車は雨でも走る",
     "summary_zh": "因下雨或强风没法逛海边的日子，在釜山怎样在室内过一天。写了按地铁站分成七组的20处的时间、休息日和费用，下雨时停运的和照常运行的，周一·周二怎么安排，以及一日和半日路线。",
     "summary_ja": "雨や強風で海辺を歩けない日に、釜山で屋内で1日を過ごす方法。駅ごとにまとめた7グループ20か所の時間・休み・料金、雨のときに止まるものと動くもの、月曜・火曜の組み方、1日・半日コースをまとめた。"
+  },
+  {
+    "id": "1454",
+    "slug": "busan-blueline-park",
+    "title_kr": "해운대 해변열차·스카이캡슐 타는 법 — 표는 화요일 아침에 4주 뒤 것이 열린다: 정거장 7곳, 캡슐은 미포~청사포 편도",
+    "title_en": "How to Ride the Haeundae Beach Train and Sky Capsule — Tickets for Four Weeks Ahead Open on Tuesday Morning: 7 Stops, and the Capsule Runs One Way Between Mipo and Cheongsapo",
+    "category": "H",
+    "tags": [
+      "foreigner",
+      "busan",
+      "busan-series",
+      "haeundae",
+      "blueline-park",
+      "beach-train",
+      "sky-capsule"
+    ],
+    "summary_kr": "해운대블루라인파크 해변열차와 스카이캡슐을 표를 사서 타고 내리기까지 운영사 원문 값으로 정리했다. 정거장 일곱 곳과 가는 법, 요금, 표가 열리는 요일과 매진 때 현장 표, 캡슐 입장 시간과 열차 탑승 마감, 비 오는 날, 짐·유모차, 영문 예매, 반나절 코스 둘이 있다.",
+    "summary_en": "Buying a ticket, boarding and getting off the Haeundae Blueline Park Beach Train and Sky Capsule, using the operator's own published values. It covers the seven stops and how to reach them, fares, the day tickets open and on-site tickets when sold out, the capsule's entry time and the train's boarding cutoff, rainy days, luggage and strollers, English booking, and two half-day courses.",
+    "date_published": "2026-12-04",
+    "en_available": true,
+    "cn_available": true,
+    "jp_available": true,
+    "instagram_posted": false,
+    "title_zh": "海云台海岸列车·天空胶囊怎么坐 — 周二早上开售4周后的票：7个车站，胶囊只在尾浦~青沙浦之间单程运行",
+    "title_ja": "海雲台の海辺列車・スカイカプセルの乗り方 — 火曜の朝に4週間後の分が発売される：停留場7か所、カプセルは尾浦~青沙浦の片道",
+    "summary_zh": "用运营方原文的数值，整理海云台蓝线公园海岸列车和天空胶囊从买票到上下车的过程。内容有7个车站和去法、票价、开售的星期和售罄时的现场票、胶囊的入场时间和列车的候车截止、下雨天、行李·婴儿车、英文订票，以及两条半日路线。",
+    "summary_ja": "海雲台ブルーラインパークの海辺列車とスカイカプセルを、チケットを買って乗り降りするまで運営会社の原文の値でまとめた。停留場7か所と行き方、料金、発売の曜日と売り切れ時の現地販売分、カプセルの入場時間と列車の乗車締切、雨の日、荷物・ベビーカー、英語予約、半日コース2つを載せた。"
+  },
+  {
+    "id": "1455",
+    "slug": "busan-day-trips",
+    "title_kr": "부산 근교 당일치기 6곳 — 부산역·노포·사상, 어느 터미널에서 타나: 경주·통도사·김해·울산·거제·통영",
+    "title_en": "6 Day Trips from Busan — Busan Station, Nopo or Sasang, Which Terminal to Leave From: Gyeongju, Tongdosa, Gimhae, Ulsan, Geoje, Tongyeong",
+    "category": "H",
+    "tags": [
+      "foreigner",
+      "busan",
+      "busan-series",
+      "day-trip",
+      "gyeongju",
+      "tongdosa",
+      "gimhae",
+      "ulsan",
+      "geoje",
+      "tongyeong"
+    ],
+    "summary_kr": "부산에서 당일로 다녀오는 근교 여섯 곳을 출발 지점으로 묶었다. 경주·통도사·김해·울산 태화강·거제·통영으로 가는 역과 터미널, 승차홈·운임·차 시각, 통도사와 김해의 관람 시간, 요일별 휴무, 예매와 발권, 벚꽃 철 진해를 적었다.",
+    "summary_en": "Six day trips from Busan, grouped by where you leave from. It covers the stations and terminals for Gyeongju, Tongdosa, Gimhae, Taehwagang in Ulsan, Geoje and Tongyeong, with platforms, fares and departure times, visiting hours for Tongdosa and Gimhae, closed days by day of the week, booking and ticket issue, and Jinhae in cherry blossom season.",
+    "date_published": "2026-12-04",
+    "en_available": true,
+    "cn_available": true,
+    "jp_available": true,
+    "instagram_posted": false,
+    "title_zh": "釜山近郊一日游6处 — 釜山站·老圃·沙上，从哪个客运站上车：庆州·通度寺·金海·蔚山·巨济·统营",
+    "title_ja": "釜山近郊の日帰り6か所 — 釜山駅・老圃・沙上、どのターミナルから乗るか：慶州・通度寺・金海・蔚山・巨済・統営",
+    "summary_zh": "把从釜山当天往返的六处近郊按出发地点归类。写了去庆州、通度寺、金海、蔚山太和江、巨济、统营的车站和客运站，站台、票价和发车时刻，通度寺和金海的参观时间，按星期的休息日，订票与取票，以及樱花季的镇海。",
+    "summary_ja": "釜山から日帰りで行ける近郊6か所を出発地点ごとにまとめた。慶州・通度寺・金海・蔚山の太和江・巨済・統営へ向かう駅とターミナル、乗り場・運賃・発車時刻、通度寺と金海の観覧時間、曜日ごとの休み、予約と発券、桜の季節の鎮海を載せた。"
   }
 ]
