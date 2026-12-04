@@ -31152,5 +31152,61 @@
     "title_ja": "釜山近郊の日帰り6か所 — 釜山駅・老圃・沙上、どのターミナルから乗るか：慶州・通度寺・金海・蔚山・巨済・統営",
     "summary_zh": "把从釜山当天往返的六处近郊按出发地点归类。写了去庆州、通度寺、金海、蔚山太和江、巨济、统营的车站和客运站，站台、票价和发车时刻，通度寺和金海的参观时间，按星期的休息日，订票与取票，以及樱花季的镇海。",
     "summary_ja": "釜山から日帰りで行ける近郊6か所を出発地点ごとにまとめた。慶州・通度寺・金海・蔚山の太和江・巨済・統営へ向かう駅とターミナル、乗り場・運賃・発車時刻、通度寺と金海の観覧時間、曜日ごとの休み、予約と発券、桜の季節の鎮海を載せた。"
+  },
+  {
+    "id": "1456",
+    "slug": "busan-beomeosa-temple",
+    "title_kr": "부산 범어사 가는 법과 둘러보기 — 범어사역 5·7번 출구에서 90번 버스: 볼 것 5가지, 템플스테이 예약, 금정산성 쪽 걷기",
+    "title_en": "Beomeosa Temple in Busan, How to Get There and What to See — Bus 90 from Exits 5 and 7 of Beomeosa Station: 5 Things to See, Booking a Templestay, Walking Toward Geumjeongsanseong Fortress",
+    "category": "H",
+    "tags": [
+      "foreigner",
+      "busan",
+      "busan-series",
+      "beomeosa",
+      "temple",
+      "templestay",
+      "geumjeongsan"
+    ],
+    "summary_kr": "부산 범어사에 가는 길과 둘러보는 순서를 적었다. 범어사역·노포역에서 90번 버스를 타는 곳과 아침 셔틀, 입장료와 여는 시간, 조계문·대웅전·삼층석탑·등나무군락·성보박물관, 템플스테이 세 가지의 요금과 예약, 금정산성 쪽 길, 절 예절이 들어 있다.",
+    "summary_en": "How to reach Beomeosa Temple in Busan and the order to walk it. It covers where to board Bus 90 at Beomeosa and Nopo stations and the morning shuttle, admission and opening hours, Jogyemun Gate, Daeungjeon Hall, the three-story stone pagoda, the wisteria colony and the Seongbo Museum, fees and booking for three templestay programs, the trail toward Geumjeongsanseong Fortress, and temple etiquette.",
+    "date_published": "2026-12-04",
+    "en_available": true,
+    "cn_available": true,
+    "jp_available": true,
+    "instagram_posted": false,
+    "title_zh": "釜山梵鱼寺怎么去、怎么逛 — 梵鱼寺站5·7号出口乘90路公交：5个看点、寺院寄宿预约、往金井山城方向步行",
+    "title_ja": "釜山・梵魚寺への行き方と回り方 — 梵魚寺駅5・7番出口から90番バス：見どころ5つ、テンプルステイの予約、金井山城方面へ歩く",
+    "summary_zh": "写了去釜山梵鱼寺的路和游览顺序。包括在梵鱼寺站、老圃站乘90路公交的地点和早晨接驳车，门票与开放时间，Jogyemun(조계문)、Daeungjeon(대웅전)、三层石塔、紫藤群落和圣宝博物馆，三种寺院寄宿的费用与预约，往金井山城方向的路，以及寺院礼仪。",
+    "summary_ja": "釜山・梵魚寺への行き方と回る順番をまとめた。梵魚寺駅・老圃駅で90番バスに乗る場所と朝のシャトル、入場料と開いている時間、Jogyemun(조계문)・Daeungjeon(대웅전)・三層石塔・フジ群落・聖宝博物館、テンプルステイ3種類の料金と予約、金井山城方面の道、寺の作法を載せた。"
+  },
+  {
+    "id": "1457",
+    "slug": "busan-coastal-walks",
+    "title_kr": "부산 바닷가 걷기 — 장소 이름으로 고르는 갈맷길: 이기대~오륙도, 미포~청사포~송정, 송도",
+    "title_en": "Walking Busan's Seaside — Choosing a Galmaetgil Walk by Place Name: Igidae to Oryukdo, Mipo–Cheongsapo–Songjeong, Songdo",
+    "category": "H",
+    "tags": [
+      "foreigner",
+      "busan",
+      "busan-series",
+      "galmaetgil",
+      "coastal-walk",
+      "igidae",
+      "oryukdo",
+      "songdo",
+      "haeundae"
+    ],
+    "summary_kr": "부산 바닷가 길 세 곳을 장소 이름으로 고르는 편이다. 이기대 해안산책로~오륙도 스카이워크, 미포~청사포~송정 철길 옆 길과 문탠로드, 송도해안산책로를 길이·걸리는 시간·시작하는 역과 버스·끝나는 곳으로 견주고, 시설의 여닫는 시간과 갈맷길 개편, 절영해안산책로 통제 공지, 날씨 주의를 적었다.",
+    "summary_en": "A guide to choosing among three seaside walks in Busan by place name. It compares the Igidae Coastal Walk to Oryukdo Skywalk, the path beside the tracks from Mipo through Cheongsapo to Songjeong with Moontan Road, and the Songdo Coastal Walk by length, time needed, starting station and bus, and end point, and covers facility opening hours, the Galmaetgil reorganization, the closure notices for Jeolyeong Coastal Walk, and weather cautions.",
+    "date_published": "2026-12-04",
+    "en_available": true,
+    "cn_available": true,
+    "jp_available": true,
+    "instagram_posted": false,
+    "title_zh": "釜山海边徒步 — 按地名挑选Galmaetgil：二妓台~五六岛、尾浦~青沙浦~松亭、松岛",
+    "title_ja": "釜山の海辺を歩く — 地名で選ぶカルメッキル：二妓台~五六島、尾浦~青沙浦~松亭、松島",
+    "summary_zh": "按地名挑选釜山三条海边步道的一篇。把二妓台海岸散步路~五六岛天空步道、尾浦~青沙浦~松亭的铁轨旁的路和Moontan Road、松岛海岸散步路，按长度、所需时间、起点的车站和巴士、终点来比较，并写了设施的开放时间、Galmaetgil的改编、绝影海岸散步路的管制公告和天气注意事项。",
+    "summary_ja": "釜山の海辺の道3つを地名で選ぶ号だ。二妓台海岸散策路~五六島スカイウォーク、尾浦~青沙浦~松亭の線路沿いの道とムーンタンロード、松島海岸散策路を、長さ・所要時間・スタートの駅とバス・終点で比べ、施設の開いている時間、カルメッキルの改編、絶影海岸散策路の通行規制のお知らせ、天気の注意を載せた。"
   }
 ]
