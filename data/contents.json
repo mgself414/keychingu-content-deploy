@@ -16667,8 +16667,8 @@
   {
     "id": "813",
     "slug": "korea-noodles-6types-matrix",
-    "title_kr": "한국 면 요리 6가지 (Korean Noodles) — 라면부터 냉면까지 한국식 국수",
-    "title_en": "Korean Noodles: 6 Korean Noodle Dishes — From Ramyeon to Naengmyeon",
+    "title_kr": "한국 면 요리 고르고 주문하는 법 — 냉면(평양·함흥, 물·비빔)·칼국수·잔치국수·비빔국수·막국수·밀면·콩국수·라면의 차이, 어디서 먹나, 가위·식초·겨자 쓰는 법, 공식 평균 가격",
+    "title_en": "How to Choose and Order Korean Noodles — The Differences Between Naengmyeon (Pyeongyang and Hamheung, Mul and Bibim), Kalguksu, Janchiguksu, Bibimguksu, Makguksu, Milmyeon, Kongguksu and Ramyeon, Where to Eat Them, How to Use Scissors, Vinegar and Mustard, and Official Average Prices",
     "category": "A",
     "tags": [
       "foreign-tourist",
@@ -16677,8 +16677,8 @@
       "matrix",
       "meta-guide"
     ],
-    "summary_kr": "라면, 짜장면, 짬뽕, 냉면, 칼국수, 잔치국수 여섯 가지 면 요리의 차이와 평양냉면·함흥냉면 구분, 매운맛 조절, 지역별 대표 메뉴를 입문자 기준으로 안내한다.",
-    "summary_en": "Six Korean noodle dishes, from ramyeon, jjajangmyeon and jjamppong to naengmyeon, kalguksu and janchi-guksu, with Pyongyang versus Hamhung styles, spice control and regional favorites for newcomers.",
+    "summary_kr": "한국 식당 메뉴판의 면 요리를 고르고 주문하는 법. 물냉면·비빔냉면·칼국수·잔치국수·비빔국수·막국수·밀면·콩국수·라면의 한식진흥원 영어 표기와 로마자, 한국민족문화대백과사전에 적힌 면 재료(냉면은 메밀에 녹말을 약간, 함흥냉면은 녹말, 칼국수는 밀가루, 밀면은 밀가루에 고구마 전분, 콩국수는 밀국수)를 정리했다. 냉면집·칼국수집·분식집·중국집·휴게소 가운데 어디로 갈지, 선불·셀프 방식, 냉면 가위·식초·겨자, 한국소비자원 참가격 2026년 10월 1인분(보통) 평균 가격(서울 냉면 12,692원·칼국수 10,038원·자장면 7,808원, 부산·인천·대전·강원·제주), 여름 콩국수(한국관광공사 6~8월)와 겨울에도 먹는 냉면, 메밀('메밀 들어가요?' 먼저 묻기)·밀·달걀 알레르기와 국물 바탕(채식), 할랄 확인법을 담았다. 짜장면·짬뽕은 #1214, 가게 이름은 #480으로 넘긴다.",
+    "summary_en": "How to choose and order the noodle dishes on a Korean restaurant menu. It gives the Hansik Promotion Institute English names and romanizations of mulnaengmyeon, bibimnaengmyeon, kalguksu, janchiguksu, bibimguksu, makguksu, milmyeon, kongguksu and ramyeon, and the noodle ingredients the Encyclopedia of Korean Culture states (naengmyeon is buckwheat with a little starch, Hamheung naengmyeon is starch, kalguksu is wheat flour, milmyeon is wheat flour with sweet potato starch, kongguksu is wheat noodles). It covers whether to go to a naengmyeon shop, kalguksu shop, bunsik shop, Chinese restaurant or rest stop, pay-first and self-service systems, naengmyeon scissors, vinegar and mustard, the Korea Consumer Agency Chamgagyeok 2026-10 average prices per serving (regular) (Seoul naengmyeon 12,692 won, kalguksu 10,038 won, jajangmyeon 7,808 won, plus Busan, Incheon, Daejeon, Gangwon and Jeju), summer kongguksu (Korea Tourism Organization, months 6~8) and naengmyeon eaten in winter too, buckwheat (ask \"Memil deureogayo? (메밀 들어가요?)\" first), wheat and egg allergies, the broth base for vegetarians, and how to check halal. Jajangmyeon and jjamppong are left to #1214 and shop names to #480.",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
@@ -16686,63 +16686,10 @@
     "image": "assets/og/korea-noodles-6types-matrix.jpg",
     "image_credit": "Korea Tourism Organization (공공누리 1유형)",
     "date_published": "2026-06-07",
-    "title_zh": "韩国面食6种 (Korean Noodles) — 从拉面到冷面的韩式面条",
-    "title_ja": "韓国麺料理6種 (Korean Noodles) — ラーメンから冷麺まで韓国式の麺",
-    "summary_ja": "ラーメン、ジャジャン麺、チャンポン、冷麺、カルグクス、チャンチククスの6種を紹介。平壌冷麺と咸興冷麺の違い、辛さの調整、地域の代表メニューを初心者向けにまとめました。",
-    "summary_zh": "介绍6种韩国面食:拉面、炸酱面、炒码面、冷面、刀削面、宴会面,说明平壤冷面与咸兴冷面的区别、辣度调整和各地代表菜,适合初学者。"
-  },
-  {
-    "id": "814",
-    "slug": "korea-noodles-workflow",
-    "title_kr": "한국 면류 주문·먹는 워크플로우 — 짜장면 단무지부터 냉면 가위질까지",
-    "title_en": "Korean Noodles Order Workflow Guide",
-    "category": "A",
-    "tags": [
-      "foreign-tourist",
-      "food",
-      "noodles",
-      "workflow",
-      "meta-guide"
-    ],
-    "summary_kr": "5-step 워크플로우 + 양념·고명 + 가위질 매너 + 페어링",
-    "summary_en": "5-step workflow + seasoning + scissors etiquette + pairing",
-    "en_available": true,
-    "cn_available": true,
-    "jp_available": true,
-    "instagram_posted": false,
-    "image": "assets/og/korea-noodles-workflow.jpg",
-    "date_published": "2026-06-07",
-    "title_zh": "韩国面食点餐吃法流程",
-    "title_ja": "韓国麺類 注文・食べ方ワークフロー",
-    "summary_ja": "5ステップのワークフロー、ヤンニョム・コミョン、ハサミ使いのマナー、ペアリング。",
-    "summary_zh": "5步工作流程，包含调料、配料、剪切礼仪和搭配。"
-  },
-  {
-    "id": "815",
-    "slug": "korea-noodles-channel-comparison",
-    "title_kr": "한국 면류 중식당 vs 노포 vs 체인 vs 분식 비교",
-    "title_en": "Korean Noodles Chinese vs Heritage vs Chain vs Bunsik Comparison",
-    "category": "A",
-    "tags": [
-      "foreign-tourist",
-      "food",
-      "noodles",
-      "comparison",
-      "meta-guide"
-    ],
-    "summary_kr": "한국 중식당, 평양·함흥 냉면 노포, 라면 체인, 분식·시장 네 곳을 4,000원~25,000원 가격대와 분위기로 비교하고 혼자·커플·가족별 추천과 선택 기준을 안내한다.",
-    "summary_en": "Compares four noodle settings: Korean-Chinese restaurants, Pyongyang and Hamhung naengmyeon shops, ramyeon chains and bunsik or market stalls, from 4,000 to 25,000 won.",
-    "en_available": true,
-    "cn_available": true,
-    "jp_available": true,
-    "instagram_posted": false,
-    "image": "assets/og/korea-noodles-channel-comparison.jpg",
-    "image_credit": "Korea Tourism Organization (공공누리 1유형)",
-    "date_published": "2026-06-07",
-    "title_zh": "面食店对比：中餐馆、老店、连锁店、小吃店",
-    "title_ja": "韓国麺類 中華料理店 vs 老舗 vs チェーン vs 粉食 比較",
-    "summary_ja": "韓国式中華料理店、平壌・咸興冷麺の老舗、ラーメンチェーン、粉食・市場の4つを、4千〜2万5千ウォンの価格帯と雰囲気で比較。一人、カップル、家族別のおすすめも紹介します。",
-    "summary_zh": "比较四种面食去处:韩式中餐馆、平壤与咸兴冷面老店、拉面连锁店、粉食店与市场,价位约4,000至25,000韩元,并按独行、情侣、家庭推荐。"
+    "title_zh": "在韩国怎么挑面食、怎么点 — 冷面(平壤·咸兴，汤冷面·拌冷面)·刀切面·喜宴面·拌面·荞麦凉面·小麦冷面·豆汁面·拉面的区别、去哪里吃、剪刀·醋·芥末怎么用、官方平均价格",
+    "title_ja": "韓国の麺料理の選び方と注文のしかた — 冷麺(平壌・咸興、水・ビビン)・カルグクス・チャンチグクス・ビビングクス・マッククス・ミルミョン・コングクス・ラーメンの違い、どこで食べるか、はさみ・酢・からしの使い方、公式の平均価格",
+    "summary_ja": "韓国の食堂のメニューにある麺料理を選んで注文する方法です。水冷麺・ビビン冷麺・カルグクス・チャンチグクス・ビビングクス・マッククス・ミルミョン・コングクス・ラーメンの韓食振興院の英語名とローマ字、韓国民族文化大百科事典に書かれた麺の材料(冷麺はそば粉にでんぷんを少し、咸興冷麺はでんぷん、カルグクスは小麦粉、ミルミョンは小麦粉にさつまいもでんぷん、コングクスは小麦麺)をまとめました。冷麺店・カルグクス店・粉食店・中華料理店・サービスエリアのどこに行くか、先払いとセルフの方式、冷麺のはさみ・酢・からし、韓国消費者院の参価格2026年10月の1人前(普通)の平均価格(ソウルの冷麺12,692ウォン・カルグクス10,038ウォン・ジャジャン麺7,808ウォン、釜山・仁川・大田・江原・済州)、夏のコングクス(韓国観光公社の6~8月)と冬にも食べる冷麺、そば(先に「Memil deureogayo? (메밀 들어가요?)」と聞く)・小麦・卵のアレルギーとスープのベース(ベジタリアン)、ハラールの確認方法を載せました。ジャジャン麺・チャンポンは#1214、店の名前は#480に譲ります。",
+    "summary_zh": "在韩国餐馆菜单上挑面食、点菜的方法。整理了水冷面·拌冷面·刀切面·喜宴面·拌面·荞麦凉面·小麦冷面·豆汁面·拉面的韩食振兴院英文名和罗马字，以及韩国民族文化大百科辞典里写的面材料(冷面是荞麦加少量淀粉，咸兴冷面是淀粉，刀切面是小麦粉，小麦冷面是小麦粉加红薯淀粉，豆汁面是小麦面)。内容包括冷面店·刀切面店·小吃店·中餐馆·休息站该去哪一种，先付款和自助的方式，冷面的剪刀·醋·芥末，韩国消费者院参价格2026年10月1人份(普通)平均价格(首尔冷面12,692韩元·刀切面10,038韩元·炸酱面7,808韩元，以及釜山·仁川·大田·江原·济州)，夏天的豆汁面(韩国观光公社6~8月)和冬天也吃的冷面，荞麦(先问\"Memil deureogayo? (메밀 들어가요?)\")·小麦·鸡蛋过敏和汤底(素食)，以及清真的确认方法。炸酱面·炒码面交给#1214，店名交给#480。"
   },
   {
     "id": "816",
@@ -24330,25 +24277,25 @@
   {
     "id": "1214",
     "slug": "korea-chinese-food",
-    "title_kr": "한국식 중화요리 (짜장·짬뽕·탕수육)",
-    "title_en": "Korean-Chinese Food Guide",
+    "title_kr": "한국 중국집에서 짜장면·짬뽕·탕수육 주문하고 먹는 법 — 메뉴 이름과 영어 풀이, 부먹·찍먹과 곱빼기, 배달, 가격대, 식이 확인",
+    "title_en": "How to Order and Eat Jjajangmyeon, Jjamppong and Tangsuyuk at a Korean Chinese Restaurant — Menu Names and English Glosses, Bumeok vs. Jjikmeok and Gopbaegi, Delivery, Price Range, Dietary Checks",
     "category": "C",
     "tags": [
       "foreign-tourist",
       "food",
       "incheon"
     ],
-    "summary_kr": "한국식 중화요리 가이드 · 짜장면/짬뽕/탕수육 · 중국과 다른 한국 진화 · 부먹찍먹 · 인천 차이나타운 발상지",
-    "summary_en": "Korean-Chinese food guide · jjajangmyeon/jjamppong/tangsuyuk · evolved in Korea · bu-meok/jjik-meok · Incheon origin",
+    "summary_kr": "한국 동네 중국집 메뉴판에서 짜장면·간짜장·짬뽕·볶음밥·탕수육·군만두·짬짜면을 고르고 주문하는 법. 로마자 읽기와 영어 풀이(짜장면=한국관광공사 'Black Bean Sauce Noodles', 만두·볶음밥=한식진흥원 표기), '자장면'·'짜장면' 둘 다 표준어(국립국어원 2011), 탕수육 부먹·찍먹, 곱빼기·세트·소중대, 단무지·양파·춘장 반찬, 배달 주문과 외국인 배달앱 이용(서울시 2026-07-29 보도자료: 배달의민족 국내 번호 없이 주문, 해외 카드·애플페이 해외카드 결제)을 담았다. 가격은 한국소비자원 참가격 2026년 10월 자장면 평균(서울 7,808원·인천 7,083원·부산 7,000원, 시도 평균 6,846~7,808원)과 인천 차이나타운 두 가게의 짬뽕·볶음밥·탕수육 메뉴판 예시(카카오맵, 공식 평균 아님). 식품공전 춘장 정의(대두·쌀·보리·밀 등)로 본 글루텐, 돼지고기·해산물·달걀 확인법을 적었고, 할랄·채식은 확인된 정보가 없어 가게에 묻는 법을 적었다. 짜장면과 인천 차이나타운·옛 공화춘 건물(국가등록문화유산, 지금 짜장면박물관) 이야기는 짧게 적고 #1012로 넘긴다.",
+    "summary_en": "How to choose and order jjajangmyeon, ganjjajang, jjamppong, fried rice, tangsuyuk, fried dumplings and jjamjjamyeon from the menu of a neighborhood Chinese restaurant in Korea. It covers romanized readings and English glosses (jjajangmyeon = Korea Tourism Organization 'Black Bean Sauce Noodles', dumplings and fried rice = Korean Food Promotion Institute notation), 'jajangmyeon' and 'jjajangmyeon' both being standard forms (National Institute of Korean Language 2011), bumeok and jjikmeok for tangsuyuk, gopbaegi, sets and small-medium-large sizes, the side dishes of danmuji, onion and chunjang, ordering delivery, and foreigners using delivery apps (Seoul Metropolitan Government press release 2026-07-29: Baemin ordering without a Korean number, overseas cards and Apple Pay with overseas cards). Prices are the Korea Consumer Agency Chamgagyeok averages for jajangmyeon in October 2026 (Seoul 7,808 won, Incheon 7,083 won, Busan 7,000 won, provincial averages 6,846~7,808 won) and menu examples for jjamppong, fried rice and tangsuyuk from two Incheon Chinatown shops (Kakao Map, not official averages). It explains gluten through the Food Code definition of chunjang (soybean, rice, barley, wheat and so on) and how to check pork, seafood and egg, and notes that no officially stated halal or vegan Chinese restaurant was confirmed, so ask the shop. The story of jjajangmyeon and Incheon Chinatown and the old Gonghwachun building (nationally registered cultural heritage, now the Jajangmyeon Museum) is kept short and left to #1012.",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
     "instagram_posted": false,
     "date_published": "2026-07-03",
-    "title_ja": "韓国式中華料理",
-    "title_zh": "韩式中华料理（炸酱面·海鲜面·糖醋肉）",
-    "summary_ja": "韓国式中華料理ガイド。チャジャン麺・チャンポン・タンスユクなど、中国とは異なる韓国独自の進化を遂げた料理と、ブモク・チクモク、仁川チャイナタウンの発祥地を紹介。",
-    "summary_zh": "韩国中华料理指南：炸酱面、海鲜面、糖醋肉，介绍其与中国不同的韩国本土演变，以及“淋酱吃/蘸酱吃”的文化，发源地为仁川唐人街。"
+    "title_ja": "韓国の中華料理店でジャージャー麺・チャンポン・タンスユクを注文して食べる方法 — メニューの名前と英語の説明、かけて食べる・つけて食べる、大盛り、出前、価格帯、食事の確認",
+    "title_zh": "在韩国中餐馆点炸酱面·炒码面·糖醋肉并吃的方法 — 菜单名称和英文解释、倒着吃和蘸着吃、加量、外卖、价格区间、饮食确认",
+    "summary_ja": "韓国の町の中華料理店のメニューで、ジャージャー麺・干ジャージャー・チャンポン・チャーハン・タンスユク・焼きマンドゥ・チャムチャミョンを選んで注文する方法です。ローマ字の読みと英語の説明(ジャージャー麺=韓国観光公社の「Black Bean Sauce Noodles」、餃子・チャーハン=韓食振興院の表記)、「Jajangmyeon (자장면)」と「Jjajangmyeon (짜장면)」はどちらも標準語(国立国語院2011)、タンスユクのブモク・チクモク、コプペギ・セット・小中大、たくあん・玉ねぎ・チュンジャンのおかず、出前の注文、外国人の出前アプリ利用(ソウル特別市2026-07-29の報道資料：ペミンは韓国の番号なしで注文でき、海外カード・Apple Payの海外カードで決済可能)を載せました。価格は韓国消費者院のチャムガギョク2026年10月のジャージャー麺の平均(ソウル7,808ウォン・仁川7,083ウォン・釜山7,000ウォン、市・道の平均6,846~7,808ウォン)と、仁川チャイナタウン2軒のチャンポン・チャーハン・タンスユクのメニュー例(カカオマップ、公式の平均ではありません)です。食品公典のチュンジャンの定義(大豆・米・大麦・小麦など)からグルテンを、豚肉・海鮮・卵の確認方法を書き、ハラールやヴィーガンを公式に示した中華料理店は確認できなかったので店に聞く方法を書きました。ジャージャー麺と仁川チャイナタウン・旧共和春の建物(国家登録文化遺産、いまはジャージャー麺博物館)の話は短くして#1012に譲ります。",
+    "summary_zh": "在韩国街坊中餐馆的菜单上挑选并点炸酱面·干炸酱面·炒码面·炒饭·糖醋肉·煎饺·炸酱炒码对半面的方法。内容包括罗马字读法和英文解释(炸酱面=韩国观光公社“Black Bean Sauce Noodles”，饺子·炒饭=韩食振兴院标记)，“Jajangmyeon (자장면)”和“Jjajangmyeon (짜장면)”都是标准语(国立国语院2011)，糖醋肉的倒着吃·蘸着吃，加量·套餐·小中大，黄萝卜咸菜·洋葱·春酱小菜，叫外卖，以及外国人使用外卖App(首尔特别市2026-07-29新闻稿：Baemin不用韩国号码也能下单，海外卡·苹果支付海外卡可付款)。价格是韩国消费者院参价格2026年10月炸酱面平均价(首尔7,808韩元·仁川7,083韩元·釜山7,000韩元，各市道平均6,846~7,808韩元)，以及仁川唐人街两家店的炒码面·炒饭·糖醋肉菜单示例(Kakao地图，不是官方平均价)。根据食品公典的春酱定义(大豆·大米·大麦·小麦等)说明麸质，写了猪肉·海鲜·鸡蛋的确认方法，并注明没有确认到官方标明清真或纯素的中餐馆，所以要问店家。炸酱面和仁川唐人街·旧共和春大楼(国家登记文化遗产，现在是炸酱面博物馆)的故事写得简短，交给#1012。"
   },
   {
     "id": "1215",
