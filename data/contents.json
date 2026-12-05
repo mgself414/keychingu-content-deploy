@@ -11606,30 +11606,6 @@
     "summary_zh": "整理韩国骑行旅行：汉江与共享单车Ddareungi的首尔骑行、四大江与国土纵走、济州环岛、沿江骑行道、租车行和山地车。"
   },
   {
-    "id": "551",
-    "slug": "kongguksu-summer-deep",
-    "title_kr": "한국 콩국수·여름 보양식 심층 가이드",
-    "title_en": "Korea Kongguksu·Summer Tonic Deep Dive",
-    "category": "C",
-    "tags": [
-      "foreigner",
-      "kalguksu",
-      "vegan",
-      "halal"
-    ],
-    "summary_kr": "콩국수의 유래와 역사, 여름에 콩국수를 먹어야 하는 5가지 이유, 노포와 평양식, 명동·강남의 가게, 칼국수까지 한국의 여름 보양식을 다룬다.",
-    "summary_en": "The story of kongguksu, the cold soybean noodle soup: its history, five reasons to eat it in summer, old-timer and Pyongyang-style shops, Myeongdong and Gangnam spots, and kalguksu.",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-30",
-    "title_zh": "韩国豆浆面·夏季滋补深度探索",
-    "title_ja": "韓国コングクス・夏の保養食 深掘りガイド",
-    "summary_ja": "コングクスの由来と歴史、夏に食べる5つの理由、老舗や平壌式、明洞・江南の店、カルグクスまで、韓国の夏の保養食を紹介します。",
-    "summary_zh": "介绍豆浆面的由来与历史、夏天吃它的5个理由，以及老字号、平壤式、明洞和江南的店铺和刀削面，带你了解韩国夏季滋补饮食。"
-  },
-  {
     "id": "553",
     "slug": "zoo-aquarium-deep",
     "title_kr": "한국 동물원·수족관 심층 가이드",
@@ -19245,8 +19221,8 @@
   {
     "id": "1010",
     "slug": "korea-daejeon-kalguksu-dubudururchigi",
-    "title_kr": "대전 칼국수 + 두부두루치기",
-    "title_en": "Daejeon Kalguksu + Dubu",
+    "title_kr": "대전에서 칼국수와 두부두루치기 먹는 법 — 대전시가 꼽은 '대전의 맛', 칼국수 국물 종류, 두부두루치기에 면 사리 넣기, 대전역·중앙로역 근처 가게 다섯 곳, 공식 평균 가격, 식이 확인",
+    "title_en": "How to Eat Kalguksu and Dubu Duruchigi in Daejeon — The \"Taste of Daejeon\" the City Picked, Kalguksu Broth Types, Adding Noodles to Dubu Duruchigi, Five Shops Near Daejeon Station and Jungangno Station, Official Average Prices, Dietary Checks",
     "category": "C",
     "tags": [
       "foreign-tourist",
@@ -19254,8 +19230,8 @@
       "daejeon",
       "food"
     ],
-    "summary_kr": "멸치와 바지락 국물의 대전식 칼국수, 대전만의 두부두루치기, 둔산·유성의 갈비집을 소개한다. 사장님이 직접 꾸리는 30년 넘은 노포를 중심으로 안내한다.",
-    "summary_en": "Daejeon-style kalguksu in an anchovy-and-clam broth, the local dubu duruchigi, and galbi restaurants in Dunsan and Yuseong, centered on old family-run shops of 30-plus years.",
+    "summary_kr": "대전시가 2026년 4월 '대전의 맛 3선'(대전빵·칼국수·두부두루치기)으로 지정한 음식 가운데 칼국수와 두부두루치기를 대전에서 먹는 법. 정책브리핑(2025-01-02)이 소개한 대전 칼국수(식당 700여 곳, 발상지는 아님)와 국물 종류(사골·멸치, 동죽 '물총', 두부두루치기에 칼국수 면 사리, 오징어찌개에 칼국수 사리), 한국관광공사가 'Stir-Fried Bean Curd'로 소개한 두부두루치기를 담았다. 관광정보와 정책브리핑에 소개된 신도칼국수 본점·오씨칼국수·소나무집·진로집·광천식당의 주소·시간·휴무를 카카오맵과 맞춰 적었고, 가격은 한국소비자원 참가격 2026년 10월 대전 칼국수 평균 8,800원(시도 평균 7,583원~10,375원)과 카카오맵 메뉴판 예시(공식 평균 아님)다. 대전역·중앙로역(도시철도 1호선 바로 옆 역, 교통카드 1,550원)에서 가는 법, 밀·콩·멸치·조개·오징어·사골·매운맛 확인법을 적었고, 채식 메뉴(카카오맵 AI 요약에만 표시)·할랄 인증은 가게 확인이 안 돼 묻는 법을 적었다. 2026년 칼국수 축제 공식 일정은 찾지 못했다.",
+    "summary_en": "How to eat kalguksu and dubu duruchigi, two of the three foods Daejeon City named the \"Daejeon's Taste 3 Picks\" (Daejeon bread, kalguksu and dubu duruchigi) in April 2026. It covers the Daejeon kalguksu story from Policy Briefing (2025-01-02): more than 700 kalguksu restaurants, but not the birthplace, and the broth types (beef-bone and anchovy, dongjuk clam \"mulchong\", kalguksu noodles added to dubu duruchigi, kalguksu noodles added to squid stew), plus dubu duruchigi as the Korea Tourism Organization describes it in English as \"Stir-Fried Bean Curd\". The address, hours and closing days of Sindo Kalguksu Main Branch, Ossi Kalguksu, Sonamujip, Jinrojip and Gwangcheon Sikdang, all introduced in tourism information or Policy Briefing, were checked against Kakao Map. Prices are the Korea Consumer Agency Chamgagyeok October 2026 Daejeon kalguksu average of 8,800 won (provincial averages 7,583 won to 10,375 won) and Kakao Map menu examples (not an official average). It gives directions from Daejeon Station and Jungangno Station (next to each other on Urban Rail Line 1, transit card fare 1,550 won) and how to check wheat, soy, anchovy, clam, squid, beef-bone and spiciness. The vegetarian menu (shown only in the Kakao Map AI summary) and halal certification could not be confirmed at the shops, so it explains what to ask. We could not find an official schedule for the 2026 kalguksu festival.",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
@@ -19263,10 +19239,10 @@
     "image": "assets/og/korea-daejeon-kalguksu-dubudururchigi.jpg",
     "image_credit": "Korea Tourism Organization (공공누리 1유형)",
     "date_published": "2026-06-12",
-    "title_zh": "大田刀削面与辣炒豆腐",
-    "title_ja": "大田カルグクスと豆腐トゥルチギ",
-    "summary_ja": "煮干しとアサリの出汁の大田式カルグクス、大田名物の豆腐トゥルチギ、屯山・儒城のカルビ店を紹介。社長が自ら切り盛りする30年以上の老舗が中心です。",
-    "summary_zh": "介绍用鳀鱼和蛤蜊熬汤的大田刀削面、大田特色辣炒豆腐，以及屯山、儒城的烤排骨店，重点是30多年历史、老板亲自经营的老店。"
+    "title_zh": "在大田怎么吃刀切面和辣炒豆腐 — 大田市评选的“大田之味”、刀切面的汤底种类、辣炒豆腐加面、大田站·中央路站附近的五家店、官方平均价格、饮食确认",
+    "title_ja": "大田でカルグクスとトゥブトゥルチギを食べる方法 — 大田市が選んだ「大田の味」、カルグクスのスープの種類、トゥブトゥルチギに麺を足す、大田駅・中央路駅の近くの店5軒、公式の平均価格、食事の確認",
+    "summary_ja": "大田市が2026年4月に「大田の味3選」(大田パン・カルグクス・トゥブトゥルチギ)に指定した料理のうち、カルグクスとトゥブトゥルチギを大田で食べる方法です。政策ブリーフィング(2025-01-02)が紹介した大田のカルグクス(食堂が700軒あまり、発祥地ではない)とスープの種類(牛骨・煮干し、トンジュク貝の「ムルチョン」、トゥブトゥルチギに足すカルグクスの麺、イカチゲに足すカルグクスの麺)、韓国観光公社が英語で「Stir-Fried Bean Curd」と紹介したトゥブトゥルチギをまとめました。観光情報と政策ブリーフィングに紹介されたシンドカルグクス本店・オッシカルグクス・ソナムジプ・チンロジプ・クァンチョン食堂の住所・時間・休みは、カカオマップと照らして書きました。価格は、韓国消費者院の参価格2026年10月の大田のカルグクスの平均8,800ウォン(道・市ごとの平均7,583ウォン~10,375ウォン)と、カカオマップのメニューの例(公式の平均ではありません)です。大田駅・中央路駅(都市鉄道1号線で隣り合う駅、交通カード1,550ウォン)からの行き方と、小麦・大豆・煮干し・貝・イカ・牛骨・辛さの確認のしかたを載せました。ベジタリアンメニュー(カカオマップのAI要約にだけ表示)とハラール認証は店で確認できなかったので、聞き方を書きました。2026年のカルグクス祭りの公式日程は見つかりませんでした。",
+    "summary_zh": "大田市在2026年4月把大田面包、刀切面、辣炒豆腐指定为“大田之味3选”，这一篇讲其中的刀切面和辣炒豆腐在大田怎么吃。内容包括政策简报(2025-01-02)介绍的大田刀切面(刀切面餐馆700多家，但并非发祥地)和汤底种类(牛骨·鳀鱼、东竹蛤“水枪”、辣炒豆腐加刀切面的面、鱿鱼炖锅加刀切面的面)，以及韩国观光公社用英文称为“Stir-Fried Bean Curd”的辣炒豆腐。观光信息和政策简报介绍的Sindo刀切面本店·Ossi刀切面·Sonamujip店·Jinrojip店·Gwangcheon食堂的地址·时间·休息日，已与Kakao Map对照。价格是韩国消费者院参价格2026年10月大田刀切面平均8,800韩元(各市道平均7,583韩元~10,375韩元)和Kakao Map菜单示例(不是官方平均)。写了从大田站·中央路站(城市轨道交通1号线上紧挨着的两站，交通卡1,550韩元)过去的方法，以及小麦·大豆·鳀鱼·蛤蜊·鱿鱼·牛骨·辣味的确认方法。素食菜单(只在Kakao Map的AI摘要里显示)和清真认证在店里没能确认，所以写了该怎么问。2026年刀切面节的官方日程没有找到。"
   },
   {
     "id": "1011",
