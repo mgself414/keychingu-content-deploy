@@ -19117,8 +19117,8 @@
   {
     "id": "1006",
     "slug": "korea-daejeon-1day-essential",
-    "title_kr": "대전 1일 가이드",
-    "title_en": "Daejeon 1-Day Essential",
+    "title_kr": "서울에서 대전 하루 — KTX·일반열차·고속버스로 가는 법, 대전역·서대전역·복합터미널 구분, 1호선으로 원도심과 유성 온천 잇기, 반나절·하루 코스",
+    "title_en": "One Day from Seoul to Daejeon — How to Get There by KTX, Regular Train and Express Bus, Telling Daejeon Station, Seodaejeon Station and the Complex Terminal Apart, Linking the Old Downtown and Yuseong Hot Springs on Line 1, Half-Day and Full-Day Courses",
     "category": "A",
     "tags": [
       "foreign-tourist",
@@ -19127,8 +19127,8 @@
       "meta-guide",
       "regional"
     ],
-    "summary_kr": "성심당 베이커리, 유성 온천, KAIST와 대덕연구단지, 대전 칼국수를 하루에 엮은 대전 가이드. KTX 환승만 하고 지나치기 쉬운 도시의 볼거리를 짚는다.",
-    "summary_en": "A one-day Daejeon route: Sungsimdang bakery, Yuseong hot springs, KAIST and the Daedeok research complex, and Daejeon kalguksu, for a city often seen only as a KTX transfer.",
+    "summary_kr": "서울에서 대전에 하루 다녀오는 법. 코레일 시간표(2026년 11월 1일 기준) 예시로 서울역→대전역 KTX는 대부분 54~73분(21,600원), 수서역 출발(옛 SRT, 2026년 9월부터 KTX-산천)은 47~71분(20,100원), ITX-새마을·ITX-마음 105~134분(16,000원), 무궁화 114~142분(10,800원)이고, 고속버스는 서울경부→대전복합 2시간 소요예상(고속 12,400원·우등 18,100원, 2026-12-09 운행분 조회)이다. 대전역에서 서울역행 매일 KTX는 23:40(서울역 00:42 도착)까지, 수서행은 00:30까지 있지만 자정 전에 서울역에 닿는 마지막 매일 열차는 22:42 출발이다. 경부선 KTX가 서는 대전역, 호남선 KTX 일부가 서는 서대전역(직선 약 3km 떨어진 다른 역), 1호선이 지나지 않는 대전복합터미널을 구분했다. 대전 1호선(반석~판암 22개 역)은 대전역→중앙로역 1분 50초, 대전역→유성온천역 23분(교통카드 1,550원·2구간 1,650원, 대전교통공사)이다. 원도심(중앙시장·성심당 본점·으능정이문화의거리·칼국수), 유성 온천, 엑스포·과학관·KAIST 세 권역은 짧게 소개하고 #632·#1007·#1010·#1008·#1009로 넘긴다. 반나절 원도심 코스와 하루 원도심+유성 코스, 대전역·서대전역 혼동·터미널 위치·월요일 휴무 실수 3가지와 FAQ 3개를 붙였다.",
+    "summary_en": "How to make a day trip from Seoul to Daejeon. Per Korail timetable examples (as of November 1, 2026), KTX from Seoul Station to Daejeon Station is mostly 54~73 minutes (21,600 won), trains from Suseo Station (the former SRT, KTX-Sancheon since September 2026) take 47~71 minutes (20,100 won), ITX-Saemaeul and ITX-Maum take 105~134 minutes (16,000 won), Mugunghwa takes 114~142 minutes (10,800 won), and the express bus from Seoul Gyeongbu to Daejeon Complex Terminal is an estimated 2 hours (Standard 12,400 won, Deluxe 18,100 won, looked up for departures on 2026-12-09). The daily KTX from Daejeon Station to Seoul Station runs up to 23:40 (arriving at Seoul Station at 00:42) and to Suseo up to 00:30, but the last daily train that reaches Seoul Station before midnight leaves at 22:42. It tells apart Daejeon Station, where Gyeongbu line KTX stops, Seodaejeon Station, a different station about 3km in a straight line away where only some Honam line KTX trains stop, and Daejeon Complex Terminal, which Line 1 does not pass. Daejeon Line 1 (22 stations, Banseok to Panam) takes 1 minute 50 seconds from Daejeon Station to Jungangno Station and 23 minutes to Yuseong Hot Spring Station (transit card 1,550 won, 1,650 won for the 2nd zone, Daejeon Transportation Corporation). The old downtown (Jungang Market, Sungsimdang Main Branch, Eunneungjeongi Culture Street, kalguksu), Yuseong hot springs, and the Expo, science museum and KAIST area are introduced briefly and handed off to #632, #1007, #1010, #1008 and #1009. A half-day old-downtown course, a full-day course of old downtown plus Yuseong, three common mistakes (confusing the two stations, the terminal location, Monday closings) and 3 FAQs are attached.",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
@@ -19136,16 +19136,16 @@
     "image": "assets/og/korea-daejeon-1day-essential.jpg",
     "image_credit": "Korea Tourism Organization (공공누리 1유형)",
     "date_published": "2026-06-12",
-    "title_zh": "大田一日游攻略",
-    "title_ja": "大田1日必須",
-    "summary_ja": "聖心堂ベーカリー、儒城温泉、KAISTと大徳研究団地、大田カルグクスをめぐる大田の1日コース。KTXの乗り換えだけで通り過ぎがちな街の見どころを紹介します。",
-    "summary_zh": "大田一日路线：圣心堂面包店、儒城温泉、KAIST与大德研究园区、大田刀削面，让常被当作KTX换乘站的城市值得停留。"
+    "title_zh": "从首尔到大田一日游 — 乘KTX·普通列车·高速巴士去大田的方法、区分大田站·西大田站·综合客运站、用1号线连接老城区和儒城温泉、半日·一日路线",
+    "title_ja": "ソウルから大田1日 — KTX・一般列車・高速バスでの行き方、大田駅・西大田駅・複合ターミナルの区別、1号線で旧市街と儒城温泉をつなぐ、半日・1日コース",
+    "summary_ja": "ソウルから大田へ日帰りで行く方法です。コレイルの時刻表(2026年11月1日基準)の例で、ソウル駅→大田駅のKTXはほとんど54~73分(21,600ウォン)、スソ駅発(元SRT、2026年9月からKTX-サンチョン)は47~71分(20,100ウォン)、ITX-セマウル・ITX-マウムは105~134分(16,000ウォン)、ムグンファは114~142分(10,800ウォン)で、高速バスはソウル京釜→大田複合ターミナルが所要予想2時間(高速12,400ウォン・優等18,100ウォン、2026-12-09運行分を照会)です。大田駅からソウル駅行きの毎日運行のKTXは23:40(ソウル駅00:42着)まで、スソ行きは00:30までありますが、午前0時前にソウル駅に着く最後の毎日列車は22:42発です。京釜線KTXが停まる大田駅、湖南線KTXの一部だけが停まる直線で約3km離れた別の駅の西大田駅、1号線が通らない大田複合ターミナルを区別しました。大田の1号線(盤石~板岩22駅)は大田駅→中央路駅が1分50秒、大田駅→儒城温泉駅が23分(交通カード1,550ウォン・2区間1,650ウォン、大田交通公社)です。旧市街(中央市場・ソンシムダン本店・ウヌンジョンイ文化通り・カルグクス)、儒城温泉、エキスポ・科学館・KAISTの3つの地域は短く紹介し、#632・#1007・#1010・#1008・#1009に任せます。半日の旧市街コースと1日の旧市街+儒城コース、2つの駅の混同・ターミナルの位置・月曜休みの間違い3つとFAQ3つを付けました。",
+    "summary_zh": "从首尔当天往返大田的方法。按韩国铁道公社时刻表(2026年11月1日为准)的示例，首尔站→大田站的KTX大部分是54~73分钟(21,600韩元)，水西站出发(原SRT，2026年9月起为KTX-Sancheon)是47~71分钟(20,100韩元)，ITX-Saemaeul·ITX-Maum是105~134分钟(16,000韩元)，无穷花号是114~142分钟(10,800韩元)，高速巴士从首尔京釜到大田综合客运站预计2小时(高速12,400韩元·优等18,100韩元，查询2026-12-09运行班次)。从大田站到首尔站的每日KTX运行到23:40(00:42到首尔站)，去水西的运行到00:30，但午夜前到首尔站的最后一班每日列车是22:42出发。区分了京釜线KTX停靠的大田站、直线相距约3km且只有部分湖南线KTX停靠的另一个车站西大田站，以及1号线不经过的大田综合客运站。大田1号线(盘石~板岩22个站)从大田站到中央路站1分50秒，到儒城温泉站23分钟(交通卡1,550韩元，第2区间1,650韩元，大田交通公社)。老城区(中央市场·Sungsimdang本店·Eunneungjeongi文化街·刀切面)、儒城温泉、世博·科学馆·KAIST三个片区只做简短介绍，详细内容交给#632·#1007·#1010·#1008·#1009。附上半日老城区路线、老城区加儒城的一日路线、常犯的3个错误(混淆两个车站·客运站位置·周一休息)和3个FAQ。"
   },
   {
     "id": "1007",
     "slug": "korea-daejeon-sungsimdang-bakery",
-    "title_kr": "대전 성심당 베이커리",
-    "title_en": "Daejeon Sungsimdang Bakery",
+    "title_kr": "대전 성심당 가는 법과 사는 법 — 본점·케익부띠끄·대전역점·롯데백화점 대전점·DCC점·튀소정거장 구분, 튀김소보로·부추빵 온라인몰 판매가, 줄, 결제·보관·택배, 식이 표시",
+    "title_en": "How to Get to and Buy at Sungsimdang in Daejeon — Telling the Main Branch, Cake Boutique, Daejeon Station Branch, Lotte Department Store Daejeon Branch, DCC Branch and Twiso Jeonggeojang Apart, Online Mall Prices for Twigim Soboro and Buchu Bread, Queues, Payment, Storage and Delivery, Dietary Labels",
     "category": "C",
     "tags": [
       "foreign-tourist",
@@ -19153,8 +19153,8 @@
       "daejeon",
       "bakery"
     ],
-    "summary_kr": "1956년 문을 연 대전 성심당의 튀김소보로·부추빵·소금빵·케이크를 소개한다. 본점 대기 줄 30분~1시간, 튀김소보로 1인 2개 제한, 선물 구매 요령도 담았다.",
-    "summary_en": "Daejeon's Sungsimdang, open since 1956: fried soboro, chive bread, salt bread and cakes, the 30-minute to one-hour wait at the main store, the two-per-person limit, gifts.",
+    "summary_kr": "대전 빵집 성심당을 처음 찾는 여행자를 위한 가는 법과 사는 법. 성심당 누리집 매장 안내로 본점(중앙로역 2번 출구 205m, 08:00~22:00)·케익부띠끄·대전역점(대전역 건물, 07:00~22:30)·롯데백화점 대전점·DCC점·튀소정거장·옛맛솜씨·시루케익전문점의 주소와 영업시간을 정리했고, 누리집 매장 안내에 실린 18곳은 모두 대전 주소다. 튀김소보로(1980년)·판타롱부추빵(1986년)·보문산메아리 등 대표 빵은 누리집 연혁과 한국관광공사 소개에 있는 것만 담았다. 가격은 온라인몰 판매가(튀김소보로 1,700원, 판타롱부추빵 2,000원, 튀김소보로 6개 세트 10,000원)와 카카오맵 메뉴판 예시다. 줄 길이·대기 시간은 공식 안내가 없어 단정하지 않았고, 튀김소보로·부추빵만 파는 튀소정거장을 함께 적었다. 튀김소보로는 온라인몰에서 '당일섭취 권장상품'이고 택배배송 상품으로 올라 있지 않으며(대전배송·매장방문만), 택배 선물은 약과(소비기한 90일)·전병·마들렌이다. 판타롱부추빵은 계란샐러드·햄과 버무린 빵으로 알레르기 표시에 돼지·쇠고기·닭고기·굴이 들어 있고, 할랄·비건 인증과 카드 결제 여부는 확인되지 않아 묻는 법을 적었다. 본점·대전역점 혼동, 부추빵 채식 오해, 튀김소보로 선물 보관 실수 3가지와 FAQ 3개를 붙였다.",
+    "summary_en": "A guide to getting to and buying at the Daejeon bakery Sungsimdang for first-time visitors. Using the branch guide on the Sungsimdang website, it lists the addresses and opening hours of the Main Branch (205m from Jungangno Station Exit 2, 08:00~22:00), Cake Boutique, Daejeon Station Branch (inside the Daejeon Station building, 07:00~22:30), Lotte Department Store Daejeon Branch, DCC Branch, Twiso Jeonggeojang, Yetmat Somssi and Sirucake Specialty Shop, and all 18 places in the website's branch guide have Daejeon addresses. Signature breads such as Twigim Soboro (1980), Pantalong Buchu Bread (1986) and Bomunsan Meari include only what the website history and the Korea Tourism Organization introduction say. Prices are online mall prices (Twigim Soboro 1,700 won, Pantalong Buchu Bread 2,000 won, a set of 6 Twigim Soboro 10,000 won) and menu-board examples on Kakao Map. There is no official guidance on queue length or waiting time, so none is claimed, and Twiso Jeonggeojang, which sells only Twigim Soboro and buchu bread, is also covered. The online mall lists Twigim Soboro as a 'same-day consumption recommended product' and does not list it as a courier-delivery product (only Daejeon delivery and in-store pickup), and gifts for courier are yakgwa (90 days to consumption deadline), jeonbyeong and madeleines. Pantalong Buchu Bread is mixed with egg salad and ham and has pork, beef, chicken and oyster in its allergen label, and halal or vegan certification and card payment could not be confirmed, so how to ask is given. Three common mistakes (confusing the Main Branch with the Daejeon Station Branch, thinking buchu bread is vegetarian, buying Twigim Soboro as a gift to keep) and 3 FAQs are attached.",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
@@ -19162,24 +19162,24 @@
     "image": "assets/og/korea-daejeon-sungsimdang-bakery.jpg",
     "image_credit": "Korea Tourism Organization (공공누리 1유형)",
     "date_published": "2026-06-12",
-    "title_zh": "大田圣心堂面包店",
-    "title_ja": "大田 聖心堂ベーカリー",
-    "summary_ja": "1956年創業、大田の聖心堂を紹介。揚げソボロパン、ニラパン、塩パン、ケーキ、本店の30分〜1時間の行列、揚げソボロの1人2個制限、お土産選びまで取り上げます。",
-    "summary_zh": "1956年创立的大田圣心堂：炸酥粒面包、韭菜面包、盐面包和蛋糕，总店排队约30分钟至1小时、炸酥粒面包每人限购2个，以及伴手礼选购。"
+    "title_zh": "大田圣心堂去法和买法 — 区分本店·蛋糕精品店·大田站店·乐天百货大田店·DCC店·Twiso Jeonggeojang，炸酥波萝面包·韭菜面包的线上商城售价，排队，付款·保存·快递，饮食标示",
+    "title_ja": "大田ソンシムダンの行き方と買い方 — 本店・ケイクブティック・大田駅店・ロッテ百貨店大田店・DCC店・トゥイソジョンゴジャンの区別、ソボロ揚げパン・ニラパンのオンラインモール販売価格、行列、決済・保管・宅配、食事表示",
+    "summary_ja": "大田のパン屋ソンシムダンを初めて訪ねる旅行者のための行き方と買い方です。ソンシムダン公式サイトの店舗案内で、本店(中央路駅2番出口から205m、08:00~22:00)・ケイクブティック・大田駅店(大田駅の建物の中、07:00~22:30)・ロッテ百貨店大田店・DCC店・トゥイソジョンゴジャン・イェンマッソムシ・シルケーキ専門店の住所と営業時間をまとめました。公式サイトの店舗案内に載っている18店は、すべて大田の住所です。ソボロ揚げパン(1980年)・パンタロンニラパン(1986年)・ボムンサンメアリなどの代表的なパンは、公式サイトの沿革と韓国観光公社の紹介にあるものだけを載せています。価格はオンラインモールの販売価格(ソボロ揚げパン1,700ウォン、パンタロンニラパン2,000ウォン、ソボロ揚げパン6個のセット10,000ウォン)とカカオマップの店舗メニュー例です。行列の長さと待ち時間には公式の案内がないので断定せず、ソボロ揚げパンとニラパンだけを売るトゥイソジョンゴジャンも書きました。ソボロ揚げパンはオンラインモールで「当日の摂取を推奨する商品」で、宅配商品には載せていません(大田配送・店舗受け取りのみ)。宅配できる贈り物はヤッカ(消費期限90日)・煎餅・マドレーヌです。パンタロンニラパンは卵サラダとハムを和えたパンで、アレルギー表示に豚・牛・鶏・牡蠣が入っています。ハラール・ヴィーガンの認証とカード決済は確認できなかったので、聞き方を書きました。本店と大田駅店の混同、ニラパンをベジタリアン向けと思う誤解、ソボロ揚げパンを長く置く贈り物にする失敗の3つと、FAQ3つを付けました。",
+    "summary_zh": "写给第一次去大田面包店圣心堂的游客的去法和买法。依据圣心堂官网的分店介绍，整理了本店(中央路站2号出口205m，08:00~22:00)·蛋糕精品店·大田站店(大田站大楼内，07:00~22:30)·乐天百货大田店·DCC店·Twiso Jeonggeojang·Yetmat Somssi·蒸笼蛋糕专卖店的地址和营业时间，官网分店介绍里列出的18家地址都在大田。炸酥波萝面包(1980年)·Pantalong韭菜面包(1986年)·Bomunsan Meari等代表面包，只收了官网沿革和韩国观光公社介绍里有的内容。价格是线上商城售价(炸酥波萝面包1,700韩元，Pantalong韭菜面包2,000韩元，炸酥波萝面包6个套装10,000韩元)和Kakao地图的店内菜单示例。排队长度·等待时间没有官方说明，所以不下定论，并写了只卖炸酥波萝面包·韭菜面包的Twiso Jeonggeojang。炸酥波萝面包在线上商城是“建议当天食用的商品”，没有列为快递配送商品(只标了大田配送·到店自取)，能快递的礼物是药果(食用期限90天)·煎饼·玛德琳。Pantalong韭菜面包是拌了鸡蛋沙拉和火腿的面包，过敏原标示里有猪肉·牛肉·鸡肉·牡蛎，清真·纯素认证和刷卡付款都没有确认，所以写了询问的方法。另附把本店和大田站店弄混、以为韭菜面包是素食、买炸酥波萝面包当能放久的礼物这3个常犯的错误和3个FAQ。"
   },
   {
     "id": "1008",
     "slug": "korea-daejeon-yuseong-hot-springs",
-    "title_kr": "대전 유성 온천",
-    "title_en": "Daejeon Yuseong Hot Springs",
+    "title_kr": "대전 유성온천에서 반나절 — 무료 족욕체험장, 대중탕 세 곳 고르는 법, 유성구가 안내한 온천욕 하는 법, 1호선 유성온천역 가는 법",
+    "title_en": "Half a Day at Yuseong Hot Springs in Daejeon — A Free Foot Bath, How to Choose Among Three Public Baths, How to Take a Hot Spring Bath as Yuseong-gu Explains It, Getting to Yuseong Hot Spring Station on Line 1",
     "category": "E",
     "tags": [
       "foreign-tourist",
       "city",
       "daejeon"
     ],
-    "summary_kr": "1500년 전통의 유성 온천 안내. 약알칼리 라듐 온천수의 특징, 외국인이 쓰기 편한 호텔 온천과 대중탕의 차이, 갑천 산책과 카페까지 다룬다.",
-    "summary_en": "Yuseong Hot Springs, 1500 years old: the mildly alkaline radium water, hotel baths versus public bathhouses, and a stroll along the Gapcheon stream with cafes.",
+    "summary_kr": "대전 유성온천에서 반나절을 보내는 법. 유성구 누리집과 한국관광공사 관광정보에 적힌 유성 온천수(지하 200m 아래 27~56℃, pH 7.5~8.5 약알칼리성 단순천, 실리카 40mg/L 이상)와 옛 기록(1394년 태조 목욕 전승, 1413년 『태종실록』, 1912년 영업 시작)을 옮겼다. 유성온천공원의 족욕체험장(07:00~22:00)과 한방족욕장(08:00~22:00)은 무료·연중무휴이고 수온 39~42℃다(유성구). 대중탕은 카카오맵에서 영업 중이고 최근 후기가 있는 계룡스파텔 대온천탕(06:30~20:00, 매표 19:30 마감, 일반 8,800원 메뉴판 예시)·동아온천사우나(06:00~21:00)·유성온천불가마사우나(24시간) 세 곳을 적었다. 유성구 '온천욕 하는 법'(처음 10~15분, 비누칠 하루 한 번, 온천수 음용 불가)과 관광공사 찜질방 팁을 담았고, 탕 입수 전 씻기·문신 규정은 공식 문서에서 찾지 못해 시설 게시문을 따르라고 적었다. 2026년 유성온천문화축제(5월 8~10일, 유림공원, 무료) 일정, 대전역에서 1호선 23분(교통카드 1,650원)·유성온천역 판암행 막차 23:43, 실수 3가지와 FAQ 3개를 붙였다.",
+    "summary_en": "How to spend half a day at Yuseong hot springs in Daejeon. It relays the Yuseong hot spring water written on the Yuseong-gu website and in Korea Tourism Organization tourism information (27~56℃ rising from below 200m underground, pH 7.5~8.5 weakly alkaline simple spring, silica 40mg/L or more) and the old records (Taejo's bath said to date from 1394, the Taejong Sillok of 1413, business beginning in 1912). The foot bath experience area (07:00~22:00) and herbal foot bath (08:00~22:00) in Yuseong Hot Spring Park are free and open every day of the year, with a water temperature of 39~42℃ (Yuseong-gu). For public baths it lists three places that Kakao Map shows as open with recent reviews: Gyeryong Spatel Daeoncheontang (06:30~20:00, ticket sales close at 19:30, general 8,800 won as a price list example), Donga Oncheon Sauna (06:00~21:00) and Yuseong Oncheon Bulgama Sauna (24 hours). It carries the Yuseong-gu \"How to Take a Hot Spring Bath\" (10~15 minutes at first, soap once a day, no drinking the water) and the Korea Tourism Organization jjimjilbang tips, and says that washing before entering the bath and tattoo rules could not be found in official documents, so follow the notices in the facility. It also gives the schedule of the 2026 Yuseong Hot Spring Culture Festival (May 8~10, Yurim Park, free), 23 minutes from Daejeon Station on Line 1 (transit card 1,650 won), the last train from Yuseong Hot Spring Station toward Panam at 23:43, 3 common mistakes and 3 FAQs.",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
@@ -19187,16 +19187,16 @@
     "image": "assets/og/korea-daejeon-yuseong-hot-springs.jpg",
     "image_credit": "Korea Tourism Organization (공공누리 1유형)",
     "date_published": "2026-06-12",
-    "title_zh": "大田儒城温泉",
-    "title_ja": "大田儒城温泉",
-    "summary_ja": "1500年の歴史をもつ儒城温泉。弱アルカリ性ラジウム泉の特徴、ホテルの温泉と大衆浴場の違い、甲川の散歩とカフェまで紹介します。",
-    "summary_zh": "拥有1500年历史的儒城温泉：弱碱性镭温泉水的特点、酒店温泉与大众浴场的区别，以及甲川散步和咖啡馆。"
+    "title_zh": "大田儒城温泉半日游 — 免费足浴体验场、三家大众汤怎么选、儒城区介绍的泡温泉方法、乘1号线去儒城温泉站的方法",
+    "title_ja": "大田・儒城温泉で半日 — 無料の足湯体験場、大衆浴場3か所の選び方、儒城区が案内する温泉浴のしかた、1号線で行く儒城温泉駅",
+    "summary_ja": "大田の儒城温泉で半日を過ごす方法です。儒城区のウェブサイトと韓国観光公社の観光情報に書かれた儒城の温泉水(地下200m以下から湧く27~56℃、pH 7.5~8.5の弱アルカリ性の単純温泉、シリカ40mg/L以上)と古い記録(1394年の太祖の入浴の伝承、1413年の『太宗実録』、1912年の営業開始)を写しました。儒城温泉公園の足湯体験場(07:00~22:00)と漢方足湯場(08:00~22:00)は無料で年中無休、水温は39~42℃です(儒城区)。大衆浴場は、カカオマップで営業中と表示され最近の口コミがあるケリョンスパテル大温泉浴場(06:30~20:00、発券19:30締め切り、一般8,800ウォンはメニュー表の例)・トンアオンチョンサウナ(06:00~21:00)・儒城温泉プルガマサウナ(24時間)の3か所を書きました。儒城区「温泉浴のしかた」(最初は10~15分、石けんは1日1回、温泉水は飲めない)と韓国観光公社のチムジルバンのコツを載せ、浴槽に入る前に洗うことやタトゥーの規定は公式の文書で見つからなかったので施設の掲示に従うと書きました。2026年の儒城温泉文化祭(5月8~10日、ユリム公園、無料)の日程、大田駅から1号線で23分(交通カード1,650ウォン)、儒城温泉駅の板岩行き終電23:43、よくある間違い3つとFAQ3つも付けました。",
+    "summary_zh": "在大田儒城温泉度过半天的方法。转写了儒城区网站和韩国观光公社旅游信息上记载的儒城温泉水(从地下200m以下涌出的27~56℃，pH 7.5~8.5弱碱性单纯泉，二氧化硅40mg/L以上)和古代记录(1394年太祖沐浴的传说、1413年《太宗实录》、1912年开始营业)。儒城温泉公园的足浴体验场(07:00~22:00)和韩方足浴场(08:00~22:00)免费，全年无休，水温39~42℃(儒城区)。大众汤写了Kakao Map上显示营业中并有近期评价的三家：Gyeryong Spatel大温泉浴场(06:30~20:00，售票19:30截止，价目表示例成人8,800韩元)、Donga温泉桑拿(06:00~21:00)、Yuseong温泉Bulgama桑拿(24小时)。收录了儒城区“泡温泉的方法”(第一次10~15分钟、肥皂一天一次、不能饮用温泉水)和韩国观光公社的汗蒸房提示，入浴前洗身和纹身规定在官方文件里没有找到，所以写明要遵守设施内的告示。还附上2026年儒城温泉文化节日程(5月8~10日，Yurim公园，免费)、从大田站乘1号线23分钟(交通卡1,650韩元)、儒城温泉站往板岩方向末班车23:43、常犯的3个错误和3个FAQ。"
   },
   {
     "id": "1009",
     "slug": "korea-daejeon-kaist-science-tech",
-    "title_kr": "대전 KAIST + 과학기술",
-    "title_en": "Daejeon KAIST + Science",
+    "title_kr": "대전 과학 쪽 하루 — 국립중앙과학관 무료관과 유료관 예약, 엑스포과학공원 한빛탑과 엑스포다리 야경, KAIST 비전관과 캠퍼스 투어, 대전역·유성온천역에서 가는 법, 반나절 코스",
+    "title_en": "A Science Day in Daejeon — Free and Paid Halls at the National Science Museum with Reservations, Hanbit Tower and Expo Bridge at Night at Expo Science Park, KAIST Vision Hall and Campus Tours, Getting There from Daejeon Station and Yuseong Hot Spring Station, a Half-Day Course",
     "category": "D",
     "tags": [
       "foreign-tourist",
@@ -19204,8 +19204,8 @@
       "daejeon",
       "kaist"
     ],
-    "summary_kr": "1971년 설립된 KAIST, 1973년 시작된 대덕연구단지, 국립중앙과학관, 1993년 대전 엑스포의 흔적인 엑스포 시민광장을 돌아보는 대전 과학기술 가이드.",
-    "summary_en": "Daejeon's science trail: KAIST (1971), the Daedeok research complex (1973), the National Science Museum, and Expo Citizens' Plaza from the 1993 Daejeon Expo.",
+    "summary_kr": "대전 유성구 대덕대로 일대의 국립중앙과학관, 엑스포과학공원(한빛탑), KAIST를 하루에 묶어 보는 법. 과학관 누리집 기준 관람 09:30~17:30, 매주 월요일·1월 1일·설날·추석 당일 휴관, 입장 무료이고 천체관·창의나래관·꿈아띠체험관만 예약·발권하는 유료관(성인 2,000원, 통합예약 누리집에서 30일 전 0시부터 예약, 예약하지 않았으면 당일 현장 발권, 수요일 50% 할인)이다. 외국어 지원 범위는 확인하지 못했다. 대전관광공사 기준 한빛탑은 09:30~17:40(월요일 휴원)이며 카카오맵 표시와 다르고 입장료는 확인하지 못했다. 엑스포다리 경관 조명은 일몰부터 23시까지 연중 켜지고(분수는 여름철만), 2026년 음악분수는 11월 15일로 끝났으며 한빛탑 미디어파사드는 7월 29일부터 고장으로 멈춰 있다. KAIST에서 외부인 방문이 가능하다고 안내된 곳은 평일 10:00~17:00의 비전관이고, 카이누리 정기캠퍼스투어는 매월 한 번 토요일에 2주 전까지 신청한다(보증금 5,000원 환급). 개인의 캠퍼스 자유 산책에 대한 공식 안내는 찾지 못했다. 대전역·유성온천역에서 1호선으로 정부청사역(15분 40초·7분 20초)까지 가서 3번 출구 둔산경찰서 정류장의 301·318·604·705·707번·광역1001번을 타는 과학관 공식 안내와, 화~금 반나절 코스, 실수 3가지·FAQ 3개를 담았다. 식사는 #1010으로 넘긴다.",
+    "summary_en": "How to put the National Science Museum, Expo Science Park (Hanbit Tower) and KAIST around Daedeok-daero in Yuseong-gu, Daejeon, into one day. Per the museum website, it is open 09:30~17:30 and closed every Monday, January 1, Seollal and Chuseok day. Admission is free, and only the Planetarium, Creative Wings Hall and Kkumatti Experience Hall are paid halls with reservation or ticketing (adults 2,000 won, reserve on the integrated reservation website from 0:00 30 days ahead, same-day on-site ticketing if you have not reserved, 50% off on Wednesdays). We could not confirm the range of foreign-language support. Per the Daejeon Tourism Organization, Hanbit Tower is open 09:30~17:40 (closed Mondays), which differs from the Kakao Map display, and we could not confirm its fee. The Expo Bridge landscape lighting is on year-round from sunset to 23:00 (the fountains only in summer), the 2026 music fountain ended on November 15, and the Hanbit Tower media facade has been stopped since July 29 because of equipment failure. The place at KAIST announced as open to outside visitors is the Vision Hall, weekdays 10:00~17:00, and the Kainuri regular campus tour is applied for up to 2 weeks ahead for one Saturday a month (5,000 won deposit refunded). We did not find an official notice on free walks around the campus by individuals. It gives the museum's official route from Daejeon Station and Yuseong Hot Spring Station by Line 1 to Government Complex Station (15 minutes 40 seconds and 7 minutes 20 seconds) and then buses 301, 318, 604, 705, 707 and Metropolitan 1001 from the Exit 3 Dunsan Police Station stop, a Tuesday to Friday half-day course, 3 common mistakes and 3 FAQs. Meals are handed off to #1010.",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
@@ -19213,10 +19213,10 @@
     "image": "assets/og/korea-daejeon-kaist-science-tech.jpg",
     "image_credit": "Korea Tourism Organization (공공누리 1유형)",
     "date_published": "2026-06-12",
-    "title_zh": "大田KAIST与科学技术",
-    "title_ja": "大田KAISTと科学技術",
-    "summary_ja": "大田の科学技術めぐり。1971年開校のKAIST、1973年に始まる大徳研究団地、国立中央科学館、1993年の大田万博ゆかりのエキスポ市民広場を訪ねます。",
-    "summary_zh": "大田科学技术之旅：1971年起的KAIST、1973年起的大德研究园区、国立中央科学馆，以及1993年大田世博会遗留的世博市民广场。"
+    "title_zh": "大田科学区一日游 — 国立中央科学馆免费馆与收费馆预约、世博科学公园Hanbit塔与世博桥夜景、KAIST愿景馆与校园参观、从大田站·儒城温泉站去的方法、半日路线",
+    "title_ja": "大田の科学エリアで1日 — 国立中央科学館の無料館と有料館の予約、エキスポ科学公園のハンビッ塔とエキスポ橋の夜景、KAISTビジョン館とキャンパスツアー、大田駅・儒城温泉駅からの行き方、半日コース",
+    "summary_ja": "大田市儒城区のテドク大路一帯にある国立中央科学館、エキスポ科学公園(ハンビッ塔)、KAISTを1日にまとめる方法です。科学館のサイトでは、観覧は09:30~17:30、毎週月曜・1月1日・旧正月・秋夕の当日が休館で、入場は無料、天体館・創意の翼館・ックマッティ体験館だけが予約・発券する有料館です(大人2,000ウォン、統合予約サイトで30日前の0時から予約、予約していなければ当日の窓口発券、水曜は50%割引)。外国語対応の範囲は確認できませんでした。大田観光公社ではハンビッ塔は09:30~17:40(月曜休み)でカカオマップの表示と違い、料金は確認できませんでした。エキスポ橋の景観照明は日没から23時まで通年点灯し(噴水は夏だけ)、2026年の音楽噴水は11月15日で終わり、ハンビッ塔のメディアファサードは7月29日から機材の故障で止まっています。KAISTで外部の人の訪問ができると案内されているのは平日10:00~17:00のビジョン館で、カイヌリの定期キャンパスツアーは毎月1回土曜日に2週間前までに申し込みます(保証金5,000ウォン返金)。個人がキャンパスを自由に歩くことについての公式の案内は見つけられませんでした。大田駅・儒城温泉駅から1号線で政府庁舎駅(15分40秒・7分20秒)まで行き、3番出口のトゥンサン警察署の停留所で301・318・604・705・707番・広域1001番に乗る科学館の公式案内と、火~金の半日コース、よくある間違い3つ・FAQ3つを付けました。食事は#1010に任せます。",
+    "summary_zh": "把大田儒城区大德大路一带的国立中央科学馆、世博科学公园(Hanbit塔)、KAIST安排在一天的方法。按科学馆网站，开放09:30~17:30，每周一、1月1日、春节·中秋节当天休馆，入场免费，只有天象馆、创意之翼馆、Kkumatti体验馆是预约·售票的收费馆(成人2,000韩元，在统一预约网站从30天前0点开始预约，没有预约则当天现场售票，周三五折)。外语支持范围没有确认。按大田旅游公社，Hanbit塔09:30~17:40(周一休息)，和Kakao Map的显示不同，票价没有确认。世博桥景观灯光从日落到23点全年亮着(喷泉只在夏季)，2026年音乐喷泉在11月15日结束，Hanbit塔媒体立面从7月29日起因设备故障停着。KAIST里公布外部人员可参观的是工作日10:00~17:00的愿景馆，Kainuri定期校园参观每月一次星期六，提前2周申请(押金5,000韩元，退还)。没有找到关于个人自由逛校园的官方说明。附上科学馆公布的从大田站·儒城温泉站乘1号线到政府厅舍站(15分40秒·7分20秒)，再从3号出口屯山警察署站点乘301·318·604·705·707路·广域1001路的路线，周二到周五的半日路线，3个常犯的错误和3个FAQ。餐饮交给#1010。"
   },
   {
     "id": "1010",

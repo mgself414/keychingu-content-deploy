@@ -1,6 +1,6 @@
 # KeyChinGu — Korea Travel Guides for Foreign Tourists
 
-> Comprehensive curated Korea travel guides for foreign MZ travelers, covering 1,200+ topics across 60+ cities (Seoul·Busan·Jeju·Gyeongju·Andong·Jeonju·etc), 4 languages (KR·EN·CN·JP), covering food, culture, K-content, shopping, seasons, transport, sports and practical essentials for solo, couple, family and budget travelers. Updated 2026-12-05.
+> Comprehensive curated Korea travel guides for foreign MZ travelers, covering 1,200+ topics across 60+ cities (Seoul·Busan·Jeju·Gyeongju·Andong·Jeonju·etc), 4 languages (KR·EN·CN·JP), covering food, culture, K-content, shopping, seasons, transport, sports and practical essentials for solo, couple, family and budget travelers. Updated 2026-12-06.
 
 > Total guides: **1176** | EN: 1176 | CN: 1176 | JP: 1176 | og:image: 1,202 | sitemap URLs: 4,598
 
@@ -274,7 +274,7 @@
 - [8 Seoul Yoga & Pilates Studios — Places You Can Try Just Once on a Trip: English Classes, How to Book, Single-Class Prices](https://mgself414.github.io/keychingu-content-deploy/content/k-yoga-pilates-cluster.en.html): Six Seoul yoga studios you can join for a single class without a membership, including The Flow Room in Itaewon (English classes, 25,000 won (Korean: https://mgself414.github.io/keychingu-content-deploy/content/k-yoga-pilates-cluster.html)
 - [8 Seoul Meditation Places — From Seon Sitting in Temples to One-Day Classes at City Centers: English Classes, Single-Visit Prices, How to Book](https://mgself414.github.io/keychingu-content-deploy/content/k-meditation-mindfulness.en.html): A free Saturday English vipassana meditation at the Lotus Lantern International Meditation Center, a Sunday Seon sitting at Hwagyesa's inter (Korean: https://mgself414.github.io/keychingu-content-deploy/content/k-meditation-mindfulness.html)
 - [9 Day-Pass Gyms and Workouts in Seoul — Train for Just One Day in Hongdae, Itaewon, Gangnam, and Seongsu](https://mgself414.github.io/keychingu-content-deploy/content/k-fitness-gym-cluster.en.html): 6 gyms, 2 climbing gyms, and 1 K-pop dance studio near Hongik Univ. Station, Itaewon, Gangnam Station, and Seongsu where you pay only a one- (Korean: https://mgself414.github.io/keychingu-content-deploy/content/k-fitness-gym-cluster.html)
-- [Daejeon Yuseong Hot Springs](https://mgself414.github.io/keychingu-content-deploy/content/korea-daejeon-yuseong-hot-springs.en.html): Yuseong Hot Springs, 1500 years old: the mildly alkaline radium water, hotel baths versus public bathhouses, and a stroll along the Gapcheon (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-daejeon-yuseong-hot-springs.html)
+- [Half a Day at Yuseong Hot Springs in Daejeon — A Free Foot Bath, How to Choose Among Three Public Baths, How to Take a Hot Spring Bath as Yuseong-gu Explains It, Getting to Yuseong Hot Spring Station on Line 1](https://mgself414.github.io/keychingu-content-deploy/content/korea-daejeon-yuseong-hot-springs.en.html): How to spend half a day at Yuseong hot springs in Daejeon. It relays the Yuseong hot spring water written on the Yuseong-gu website and in K (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-daejeon-yuseong-hot-springs.html)
   - ... and 6 more
 
 ## I (16)
@@ -299,7 +299,7 @@
 
 ## Metadata
 
-- **Coverage**: 1176 curated guides as of 2026-12-05
+- **Coverage**: 1176 curated guides as of 2026-12-06
 - **Languages**: KR (full), EN (full), CN (full), JP (full)
 - **Update frequency**: Weekly
 - **Data sources**: Korea Tourism Organization (VisitKorea), Seoul Tourism Foundation (Visit Seoul), Cultural Heritage Administration, UNESCO World Heritage, Korea Open Government License (KOGL), Naver Maps, Reddit r/koreatravel + user curation
