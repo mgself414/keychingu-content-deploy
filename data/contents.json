@@ -7429,34 +7429,6 @@
     "summary_ja": "ビチェナ、ラヨンなどのホテル韓食ダイニングと、シグニエルBAR 81、コンラッド37などの夜景バーを紹介。お得なランチコース、宿泊客以外の利用可否、予約のコツもまとめました。"
   },
   {
-    "id": "361",
-    "slug": "bakery-dessert",
-    "title_kr": "한국 베이커리 디저트 풀가이드",
-    "title_en": "Korea Bakery & Dessert Full Guide",
-    "category": "C",
-    "tags": [
-      "foreigner",
-      "bakery",
-      "dessert",
-      "maillet",
-      "sungsimdang",
-      "cafe-onion",
-      "knotted",
-      "mz"
-    ],
-    "summary_kr": "서래마을 MAILLET, 나폴레옹과자점, 태극당, 성심당, 이성당 등 수십 년 된 베이커리와 한과, 빙수, 도넛까지 한국 디저트를 모았다. 오래된 빵집의 대표 메뉴를 골라 먹는 기준을 알려 준다.",
-    "summary_en": "Korean bakeries and desserts, from decades-old shops like Maillet, Napoleon, Taegeukdang, Sungsimdang and Isungdang to hangwa and bingsu, with signature items to order.",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-24",
-    "title_ja": "韓国 ベーカリー＆デザート 完全ガイド",
-    "title_zh": "韩国烘焙甜点完整指南",
-    "summary_zh": "收录韩国烘焙与甜点：从西来村MAILLET、拿破仑、太极堂、圣心堂、李盛堂等数十年老店，到传统韩果、刨冰和甜甜圈，并指出各店必点的招牌。",
-    "summary_ja": "ソレ村のMAILLET、ナポレオン製菓店、太極堂、聖心堂、李盛堂など老舗ベーカリーから、韓菓、かき氷、ドーナツまで韓国スイーツを集めました。各店の定番メニューの選び方も紹介します。"
-  },
-  {
     "id": "362",
     "slug": "traditional-liquor",
     "title_kr": "한국 정통주 소주 막걸리 풀가이드",
@@ -11901,36 +11873,6 @@
     "title_ja": "韓国高級時計 深掘りガイド",
     "summary_ja": "ロレックスなどの高級ブランドのブティック、プレミアムブランド、免税店・百貨店、ヴィンテージとコラボモデルまで、韓国で高級時計を見て買う方法12件です。",
     "summary_zh": "整理12种在韩国看表、买表的方式：劳力士等奢侈品牌精品店、高端品牌、免税店、百货商店、古董表和联名款。"
-  },
-  {
-    "id": "567",
-    "slug": "dessert-specialty-deep",
-    "title_kr": "한국 디저트 전문 심층 가이드",
-    "title_en": "Korea Dessert Specialty Deep Dive",
-    "category": "C",
-    "tags": [
-      "foreigner",
-      "dessert",
-      "tteok",
-      "yakgwa",
-      "hotteok",
-      "bingsu",
-      "cafe",
-      "london-bagel",
-      "unesco",
-      "klook"
-    ],
-    "summary_kr": "떡·약과 같은 전통 디저트와 호떡·붕어빵 길거리 간식, 여름 빙수와 카페, 베이커리·체인·컬래보, 만들기 체험까지 한국 디저트 12가지를 소개한다.",
-    "summary_en": "Twelve Korean desserts: traditional rice cakes and yakgwa, street snacks like hotteok and bungeoppang, summer shaved ice and cafes, bakeries, chains, collaborations and baking classes.",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-30",
-    "title_zh": "韩国甜点专业深度探索",
-    "title_ja": "韓国デザート専門 深掘りガイド",
-    "summary_ja": "餅やヤッカなどの伝統デザート、ホットクやタイ焼きの屋台スイーツ、夏のかき氷とカフェ、ベーカリー・チェーン・コラボ、体験教室まで、韓国のデザート12件です。",
-    "summary_zh": "介绍12种韩国甜点：年糕、药果等传统甜点，糖饼、鲫鱼饼等街头小吃，夏季刨冰与咖啡馆，烘焙店、连锁品牌、联名款和制作体验。"
   },
   {
     "id": "568",
