@@ -48258,9 +48258,6 @@ date: 2026-06-25
 
 본 explainer "한국 대중교통 매너 문화 — 한국 지하철에서 '빌런' 안 되는 법"와 관련된 키친구 가이드 콘텐츠:
 
-- #898 밥 주문·매너 워크플로우 — 5-step + 4 channels
-- #901 한국 MZ 프리미엄 한식 주문·예약·매너 워크플로우 — 5-step + 4채널 + 미슐랭 1~3개월 사전 + 드레스 코드 + 영어 발화
-
 ---
 
 자동 생성: scripts/culturecrosslinkgenerator.py (credit 0·idempotent).

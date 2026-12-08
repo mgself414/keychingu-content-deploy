@@ -17213,54 +17213,6 @@
     "summary_zh": "鱼糕铁板、明太鱼子、白米饭、锅饭、营养饭、芝士炒饭"
   },
   {
-    "id": "898",
-    "slug": "korea-rice-workflow",
-    "title_kr": "밥 주문·매너 워크플로우",
-    "title_en": "Korean Rice Ordering & Etiquette Workflow — From Bunsik Shops to MZ Myeongnan",
-    "category": "A",
-    "tags": [
-      "foreign-tourist",
-      "food",
-      "meta-guide"
-    ],
-    "summary_kr": "5-step + 4 channels",
-    "summary_en": "5-step rice-meal workflow for foreign tourists — ordering, gonggi-bap etiquette and pairing across bunsik chains, MZ, hanjeongsik and home-style channels, with English phrases.",
-    "en_available": true,
-    "cn_available": true,
-    "jp_available": true,
-    "instagram_posted": false,
-    "image": "assets/og/korea-rice-workflow.jpg",
-    "date_published": "2026-06-09",
-    "title_zh": "米饭点餐礼仪流程",
-    "title_ja": "韓食 注文・マナーワークフロー",
-    "summary_ja": "5ステップ＋4チャンネル",
-    "summary_zh": "五步四通道"
-  },
-  {
-    "id": "899",
-    "slug": "korea-rice-channel-comparison",
-    "title_kr": "밥 분식 vs MZ vs 한정식 vs 가정식 비교",
-    "title_en": "Korean Rice for Foreigners: Bunsik vs MZ vs Hanjeongsik vs Gajeongsik",
-    "category": "A",
-    "tags": [
-      "foreign-tourist",
-      "food",
-      "meta-guide"
-    ],
-    "summary_kr": "분식점·체인, MZ 한식당, 한정식, 가정식 백반 네 갈래의 밥집을 가성비·분위기·정통성으로 견주고, 혼자나 데이트 같은 상황별로 먼저 갈 곳을 안내한다.",
-    "summary_en": "Compares four kinds of Korean rice meals (snack-bar chains, MZ-style restaurants, hanjeongsik, home-style baekban) by value, mood and tradition, with picks by situation.",
-    "en_available": true,
-    "cn_available": true,
-    "jp_available": true,
-    "instagram_posted": false,
-    "image": "assets/og/korea-rice-channel-comparison.jpg",
-    "date_published": "2026-06-09",
-    "title_zh": "米饭对比：小吃、MZ、韩定食、家常菜",
-    "title_ja": "韓食 粉食 vs MZ vs 韓定食 vs 家庭料理 比較",
-    "summary_ja": "粉食店・チェーン、MZ世代向け韓食店、韓定食、家庭料理の白飯定食の4タイプをコスパ・雰囲気・伝統度で比較し、場面別のおすすめを示します。",
-    "summary_zh": "对比四类韩式米饭餐厅：小吃店连锁、MZ风韩餐厅、韩定食和家常白饭套餐，从性价比、氛围、传统程度出发，按场景推荐。"
-  },
-  {
     "id": "900",
     "slug": "korea-mz-premium-6types-matrix",
     "title_kr": "한국 MZ 프리미엄 한식 6가지 (Korean Premium Hansik) — 명란 프리미엄·뉴웨이브·미슐랭 라연·밍글스·정식당",
@@ -17284,56 +17236,6 @@
     "title_ja": "韓国MZプレミアム韓食6種 (Korean Premium Hansik) — 高級明太子・ニューウェーブ・ミシュラン ラヨン・ミングルス・ジョンシクダン",
     "summary_ja": "MZ世代に人気の韓国プレミアム韓食6種。高級明太子、ニューウェーブ韓食、モダン韓定食などに加え、ミシュラン掲載のラヨン、ミングルス、ジョンシクダンと、聖水・江南・梨泰院の韓食カフェを紹介します。",
     "summary_zh": "韩国MZ世代追捧的6种高端韩餐：高端明太子、新浪潮韩餐、现代韩定食等，并介绍米其林餐厅罗宴、Mingles、正食堂，以及圣水、江南、梨泰院的韩餐咖啡馆。"
-  },
-  {
-    "id": "901",
-    "slug": "korea-mz-premium-workflow",
-    "title_kr": "한국 MZ 프리미엄 한식 주문·예약·매너 워크플로우",
-    "title_en": "Korean MZ Premium Workflow Guide",
-    "category": "A",
-    "tags": [
-      "foreign-tourist",
-      "food",
-      "mz-premium",
-      "workflow",
-      "meta-guide"
-    ],
-    "summary_kr": "5-step + 4채널 + 미슐랭 1~3개월 사전 + 드레스 코드 + 영어 발화",
-    "summary_en": "5-step + 4 channels + Michelin pre-booking + dress code",
-    "en_available": true,
-    "cn_available": true,
-    "jp_available": true,
-    "instagram_posted": false,
-    "date_published": "2026-06-09",
-    "title_zh": "韩国MZ高端韩餐点餐预约礼仪流程",
-    "title_ja": "韓国MZプレミアム韓食 注文・予約・マナーワークフロー",
-    "summary_ja": "5ステップ、4チャネル、ミシュラン1～3ヶ月前予約、ドレスコード、英語対応。",
-    "summary_zh": "涵盖五步四渠道预订流程，米其林餐厅需提前1-3个月预订，并设有严格的着装要求和英语沟通服务。"
-  },
-  {
-    "id": "902",
-    "slug": "korea-mz-premium-channel-comparison",
-    "title_kr": "한국 MZ 프리미엄 한식 4채널 비교",
-    "title_en": "Korean MZ Premium Venue Comparison",
-    "category": "A",
-    "tags": [
-      "foreign-tourist",
-      "food",
-      "mz-premium",
-      "comparison",
-      "meta-guide"
-    ],
-    "summary_kr": "명란 한식 카페, Bib Gourmand급 뉴웨이브 한식, 미슐랭 1~3스타 파인다이닝, 모던 한정식 네 유형을 분위기와 이용 목적에 따라 견주어 본다.",
-    "summary_en": "Compares four premium Korean dining types: roe-themed hansik cafes, new-wave Korean restaurants at Bib Gourmand level, Michelin-starred fine dining and modern hanjeongsik.",
-    "en_available": true,
-    "cn_available": true,
-    "jp_available": true,
-    "instagram_posted": false,
-    "date_published": "2026-06-09",
-    "title_zh": "韩国MZ高端韩餐4渠道对比",
-    "title_ja": "韓国MZプレミアム韓食4チャンネル比較",
-    "summary_ja": "明太子の韓食カフェ、ビブグルマン級のニューウェーブ韓食、ミシュラン1〜3つ星、モダン韓定食の4タイプを比較し、場面に合う選び方を示します。",
-    "summary_zh": "对比四类MZ高端韩餐：明太子韩餐咖啡馆、必比登级新派韩餐、米其林一至三星餐厅、现代韩定食，帮你按场合选择。"
   },
   {
     "id": "903",
