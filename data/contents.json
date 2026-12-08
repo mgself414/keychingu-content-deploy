@@ -17092,57 +17092,6 @@
     "summary_zh": "5种 + 全州UNESCO + 5色 + 素食·清真"
   },
   {
-    "id": "880",
-    "slug": "korea-bibimbap-workflow",
-    "title_kr": "한국 비빔밥 주문·비비기·페어 워크플로우",
-    "title_en": "Korean Bibimbap Workflow Guide",
-    "category": "A",
-    "tags": [
-      "foreign-tourist",
-      "food",
-      "bibimbap",
-      "workflow",
-      "meta-guide"
-    ],
-    "summary_kr": "5-step + 5채널 + 비비기·고추장 가감 + 영어 발화",
-    "summary_en": "5-step + 5 channels + mixing technique + gochujang adjustment",
-    "en_available": true,
-    "cn_available": true,
-    "jp_available": true,
-    "instagram_posted": false,
-    "image": "assets/og/korea-bibimbap-workflow.jpg",
-    "date_published": "2026-06-09",
-    "title_ja": "韓国ビビンバ 注文・混ぜ方・ペアリングワークフロー",
-    "title_zh": "韩国拌饭点餐拌食搭配流程",
-    "summary_ja": "5ステップ、5チャンネル、混ぜ方・コチュジャン加減、英語対応。",
-    "summary_zh": "5步 + 5个频道 + 拌饭技巧·辣酱加减 + 英语讲解"
-  },
-  {
-    "id": "881",
-    "slug": "korea-bibimbap-channel-comparison",
-    "title_kr": "한국 비빔밥 전주 vs 돌솥 vs 셀프 vs 산채 비교",
-    "title_en": "Korean Bibimbap Venue Comparison",
-    "category": "A",
-    "tags": [
-      "foreign-tourist",
-      "food",
-      "bibimbap",
-      "comparison",
-      "meta-guide"
-    ],
-    "summary_kr": "전주 한옥마을의 전통 비빔밥, 뜨거운 돌솥비빔밥, 직접 비벼 먹는 셀프 비빔밥, 산채·사찰 비빔밥 네 가지를 취향과 식단별로 비교한다.",
-    "summary_en": "Compares four kinds of bibimbap by taste and diet: the traditional bowl in Jeonju Hanok Village, sizzling dolsot, a build-your-own self-serve version, and mountain-vegetable or temple bibimbap.",
-    "en_available": true,
-    "cn_available": true,
-    "jp_available": true,
-    "instagram_posted": false,
-    "date_published": "2026-06-09",
-    "title_ja": "韓国ビビンバ 全州・石焼・セルフ・山菜比較",
-    "title_zh": "韩国拌饭场所比较",
-    "summary_ja": "全州韓屋村の伝統ビビンバ、熱々の石焼ビビンバ、自分で混ぜるセルフビビンバ、山菜・寺院のビビンバ。4タイプを好みや食事制限に合わせて比べます。",
-    "summary_zh": "按口味和饮食习惯对比四种拌饭：全州韩屋村的传统拌饭、滚烫的石锅拌饭、自己动手的自助拌饭，以及山菜与寺院拌饭。"
-  },
-  {
     "id": "882",
     "slug": "korea-jeon-6types-matrix",
     "title_kr": "한국 전 6가지 (Korean Jeon) — 녹두빈대떡·파전·해물파전·감자전·김치전·동그랑땡",
@@ -17166,57 +17115,6 @@
     "title_zh": "韩国煎饼6种 (Korean Jeon) — 绿豆煎饼·葱煎饼·海鲜葱煎饼·土豆煎饼·泡菜煎饼·肉饼",
     "summary_ja": "6種類、広場Vlog #1、雨の日のマッコリペア。",
     "summary_zh": "6种 + 广藏市场vlog #1 + 下雨天米酒搭配"
-  },
-  {
-    "id": "883",
-    "slug": "korea-jeon-workflow",
-    "title_kr": "한국 전 주문·막걸리 페어 워크플로우",
-    "title_en": "Korean Jeon Workflow Guide",
-    "category": "A",
-    "tags": [
-      "foreign-tourist",
-      "food",
-      "jeon",
-      "workflow",
-      "meta-guide"
-    ],
-    "summary_kr": "5-step + 4채널 + 막걸리 6종 + 비 오는 날 정통",
-    "summary_en": "5-step + 4 channels + 6 types of makgeolli + rainy day tradition",
-    "en_available": true,
-    "cn_available": true,
-    "jp_available": true,
-    "instagram_posted": false,
-    "image": "assets/og/korea-jeon-workflow.jpg",
-    "date_published": "2026-06-09",
-    "title_ja": "韓国チヂミ 注文・マッコリペアリングワークフロー",
-    "title_zh": "韩国煎饼点餐米酒搭配流程",
-    "summary_ja": "5ステップ、4チャンネル、マッコリ6種類、雨の日の伝統。",
-    "summary_zh": "5步 + 4个频道 + 6种米酒 + 下雨天传统"
-  },
-  {
-    "id": "884",
-    "slug": "korea-jeon-channel-comparison",
-    "title_kr": "한국 전 광장 vs 전통주점 vs 포장마차 vs 한정식 비교",
-    "title_en": "Korean Jeon Venue Comparison",
-    "category": "A",
-    "tags": [
-      "foreign-tourist",
-      "food",
-      "jeon",
-      "comparison",
-      "meta-guide"
-    ],
-    "summary_kr": "광장시장 빈대떡 골목, 비 오는 날 막걸리와 먹는 전통주점, 포장마차, 명절 동그랑땡이 나오는 한정식 상까지 전을 즐기는 네 곳을 비교한다.",
-    "summary_en": "Compares four ways to enjoy jeon: the bindaetteok alley at Gwangjang Market, traditional pubs for a rainy-day makgeolli, pojangmacha, and holiday tables with donggeurangttaeng.",
-    "en_available": true,
-    "cn_available": true,
-    "jp_available": true,
-    "instagram_posted": false,
-    "date_published": "2026-06-09",
-    "title_ja": "韓国チヂミ 広場・伝統酒場・ポジャンマチャ・韓定食比較",
-    "title_zh": "韩国煎饼场所比较",
-    "summary_ja": "広蔵市場のピンデトッ通り、雨の日にマッコリと楽しむ伝統酒場、ポジャンマチャ、名節のトングランテンが並ぶ韓定食の膳。チヂミを味わう4か所を比べます。",
-    "summary_zh": "对比品尝煎饼的四个去处：广藏市场绿豆煎饼街、雨天配米酒的传统酒馆、路边摊，以及节日里有肉饼的韩定食餐桌。"
   },
   {
     "id": "888",
@@ -17243,52 +17141,6 @@
     "summary_zh": "6种，包括酒店、MZ、解酒、便利店。"
   },
   {
-    "id": "889",
-    "slug": "korea-breakfast-workflow",
-    "title_kr": "아침 식사 주문·매너 워크플로우",
-    "title_en": "Korean Breakfast Ordering & Etiquette Workflow — From Hotel Breakfast to 24h Convenience Stores",
-    "category": "A",
-    "tags": [
-      "foreign-tourist",
-      "food",
-      "meta-guide"
-    ],
-    "summary_kr": "5-step + 4 channels",
-    "summary_en": "5-step breakfast workflow for foreign tourists — time slots, etiquette and reservations across hotel, MZ brunch, hangover-cure soup and convenience-store channels, with English phrases.",
-    "en_available": true,
-    "cn_available": true,
-    "jp_available": true,
-    "instagram_posted": false,
-    "date_published": "2026-06-09",
-    "title_zh": "早餐点餐礼仪流程",
-    "title_ja": "朝食 注文・マナーワークフロー",
-    "summary_ja": "5ステップ、4チャネル。",
-    "summary_zh": "5步，4个渠道。"
-  },
-  {
-    "id": "890",
-    "slug": "korea-breakfast-channel-comparison",
-    "title_kr": "아침 호텔 vs MZ vs 해장 vs 편의점 비교",
-    "title_en": "Korean Breakfast for Foreign Visitors: Hotel vs MZ Brunch vs Haejang-guk vs Convenience Store",
-    "category": "A",
-    "tags": [
-      "foreign-tourist",
-      "food",
-      "meta-guide"
-    ],
-    "summary_kr": "호텔 조식 뷔페, 인스타그램에서 유행하는 브런치 카페, 24시간 해장국집, 편의점과 체인의 간편 아침까지 한국에서 아침을 먹는 네 가지 방법을 비교한다.",
-    "summary_en": "Compares four ways to eat breakfast in Korea: a hotel buffet, trendy brunch cafes, 24-hour haejangguk soup shops, and quick meals from convenience stores and chains.",
-    "en_available": true,
-    "cn_available": true,
-    "jp_available": true,
-    "instagram_posted": false,
-    "date_published": "2026-06-09",
-    "title_zh": "早餐对比：酒店、MZ、解酒餐、便利店",
-    "title_ja": "朝食 ホテル・MZ・ヘジャン・コンビニ比較",
-    "summary_ja": "ホテルの朝食ビュッフェ、SNSで人気のブランチカフェ、24時間営業のヘジャンクク店、コンビニやチェーンの手軽な朝食。韓国での朝食の取り方4つを比べます。",
-    "summary_zh": "对比在韩国吃早餐的四种方式：酒店自助早餐、网红早午餐咖啡馆、24小时营业的醒酒汤店，以及便利店和连锁店的快捷早餐。"
-  },
-  {
     "id": "891",
     "slug": "korea-deopbap-6types-matrix",
     "title_kr": "한국 덮밥 6가지 (Korean Deopbap) — 제육·고등어·명란·임연수·연어·소고기",
@@ -17313,54 +17165,6 @@
     "summary_zh": "辣炒猪肉、青花鱼、明太鱼子、喜之次、三文鱼、牛肉。"
   },
   {
-    "id": "892",
-    "slug": "korea-deopbap-workflow",
-    "title_kr": "덮밥 주문·페어 워크플로우",
-    "title_en": "Korean Deopbap Ordering & Pairing Workflow — From Hansot to Myeongran MZ",
-    "category": "A",
-    "tags": [
-      "foreign-tourist",
-      "food",
-      "meta-guide"
-    ],
-    "summary_kr": "5-step + 4 channels",
-    "summary_en": "5-step deopbap (rice bowl) workflow for foreign tourists — ordering, pairing and lunch-hour tips across chain dosirak, MZ, home-style and hanjeongsik channels, with English phrases.",
-    "en_available": true,
-    "cn_available": true,
-    "jp_available": true,
-    "instagram_posted": false,
-    "image": "assets/og/korea-deopbap-workflow.jpg",
-    "date_published": "2026-06-09",
-    "title_zh": "盖饭点餐搭配流程",
-    "title_ja": "丼物 注文・ペアリングワークフロー",
-    "summary_ja": "5ステップ、4チャネル。",
-    "summary_zh": "5步，4个渠道。"
-  },
-  {
-    "id": "893",
-    "slug": "korea-deopbap-channel-comparison",
-    "title_kr": "덮밥 체인 vs MZ vs 가정식 vs 한정식 비교",
-    "title_en": "Korean Deopbap for Foreign Visitors: Chain vs MZ vs Home-style vs Hanjeongsik",
-    "category": "A",
-    "tags": [
-      "foreign-tourist",
-      "food",
-      "meta-guide"
-    ],
-    "summary_kr": "한솥·본도시락 같은 도시락 체인, 명란과 연어를 올린 한식당, 가정식 백반, 소고기를 올린 한정식 덮밥을 가격과 분위기로 비교한다.",
-    "summary_en": "Compares Korean rice bowls by price and mood: lunchbox chains like Hansot and Bondosirak, restaurants topping rice with pollock roe and salmon, home-style baekban, and beef bowls in hanjeongsik.",
-    "en_available": true,
-    "cn_available": true,
-    "jp_available": true,
-    "instagram_posted": false,
-    "image": "assets/og/korea-deopbap-channel-comparison.jpg",
-    "date_published": "2026-06-09",
-    "title_zh": "盖饭对比：连锁店、MZ、家常菜、韩定食",
-    "title_ja": "丼物 チェーン・MZ・家庭料理・韓定食比較",
-    "summary_ja": "ハンソッやボンドシラクなどの弁当チェーン、明太子やサーモンをのせる韓食店、家庭料理の定食、牛肉をのせる韓定食の丼を価格と雰囲気で比べます。",
-    "summary_zh": "从价格与氛围对比韩国盖饭：韩式快餐便当连锁店、铺明太子和三文鱼的韩餐厅、家常白饭套餐，以及铺牛肉的韩定食盖饭。"
-  },
-  {
     "id": "894",
     "slug": "korea-jjim-6types-matrix",
     "title_kr": "한국 찜 6가지 (Korean Jjim) — 닭찜·갈비찜·아구찜·해물찜·메기찜·찜닭",
@@ -17383,54 +17187,6 @@
     "title_ja": "韓国チム6種 (Korean Jjim) — タッチム・カルビチム・アグチム・海鮮チム・ナマズチム・チムタク",
     "summary_ja": "安東・カルビ・アンコウ・海鮮・ナマズ・LAカルビ",
     "summary_zh": "安东、排骨、鮟鱇鱼、海鲜、鲶鱼、洛杉矶排骨"
-  },
-  {
-    "id": "895",
-    "slug": "korea-jjim-workflow",
-    "title_kr": "찜 주문·매너 워크플로우",
-    "title_en": "Korean Jjim Ordering & Manners Workflow — From Andong Jjimdak to Hanjeongsik Galbijjim",
-    "category": "A",
-    "tags": [
-      "foreign-tourist",
-      "food",
-      "meta-guide"
-    ],
-    "summary_kr": "5-step + 4 channels",
-    "summary_en": "5-step jjim workflow for foreign tourists — ordering, per-platter etiquette, spice-level adjustment and pairing across Andong jjimdak, hanjeongsik, Masan and Jagalchi channels, with English phrases.",
-    "en_available": true,
-    "cn_available": true,
-    "jp_available": true,
-    "instagram_posted": false,
-    "image": "assets/og/korea-jjim-workflow.jpg",
-    "date_published": "2026-06-09",
-    "title_zh": "炖菜点餐礼仪流程",
-    "title_ja": "チム 注文・マナーワークフロー",
-    "summary_ja": "5ステップ＋4チャンネル",
-    "summary_zh": "五步四通道"
-  },
-  {
-    "id": "896",
-    "slug": "korea-jjim-channel-comparison",
-    "title_kr": "찜 안동 vs 한정식 vs 마산 vs 자갈치 비교",
-    "title_en": "Korean Jjim for Foreign Visitors: Andong vs Hanjeongsik vs Masan vs Jagalchi Comparison",
-    "category": "A",
-    "tags": [
-      "foreign-tourist",
-      "food",
-      "meta-guide"
-    ],
-    "summary_kr": "안동찜닭·한정식 갈비찜·마산 아구찜·자갈치 해물찜 네 갈래를 맛과 분위기로 견주고, 혼자·데이트·가족 등 누구와 가느냐에 따라 먼저 고를 곳을 짚어 준다.",
-    "summary_en": "Compares four ways to eat Korean jjim: Andong jjimdak, hanjeongsik galbi-jjim, Masan agu-jjim and Jagalchi seafood jjim, with a first pick for solo diners, dates and families.",
-    "en_available": true,
-    "cn_available": true,
-    "jp_available": true,
-    "instagram_posted": false,
-    "image": "assets/og/korea-jjim-channel-comparison.jpg",
-    "date_published": "2026-06-09",
-    "title_zh": "炖菜对比：安东、韩定食、马山、札嘎其",
-    "title_ja": "チム 安東・韓定食・馬山・チャガルチ比較",
-    "summary_ja": "安東チムタク、韓定食のカルビチム、馬山のアグチム、チャガルチの海鮮チムを比較。一人・デート・家族など場面ごとに最初に選ぶ店の種類を示します。",
-    "summary_zh": "对比四种炖菜去处：安东炖鸡、韩定食炖排骨、马山辣炖鮟鱇鱼、札嘎其海鲜炖，并按独自、约会、家庭给出优先选择。"
   },
   {
     "id": "897",
