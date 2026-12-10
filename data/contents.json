@@ -17074,12 +17074,11 @@
       "foreign-tourist",
       "food",
       "bibimbap",
-      "unesco",
       "matrix",
       "meta-guide"
     ],
-    "summary_kr": "5종 + 전주 UNESCO + 5색 + 채식·할랄",
-    "summary_en": "5 types + Jeonju UNESCO + 5 colors + vegan·halal",
+    "summary_kr": "5종 비교 + 주문·비비기 순서 + 5색 나물 + 식이 안내",
+    "summary_en": "5 types compared + how to order and mix + 5-color namul + dietary notes",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
@@ -17088,8 +17087,8 @@
     "date_published": "2026-06-09",
     "title_ja": "韓国ビビンバ5種 (Korean Bibimbap) — 全州・石焼・セルフ・山菜・海鮮",
     "title_zh": "韩国拌饭5种 (Korean Bibimbap) — 全州·石锅·自助·山菜·海鲜",
-    "summary_ja": "5種類、全州ユネスコ、5色、ベジタリアン・ハラール。",
-    "summary_zh": "5种 + 全州UNESCO + 5色 + 素食·清真"
+    "summary_ja": "5種の比較、注文と混ぜ方、5色ナムル、食事面の案内",
+    "summary_zh": "5种对比 + 点餐与拌法 + 5色拌菜 + 饮食说明"
   },
   {
     "id": "882",
@@ -17104,8 +17103,8 @@
       "matrix",
       "meta-guide"
     ],
-    "summary_kr": "6종 + 광장 vlog #1 + 비 오는 날 막걸리 페어",
-    "summary_en": "6 types + Gwangjang vlog + rainy day makgeolli pairing",
+    "summary_kr": "6종 비교 + 주문·이용 순서 + 막걸리와 곁들이기 + 식이·음주 안내",
+    "summary_en": "6 types compared + how to order + pairing with makgeolli + dietary and drinking notes",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
@@ -17113,32 +17112,32 @@
     "date_published": "2026-06-09",
     "title_ja": "韓国チヂミ6種 (Korean Jeon) — 緑豆チヂミ・ネギチヂミ・海鮮ネギチヂミ・ジャガイモチヂミ・キムチチヂミ・ドングランテン",
     "title_zh": "韩国煎饼6种 (Korean Jeon) — 绿豆煎饼·葱煎饼·海鲜葱煎饼·土豆煎饼·泡菜煎饼·肉饼",
-    "summary_ja": "6種類、広場Vlog #1、雨の日のマッコリペア。",
-    "summary_zh": "6种 + 广藏市场vlog #1 + 下雨天米酒搭配"
+    "summary_ja": "6種の比較、注文の流れ、マッコリとの合わせ方、食事面と飲酒の案内",
+    "summary_zh": "6种对比 + 点餐顺序 + 搭配马格利酒 + 饮食与饮酒说明"
   },
   {
     "id": "888",
     "slug": "korea-breakfast-6types-matrix",
-    "title_kr": "한국 아침 식사 6가지 (Korean Breakfast) — 해장국·호텔 조식·MZ 브런치·편의점",
-    "title_en": "Korean Breakfast: 6 Korean Breakfasts — Haejang-guk, Hotel Breakfast, MZ Brunch, Convenience Store",
+    "title_kr": "한국 아침 식사 6가지 (Korean Breakfast) — 해장국·한식 백반·호텔 조식·브런치·편의점·분식·죽",
+    "title_en": "Korean Breakfast: 6 Korean Breakfasts — Haejang-guk, Hansik Baekban, Hotel Breakfast, Brunch, Convenience Store, Bunsik and Juk",
     "category": "A",
     "tags": [
       "foreign-tourist",
       "food",
       "meta-guide"
     ],
-    "summary_kr": "6 types + 호텔·MZ·해장·편의점",
-    "summary_en": "6 types + 호텔·MZ·해장·편의점",
+    "summary_kr": "6종 비교 + 해장국·한식 백반·호텔·브런치·편의점 + 이용 순서",
+    "summary_en": "6 types compared + haejang-guk, set meals, hotel, brunch, convenience store + how to order",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
     "instagram_posted": false,
     "image": "assets/og/korea-breakfast-6types-matrix.jpg",
     "date_published": "2026-06-09",
-    "title_zh": "韩国早餐6种 (Korean Breakfast) — 醒酒汤·酒店早餐·MZ早午餐·便利店",
-    "title_ja": "韓国の朝食6種 (Korean Breakfast) — ヘジャンクク・ホテル朝食・MZブランチ・コンビニ",
-    "summary_ja": "6種類のホテル・MZ・ヘジャン・コンビニ。",
-    "summary_zh": "6种，包括酒店、MZ、解酒、便利店。"
+    "title_zh": "韩国早餐6种 (Korean Breakfast) — 解酒汤·韩式家常套餐·酒店早餐·早午餐·便利店·小吃·粥",
+    "title_ja": "韓国の朝食6種 (Korean Breakfast) — ヘジャンクク・韓国式定食・ホテル朝食・ブランチ・コンビニ・粉食・粥",
+    "summary_ja": "6種の比較、ヘジャンクク、定食、ホテル、ブランチ、コンビニ、利用の流れ",
+    "summary_zh": "6种对比 + 解酒汤、家常套餐、酒店、早午餐、便利店 + 点餐顺序"
   },
   {
     "id": "891",
@@ -17152,23 +17151,23 @@
       "meta-guide"
     ],
     "summary_kr": "제육·고등어·명란·임연수·연어·소고기",
-    "summary_en": "Six Korean deopbap (rice bowl) types for foreign visitors — jeyuk, mackerel, pollock roe, imyeonsu, salmon and beef — covering lunch MZ favorites plus home-style and chain best value.",
+    "summary_en": "Six Korean deopbap (rice bowl) types for foreign visitors — jeyuk, mackerel, pollock roe, imyeonsu, salmon and beef — with how to order, price ranges and dietary notes.",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
     "instagram_posted": false,
     "image": "assets/og/korea-deopbap-6types-matrix.jpg",
     "date_published": "2026-06-09",
-    "title_zh": "韩国盖饭6种 (Korean Deopbap) — 辣炒猪肉·鲭鱼·明太子·六线鱼·三文鱼·牛肉",
+    "title_zh": "韩国盖饭6种 (Korean Deopbap) — 辣炒猪肉·青花鱼·明太子·Imyeonsu鱼·三文鱼·牛肉",
     "title_ja": "韓国丼6種 (Korean Deopbap) — ジェユク・サバ・明太子・イミョンス・サーモン・牛肉",
     "summary_ja": "チェユク、サバ、ミョルラン、イムヨンス、サーモン、牛肉。",
-    "summary_zh": "辣炒猪肉、青花鱼、明太鱼子、喜之次、三文鱼、牛肉。"
+    "summary_zh": "辣炒猪肉、青花鱼、明太子、Imyeonsu鱼、三文鱼、牛肉。"
   },
   {
     "id": "894",
     "slug": "korea-jjim-6types-matrix",
-    "title_kr": "한국 찜 6가지 (Korean Jjim) — 닭찜·갈비찜·아구찜·해물찜·메기찜·찜닭",
-    "title_en": "Korean Jjim: 6 Types of Jjim — Dakjjim, Galbijjim, Agujjim, Haemuljjim, Meginajjim, Jjimdak",
+    "title_kr": "한국 찜 6가지 (Korean Jjim) — 안동찜닭·갈비찜·아구찜·해물찜·메기찜·LA갈비찜",
+    "title_en": "Korean Jjim: 6 Types of Jjim — Andong Jjimdak, Galbijjim, Agujjim, Haemuljjim, Megijjim, LA Galbijjim",
     "category": "A",
     "tags": [
       "foreign-tourist",
@@ -17176,15 +17175,15 @@
       "meta-guide"
     ],
     "summary_kr": "안동·갈비·아구·해물·메기·LA갈비",
-    "summary_en": "Six Korean jjim types for foreign visitors — dakjjim, galbijjim, agujjim, haemuljjim, meginajjim and LA galbijjim — from spicy-food fandom to hanjeongsik tradition and MZ trends.",
+    "summary_en": "Six Korean jjim types for foreign visitors — Andong jjimdak, galbijjim, agujjim, haemuljjim, megijjim and LA galbijjim — with how to order, price ranges and dietary notes.",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
     "instagram_posted": false,
     "image": "assets/og/korea-jjim-6types-matrix.jpg",
     "date_published": "2026-06-09",
-    "title_zh": "韩国炖菜6种 (Korean Jjim) — 炖鸡·炖排骨·炖鮟鱇·海鲜炖·炖鲶鱼·安东炖鸡",
-    "title_ja": "韓国チム6種 (Korean Jjim) — タッチム・カルビチム・アグチム・海鮮チム・ナマズチム・チムタク",
+    "title_zh": "韩国炖菜6种 (Korean Jjim) — 安东炖鸡·炖排骨·炖鮟鱇·海鲜炖·炖鲶鱼·LA炖排骨",
+    "title_ja": "韓国チム6種 (Korean Jjim) — アンドン風チムタク・カルビチム・アグチム・海鮮チム・ナマズチム・LAカルビチム",
     "summary_ja": "安東・カルビ・アンコウ・海鮮・ナマズ・LAカルビ",
     "summary_zh": "安东、排骨、鮟鱇鱼、海鲜、鲶鱼、洛杉矶排骨"
   },
@@ -17200,7 +17199,7 @@
       "meta-guide"
     ],
     "summary_kr": "어묵철판·명란·공기·솥·영양·치즈볶음",
-    "summary_en": "Six Korean rice dishes for foreign visitors — fishcake griddle rice, pollock roe rice, plain rice, pot rice, nutritious rice and cheese fried rice — value lunch plus MZ trends and hanjeongsik.",
+    "summary_en": "Six Korean rice dishes for foreign visitors — fishcake griddle rice, pollock roe rice, plain rice, pot rice, nutritious rice and cheese fried rice — with how to order, price ranges and dietary notes.",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
@@ -17215,27 +17214,26 @@
   {
     "id": "900",
     "slug": "korea-mz-premium-6types-matrix",
-    "title_kr": "한국 MZ 프리미엄 한식 6가지 (Korean Premium Hansik) — 명란 프리미엄·뉴웨이브·미슐랭 라연·밍글스·정식당",
-    "title_en": "Korean Premium Hansik: 6 MZ-Style Premium Korean Meals — Premium Pollock Roe, New Wave, Michelin Restaurants Layeon, Mingles, Jungsik",
+    "title_kr": "한국 MZ 프리미엄 한식 6가지 (Korean Premium Hansik) — 명란 프리미엄·뉴웨이브 한식·프리미엄 파인다이닝·한식 카페·비빔밥 카페·모던 한정식",
+    "title_en": "Korean Premium Hansik: 6 MZ-Style Premium Korean Meals — Myeongran Premium, New Wave Korean, Premium Fine Dining, Hansik Cafe, Bibimbap Cafe, Modern Hanjeongsik",
     "category": "A",
     "tags": [
       "foreign-tourist",
       "food",
       "mz-premium",
-      "michelin",
       "meta-guide"
     ],
-    "summary_kr": "명란 프리미엄, 뉴웨이브 한식, 모던 한정식 등 MZ 세대가 즐기는 프리미엄 한식 6가지. 미슐랭 레스토랑 라연·밍글스·정식당과 성수·강남·이태원의 한식 카페도 함께 소개한다.",
-    "summary_en": "Six styles of premium Korean food loved by the MZ generation, from pollock roe to new-wave hansik, with Michelin restaurants Layeon, Mingles and Jungsik and hansik cafes in Seongsu.",
+    "summary_kr": "명란 프리미엄·뉴웨이브 한식·파인다이닝·한식 카페·비빔밥 카페·모던 한정식 6종 비교 + 예약·이용 순서 + 가격대·식이 안내",
+    "summary_en": "6 styles compared, from premium myeongran and new-wave Korean to fine dining, hansik cafes, bibimbap cafes and modern hanjeongsik, with booking steps, price ranges and dietary notes",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
     "instagram_posted": false,
     "date_published": "2026-06-09",
-    "title_zh": "韩国MZ高端韩餐6种 (Korean Premium Hansik) — 高端明太子·新浪潮·米其林罗宴·Mingles·正食堂",
-    "title_ja": "韓国MZプレミアム韓食6種 (Korean Premium Hansik) — 高級明太子・ニューウェーブ・ミシュラン ラヨン・ミングルス・ジョンシクダン",
-    "summary_ja": "MZ世代に人気の韓国プレミアム韓食6種。高級明太子、ニューウェーブ韓食、モダン韓定食などに加え、ミシュラン掲載のラヨン、ミングルス、ジョンシクダンと、聖水・江南・梨泰院の韓食カフェを紹介します。",
-    "summary_zh": "韩国MZ世代追捧的6种高端韩餐：高端明太子、新浪潮韩餐、现代韩定食等，并介绍米其林餐厅罗宴、Mingles、正食堂，以及圣水、江南、梨泰院的韩餐咖啡馆。"
+    "title_zh": "韩国MZ高端韩餐6种 (Korean Premium Hansik) — 高端明太子·新浪潮韩餐·高端精致餐厅·韩餐咖啡馆·拌饭咖啡馆·现代韩定食",
+    "title_ja": "韓国MZプレミアム韓食6種 (Korean Premium Hansik) — 高級明太子・ニューウェーブ韓食・プレミアム ファインダイニング・韓食カフェ・ビビンバカフェ・モダン韓定食",
+    "summary_ja": "高級明太子、ニューウェーブ韓食、ファインダイニング、韓食カフェ、ビビンバカフェ、モダン韓定食の6種を比較。予約の流れ、価格帯、食事面の案内つき",
+    "summary_zh": "6种对比：高端明太子、新浪潮韩餐、精致餐厅、韩餐咖啡馆、拌饭咖啡馆、现代韩定食，附预约顺序、价格范围与饮食说明"
   },
   {
     "id": "903",
