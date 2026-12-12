@@ -15388,8 +15388,8 @@
       "ganjeolgot",
       "sub-deep"
     ],
-    "summary_kr": "강릉 정동진·안목해맞이공원, 포항 호미곶 해맞이광장, 울산 간절곶, 영덕해맞이공원, 제주 성산일출봉의 여는 시간·쉬는 날과 지난 해맞이 행사를 한국관광공사 관광정보(TourAPI) 기준으로 정리한 새해 해돋이 가이드다.",
-    "summary_en": "Six places to see the first sunrise of the new year in Korea, with hours and closed days registered in Korea Tourism Organization data, and a note that the 2026-27 sunrise events are not yet registered.",
+    "summary_kr": "강릉 정동진·안목해맞이공원, 포항 호미곶 해맞이광장, 울산 간절곶, 영덕해맞이공원, 제주 성산일출봉의 여는 시간·쉬는 날과 2026-27 간절곶·강릉 해맞이 행사를 한국관광공사 관광정보(TourAPI) 기준으로 정리한 새해 해돋이 가이드다.",
+    "summary_en": "Six places to see the first sunrise of the new year in Korea, with hours and closed days registered in Korea Tourism Organization data, and the Ganjeolgot and Gangneung 2026-27 sunrise events (the others are not yet registered).",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
@@ -15398,8 +15398,8 @@
     "date_published": "2026-06-05",
     "title_ja": "韓国の新年日の出ガイド — 江陵 正東津・アンモク日の出公園、浦項 虎尾串日の出広場、蔚山 艮絶串、盈徳日の出公園、済州 城山日出峰",
     "title_zh": "韩国新年日出指南 — 江陵正东津·Anmok迎日公园，浦项虎尾串迎日广场，蔚山艮绝串，盈德迎日公园，济州城山日出峰",
-    "summary_ja": "正東津、アンモク日の出公園、虎尾串日の出広場、艮絶串、盈徳日の出公園、城山日出峰の開く時間と休みを、韓国観光公社の観光情報(TourAPI)に登録された値でまとめたガイドです。2026-27年の日の出行事はまだ登録されていません。",
-    "summary_zh": "汇集韩国新年看日出的地方: 江陵正东津·Anmok迎日公园、浦项虎尾串迎日广场、蔚山艮绝串、盈德迎日公园、济州城山日出峰。已对照韩国观光公社旅游信息，整理开放时间、休息日与往届活动(2026-27年活动尚未登记)。"
+    "summary_ja": "正東津、アンモク日の出公園、虎尾串日の出広場、艮絶串、盈徳日の出公園、城山日出峰の開く時間と休みを、韓国観光公社の観光情報(TourAPI)に登録された値でまとめたガイドです。2026-27年の行事は艮絶串と江陵が登録済みで、ほかはまだ登録されていません。",
+    "summary_zh": "汇集韩国新年看日出的地方: 江陵正东津·Anmok迎日公园、浦项虎尾串迎日广场、蔚山艮绝串、盈德迎日公园、济州城山日出峰。已对照韩国观光公社旅游信息，整理开放时间、休息日与艮绝串·江陵的2026-27年迎日活动(其余尚未登记)。"
   },
   {
     "id": "751",
