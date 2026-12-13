@@ -1790,29 +1790,6 @@
     "summary_zh": "整理昌德宫后苑、南山、北汉山、德寿宫石墙路、首尔林、雪岳山、内藏山和南怡岛8处赏枫胜地，附红叶由北向南推进的时间表和穿衣建议。"
   },
   {
-    "id": "90",
-    "slug": "winter-illumination",
-    "title_kr": "겨울 일루미네이션·트리·연말 카운트다운 풀가이드",
-    "title_en": "Seoul Winter Illuminations, Christmas Trees & New Year's Eve Countdown",
-    "category": "A",
-    "tags": [
-      "foreigner",
-      "seoul",
-      "regional"
-    ],
-    "summary_kr": "DDP, 청계천, 광화문 광장, 롯데타워, 신촌·홍대, N서울타워 등 서울 겨울 일루미네이션 8곳과 점등 시간, 추위 대비, 12월 31일 카운트다운 인파 요령을 안내한다.",
-    "summary_en": "Eight Seoul winter illumination spots, including DDP, Cheonggyecheon, Lotte Tower and N Seoul Tower, with lighting times, cold-weather gear and tips for the crowded New Year's Eve countdown.",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-14",
-    "title_ja": "冬のイルミネーション・クリスマスツリー・年末カウントダウン完全ガイド",
-    "title_zh": "冬季灯光秀·圣诞树·年末倒计时完全指南",
-    "summary_ja": "DDP、清渓川、光化門広場、ロッテタワー、新村・弘大、Nソウルタワーなど、ソウルの冬のイルミネーション8か所と、点灯時間、防寒対策、12月31日カウントダウンの混雑対策を案内します。",
-    "summary_zh": "介绍DDP、清溪川、光化门广场、乐天塔、新村和弘大、N首尔塔等首尔冬季灯光秀8处，附亮灯时间、防寒准备和12月31日跨年倒计时的人潮应对。"
-  },
-  {
     "id": "129",
     "slug": "naengmyeon",
     "title_kr": "서울 냉면 맛집 가이드",
@@ -4457,35 +4434,6 @@
     "title_zh": "春季樱花完全指南",
     "summary_ja": "漢江公園、大学キャンパス、昌徳宮・昌慶宮、南山などソウルの桜スポット12カ所と、鎮海の余佐川・慶州の普門湖など郊外の4カ所を、地域ごとの見頃とともに紹介します。",
     "summary_zh": "介绍首尔12处赏樱地，包括汉江公园、大学校园、昌德宫与昌庆宫、南山，另有镇海余佐川、庆州普门湖等4处外地樱花地，并说明各地花期。"
-  },
-  {
-    "id": "231",
-    "slug": "winter-illumination-full",
-    "title_kr": "겨울 일루미네이션 축제",
-    "title_en": "Korea Winter Illumination & Festival",
-    "category": "B",
-    "tags": [
-      "foreigner",
-      "winter",
-      "illumination",
-      "cheonggyecheon",
-      "lotte-world",
-      "seoul-botanic",
-      "n-seoul-tower",
-      "seollal",
-      "ski"
-    ],
-    "summary_kr": "청계천 빛초롱, 롯데월드, DDP LED 같은 일루미네이션, 실내 명소, 보신각 타종 등 전통 행사, 스키 같은 외곽 활동까지 한국 겨울 12선과 추가 4곳을 소개한다.",
-    "summary_en": "Twelve Korean winter highlights: illuminations like the Cheonggyecheon lantern festival, Lotte World and DDP, indoor sights, Bosingak bell ringing and ski trips, plus four extras.",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-19",
-    "title_ja": "冬のイルミネーション祭り",
-    "title_zh": "冬季灯光秀庆典",
-    "summary_ja": "清渓川のイルミネーション、ロッテワールド、DDPのLEDなどの光の祭典、屋内スポット、普信閣の除夜の鐘など伝統行事、スキーまで韓国の冬12選と追加の4選を紹介します。",
-    "summary_zh": "介绍韩国冬季12大看点：清溪川灯笼节、乐天世界、DDP灯光等灯光秀，室内景点，普信阁敲钟等传统活动，以及滑雪等郊外活动，另有4处推荐。"
   },
   {
     "id": "232",

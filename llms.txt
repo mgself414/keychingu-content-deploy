@@ -2,10 +2,10 @@
 
 > Comprehensive curated Korea travel guides for foreign MZ travelers, covering 1,200+ topics across 60+ cities (Seoul·Busan·Jeju·Gyeongju·Andong·Jeonju·etc), 4 languages (KR·EN·CN·JP), covering food, culture, K-content, shopping, seasons, transport, sports and practical essentials for solo, couple, family and budget travelers. Updated 2026-12-13.
 
-> Total guides: **1114** | EN: 1114 | CN: 1114 | JP: 1114 | og:image: 1,140 | sitemap URLs: 4,350
+> Total guides: **1112** | EN: 1112 | CN: 1112 | JP: 1112 | og:image: 1,138 | sitemap URLs: 4,342
 
 
-## A (325)
+## A (324)
 
 - [Gangnam Cafe Phase 2 Guide](https://mgself414.github.io/keychingu-content-deploy/content/gangnam-cafe-phase2.en.html): Gangnam Phase 2 cafes — specialty coffee, desserts & atmosphere. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/gangnam-cafe-phase2.html)
 - [Seongsu Pop-Up Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/seongsu.en.html): How to find pop-ups in Seongsu, a district of converted factories, using Instagram, with five-plus-one must-visit spots, a three-hour route, (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seongsu.html)
@@ -16,7 +16,6 @@
 - [Jamsil 1-Day Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/jamsil.en.html): A one-day Jamsil plan combining Lotte World, Lotte World Tower and Seokchon Lake, with Lotte World Mall, Garak Market, Olympic Park, Songrid (Korean: https://mgself414.github.io/keychingu-content-deploy/content/jamsil.html)
 - [Incheon Airport Arrival & City Transfer Complete Guide](https://mgself414.github.io/keychingu-content-deploy/content/incheon-airport.en.html): Incheon Airport arrival: Terminals 1 and 2, currency exchange, four ways into the city (AREX Express, AREX all-stop, airport bus, Kakao T ta (Korean: https://mgself414.github.io/keychingu-content-deploy/content/incheon-airport.html)
 - [Fall Foliage TOP 8 Spots + Season-by-Season Foliage Calendar](https://mgself414.github.io/keychingu-content-deploy/content/autumn-foliage.en.html): Eight autumn foliage spots, from Changdeokgung's rear garden, Namsan and Bukhansan to Seoraksan, Naejangsan and Nami Island, with a calendar (Korean: https://mgself414.github.io/keychingu-content-deploy/content/autumn-foliage.html)
-- [Seoul Winter Illuminations, Christmas Trees & New Year's Eve Countdown](https://mgself414.github.io/keychingu-content-deploy/content/winter-illumination.en.html): Eight Seoul winter illumination spots, including DDP, Cheonggyecheon, Lotte Tower and N Seoul Tower, with lighting times, cold-weather gear  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/winter-illumination.html)
 - [Seoul Makgeolli (막걸리) & Traditional Liquor Intro](https://mgself414.github.io/keychingu-content-deploy/content/seoul-makgeolli.en.html): Learn how makgeolli, yakju, cheongju and soju differ in strength, then taste them at eight Seoul venues: brewery tasting rooms, a traditiona (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-makgeolli.html)
 - [Seoul Yajang (야장) Culture Top 10](https://mgself414.github.io/keychingu-content-deploy/content/seoul-yajang.en.html): Seoul outdoor-seating (yajang) on official values checked Oct 8, 2026: the old ten restaurants had no own pages and are dropped; three liste (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-yajang.html)
 - [Seoul Gangnam Western Food Guide](https://mgself414.github.io/keychingu-content-deploy/content/gangnam-western.en.html): Twelve Gangnam Western restaurants grouped as wine-pairing dining, modern dining, steak and grill, and casual brunch, with advice on linking (Korean: https://mgself414.github.io/keychingu-content-deploy/content/gangnam-western.html)
@@ -37,7 +36,8 @@
 - [Seocho Seorae Maeul Guide](https://mgself414.github.io/keychingu-content-deploy/content/seocho-seorae.en.html): Twelve Seocho places around Seorae Village, home to Korea's largest French community: expat spots, Korean food, bakeries and cafes, and the  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seocho-seorae.html)
 - [SNU Sharosu-gil Guide](https://mgself414.github.io/keychingu-content-deploy/content/snu-sharosu.en.html): Seoul National University and the 1.5 km Sharosu-gil toward Nakseongdae in 12 picks: Korean BBQ, cafes, pubs and campus sites, plus Gwanaksa (Korean: https://mgself414.github.io/keychingu-content-deploy/content/snu-sharosu.html)
 - [Magok Gimpo Airport Guide](https://mgself414.github.io/keychingu-content-deploy/content/magok-gimpo.en.html): Twelve stops from Gimpo Airport transit and duty-free to Seoul Botanic Park, LG Arts Center and Magok's cafes and restaurants. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/magok-gimpo.html)
-  - ... and 295 more
+- [Walkable Seoul — Walking Guide](https://mgself414.github.io/keychingu-content-deploy/content/walkable-seoul.en.html): Why Seoul is a world-class walkable city — Public Transit (Climate Card) + 24/7 Safety + Urban Nature (Bukhansan·Inwangsan) + Yajang nightli (Korean: https://mgself414.github.io/keychingu-content-deploy/content/walkable-seoul.html)
+  - ... and 294 more
 
 ## D (196)
 
@@ -141,7 +141,7 @@
 - [Seoul Free Entry Spots Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/free-entry.en.html): Seoul Free Entry 12-pick — National Museum of Korea (Asia's #1 free) + National Hangul Museum + National Folk Museum + War Memorial of Korea (Korean: https://mgself414.github.io/keychingu-content-deploy/content/free-entry.html)
   - ... and 116 more
 
-## B (117)
+## B (116)
 
 - [Free Night View Spots TOP 10](https://mgself414.github.io/keychingu-content-deploy/content/night-views.en.html): Ten free night-view spots in Seoul, including Eungbongsan, with how to get there and photo tips, plus seasonal picks, night-hiking safety ad (Korean: https://mgself414.github.io/keychingu-content-deploy/content/night-views.html)
 - [Namsan Trail & Night View](https://mgself414.github.io/keychingu-content-deploy/content/namsan.en.html): Namsan Trail walking + N Seoul Tower night view — foreigner 1st-priority night course with Myeongdong/Itaewon access (Korean: https://mgself414.github.io/keychingu-content-deploy/content/namsan.html)
@@ -151,7 +151,6 @@
 - [Gyeongui Line Forest Walk Guide](https://mgself414.github.io/keychingu-content-deploy/content/gyeongui-line-forest.en.html): 6 km Gyeongui Line forest trail — cafes, parks & scenic walks. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/gyeongui-line-forest.html)
 - [Korea Autumn Foliage Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/autumn-foliage-full.en.html): Twelve autumn foliage spots: mountains like Bukhansan, city parks, Changdeokgung's rear garden, Jongmyo and hilltop viewpoints, plus Naejang (Korean: https://mgself414.github.io/keychingu-content-deploy/content/autumn-foliage-full.html)
 - [Korea Spring Cherry Blossom Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/spring-cherry-blossom.en.html): Twelve Seoul cherry blossom spots at Han River parks, university campuses, palaces and Namsan, plus four more such as Jinhae and Gyeongju, w (Korean: https://mgself414.github.io/keychingu-content-deploy/content/spring-cherry-blossom.html)
-- [Korea Winter Illumination & Festival](https://mgself414.github.io/keychingu-content-deploy/content/winter-illumination-full.en.html): Twelve Korean winter highlights: illuminations like the Cheonggyecheon lantern festival, Lotte World and DDP, indoor sights, Bosingak bell r (Korean: https://mgself414.github.io/keychingu-content-deploy/content/winter-illumination-full.html)
 - [Seoul Rooftop Bars Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/rooftop-bars.en.html): Seoul Rooftop Bars 12-pick — The Griffin Bar (Hannam, foreigner #1) + L7 Hotel Hannam + Ichawon Workshop + Banyan Tree Moon Bar (Namsan luxu (Korean: https://mgself414.github.io/keychingu-content-deploy/content/rooftop-bars.html)
 - [Korea Autumn Foliage: Weekly Autumn Foliage Guide — Top Spots from October Week 1 to November Week 4](https://mgself414.github.io/keychingu-content-deploy/content/autumn-foliage-matrix.en.html): Where to see autumn foliage in Korea, week by week from early October to late November — Gangwon mountains first, then Bukhansan, then Seoul (Korean: https://mgself414.github.io/keychingu-content-deploy/content/autumn-foliage-matrix.html)
 - [Korea Spring Cherry Blossom Weekly Chart](https://mgself414.github.io/keychingu-content-deploy/content/cherry-blossom-chart.en.html): Week-by-week cherry blossom chart: Yunjung-ro starts early April, Seoul peaks in week two, Jinhae and Gyeongju in week three, plus night vie (Korean: https://mgself414.github.io/keychingu-content-deploy/content/cherry-blossom-chart.html)
@@ -173,7 +172,8 @@
 - [Korea Language Map: Korean Language Guide for Foreign Visitors — 12 Essentials](https://mgself414.github.io/keychingu-content-deploy/content/korea-language-map.en.html): Twelve Korean-language essentials: learning the 24 Hangul letters in a day, 50 survival phrases, translation apps like Papago, TOPIK and Kin (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-language-map.html)
 - [Korea Emergency and Safety Guide: Where to Turn in a Hurry — 112, 119 and 1330, Finding ER and Pharmacies, Lost Items, Disaster Alerts](https://mgself414.github.io/keychingu-content-deploy/content/korea-emergency-map.en.html): Who to call and where to go in an emergency, in five parts: police 112, fire and ambulance 119 (1339 is for infectious diseases), the 1330 t (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-emergency-map.html)
 - [Korea Entry, Customs & Tax Refund Checklist: Before Departure, On Arrival and Before Leaving, Settled by the Numbers](https://mgself414.github.io/keychingu-content-deploy/content/korea-practical-map.en.html): K-ETA exemption through 2027-12-31 (KRW 10,000), e-Arrival 3 days before arrival, 42 automated-clearance countries, USD 800 duty-free allowa (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-practical-map.html)
-  - ... and 87 more
+- [Seoul Department Store, Mall & Outlet Guide — 12 Places incl. Lotte Main Store, Shinsegae Main Store, The Hyundai Seoul and Starfield COEX Mall](https://mgself414.github.io/keychingu-content-deploy/content/seoul-shopping-mall-map.en.html): Official values checked Oct 21, 2026: Lotte and Shinsegae main stores 10:30–20:00, closed one day a month (dates posted on official pages) · (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-shopping-mall-map.html)
+  - ... and 86 more
 
 ## F (74)
 
@@ -299,7 +299,7 @@
 
 ## Metadata
 
-- **Coverage**: 1114 curated guides as of 2026-12-13
+- **Coverage**: 1112 curated guides as of 2026-12-13
 - **Languages**: KR (full), EN (full), CN (full), JP (full)
 - **Update frequency**: Weekly
 - **Data sources**: Korea Tourism Organization (VisitKorea), Seoul Tourism Foundation (Visit Seoul), Cultural Heritage Administration, UNESCO World Heritage, Korea Open Government License (KOGL), Naver Maps, Reddit r/koreatravel + user curation
