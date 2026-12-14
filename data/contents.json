@@ -8495,31 +8495,6 @@
     "summary_zh": "整理清州12处：直指心体要节与清州古印刷博物馆、秀岩谷、青南台、大清湖，以及每两年9月举办的清州国际工艺双年展，附经五松KTX换乘路线和2天1夜行程。"
   },
   {
-    "id": "412",
-    "slug": "pyeongchang-travel-map",
-    "title_kr": "평창 여행 가이드 (Pyeongchang Travel Map) — 외국인 관광객 평창 동계올림픽·스키 12곳",
-    "title_en": "Pyeongchang Travel Map: Pyeongchang Travel Guide for Foreign Visitors — 12 Picks",
-    "category": "A",
-    "tags": [
-      "foreigner",
-      "pyeongchang",
-      "ski",
-      "non-seoul",
-      "meta-category"
-    ],
-    "summary_kr": "알펜시아·용평·하이원 스키 리조트와 2018 동계올림픽 시설, 대관령 양떼목장, 오대산 월정사, 9월 이효석문화제의 메밀꽃과 평창 한우까지 겨울만이 아닌 평창 12곳을 담았다.",
-    "summary_en": "Twelve Pyeongchang stops beyond winter: Alpensia and Yongpyong ski resorts, Olympic venues, Daegwallyeong sheep ranches, Woljeongsa and September buckwheat flowers; 1.5 hours by KTX.",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-26",
-    "title_ja": "平昌旅行ガイド (Pyeongchang Travel Map) — 外国人観光客向け平昌冬季オリンピック・スキー 12か所",
-    "title_zh": "平昌旅行指南 (Pyeongchang Travel Map) — 外国游客平昌冬奥会·滑雪 12处",
-    "summary_ja": "アルペンシア・龍平・ハイワンのスキーリゾート、2018年冬季五輪の施設、大関嶺の羊牧場、五台山の月精寺、9月の孝石文化祭のそば畑と平昌韓牛まで、冬だけではない平昌12か所です。",
-    "summary_zh": "不只冬天的平昌12处：Alpensia、龙平、High1滑雪场，2018冬奥会场馆，大关岭牧羊场，五台山月精寺，9月孝石文化节的荞麦花和平昌韩牛，首尔乘KTX约1.5小时。"
-  },
-  {
     "id": "413",
     "slug": "taean-travel-map",
     "title_kr": "태안 여행 가이드 (Taean Travel Map) — 외국인 관광객 태안 서해안·안면도 12곳",
@@ -15259,8 +15234,8 @@
       "taebaek",
       "sub-deep"
     ],
-    "summary_kr": "기상청 1991~2020 평년값 눈 일수(1월 울릉도 17.7일·서울 7.1일·부산 1.4일), 대관령 눈꽃축제 2027 1/30~2/9(예정)·태백산·칠갑산 미공고, 덕유산 곤돌라 왕복 대인 25,000원·발왕산 케이블카 왕복 대인 27,000원 등 공식 운영값. 철도 시간·요금은 코레일+ 앱에서 확인.",
-    "summary_en": "KMA 1991–2020 normals for snow days (January: Ulleungdo 17.7, Seoul 7.1, Busan 1.4), Daegwallyeong Snow Festival 2027 Jan 30–Feb 9 (planned), Taebaeksan and Chilgapsan not yet announced, official fares such as Deogyusan gondola round trip 25,000 won and Balwangsan cable car round trip 27,000 won for adults. Check train times and fares in the Korail+ app.",
+    "summary_kr": "기상청 1991~2020 평년값 눈 일수(1월 울릉도 17.7일·서울 7.1일·부산 1.4일), 대관령 눈꽃축제 2027 1/29~2/9(예정)·태백산·칠갑산 미공고, 덕유산 곤돌라 왕복 대인 25,000원·발왕산 케이블카 왕복 대인 27,000원 등 공식 운영값. 철도 시간·요금은 코레일+ 앱에서 확인.",
+    "summary_en": "KMA 1991–2020 normals for snow days (January: Ulleungdo 17.7, Seoul 7.1, Busan 1.4), Daegwallyeong Snow Festival 2027 1/29~2/9 (planned), Taebaeksan and Chilgapsan not yet announced, official fares such as Deogyusan gondola round trip 25,000 won and Balwangsan cable car round trip 27,000 won for adults. Check train times and fares in the Korail+ app.",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
@@ -15268,8 +15243,8 @@
     "date_published": "2026-06-05",
     "title_ja": "韓国で雪を見るならどこへ — 気象庁平年値「雪日数」の地域差、2027雪祭りの発表状況、ゴンドラ・ケーブルカーで登る雪景色スポットと料金",
     "title_zh": "在韩国想看雪去哪里 — 气象厅平年值“降雪日数”的地区差、2027 雪庆典公告状态、缆车赏雪景点与票价",
-    "summary_ja": "気象庁1991~2020年平年値の雪日数(1月：鬱陵島17.7日・ソウル7.1日・釜山1.4日)、大関嶺雪花祭り2027 1/30~2/9(予定)・太白山・七甲山は未発表、徳裕山ゴンドラ往復大人25,000ウォン・発王山ケーブルカー往復大人27,000ウォンなど公式運営値。鉄道の時間・料金はKorail+アプリで確認。",
-    "summary_zh": "气象厅 1991~2020 平年值降雪日数(1月：郁陵岛 17.7 天·首尔 7.1 天·釜山 1.4 天)，大关岭雪花庆典 2027 1/30~2/9(预定)、太白山·七甲山未公布，德裕山缆车往返成人 25,000 韩元·发王山缆车往返成人 27,000 韩元等官方运营值。火车时间与票价请在 Korail+ App 确认。"
+    "summary_ja": "気象庁1991~2020年平年値の雪日数(1月：鬱陵島17.7日・ソウル7.1日・釜山1.4日)、大関嶺雪花祭り2027 1/29~2/9(予定)・太白山・七甲山は未発表、徳裕山ゴンドラ往復大人25,000ウォン・発王山ケーブルカー往復大人27,000ウォンなど公式運営値。鉄道の時間・料金はKorail+アプリで確認。",
+    "summary_zh": "气象厅 1991~2020 平年值降雪日数(1月：郁陵岛 17.7 天·首尔 7.1 天·釜山 1.4 天)，大关岭雪花庆典 2027 1/29~2/9(预定)、太白山·七甲山未公布，德裕山缆车往返成人 25,000 韩元·发王山缆车往返成人 27,000 韩元等官方运营值。火车时间与票价请在 Korail+ App 确认。"
   },
   {
     "id": "748",
@@ -18160,8 +18135,8 @@
   {
     "id": "1039",
     "slug": "korea-gangwon-pyeongchang-olympics",
-    "title_kr": "강원도 평창 + 올림픽 + 대관령",
-    "title_en": "Gangwon Pyeongchang Olympics",
+    "title_kr": "평창 겨울 여행 (2026-27) — 대관령 목장 3곳·발왕산 케이블카·눈꽃축제·송어축제·스키장 3곳, 몇 시까지 얼마인가",
+    "title_en": "Pyeongchang Winter Trip (2026-27) — Three Daegwallyeong Ranches, Balwangsan Cable Car, Snow Festival, Trout Festival, Three Ski Resorts: Hours and Prices",
     "category": "D",
     "tags": [
       "foreign-tourist",
@@ -18170,8 +18145,8 @@
       "pyeongchang",
       "ski"
     ],
-    "summary_kr": "2018 동계올림픽이 열린 평창의 올림픽 시설, 대관령 고원과 양떼목장, 메밀 음식, 용평·휘닉스·알펜시아 스키장을 연중 하루 코스로 안내한다.",
-    "summary_en": "Pyeongchang, home of the 2018 Winter Olympics: Olympic sites, the Daegwallyeong highlands and sheep ranch, buckwheat noodles, and Yongpyong, Phoenix and Alpensia ski resorts.",
+    "summary_kr": "대관령 목장 3곳(겨울 매표 16:00~16:30)·발왕산 케이블카(왕복 27,000원)·평창올림픽기념관·월정사·봉평의 겨울 운영 시간과 요금, 2027 평창송어축제(1/1~1/31)·대관령눈꽃축제(1/29~2/9 예정), 모나용평·휘닉스 평창·알펜시아 2026-27 개장과 리프트 요금, 서울에서 가는 법과 횡계 황태 식당.",
+    "summary_en": "Winter hours and prices for three Daegwallyeong ranches (ticket sales end 16:00~16:30), the Balwangsan cable car (27,000 won round trip), the Pyeongchang Olympic Memorial Hall, Woljeongsa and Bongpyeong; the 2027 Pyeongchang Trout Festival (1/1~1/31) and Daegwallyeong Snow Festival (1/29~2/9, planned); 2026-27 openings and lift prices at Mona Yongpyong, Phoenix Pyeongchang and Alpensia; getting there from Seoul and hwangtae restaurants in Hoenggye.",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
@@ -18179,10 +18154,10 @@
     "image": "assets/og/korea-gangwon-pyeongchang-olympics.jpg",
     "image_credit": "Korea Tourism Organization (공공누리 1유형)",
     "date_published": "2026-06-12",
-    "title_ja": "江原道 平昌オリンピック・大関嶺",
-    "title_zh": "江原道平昌奥运+大关岭",
-    "summary_ja": "2018年冬季オリンピックの舞台・平昌へ。五輪関連施設、大関嶺の高原と羊牧場、そば料理、龍平・フェニックス・アルペンシアのスキー場を案内します。",
-    "summary_zh": "介绍举办2018年冬奥会的平昌：奥运场馆、大关岭高原与牧羊场、荞麦美食，以及龙平、凤凰、阿尔卑西亚滑雪场。"
+    "title_ja": "平昌の冬の旅 (2026-27) — 大関嶺の牧場3か所・発王山ロープウェイ・雪の花祭り・マス祭り・スキー場3か所、何時までいくらか",
+    "title_zh": "平昌冬季旅行 (2026-27) — 大关岭牧场 3 处、发旺山缆车、雪花节、鳟鱼节、滑雪场 3 处,开到几点、多少钱",
+    "summary_ja": "大関嶺の牧場3か所(冬のチケット販売は16:00~16:30まで)・発王山ロープウェイ(往復27,000ウォン)・平昌オリンピック記念館・月精寺・蓬坪の冬の営業時間と料金、2027年平昌マス祭り(1/1~1/31)・大関嶺雪の花祭り(1/29~2/9予定)、モナ龍平・フェニックス平昌・アルペンシアの2026-27シーズン開業とリフト料金、ソウルからの行き方と横渓のファンテ食堂。",
+    "summary_zh": "大关岭 3 处牧场(冬季售票到 16:00~16:30)、发旺山缆车(往返 27,000 韩元)、平昌奥运纪念馆、月精寺、蓬坪的冬季开放时间与费用;2027 平昌鳟鱼节(1/1~1/31)、大关岭雪花节(1/29~2/9,预定);Mona Yongpyong、凤凰平昌、Alpensia 2026-27 开业与缆车票价;从首尔怎么去,以及横溪的黄太鱼餐厅。"
   },
   {
     "id": "1040",

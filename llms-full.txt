@@ -1,6 +1,6 @@
-# KeyChinGu — Full Content Catalog (2026-12-13)
+# KeyChinGu — Full Content Catalog (2026-12-14)
 
-> Full content catalog of KeyChinGu Korea travel guides for foreign tourists. Curated by KeyChinGu (@keychingu.korea). Languages: KR (full) + EN/CN/JP (published). Coverage: 60+ cities across food, culture, K-content, shopping, seasons, transport, sports and practical essentials. Updated 2026-12-13.
+> Full content catalog of KeyChinGu Korea travel guides for foreign tourists. Curated by KeyChinGu (@keychingu.korea). Languages: KR (full) + EN/CN/JP (published). Coverage: 60+ cities across food, culture, K-content, shopping, seasons, transport, sports and practical essentials. Updated 2026-12-14.
 
 ---
 
@@ -7081,7 +7081,7 @@ A. 고석정, 직탕폭포, 삼부연폭포, 은하수교, 노동당사, 철새�
 
 2026년 12월 6일 기준으로 2026-27 시즌 리프트 요금을 공식 페이지에 시즌 표기와 함께 올린 곳은 곤지암과 오크밸리 두 곳이다. 비발디파크는 요금표를 올렸지만 표에 시즌 표기가 없다. 엘리시안 강촌은 2026-12-01에 본 공식 페이지에 2026·2027년 날짜가 붙은 요금표를 올렸고, 지산은 요금 페이지가 리뉴얼 중이라 요금을 적지 못했다. 개장 날짜를 확정해 공지한 곳은 다섯 곳 중 두 곳이다. 비발디파크는 2026년 11월 27일(금), 엘리시안 강촌은 2026년 11월 28일(토)에 연다(11월 25일 공식 공지 확인). 곤지암은 개장 시기를 "12월 중"이라고 밝혔다가 2026년 12월 9일 공지로 개장 준비가 늦어지고 있다고 알렸고, 지산·오크밸리도 개장 날짜를 공지하지 않았다(2026년 12월 11일 기준).
 
-평창 등 강원 스키장은 #412 평창 여행 가이드와 #424 한국 겨울 여행 가이드에 있다.
+평창 등 강원 스키장은 #1039 평창 여행 가이드와 #424 한국 겨울 여행 가이드에 있다.
 
 ---
 
@@ -7197,7 +7197,6 @@ A. 곤지암·오크밸리·비발디파크·엘리시안 강촌은 장비 렌�
 
 ## 🔗 관련 콘텐츠
 
-- #412 평창 여행 가이드
 - #424 한국 겨울 여행 가이드
 - #1432 한국 온천 마을·온천 여행 가이드
 
@@ -20687,7 +20686,7 @@ ISSUE 04 · #1319 · 2026-08-22
 ## 🔗 이어서 보기
 
 - #1317 서울 한파 생존 가이드 — 그날 아침 무엇을 입고 나가나
-- #747 눈 보러 가는 곳 12선 — 강원도·산 원정 버전 · #412 평창·스키
+- #747 눈 보러 가는 곳 12선 — 강원도·산 원정 버전 · #1039 평창·스키
 - #37 경복궁 · #38 북촌 · #1316 궁궐의 밤 — 궁궐 축 상세
 - #745 서울 일루미네이션 12선 — 눈 없는 겨울밤
 
