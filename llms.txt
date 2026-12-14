@@ -2,7 +2,7 @@
 
 > Comprehensive curated Korea travel guides for foreign MZ travelers, covering 1,200+ topics across 60+ cities (Seoul·Busan·Jeju·Gyeongju·Andong·Jeonju·etc), 4 languages (KR·EN·CN·JP), covering food, culture, K-content, shopping, seasons, transport, sports and practical essentials for solo, couple, family and budget travelers. Updated 2026-12-14.
 
-> Total guides: **1111** | EN: 1111 | CN: 1111 | JP: 1111 | og:image: 1,137 | sitemap URLs: 4,338
+> Total guides: **1110** | EN: 1110 | CN: 1110 | JP: 1110 | og:image: 1,136 | sitemap URLs: 4,334
 
 
 ## A (323)
@@ -209,7 +209,7 @@
 - [Gwangjang Market (광장시장) Full Guide for Foreigners](https://mgself414.github.io/keychingu-content-deploy/content/gwangjang-food.en.html): Eight Gwangjang Market food stops compared, from three mung bean pancake stalls to mayak gimbap, beef tartare, hotteok and night stalls, plu (Korean: https://mgself414.github.io/keychingu-content-deploy/content/gwangjang-food.html)
   - ... and 44 more
 
-## G (44)
+## G (43)
 
 - [K-Drama Filming Spots Tour](https://mgself414.github.io/keychingu-content-deploy/content/kdrama.en.html): Filming locations by drama, with addresses, directions and photo tips for recreating scenes, plus visiting etiquette and where to buy drama  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kdrama.html)
 - [K-POP Fan Ultimate Guide](https://mgself414.github.io/keychingu-content-deploy/content/kpop-fan.en.html): A K-POP fan guide: the big four agency buildings including HYBE, official and fan shop merchandise, fan signings and music shows, K-POP cafe (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kpop-fan.html)
@@ -241,7 +241,7 @@
 - [Korea K-content OTT Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/kcontent-ott-deep.en.html): Twelve ways to watch Korean content: global services like Netflix, homegrown platforms such as TVING and Wavve, YouTube, caption settings, d (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kcontent-ott-deep.html)
 - [Korea Sports Tourism Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/sports-tourism-deep.en.html): Twelve ways to watch sports in Korea: KBO baseball, K League football, KBL basketball, V-League volleyball and esports, with guides, hotels  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/sports-tourism-deep.html)
 - [Korea Jazz and Blues Festival Guide: Gwacheon Jazz Picnic, Gunsan Craft Beer & Blues Festival, Yuseong Jazz & Beer Festa, Suwon Jazz Festival, and Gapyeong Jara Island](https://mgself414.github.io/keychingu-content-deploy/content/jazz-blues-sub-deep.en.html): Dates, hours, fees and lineups of 4 outdoor jazz and blues festivals held in 2026, plus Jara Island, home of a jazz festival, from Korea Tou (Korean: https://mgself414.github.io/keychingu-content-deploy/content/jazz-blues-sub-deep.html)
-  - ... and 14 more
+  - ... and 13 more
 
 ## E (36)
 
@@ -299,7 +299,7 @@
 
 ## Metadata
 
-- **Coverage**: 1111 curated guides as of 2026-12-14
+- **Coverage**: 1110 curated guides as of 2026-12-14
 - **Languages**: KR (full), EN (full), CN (full), JP (full)
 - **Update frequency**: Weekly
 - **Data sources**: Korea Tourism Organization (VisitKorea), Seoul Tourism Foundation (Visit Seoul), Cultural Heritage Administration, UNESCO World Heritage, Korea Open Government License (KOGL), Naver Maps, Reddit r/koreatravel + user curation

@@ -15686,8 +15686,8 @@
   {
     "id": "773",
     "slug": "k-kpop-merchandise-shopping",
-    "title_kr": "한국 K-pop 굿즈 쇼핑 10선",
-    "title_en": "Korea K-pop Merchandise Shopping Top 10",
+    "title_kr": "서울 K-pop 앨범·굿즈 사는 법 (2026년 12월) — 위드뮤·케이타운포유·케이팝 스퀘어·광야@서울 8곳",
+    "title_en": "Where to Buy K-pop Albums and Merch in Seoul (December 2026) — 8 Stores: Withmuu, Ktown4u, K-Pop Square, KWANGYA@SEOUL",
     "category": "F",
     "tags": [
       "foreign",
@@ -15695,17 +15695,17 @@
       "shopping",
       "kpop"
     ],
-    "summary_kr": "HYBE·SM·JYP·YG 4대 기획사 굿즈 매장부터 명동·강남·홍대의 굿즈 거리, Weverse 같은 온라인몰, 콘서트 굿즈까지 K-pop 굿즈 쇼핑 10선.",
-    "summary_en": "Ten K-pop merchandise picks: official stores of the HYBE, SM, JYP and YG agencies, goods shops in Myeongdong, Gangnam and Hongdae, online shops like Weverse, and concert merchandise.",
+    "summary_kr": "서울에서 K-pop 앨범과 공식 굿즈를 사는 매장 8곳(위드뮤 홍대·명동·잠실, 뮤직플랜트, 케이타운포유 코엑스·인사동, 케이팝 스퀘어 홍대, 광야@서울)의 위치와 영업시간, 앨범 가격 예, 특전·럭키드로우 공지 읽는 법, 즉시 환급 조건(15,000원 이상 100만 원 미만)을 2026-12-14 확인 값으로 정리했다.",
+    "summary_en": "Eight Seoul stores for K-pop albums and official merch (Withmuu Hongdae, Myeongdong and Jamsil, Musicplant, Ktown4u COEX and Insadong, K-Pop Square Hongdae, KWANGYA@SEOUL): locations and hours, album price examples, how to read pre-order benefit and lucky draw notices, and immediate tax refund rules (15,000 to under 1,000,000 won), checked 2026-12-14.",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
     "instagram_posted": false,
     "date_published": "2026-06-06",
-    "title_ja": "K-POPグッズショッピング10選",
-    "title_zh": "韩国K-pop周边购物10精选",
-    "summary_ja": "K-POPグッズショッピング10選。HYBE・SM・JYP・YGの4大事務所のショップ、明洞・江南・弘大のグッズ店、Weverseなどのオンライン、コンサートグッズまで紹介します。",
-    "summary_zh": "K-pop周边购物10选：HYBE、SM、JYP、YG四大经纪公司门店，明洞、江南、弘大的周边店，Weverse等线上商店，以及演唱会周边。"
+    "title_ja": "ソウルでK-POPアルバム・グッズを買う方法(2026年12月)——Withmuu・Ktown4u・K-Pop Square・KWANGYA@SEOUL 8店",
+    "title_zh": "首尔K-pop专辑·周边购买指南(2026年12月)——Withmuu·Ktown4u·K-Pop Square·KWANGYA@SEOUL 8家店",
+    "summary_ja": "ソウルでK-POPアルバムと公式グッズを買える8店(Withmuu弘大・明洞・蚕室、Musicplant、Ktown4u COEX・仁寺洞、K-Pop Square弘大、KWANGYA@SEOUL)の場所と営業時間、アルバム価格の例、予約特典・ラッキードローの告知の読み方、即時還付の条件(15,000ウォン以上100万ウォン未満)を2026-12-14確認値でまとめた。",
+    "summary_zh": "首尔购买K-pop专辑和官方周边的8家店(Withmuu弘大·明洞·蚕室、Musicplant、Ktown4u COEX·仁寺洞、K-Pop Square弘大、KWANGYA@SEOUL)的位置与营业时间、专辑价格示例、预购特典与幸运抽奖公告的看法、即时退税条件(15,000韩元以上、未满100万韩元),2026-12-14确认。"
   },
   {
     "id": "774",
@@ -19361,32 +19361,6 @@
     "title_zh": "外国游客安国·益善·延南胡同选品店7选",
     "summary_ja": "アンゴク・イクソン・ヨンナム・サムチョン・インサ・ソチョン・ソンスの路地裏セレクトショップ7選",
     "summary_zh": "安国、益善、延南、三清、仁寺、西村、圣水街巷7家选品店"
-  },
-  {
-    "id": "1089",
-    "slug": "korea-kpop-goods-shopping",
-    "title_kr": "한국 굿즈 쇼핑 (BTS·NCT·K-content)",
-    "title_en": "Korea K-Goods Shopping (BTS·NCT·K-content) Foreign Guide",
-    "category": "G",
-    "tags": [
-      "foreign-tourist",
-      "kpop",
-      "bts",
-      "meta-guide"
-    ],
-    "summary_kr": "한국 굿즈 7선 + BTS·NCT·K-drama·K-beauty·K-stationery",
-    "summary_en": "Korea goods 7 + BTS·NCT·K-drama·K-beauty·K-stationery",
-    "en_available": true,
-    "cn_available": true,
-    "jp_available": true,
-    "instagram_posted": false,
-    "image": "",
-    "image_credit": "",
-    "date_published": "2026-06-14",
-    "title_ja": "韓国グッズショッピング (BTS・NCT・K-content)",
-    "title_zh": "外国游客韩国周边商品购物 (BTS·NCT·K-内容)",
-    "summary_ja": "韓国グッズ7選 + BTS・NCT・K-drama・K-beauty・K-stationery",
-    "summary_zh": "韩国7大周边商品精选：BTS、NCT、K-drama、K-beauty、K-stationery"
   },
   {
     "id": "1090",
