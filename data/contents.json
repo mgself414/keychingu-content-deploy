@@ -5074,29 +5074,6 @@
     "summary_zh": "外国人夜景Instagram打卡首选的12处地点：汉南的The Griffin、L7酒店、南山的悦榕庄月光酒吧、蚕室86层的SIGNIEL酒店、汝矣岛的康莱德酒店、江南的JW万豪酒店、洲际酒店、DDP屋顶、JBC钟阁以及弘大Case·Knoll。"
   },
   {
-    "id": "261",
-    "slug": "photo-booths",
-    "title_kr": "한국 사진관 인생네컷 풀가이드",
-    "title_en": "Korea Photo Booths Life4Cuts Full Guide",
-    "category": "G",
-    "tags": [
-      "foreigner",
-      "hanbok-photo",
-      "k-wedding"
-    ],
-    "summary_kr": "한국 세계 1번지 인생네컷 culture 12선 — 인생네컷(Life Four Cuts·4000원 4컷)·포토이즘·하루필름·셀픽스·모노맨션·포토매틱 + 셀프 스튜디오·한복 사진관(북촌·인사동·경복궁)·K-Wedding(청담·강남)",
-    "summary_en": "Korea Photo Booths Life4Cuts 12-pick — Life Four Cuts (4,000won/4 photos, Korea's #1) + Photoism + Harufilm + Selpix + Monomansion (B&W concept) + Photomatic + Self Studio (Gangnam/Hongdae/Itaewon, 30-50K won/1h) + Hanbok photo studios (Bukchon/Insadong/Gyeongbokgung) + K-Wedding studios (Cheongdam/Gangnam) + Profile photo + Foreigner-friendly photo studios",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-20",
-    "title_ja": "韓国写真館・人生4カット完全ガイド",
-    "title_zh": "韩国照相馆人生四格全攻略",
-    "summary_ja": "韓国、世界一の「人生4カット」文化12選 — 人生4カット（4000ウォンで4カット）・フォトイズム・ハルフィルム・セルピックス・モノマンション・フォトマティック ＋セルフスタジオ・韓服写真館（北村・仁寺洞・景福宮）・K-ウェディング（清潭・江南）。",
-    "summary_zh": "韩国全球第一的“人生四格”文化12选，包括人生四格（Life Four Cuts，4000韩元4张）、Photoism、Harufilm、Selpix、Monomansion、Photomatic等自助摄影棚，以及北村、仁寺洞、景福宫的韩服照相馆和清潭、江南的K-Wedding婚纱摄影。"
-  },
-  {
     "id": "262",
     "slug": "pet-friendly",
     "title_kr": "서울 펫 친화 풀가이드",
@@ -9330,29 +9307,28 @@
   {
     "id": "447",
     "slug": "photo-studio-selfie",
-    "title_kr": "사진관 셀카 스튜디오 심층 가이드",
-    "title_en": "Photo Studio·Selfie·Visa Photo Deep Dive",
+    "title_kr": "서울 한국식 증명·프로필 사진 찍는 법 (2026년 12월) — 홍대·명동·압구정 사진관 9곳, 값·예약·여권용 주의",
+    "title_en": "How to Get a Korean-Style ID or Profile Photo in Seoul (December 2026) — 9 Studios in Hongdae, Myeongdong and Apgujeong: Prices, Booking, Passport Cautions",
     "category": "E",
     "tags": [
       "foreigner",
-      "hanbok-photo",
-      "insadong",
-      "bukchon",
+      "hongdae",
+      "myeongdong",
       "gangnam",
       "mz",
       "instagram"
     ],
-    "summary_kr": "인생네컷과 셀카 스튜디오, 비자·여권용 증명사진, 한복 사진, 청담의 럭셔리 스튜디오까지 외국인을 위한 사진관 12곳을 정리하고 가격대와 영어 응대 등 자주 하는 실수를 짚는다.",
-    "summary_en": "Twelve photo studio picks: Life Four Cuts booths and selfie studios, visa and passport photos, hanbok portraits and luxury studios in Cheongdam, with prices, English service and common mistakes.",
+    "summary_kr": "서울 사진관 9곳(포토바이·레코디드·오디티모드 등 홍대 6곳, 명동 1곳, 압구정 2곳)의 위치·영업시간·예약 방법, 업체 누리집에 공개된 값(증명사진 30,000원부터, 셀프 사진관 50,000~60,000원), 보정한 사진을 여권에 쓸 때의 규정을 2026-12-14 확인 값으로 정리했다.",
+    "summary_en": "Nine Seoul photo studios (Studio Photobi, Recorded, odt.mode and others in Hongdae, plus Myeongdong and Apgujeong): locations, hours and booking, prices published on studio websites (ID photos from 30,000 won, self-photo studios 50,000 to 60,000 won), and the rules on retouched photos for passports, checked 2026-12-14.",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
     "jp_available": true,
     "date_published": "2026-05-26",
-    "title_ja": "写真館・セルフ写真館徹底解説",
-    "title_zh": "外国游客照相自拍馆深度体验",
-    "summary_ja": "人生ネコットやセルフ写真館、ビザ・パスポート用の証明写真、韓服写真、清潭の高級スタジオまで、外国人向け写真館12か所を紹介。価格帯や英語対応などよくある失敗も解説。",
-    "summary_zh": "整理12家适合外国游客的照相馆：人生四格照与自拍馆、签证护照证件照、韩服写真和清潭的高端影棚，并介绍价位、英语服务等常见误区。"
+    "title_ja": "ソウルで韓国式の証明写真・プロフィール写真を撮る方法(2026年12月)——弘大・明洞・狎鴎亭の写真館9か所、料金・予約・パスポート用の注意",
+    "title_zh": "在首尔拍韩式证件照·形象照(2026年12月)——弘大·明洞·狎鸥亭9家照相馆的价格、预约与护照用注意事项",
+    "summary_ja": "ソウルの写真館9か所(弘大のStudio Photobi・Recorded・odt.modeなど、明洞・狎鴎亭)の場所・営業時間・予約方法、公式サイトで公開された料金(証明写真30,000ウォンから、セルフ写真館50,000~60,000ウォン)、補正した写真をパスポートに使うときの規定を2026-12-14確認値でまとめた。",
+    "summary_zh": "整理首尔9家照相馆(弘大的Studio Photobi、Recorded、odt.mode等,以及明洞、狎鸥亭)的位置、营业时间与预约方式,官网公开的价格(证件照30,000韩元起,自助照相馆50,000~60,000韩元),以及修图照片用于护照时的规定,2026-12-14确认。"
   },
   {
     "id": "449",

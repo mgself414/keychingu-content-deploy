@@ -1,8 +1,8 @@
 # KeyChinGu — Korea Travel Guides for Foreign Tourists
 
-> Comprehensive curated Korea travel guides for foreign MZ travelers, covering 1,200+ topics across 60+ cities (Seoul·Busan·Jeju·Gyeongju·Andong·Jeonju·etc), 4 languages (KR·EN·CN·JP), covering food, culture, K-content, shopping, seasons, transport, sports and practical essentials for solo, couple, family and budget travelers. Updated 2026-12-14.
+> Comprehensive curated Korea travel guides for foreign MZ travelers, covering 1,200+ topics across 60+ cities (Seoul·Busan·Jeju·Gyeongju·Andong·Jeonju·etc), 4 languages (KR·EN·CN·JP), covering food, culture, K-content, shopping, seasons, transport, sports and practical essentials for solo, couple, family and budget travelers. Updated 2026-12-15.
 
-> Total guides: **1110** | EN: 1110 | CN: 1110 | JP: 1110 | og:image: 1,136 | sitemap URLs: 4,334
+> Total guides: **1109** | EN: 1109 | CN: 1109 | JP: 1109 | og:image: 1,135 | sitemap URLs: 4,330
 
 
 ## A (323)
@@ -209,7 +209,7 @@
 - [Gwangjang Market (광장시장) Full Guide for Foreigners](https://mgself414.github.io/keychingu-content-deploy/content/gwangjang-food.en.html): Eight Gwangjang Market food stops compared, from three mung bean pancake stalls to mayak gimbap, beef tartare, hotteok and night stalls, plu (Korean: https://mgself414.github.io/keychingu-content-deploy/content/gwangjang-food.html)
   - ... and 44 more
 
-## G (43)
+## G (42)
 
 - [K-Drama Filming Spots Tour](https://mgself414.github.io/keychingu-content-deploy/content/kdrama.en.html): Filming locations by drama, with addresses, directions and photo tips for recreating scenes, plus visiting etiquette and where to buy drama  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kdrama.html)
 - [K-POP Fan Ultimate Guide](https://mgself414.github.io/keychingu-content-deploy/content/kpop-fan.en.html): A K-POP fan guide: the big four agency buildings including HYBE, official and fan shop merchandise, fan signings and music shows, K-POP cafe (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kpop-fan.html)
@@ -218,7 +218,6 @@
 - [Korea Arts Performance Guide](https://mgself414.github.io/keychingu-content-deploy/content/arts-performance.en.html): Korea arts·performance·cinema fan 12-pick — Seoul Arts Center (Hangaram Art Museum complex) + LG Arts Center Magok 2022 + Sejong Center + Da (Korean: https://mgself414.github.io/keychingu-content-deploy/content/arts-performance.html)
 - [Korea Baseball KBO Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/korea-baseball.en.html): KBO ballparks in Seoul, the capital area and other cities, including Jamsil, Gocheok, Incheon and Sajik, covering cheering culture, chicken  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-baseball.html)
 - [Busan International Film Festival and Centum City·Old Downtown — 7 Spots: Busan Cinema Center, Spa Land, Art Museum, Movie Museum, Hours and Fares](https://mgself414.github.io/keychingu-content-deploy/content/busan-biff.en.html): The basics of the Busan International Film Festival (1st edition in 1996, 31st edition 2026-10-06 to 15, regular screenings 10,000 won, seat (Korean: https://mgself414.github.io/keychingu-content-deploy/content/busan-biff.html)
-- [Korea Photo Booths Life4Cuts Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/photo-booths.en.html): Korea Photo Booths Life4Cuts 12-pick — Life Four Cuts (4,000won/4 photos, Korea's #1) + Photoism + Harufilm + Selpix + Monomansion (B&W conc (Korean: https://mgself414.github.io/keychingu-content-deploy/content/photo-booths.html)
 - [Watching a Lotte Giants Game at Sajik Baseball Stadium in Busan — Busan Metro Line 3 Sajik Station Exit 1, and General Sale Opens at 2 p.m., Two Weeks Before the Series: How to Buy Tickets, On-Site Sales, Carry-In Rules and the Reconstruction Plan, Plus Basketball at Sajik Indoor Gymnasium in Winter](https://mgself414.github.io/keychingu-content-deploy/content/busan-sajik.en.html): For travelers who want to watch a Lotte Giants game at Sajik Baseball Stadium in Busan: Metro Line 3 Sajik Station Exit 1, member booking an (Korean: https://mgself414.github.io/keychingu-content-deploy/content/busan-sajik.html)
 - [Korea Webtoon & Manhwa Fan Guide](https://mgself414.github.io/keychingu-content-deploy/content/webtoon-mania.en.html): Korea Webtoon 12-pick (world's #1 webtoon nation) — Naver Webtoon HQ Bundang + Kakao Page HQ Pangyo + Bucheon Manhwa Museum + Manhwabang (Ho (Korean: https://mgself414.github.io/keychingu-content-deploy/content/webtoon-mania.html)
 - [BTS Fan Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/bts-fan.en.html): Eleven places for BTS fans: the HYBE building exterior, BT21 stores, Banpo Hangang Park and members' hometowns Busan, Daegu and Gwangju, wit (Korean: https://mgself414.github.io/keychingu-content-deploy/content/bts-fan.html)
@@ -241,7 +240,8 @@
 - [Korea K-content OTT Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/kcontent-ott-deep.en.html): Twelve ways to watch Korean content: global services like Netflix, homegrown platforms such as TVING and Wavve, YouTube, caption settings, d (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kcontent-ott-deep.html)
 - [Korea Sports Tourism Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/sports-tourism-deep.en.html): Twelve ways to watch sports in Korea: KBO baseball, K League football, KBL basketball, V-League volleyball and esports, with guides, hotels  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/sports-tourism-deep.html)
 - [Korea Jazz and Blues Festival Guide: Gwacheon Jazz Picnic, Gunsan Craft Beer & Blues Festival, Yuseong Jazz & Beer Festa, Suwon Jazz Festival, and Gapyeong Jara Island](https://mgself414.github.io/keychingu-content-deploy/content/jazz-blues-sub-deep.en.html): Dates, hours, fees and lineups of 4 outdoor jazz and blues festivals held in 2026, plus Jara Island, home of a jazz festival, from Korea Tou (Korean: https://mgself414.github.io/keychingu-content-deploy/content/jazz-blues-sub-deep.html)
-  - ... and 13 more
+- [Korea Musical Theater Guide: Daehangno (Daehangno Arts Theater, Daehangno Free Theater, Daehangno TOM), Blue Square, Charlotte Theater, Sejong Center, Chungmu Arts Center, Seoul Arts Center, and the Daegu International Musical Festival](https://mgself414.github.io/keychingu-content-deploy/content/musical-ai-subtitle-deep.en.html): Seat counts, closed days and parking fees of 3 Daehangno theaters and 5 large Seoul venues, plus the 2026 Daegu International Musical Festiv (Korean: https://mgself414.github.io/keychingu-content-deploy/content/musical-ai-subtitle-deep.html)
+  - ... and 12 more
 
 ## E (36)
 
@@ -257,7 +257,7 @@
 - [Seoul Hotel Spa & Wellness Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/hotel-spa-wellness.en.html): Seoul hotel spas at Banyan Tree, Shilla's Guerlain, Signiel and Four Seasons, with day passes for non-guests and booking tips, set beside a  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/hotel-spa-wellness.html)
 - [Korea Korean Medicine·Herbal Pharmacy·Traditional Medicine Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/korean-medicine.en.html): Korean medicine for visitors: foreigner-friendly clinics like Kyung Hee, Gyeongdong Market herb stalls and Cheongdam herbal spas, with Engli (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korean-medicine.html)
 - [K-Beauty Hair Salon Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/k-beauty-salon.en.html): Twelve K-beauty hair salons, from big chains such as Juno Hair and Chahong to trendy shops in Cheongdam and Hongdae and English-friendly opt (Korean: https://mgself414.github.io/keychingu-content-deploy/content/k-beauty-salon.html)
-- [Photo Studio·Selfie·Visa Photo Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/photo-studio-selfie.en.html): Twelve photo studio picks: Life Four Cuts booths and selfie studios, visa and passport photos, hanbok portraits and luxury studios in Cheong (Korean: https://mgself414.github.io/keychingu-content-deploy/content/photo-studio-selfie.html)
+- [How to Get a Korean-Style ID or Profile Photo in Seoul (December 2026) — 9 Studios in Hongdae, Myeongdong and Apgujeong: Prices, Booking, Passport Cautions](https://mgself414.github.io/keychingu-content-deploy/content/photo-studio-selfie.en.html): Nine Seoul photo studios (Studio Photobi, Recorded, odt.mode and others in Hongdae, plus Myeongdong and Apgujeong): locations, hours and boo (Korean: https://mgself414.github.io/keychingu-content-deploy/content/photo-studio-selfie.html)
 - [Gym·Fitness·Boxing Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/gym-fitness-boxing.en.html): Twelve places to work out in Seoul, from gym chains and hotel fitness centers in Gangnam, Hongdae and Itaewon to boxing gyms and taekwondo o (Korean: https://mgself414.github.io/keychingu-content-deploy/content/gym-fitness-boxing.html)
 - [Korea Tea·Tea Ceremony·Teahouse Experience Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/tea-ceremony-deep.en.html): Eleven tea places and experiences in Korea, from traditional teas of Boseong, Hadong and Jeju to tea rooms, hanok teahouses in Bukchon and S (Korean: https://mgself414.github.io/keychingu-content-deploy/content/tea-ceremony-deep.html)
 - [K-Beauty Procedure·Risk·Recovery Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/kbeauty-risk-recovery.en.html): What to know before a K-Beauty procedure, in 12 items: recovery time and risks for skin, cosmetic surgery, dental and Korean medicine treatm (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kbeauty-risk-recovery.html)
@@ -299,7 +299,7 @@
 
 ## Metadata
 
-- **Coverage**: 1110 curated guides as of 2026-12-14
+- **Coverage**: 1109 curated guides as of 2026-12-15
 - **Languages**: KR (full), EN (full), CN (full), JP (full)
 - **Update frequency**: Weekly
 - **Data sources**: Korea Tourism Organization (VisitKorea), Seoul Tourism Foundation (Visit Seoul), Cultural Heritage Administration, UNESCO World Heritage, Korea Open Government License (KOGL), Naver Maps, Reddit r/koreatravel + user curation

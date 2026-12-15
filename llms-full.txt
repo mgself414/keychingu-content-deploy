@@ -1,6 +1,6 @@
-# KeyChinGu — Full Content Catalog (2026-12-14)
+# KeyChinGu — Full Content Catalog (2026-12-15)
 
-> Full content catalog of KeyChinGu Korea travel guides for foreign tourists. Curated by KeyChinGu (@keychingu.korea). Languages: KR (full) + EN/CN/JP (published). Coverage: 60+ cities across food, culture, K-content, shopping, seasons, transport, sports and practical essentials. Updated 2026-12-14.
+> Full content catalog of KeyChinGu Korea travel guides for foreign tourists. Curated by KeyChinGu (@keychingu.korea). Languages: KR (full) + EN/CN/JP (published). Coverage: 60+ cities across food, culture, K-content, shopping, seasons, transport, sports and practical essentials. Updated 2026-12-15.
 
 ---
 
@@ -10663,7 +10663,7 @@ ISSUE 04 · #1397 · 2026-09-22 · korea-first-timer 시리즈 ㊿
 
 ## 🔗 Related
 
-- #1296 한복 대여 절차판(이 편의 고궁 버전) · #82 잠실 1일 풀공략 · #232 서울 가족 자녀 가이드 · #1370 경주 신라 한복 · #261 인생네컷 사진관 · #1394 한국 휴대전화 번호가 없다면
+- #1296 한복 대여 절차판(이 편의 고궁 버전) · #82 잠실 1일 풀공략 · #232 서울 가족 자녀 가이드 · #1370 경주 신라 한복 · #447 인생네컷 사진관 · #1394 한국 휴대전화 번호가 없다면
 
 ---
 
@@ -26024,7 +26024,7 @@ QR은 24시간이 지나면 만료된다. 촬영 그 자리에서 QR을 스캔�
 ## 🔗 Related
 
 - korea-first-timer 시리즈: #1270 한국 키오스크 주문 가이드(화면 표기 규약의 기준 편) · 시내버스 타는 법 · 배달앱 실사용
-- 같은 주제 다른 각도: #261 포토부스 소개(브랜드·요금 개요) · #1170 네컷사진 문화(왜 한국인이 찍는가)
+- 같은 주제 다른 각도: #447 포토부스 소개(브랜드·요금 개요) · #1170 네컷사진 문화(왜 한국인이 찍는가)
 - 결제 심층: #527 한국 결제 시스템 deep dive — 소액권·해외카드 이슈
 
 ## 🏷 Tags
