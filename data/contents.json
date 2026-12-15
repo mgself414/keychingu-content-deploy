@@ -5006,23 +5006,23 @@
   {
     "id": "258",
     "slug": "solo-travel",
-    "title_kr": "서울 솔로 여행자 풀가이드",
-    "title_en": "Seoul Solo Travel Full Guide",
+    "title_kr": "서울 혼자 여행 실전 (2026-27 겨울) — 무료 도보 해설·따릉이 1시간 1,000원·수·토 밤까지 여는 박물관, 혼자 먹기와 도움 창구",
+    "title_en": "Solo Travel in Seoul (Winter 2026-27) — Free Walking Tours, Seoul Bike at 1,000 Won an Hour, Museums Open Late on Wed and Sat, Eating Alone and Where to Get Help",
     "category": "H",
     "tags": [
       "foreigner"
     ],
-    "summary_kr": "한국 세계 1번지 1인 친화 도시 12선 — 1인 한식·1인 BBQ·이찌멘·코인노래방(500원 1곡)·1인 PC방·1인 영화관 CGV 골드·1인 카페·캡슐호텔·1인 게스트하우스·솔로 한강 자전거·솔로 등산·외국인 안전 1번지",
-    "summary_en": "Korea Solo Travel 12-pick (world's #1 solo-friendly city) — 1-person Korean food + 1-person BBQ (Gangnam/Jamsil/Hongdae) + Ichimen/Ichiran + Coin Noraebang (500won/song, foreigner vlog #1) + 1-person PC bang + 1-person cinema CGV Gold + 1-person cafe + Capsule hotel (Hongdae/Gangnam) + 1-person guesthouse + Solo Han River cycling + Solo hiking + Korea's #1 safe city",
+    "summary_kr": "서울도보해설관광(무료, 3일 전 예약), 따릉이 비회원 일일권(1시간 1,000원), 국립중앙박물관·국립현대미술관 등 무료·저가 문화 시설의 겨울 운영시간, 고깃집 2인분 방침, 1330·112·119·관광안내센터를 2026-12-15 확인 값으로 정리했다.",
+    "summary_en": "Seoul Walking Tours (free, book 3 days ahead), Ttareungyi bike day passes (1,000 won an hour), winter hours for free and low-cost spots like the National Museum of Korea and MMCA, the two-portion rule at BBQ places, and the 1330, 112, 119 and tourist center help lines, checked 2026-12-15.",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
     "jp_available": true,
     "date_published": "2026-05-20",
-    "title_ja": "ソウルひとり旅完全ガイド",
-    "title_zh": "首尔独自旅行全攻略",
-    "summary_ja": "韓国、世界一のソロフレンドリー都市12選 — 一人韓食・一人焼肉・イチメン・コインカラオケ（1曲500ウォン）・一人PCバン・一人映画館CGVゴールド・一人カフェ・カプセルホテル・一人ゲストハウス・ソロ漢江サイクリング・ソロ登山・外国人にとって安全な国。",
-    "summary_zh": "韩国全球第一的12个单人友好城市，提供单人韩餐、烧烤、一兰拉面、投币练歌房、单人网吧、CGV Gold影院、单人咖啡馆、胶囊酒店、单人旅馆、独自汉江骑行和登山。这里也是外国人最安全的城市。"
+    "title_ja": "ソウルひとり旅の実践(2026-27冬)——無料の徒歩解説、タルンイ1時間1,000ウォン、水・土は夜まで開く博物館、ひとりで食べるコツと困ったときの窓口",
+    "title_zh": "首尔独自旅行实战(2026-27冬季)——免费徒步解说、公共自行车1小时1,000韩元、周三·周六开到晚上的博物馆、一个人吃饭与求助渠道",
+    "summary_ja": "ソウル徒歩解説観光(無料、3日前までに予約)、タルンイ非会員1日券(1時間1,000ウォン)、国立中央博物館・国立現代美術館など無料・低料金の文化施設の冬の営業時間、焼肉店の2人前ルール、1330・112・119・観光案内センターを2026-12-15確認値でまとめた。",
+    "summary_zh": "整理首尔徒步解说观光(免费,提前3天预约)、公共自行车非会员日票(1小时1,000韩元)、国立中央博物馆·国立现代美术馆等免费与低价文化设施的冬季开放时间、烤肉店两人份规矩,以及1330·112·119·旅游咨询中心,2026-12-15确认。"
   },
   {
     "id": "259",
@@ -6788,31 +6788,6 @@
     "title_zh": "首尔情侣旅行指南 (Seoul Couple Map) — 外国游客情侣·蜜月·浪漫 12处",
     "summary_ja": "カップルや新婚旅行向けのソウル12か所を紹介。Nソウルタワーとロッテタワーの夜景、漢江デート、北村・益善洞の韓屋、高級レストラン、南怡島に加え、1泊の夜景コースも載せています。",
     "summary_zh": "为情侣和新婚夫妇整理首尔12个去处：N首尔塔与乐天塔夜景、汉江约会、北村和益善洞韩屋、高档餐厅及南怡岛，并附一晚夜景路线。"
-  },
-  {
-    "id": "342",
-    "slug": "seoul-solo",
-    "title_kr": "서울 혼자 여행 가이드 (Seoul Solo Map) — 외국인 솔로·1인 자유여행 12곳",
-    "title_en": "Seoul Solo Map: Seoul Solo and 1-Person Independent Travel Guide for Foreign Visitors — 12 Picks",
-    "category": "H",
-    "tags": [
-      "foreigner",
-      "jjimjilbang",
-      "trekking",
-      "24h",
-      "meta-traveler"
-    ],
-    "summary_kr": "혼자 여행하는 사람을 위한 서울 12곳. 광장시장·명동·이태원의 1인 식사, 북한산·인왕산 트레킹, 찜질방과 편의점, 박물관과 궁궐, 1인 카페를 담았다.",
-    "summary_en": "Twelve Seoul picks for solo travelers: eating alone at Gwangjang, Myeongdong and Itaewon, Bukhansan and Inwangsan hikes, jjimjilbang and convenience stores, museums, palaces and solo-friendly cafes.",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-21",
-    "title_ja": "ソウル一人旅ガイド (Seoul Solo Map) — 外国人観光客向けソロ・1人自由旅行 12か所",
-    "title_zh": "首尔独自旅行指南 (Seoul Solo Map) — 外国游客独行·1人自由行 12处",
-    "summary_ja": "一人旅向けのソウル12か所。広蔵市場・明洞・梨泰院でのひとり食事、北漢山・仁王山のトレッキング、チムジルバンとコンビニ、博物館と宮殿、ひとりカフェを紹介します。",
-    "summary_zh": "为独自旅行者整理首尔12个去处：广藏市场、明洞、梨泰院的一人餐，北汉山、仁王山徒步，汗蒸房与便利店，博物馆、宫殿和一人咖啡馆。"
   },
   {
     "id": "343",
