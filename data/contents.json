@@ -7225,30 +7225,29 @@
   {
     "id": "359",
     "slug": "tea-ceremony",
-    "title_kr": "한국 전통 차 다도 심층 가이드",
-    "title_en": "Korea Traditional Tea & Ceremony Deep Dive",
+    "title_kr": "서울에서 한국 다도 체험하기 (2026-27 겨울) — 은평 다락방 3,000원 잎차 체험·운현궁 다도 클래스·영어 티 클래스, 녹차 등급 읽는 법",
+    "title_en": "Korean Tea Ceremony in Seoul (Winter 2026-27) — 3,000-Won Leaf Tea Class at Eunpyeong Darakbang, Unhyeongung Tea Class, an English Tea Class and How to Read Green Tea Grades",
     "category": "D",
     "tags": [
       "foreigner",
       "tea",
       "tea-ceremony",
       "osulloc",
-      "wellness",
-      "insadong",
-      "bukchon",
-      "hanbang"
+      "jeju",
+      "templestay",
+      "hanok"
     ],
-    "summary_kr": "제주 오설록 티 뮤지엄과 보성·하동 녹차밭, 북촌·서촌 한옥 다실, 인사동 다도 체험까지 한국 전통 차와 다도를 즐기는 11곳과 영어 가능 체험 정보를 정리했다.",
-    "summary_en": "Eleven places for Korean tea and tea ceremony: the O'sulloc Tea Museum on Jeju, Boseong and Hadong tea fields, hanok tearooms in Bukchon and Seochon, and English-friendly Insadong classes.",
+    "summary_kr": "은평한옥마을 다락방(화~일 5회, 30분, 3,000원, 한국어 진행), 운현궁 다도 원데이 클래스(12/25 16:00, 25,000원), 영어로 진행하는 히숨, 조계사 템플스테이 차 프로그램, 오설록 티뮤지엄과 우전·세작·중작·대작 뜻을 2026-12-15 확인 값으로 정리했다.",
+    "summary_en": "Eunpyeong Hanok Village Darakbang (Tue-Sun, 5 sessions, 30 min, 3,000 won, in Korean), the Unhyeongung tea class (Dec 25 16:00, 25,000 won), English-language Heesum, Jogyesa temple stay tea programs, the Osulloc Tea Museum and what ujeon, sejak, jungjak and daejak mean, checked 2026-12-15.",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
     "jp_available": true,
     "date_published": "2026-05-24",
-    "title_ja": "韓国伝統茶道 深掘りガイド",
-    "title_zh": "韩国传统茶与茶道深度探索",
-    "summary_ja": "済州のオソルロック・ティーミュージアム、宝城・河東の茶畑、北村・西村の韓屋茶室、仁寺洞の茶道体験まで、韓国の伝統茶と茶道を楽しむ11か所を紹介。英語対応の体験情報も載せています。",
-    "summary_zh": "整理11个体验韩国传统茶与茶道的地方：济州Osulloc茶博物馆、宝城和河东茶园、北村与西村韩屋茶室、仁寺洞茶道体验，并介绍可用英语的项目。"
+    "title_ja": "ソウルで韓国の茶道を体験する(2026-27冬)——恩平タラクバン3,000ウォンの茶体験、雲峴宮の茶道クラス、英語のティークラス、緑茶の等級の読み方",
+    "title_zh": "在首尔体验韩国茶道(2026-27冬季)——恩平Darakbang 3,000韩元泡茶体验、云岘宫茶道课、英语茶课,以及绿茶等级怎么看",
+    "summary_ja": "恩平韓屋村タラクバン(火~日5回、30分、3,000ウォン、韓国語)、雲峴宮の茶道ワンデークラス(12/25 16:00、25,000ウォン)、英語で行うヒスム、曹渓寺テンプルステイの茶プログラム、オソルロック ティーミュージアム、雨前・細雀・中雀・大雀の意味を2026-12-15確認値でまとめた。",
+    "summary_zh": "整理恩平韩屋村Darakbang(周二至周日5场,30分钟,3,000韩元,韩语进行)、云岘宫茶道一日课(12/25 16:00,25,000韩元)、用英语授课的Heesum、曹溪寺寺院寄宿茶课程、O'sulloc茶博物馆,以及雨前·细雀·中雀·大雀的含义,2026-12-15确认。"
   },
   {
     "id": "495",
@@ -10427,36 +10426,6 @@
     "title_zh": "职场就业兼职实习攻略",
     "summary_zh": "为想在韩国工作的外国人整理12项信息，涵盖签证与资格、求职平台、兼职与实习、职场礼仪和劳动法律。",
     "summary_ja": "韓国で働きたい外国人向けに、ビザと資格、求人プラットフォーム、アルバイトとインターン、職場マナーと法律の情報を12項目で整理しました。"
-  },
-  {
-    "id": "505",
-    "slug": "tea-ceremony-deep",
-    "title_kr": "한국 차 다도 찻집 체험 심층 가이드",
-    "title_en": "Korea Tea·Tea Ceremony·Teahouse Experience Deep Dive",
-    "category": "E",
-    "tags": [
-      "foreigner",
-      "tea",
-      "tea-ceremony",
-      "osulloc",
-      "jeju",
-      "boseong",
-      "hadong",
-      "insadong",
-      "bukchon",
-      "wellness"
-    ],
-    "summary_kr": "보성·하동·제주의 한국 전통 차와 정통 다실, 북촌·삼청 한옥 찻집, 인사동 다도 체험까지 한국 차 문화를 11곳으로 소개한다.",
-    "summary_en": "Eleven tea places and experiences in Korea, from traditional teas of Boseong, Hadong and Jeju to tea rooms, hanok teahouses in Bukchon and Samcheong, and tea ceremony in Insadong.",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-27",
-    "title_ja": "韓国茶・茶道・茶屋体験深掘り",
-    "title_zh": "韩国茶道茶馆体验深度探索",
-    "summary_zh": "介绍11处韩国茶文化体验，从宝城、河东、济州的传统茶，到传统茶室、北村和三清的韩屋茶馆，再到仁寺洞茶道体验。",
-    "summary_ja": "保城・河東・済州の伝統茶、茶室、北村・三清の韓屋カフェ、仁寺洞の茶道体験まで、韓国の茶文化を11か所で紹介します。"
   },
   {
     "id": "507",
