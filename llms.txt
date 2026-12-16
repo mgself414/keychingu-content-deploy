@@ -2,7 +2,7 @@
 
 > Comprehensive curated Korea travel guides for foreign MZ travelers, covering 1,200+ topics across 60+ cities (Seoul·Busan·Jeju·Gyeongju·Andong·Jeonju·etc), 4 languages (KR·EN·CN·JP), covering food, culture, K-content, shopping, seasons, transport, sports and practical essentials for solo, couple, family and budget travelers. Updated 2026-12-16.
 
-> Total guides: **1100** | EN: 1100 | CN: 1100 | JP: 1100 | og:image: 1,126 | sitemap URLs: 4,294
+> Total guides: **1099** | EN: 1099 | CN: 1099 | JP: 1099 | og:image: 1,125 | sitemap URLs: 4,290
 
 
 ## A (323)
@@ -243,7 +243,7 @@
 - [7 Seoul Clubs — 4 Techno and House in Itaewon, 2 Hip-hop and Live in Hongdae, 1 EDM in Cheongdam](https://mgself414.github.io/keychingu-content-deploy/content/k-club-edm-cluster.en.html): 4 techno and house clubs in Itaewon (Cakeshop, Volnost, FAUST, Soap Seoul), NB2 and Club FF near Sangsu Station, and LION SUPER CLUB in Cheo (Korean: https://mgself414.github.io/keychingu-content-deploy/content/k-club-edm-cluster.html)
   - ... and 10 more
 
-## E (34)
+## E (33)
 
 - [Personal Color & Beauty Consulting](https://mgself414.github.io/keychingu-content-deploy/content/personal-color.en.html): Why personal color analysis is so popular in Korea, where to get one in Seoul, how to book, what the session involves, and how to use your r (Korean: https://mgself414.github.io/keychingu-content-deploy/content/personal-color.html)
 - [Korea K-beauty Spa Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/kbeauty-spa-full.en.html): Ten Korean beauty stops: Myeongdong cosmetics, Olive Young, Amorepacific HQ and flagships, duty-free, jjimjilbang spas, massage and personal (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kbeauty-spa-full.html)
@@ -262,10 +262,9 @@
 - [K-Beauty Procedure·Risk·Recovery Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/kbeauty-risk-recovery.en.html): What to know before a K-Beauty procedure, in 12 items: recovery time and risks for skin, cosmetic surgery, dental and Korean medicine treatm (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kbeauty-risk-recovery.html)
 - [8 Temple Stays Outside Seoul — Tongdosa, Beopjusa, Magoksa, Daeheungsa, Woljeongsa and Golgulsa Have English Programs; Bongjeongsa and Seonamsa Book in Korean](https://mgself414.github.io/keychingu-content-deploy/content/temple-experience-deep.en.html): 8 temple stays outside Seoul where you spend a night in a mountain temple. For Tongdosa, Beopjusa, Magoksa, Daeheungsa, Woljeongsa and Golgu (Korean: https://mgself414.github.io/keychingu-content-deploy/content/temple-experience-deep.html)
 - [Korea Travel Health Guide — Where to Go When It's Not an Emergency: Out of Prescription Meds, Toothache, Lost Contacts, Morning-After Pill, Struggling Mentally — Numbers by Counter and Links to Detailed Guides](https://mgself414.github.io/keychingu-content-deploy/content/pharmacy-healthcare.en.html): A hub of counters for non-emergency health problems: if your prescription runs out, get a new one at a clinic (search the active ingredient  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/pharmacy-healthcare.html)
-- [Korea Oriental·Traditional Medicine Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/oriental-medicine-deep.en.html): A twelve-part tour of Korean traditional medicine: hospitals for foreign patients, acupuncture, herbal remedies, beauty and family care, con (Korean: https://mgself414.github.io/keychingu-content-deploy/content/oriental-medicine-deep.html)
 - [Korea Taekwondo·Martial Arts Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/taekwondo-martial-arts.en.html): Twelve places to learn taekwondo and traditional martial arts in Korea: Kukkiwon, the Muju Taekwondowon, hapkido, kumdo, taekkyeon, camps, f (Korean: https://mgself414.github.io/keychingu-content-deploy/content/taekwondo-martial-arts.html)
 - [Korea Perfume Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/perfume-deep.en.html): Twelve ways to choose perfume in Korea: homegrown brands, luxury and premium labels, duty-free shops, drugstores, boutiques and fragrance-ma (Korean: https://mgself414.github.io/keychingu-content-deploy/content/perfume-deep.html)
-- [Korea Hanbang Korean Medicine Top 12 Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/hanbang-clinic-deep.en.html): Twelve places for Korean medicine, from herbal medicine markets and Gangnam clinics to hospitals and visitor experiences, with common mistak (Korean: https://mgself414.github.io/keychingu-content-deploy/content/hanbang-clinic-deep.html)
+- [Getting Korean Medicine (Hanbang) Treatment in Seoul as a Visitor (2026-27) — Jaseng Gangnam International Clinic, Kyung Hee Korean Medicine Hospital, Posted Chuna and Pharmacopuncture Prices, Booking, Insurance and Safety](https://mgself414.github.io/keychingu-content-deploy/content/hanbang-clinic-deep.en.html): Jaseng Gangnam's international clinic (closed weekends, WhatsApp), Kyung Hee Korean Medicine Hospital's English line, Kyung Hee Univ. Hospit (Korean: https://mgself414.github.io/keychingu-content-deploy/content/hanbang-clinic-deep.html)
 - [Golf in Korea — 4 Capital-Region Courses Foreigners Can Play as Non-Members: Official Green Fees, Caddie and Cart (October 2026)](https://mgself414.github.io/keychingu-content-deploy/content/golf-round-deep.en.html): Golf rounds in Korea on official fee tables checked Oct 8, 2026, four courses: Pine Creek (Anseong, public) October weekday 180,000–215,000  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/golf-round-deep.html)
 - [Korea Winter Jjimjilbang Hot Spring Top 9](https://mgself414.github.io/keychingu-content-deploy/content/jjimjilbang-winter.en.html): Winter jjimjilbang and hot springs rewritten on official values (Oct 12, 2026) — Riverside Spa Land (Seoul, 24h), Supsok Hanbang Land (06:30 (Korean: https://mgself414.github.io/keychingu-content-deploy/content/jjimjilbang-winter.html)
 - [Getting Medical Care and Treatment in Korea — Registered Institutions, Medical Visas, the Medical Korea Support Center, and Disputes](https://mgself414.github.io/keychingu-content-deploy/content/k-medical-overview.en.html): No hospital picks, just the public systems: the Medical Korea registration lookup, medical visas C-3-3 and G-1-10, the Medical Korea Support (Korean: https://mgself414.github.io/keychingu-content-deploy/content/k-medical-overview.html)
@@ -275,7 +274,8 @@
 - [9 Day-Pass Gyms and Workouts in Seoul — Train for Just One Day in Hongdae, Itaewon, Gangnam, and Seongsu](https://mgself414.github.io/keychingu-content-deploy/content/k-fitness-gym-cluster.en.html): 6 gyms, 2 climbing gyms, and 1 K-pop dance studio near Hongik Univ. Station, Itaewon, Gangnam Station, and Seongsu where you pay only a one- (Korean: https://mgself414.github.io/keychingu-content-deploy/content/k-fitness-gym-cluster.html)
 - [Half a Day at Yuseong Hot Springs in Daejeon — A Free Foot Bath, How to Choose Among Three Public Baths, How to Take a Hot Spring Bath as Yuseong-gu Explains It, Getting to Yuseong Hot Spring Station on Line 1](https://mgself414.github.io/keychingu-content-deploy/content/korea-daejeon-yuseong-hot-springs.en.html): How to spend half a day at Yuseong hot springs in Daejeon. It relays the Yuseong hot spring water written on the Yuseong-gu website and in K (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-daejeon-yuseong-hot-springs.html)
 - [Seoul Gyeongui Forest Park 1-Day Course Foreign Guide](https://mgself414.github.io/keychingu-content-deploy/content/seoul-gyeongui-park-1day.en.html): A seven-stop day along the 6 km Gyeongui Line Forest Park, a former rail line closed in 2016, linking cafes, workshops, walks and night view (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-gyeongui-park-1day.html)
-  - ... and 4 more
+- [Korea Ceramic·Craft Class 5 Foreign Guide](https://mgself414.github.io/keychingu-content-deploy/content/korea-ceramic-craft-class-5.en.html): Hongdae Yeonnam Itaewon Gyeongju Icheon ceramic·craft 5 spots (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-ceramic-craft-class-5.html)
+  - ... and 3 more
 
 ## I (16)
 
@@ -299,7 +299,7 @@
 
 ## Metadata
 
-- **Coverage**: 1100 curated guides as of 2026-12-16
+- **Coverage**: 1099 curated guides as of 2026-12-16
 - **Languages**: KR (full), EN (full), CN (full), JP (full)
 - **Update frequency**: Weekly
 - **Data sources**: Korea Tourism Organization (VisitKorea), Seoul Tourism Foundation (Visit Seoul), Cultural Heritage Administration, UNESCO World Heritage, Korea Open Government License (KOGL), Naver Maps, Reddit r/koreatravel + user curation
