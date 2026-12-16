@@ -2,10 +2,10 @@
 
 > Comprehensive curated Korea travel guides for foreign MZ travelers, covering 1,200+ topics across 60+ cities (Seoul·Busan·Jeju·Gyeongju·Andong·Jeonju·etc), 4 languages (KR·EN·CN·JP), covering food, culture, K-content, shopping, seasons, transport, sports and practical essentials for solo, couple, family and budget travelers. Updated 2026-12-16.
 
-> Total guides: **1098** | EN: 1098 | CN: 1098 | JP: 1098 | og:image: 1,124 | sitemap URLs: 4,286
+> Total guides: **1092** | EN: 1092 | CN: 1092 | JP: 1092 | og:image: 1,118 | sitemap URLs: 4,262
 
 
-## A (323)
+## A (322)
 
 - [Gangnam Cafe Phase 2 Guide](https://mgself414.github.io/keychingu-content-deploy/content/gangnam-cafe-phase2.en.html): Gangnam Phase 2 cafes — specialty coffee, desserts & atmosphere. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/gangnam-cafe-phase2.html)
 - [Seongsu Pop-Up Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/seongsu.en.html): How to find pop-ups in Seongsu, a district of converted factories, using Instagram, with five-plus-one must-visit spots, a three-hour route, (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seongsu.html)
@@ -37,9 +37,9 @@
 - [SNU Sharosu-gil Guide](https://mgself414.github.io/keychingu-content-deploy/content/snu-sharosu.en.html): Seoul National University and the 1.5 km Sharosu-gil toward Nakseongdae in 12 picks: Korean BBQ, cafes, pubs and campus sites, plus Gwanaksa (Korean: https://mgself414.github.io/keychingu-content-deploy/content/snu-sharosu.html)
 - [Magok Gimpo Airport Guide](https://mgself414.github.io/keychingu-content-deploy/content/magok-gimpo.en.html): Twelve stops from Gimpo Airport transit and duty-free to Seoul Botanic Park, LG Arts Center and Magok's cafes and restaurants. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/magok-gimpo.html)
 - [Walkable Seoul — Walking Guide](https://mgself414.github.io/keychingu-content-deploy/content/walkable-seoul.en.html): Why Seoul is a world-class walkable city — Public Transit (Climate Card) + 24/7 Safety + Urban Nature (Bukhansan·Inwangsan) + Yajang nightli (Korean: https://mgself414.github.io/keychingu-content-deploy/content/walkable-seoul.html)
-  - ... and 293 more
+  - ... and 292 more
 
-## D (192)
+## D (190)
 
 - [Korea 7-Day Complete Guide for Foreigners](https://mgself414.github.io/keychingu-content-deploy/content/seoul-7day-guide.en.html): Optimal 7-day Korea itinerary for first-time foreign visitors. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-7day-guide.html)
 - [K-pop Fan 1-Day Complete Itinerary Guide](https://mgself414.github.io/keychingu-content-deploy/content/kpop-fan-day-tour.en.html): Perfect 1-day K-pop fan itinerary — label districts, shrines & merch shops. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kpop-fan-day-tour.html)
@@ -71,7 +71,7 @@
 - [Korea Theme Park Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/theme-park.en.html): Twelve Korean theme parks, from Lotte World and Everland to Caribbean Bay and Seoul Land, split by city and suburb, plus bus 4105 from Seoul (Korean: https://mgself414.github.io/keychingu-content-deploy/content/theme-park.html)
 - [7 Seoul Animal Cafes — Cats, Dogs, and Sheep, with Entry Fees and Touch Rules](https://mgself414.github.io/keychingu-content-deploy/content/animal-cafe.en.html): Four cat cafes, two dog cafes, and one sheep cafe in Myeongdong, Gangnam, Hongdae, and Hapjeong. Entry fees, whether a drink is included, ho (Korean: https://mgself414.github.io/keychingu-content-deploy/content/animal-cafe.html)
 - [PC Room·Game Room·VR Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/pc-room-game-vr.en.html): Twelve gaming picks for foreign visitors: PC rooms, the LCK LoL Park esports arena, VR experiences and escape room cafes, with hourly prices (Korean: https://mgself414.github.io/keychingu-content-deploy/content/pc-room-game-vr.html)
-  - ... and 162 more
+  - ... and 160 more
 
 ## C (160)
 
@@ -141,7 +141,7 @@
 - [Seoul Free Entry Spots Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/free-entry.en.html): Seoul Free Entry 12-pick — National Museum of Korea (Asia's #1 free) + National Hangul Museum + National Folk Museum + War Memorial of Korea (Korean: https://mgself414.github.io/keychingu-content-deploy/content/free-entry.html)
   - ... and 115 more
 
-## B (116)
+## B (115)
 
 - [Free Night View Spots TOP 10](https://mgself414.github.io/keychingu-content-deploy/content/night-views.en.html): Ten free night-view spots in Seoul, including Eungbongsan, with how to get there and photo tips, plus seasonal picks, night-hiking safety ad (Korean: https://mgself414.github.io/keychingu-content-deploy/content/night-views.html)
 - [Namsan Trail & Night View](https://mgself414.github.io/keychingu-content-deploy/content/namsan.en.html): Namsan Trail walking + N Seoul Tower night view — foreigner 1st-priority night course with Myeongdong/Itaewon access (Korean: https://mgself414.github.io/keychingu-content-deploy/content/namsan.html)
@@ -173,7 +173,7 @@
 - [Korea Emergency and Safety Guide: Where to Turn in a Hurry — 112, 119 and 1330, Finding ER and Pharmacies, Lost Items, Disaster Alerts](https://mgself414.github.io/keychingu-content-deploy/content/korea-emergency-map.en.html): Who to call and where to go in an emergency, in five parts: police 112, fire and ambulance 119 (1339 is for infectious diseases), the 1330 t (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-emergency-map.html)
 - [Korea Entry, Customs & Tax Refund Checklist: Before Departure, On Arrival and Before Leaving, Settled by the Numbers](https://mgself414.github.io/keychingu-content-deploy/content/korea-practical-map.en.html): K-ETA exemption through 2027-12-31 (KRW 10,000), e-Arrival 3 days before arrival, 42 automated-clearance countries, USD 800 duty-free allowa (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-practical-map.html)
 - [Seoul Department Store, Mall & Outlet Guide — 12 Places incl. Lotte Main Store, Shinsegae Main Store, The Hyundai Seoul and Starfield COEX Mall](https://mgself414.github.io/keychingu-content-deploy/content/seoul-shopping-mall-map.en.html): Official values checked Oct 21, 2026: Lotte and Shinsegae main stores 10:30–20:00, closed one day a month (dates posted on official pages) · (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-shopping-mall-map.html)
-  - ... and 86 more
+  - ... and 85 more
 
 ## F (74)
 
@@ -243,7 +243,7 @@
 - [7 Seoul Clubs — 4 Techno and House in Itaewon, 2 Hip-hop and Live in Hongdae, 1 EDM in Cheongdam](https://mgself414.github.io/keychingu-content-deploy/content/k-club-edm-cluster.en.html): 4 techno and house clubs in Itaewon (Cakeshop, Volnost, FAUST, Soap Seoul), NB2 and Club FF near Sangsu Station, and LION SUPER CLUB in Cheo (Korean: https://mgself414.github.io/keychingu-content-deploy/content/k-club-edm-cluster.html)
   - ... and 10 more
 
-## E (32)
+## E (30)
 
 - [Personal Color & Beauty Consulting](https://mgself414.github.io/keychingu-content-deploy/content/personal-color.en.html): Why personal color analysis is so popular in Korea, where to get one in Seoul, how to book, what the session involves, and how to use your r (Korean: https://mgself414.github.io/keychingu-content-deploy/content/personal-color.html)
 - [Korea K-beauty Spa Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/kbeauty-spa-full.en.html): Ten Korean beauty stops: Myeongdong cosmetics, Olive Young, Amorepacific HQ and flagships, duty-free, jjimjilbang spas, massage and personal (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kbeauty-spa-full.html)
@@ -257,11 +257,9 @@
 - [Seoul Hotel Spa & Wellness Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/hotel-spa-wellness.en.html): Seoul hotel spas at Banyan Tree, Shilla's Guerlain, Signiel and Four Seasons, with day passes for non-guests and booking tips, set beside a  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/hotel-spa-wellness.html)
 - [K-Beauty Hair Salon Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/k-beauty-salon.en.html): Twelve K-beauty hair salons, from big chains such as Juno Hair and Chahong to trendy shops in Cheongdam and Hongdae and English-friendly opt (Korean: https://mgself414.github.io/keychingu-content-deploy/content/k-beauty-salon.html)
 - [How to Get a Korean-Style ID or Profile Photo in Seoul (December 2026) — 9 Studios in Hongdae, Myeongdong and Apgujeong: Prices, Booking, Passport Cautions](https://mgself414.github.io/keychingu-content-deploy/content/photo-studio-selfie.en.html): Nine Seoul photo studios (Studio Photobi, Recorded, odt.mode and others in Hongdae, plus Myeongdong and Apgujeong): locations, hours and boo (Korean: https://mgself414.github.io/keychingu-content-deploy/content/photo-studio-selfie.html)
-- [Gym·Fitness·Boxing Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/gym-fitness-boxing.en.html): Twelve places to work out in Seoul, from gym chains and hotel fitness centers in Gangnam, Hongdae and Itaewon to boxing gyms and taekwondo o (Korean: https://mgself414.github.io/keychingu-content-deploy/content/gym-fitness-boxing.html)
 - [K-Beauty Procedure·Risk·Recovery Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/kbeauty-risk-recovery.en.html): What to know before a K-Beauty procedure, in 12 items: recovery time and risks for skin, cosmetic surgery, dental and Korean medicine treatm (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kbeauty-risk-recovery.html)
 - [8 Temple Stays Outside Seoul — Tongdosa, Beopjusa, Magoksa, Daeheungsa, Woljeongsa and Golgulsa Have English Programs; Bongjeongsa and Seonamsa Book in Korean](https://mgself414.github.io/keychingu-content-deploy/content/temple-experience-deep.en.html): 8 temple stays outside Seoul where you spend a night in a mountain temple. For Tongdosa, Beopjusa, Magoksa, Daeheungsa, Woljeongsa and Golgu (Korean: https://mgself414.github.io/keychingu-content-deploy/content/temple-experience-deep.html)
 - [Korea Travel Health Guide — Where to Go When It's Not an Emergency: Out of Prescription Meds, Toothache, Lost Contacts, Morning-After Pill, Struggling Mentally — Numbers by Counter and Links to Detailed Guides](https://mgself414.github.io/keychingu-content-deploy/content/pharmacy-healthcare.en.html): A hub of counters for non-emergency health problems: if your prescription runs out, get a new one at a clinic (search the active ingredient  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/pharmacy-healthcare.html)
-- [Korea Taekwondo·Martial Arts Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/taekwondo-martial-arts.en.html): Twelve places to learn taekwondo and traditional martial arts in Korea: Kukkiwon, the Muju Taekwondowon, hapkido, kumdo, taekkyeon, camps, f (Korean: https://mgself414.github.io/keychingu-content-deploy/content/taekwondo-martial-arts.html)
 - [Korea Perfume Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/perfume-deep.en.html): Twelve ways to choose perfume in Korea: homegrown brands, luxury and premium labels, duty-free shops, drugstores, boutiques and fragrance-ma (Korean: https://mgself414.github.io/keychingu-content-deploy/content/perfume-deep.html)
 - [Getting Korean Medicine (Hanbang) Treatment in Seoul as a Visitor (2026-27) — Jaseng Gangnam International Clinic, Kyung Hee Korean Medicine Hospital, Posted Chuna and Pharmacopuncture Prices, Booking, Insurance and Safety](https://mgself414.github.io/keychingu-content-deploy/content/hanbang-clinic-deep.en.html): Jaseng Gangnam's international clinic (closed weekends, WhatsApp), Kyung Hee Korean Medicine Hospital's English line, Kyung Hee Univ. Hospit (Korean: https://mgself414.github.io/keychingu-content-deploy/content/hanbang-clinic-deep.html)
 - [Golf in Korea — 4 Capital-Region Courses Foreigners Can Play as Non-Members: Official Green Fees, Caddie and Cart (October 2026)](https://mgself414.github.io/keychingu-content-deploy/content/golf-round-deep.en.html): Golf rounds in Korea on official fee tables checked Oct 8, 2026, four courses: Pine Creek (Anseong, public) October weekday 180,000–215,000  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/golf-round-deep.html)
@@ -275,7 +273,8 @@
 - [Seoul Gyeongui Forest Park 1-Day Course Foreign Guide](https://mgself414.github.io/keychingu-content-deploy/content/seoul-gyeongui-park-1day.en.html): A seven-stop day along the 6 km Gyeongui Line Forest Park, a former rail line closed in 2016, linking cafes, workshops, walks and night view (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-gyeongui-park-1day.html)
 - [Korea Ceramic·Craft Class 5 Foreign Guide](https://mgself414.github.io/keychingu-content-deploy/content/korea-ceramic-craft-class-5.en.html): Hongdae Yeonnam Itaewon Gyeongju Icheon ceramic·craft 5 spots (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-ceramic-craft-class-5.html)
 - [Korea Cooking Class 5 Foreign Guide](https://mgself414.github.io/keychingu-content-deploy/content/korea-cooking-class-5.en.html): Hongdae Itaewon Jongno Jeonju Busan Korean cooking class 5 spots (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-cooking-class-5.html)
-  - ... and 2 more
+- [Same Brand, Different Formula — Korea-Japan Cosmetic Regulation Grammar and How to Read Ingredient Labels](https://mgself414.github.io/keychingu-content-deploy/content/kbeauty-ingredient-rules.en.html): Why the Korean version of your usual product may be formulated differently: Japan's quasi-drug approval system vs Korea's functional-cosmeti (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kbeauty-ingredient-rules.html)
+- [Seoul Men's Beauty and Grooming Guide: the Men's Brow Bar at Olive Young N Seongsu, Skin Diagnosis at Central Gangnam Town and Beauty Play, Sulwhasoo Beauty Counseling and a Barbershop You Can Book in English, 10 Places in Seoul](https://mgself414.github.io/keychingu-content-deploy/content/seoul-mens-grooming-guide.en.html): Nine Seoul spots from the 'Glow Up, Men's Beauty' theme of Korea Tourism Organization's 100x100 public vote, plus one barbershop you can boo (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-mens-grooming-guide.html)
 
 ## I (16)
 
@@ -299,7 +298,7 @@
 
 ## Metadata
 
-- **Coverage**: 1098 curated guides as of 2026-12-16
+- **Coverage**: 1092 curated guides as of 2026-12-16
 - **Languages**: KR (full), EN (full), CN (full), JP (full)
 - **Update frequency**: Weekly
 - **Data sources**: Korea Tourism Organization (VisitKorea), Seoul Tourism Foundation (Visit Seoul), Cultural Heritage Administration, UNESCO World Heritage, Korea Open Government License (KOGL), Naver Maps, Reddit r/koreatravel + user curation
