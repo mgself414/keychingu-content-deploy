@@ -9195,32 +9195,30 @@
   {
     "id": "445",
     "slug": "webtoon-comics",
-    "title_kr": "만화 웹툰 심층 가이드",
-    "title_en": "Webtoon·Comics Deep Dive",
+    "title_kr": "서울에서 만화·웹툰 즐기기 (2026-27 겨울) — 명동·신촌 만화카페 1시간 3,600원·서울 만화카페 11곳·녹번만화도서관·네이버웹툰 포그랜드 팝업",
+    "title_en": "Manhwa and Webtoons in Seoul (Winter 2026-27) — Comic Cafes from 3,600 Won an Hour in Myeongdong and Sinchon, 11 Seoul Comic Cafes, Nokbeon Manhwa Library and the Naver Webtoon Fog Land Pop-up",
     "category": "D",
     "tags": [
       "foreigner",
       "webtoon",
       "comics",
+      "manhwa",
+      "comic-cafe",
       "naver-webtoon",
-      "tower-of-god",
-      "solo-leveling",
-      "line-webtoon",
-      "bucheon",
-      "mz",
-      "global"
+      "hongdae",
+      "myeongdong"
     ],
-    "summary_kr": "네이버 웹툰·카카오 웹툰, 신의 탑·나 혼자만 레벨업 같은 글로벌 인기작, 만화 카페까지 외국인을 위한 웹툰·만화 12곳을 정리하고 무료·유료 이용법 등 흔한 오해를 푼다.",
-    "summary_en": "Twelve webtoon and comics picks: Naver Webtoon and Kakao Webtoon, global hits like Tower of God and Solo Leveling, and comic cafes, with free versus paid reading and other common misunderstandings.",
+    "summary_kr": "명동·신촌·이대 벌툰(1시간 3,600원), 홍대·종로·강남·삼성·건대 만화카페의 영업시간, 애니메이트 홍대, 용산 네이버웹툰 포그랜드 팝업(~2027-01-06), 은평 녹번만화도서관을 2026-12-16 카카오맵·보도 값으로 정리했다. 서울애니메이션센터는 2024-03 폐관.",
+    "summary_en": "Beoltoon comic cafes in Myeongdong, Sinchon and Ewha (3,600 won an hour), opening hours for comic cafes in Hongdae, Jongno, Gangnam, Samseong and Konkuk Univ., Animate Hongdae, the Naver Webtoon Fog Land pop-up in Yongsan (to 2027-01-06) and Nokbeon Manhwa Library, checked 2026-12-16 via Kakao Map and news. Seoul Animation Center closed in 2024-03.",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
     "jp_available": true,
     "date_published": "2026-05-26",
-    "title_ja": "漫画・ウェブトゥーン徹底解説",
-    "title_zh": "外国游客漫画网漫深度体验",
-    "summary_ja": "NAVERウェブトゥーン、カカオウェブトゥーン、『神之塔』『俺だけレベルアップな件』などの人気作、漫画カフェまで、ウェブトゥーン・漫画12か所を紹介。無料・有料の読み方などの誤解も解消。",
-    "summary_zh": "整理12处漫画与网络漫画选择：Naver Webtoon和Kakao Webtoon、《神之塔》《我独自升级》等全球热门作品和漫画咖啡馆，并解答免费与付费阅读等常见误解。"
+    "title_ja": "ソウルで漫画・ウェブトゥーンを楽しむ(2026-27冬)——明洞・新村の漫画カフェ1時間3,600ウォン、ソウルの漫画カフェ11軒、緑番漫画図書館、NAVER WEBTOON フォグランド・ポップアップ",
+    "title_zh": "在首尔享受漫画·网络漫画(2026-27冬季)——明洞·新村漫画咖啡馆1小时3,600韩元、首尔漫画咖啡馆11家、绿番漫画图书馆、Naver Webtoon Fog Land快闪店",
+    "summary_ja": "明洞・新村・梨大のポルトゥーン(1時間3,600ウォン)、弘大・鍾路・江南・三成・建大の漫画カフェの営業時間、アニメイト弘大、龍山のNAVER WEBTOONフォグランド・ポップアップ(~2027-01-06)、恩平の緑番漫画図書館を2026-12-16にカカオマップと報道で確認した。ソウルアニメーションセンターは2024-03に閉館。",
+    "summary_zh": "整理明洞·新村·梨大的Beoltoon(1小时3,600韩元)、弘大·钟路·江南·三成·建大漫画咖啡馆营业时间、Animate弘大、龙山Naver Webtoon Fog Land快闪店(至2027-01-06)与恩平绿番漫画图书馆,2026-12-16依Kakao地图与报道确认。首尔动画中心已于2024-03关闭。"
   },
   {
     "id": "446",
@@ -10426,33 +10424,6 @@
     "title_zh": "职场就业兼职实习攻略",
     "summary_zh": "为想在韩国工作的外国人整理12项信息，涵盖签证与资格、求职平台、兼职与实习、职场礼仪和劳动法律。",
     "summary_ja": "韓国で働きたい外国人向けに、ビザと資格、求人プラットフォーム、アルバイトとインターン、職場マナーと法律の情報を12項目で整理しました。"
-  },
-  {
-    "id": "507",
-    "slug": "webtoon-locations",
-    "title_kr": "웹툰 웹드라마 촬영지 심층 가이드",
-    "title_en": "Webtoon·Webdrama Locations Deep Dive",
-    "category": "D",
-    "tags": [
-      "foreigner",
-      "webtoon",
-      "tower-of-god",
-      "solo-leveling",
-      "itaewon-class",
-      "mz",
-      "global"
-    ],
-    "summary_kr": "〈나 혼자만 레벨업〉·〈신의 탑〉 등 웹툰 원작과 웹드라마 촬영지 12곳을 글로벌 웹툰, 웹드라마, 웹툰 원작 드라마의 세 유형으로 나눠 정리했다.",
-    "summary_en": "Twelve webtoon and webdrama locations, such as Solo Leveling and Tower of God, grouped into global webtoons, webdramas and drama adaptations of webtoons.",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-27",
-    "title_zh": "网漫网剧取景地深度探索",
-    "title_ja": "ウェブトゥーン・ウェブドラマ撮影地 深掘りガイド",
-    "summary_zh": "按全球网漫、网剧、网漫改编剧三类整理《我独自升级》《神之塔》等12处网漫网剧取景地。",
-    "summary_ja": "『俺だけレベルアップな件』『神之塔』などウェブトゥーン原作とウェブドラマのロケ地12か所を、グローバル作品・ウェブドラマ・ドラマ化作品の3つに分けて紹介します。"
   },
   {
     "id": "508",
