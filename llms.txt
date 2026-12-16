@@ -2,7 +2,7 @@
 
 > Comprehensive curated Korea travel guides for foreign MZ travelers, covering 1,200+ topics across 60+ cities (Seoul·Busan·Jeju·Gyeongju·Andong·Jeonju·etc), 4 languages (KR·EN·CN·JP), covering food, culture, K-content, shopping, seasons, transport, sports and practical essentials for solo, couple, family and budget travelers. Updated 2026-12-16.
 
-> Total guides: **1102** | EN: 1102 | CN: 1102 | JP: 1102 | og:image: 1,128 | sitemap URLs: 4,302
+> Total guides: **1100** | EN: 1100 | CN: 1100 | JP: 1100 | og:image: 1,126 | sitemap URLs: 4,294
 
 
 ## A (323)
@@ -39,7 +39,7 @@
 - [Walkable Seoul — Walking Guide](https://mgself414.github.io/keychingu-content-deploy/content/walkable-seoul.en.html): Why Seoul is a world-class walkable city — Public Transit (Climate Card) + 24/7 Safety + Urban Nature (Bukhansan·Inwangsan) + Yajang nightli (Korean: https://mgself414.github.io/keychingu-content-deploy/content/walkable-seoul.html)
   - ... and 293 more
 
-## D (193)
+## D (192)
 
 - [Korea 7-Day Complete Guide for Foreigners](https://mgself414.github.io/keychingu-content-deploy/content/seoul-7day-guide.en.html): Optimal 7-day Korea itinerary for first-time foreign visitors. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-7day-guide.html)
 - [K-pop Fan 1-Day Complete Itinerary Guide](https://mgself414.github.io/keychingu-content-deploy/content/kpop-fan-day-tour.en.html): Perfect 1-day K-pop fan itinerary — label districts, shrines & merch shops. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kpop-fan-day-tour.html)
@@ -71,7 +71,7 @@
 - [Korea Theme Park Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/theme-park.en.html): Twelve Korean theme parks, from Lotte World and Everland to Caribbean Bay and Seoul Land, split by city and suburb, plus bus 4105 from Seoul (Korean: https://mgself414.github.io/keychingu-content-deploy/content/theme-park.html)
 - [7 Seoul Animal Cafes — Cats, Dogs, and Sheep, with Entry Fees and Touch Rules](https://mgself414.github.io/keychingu-content-deploy/content/animal-cafe.en.html): Four cat cafes, two dog cafes, and one sheep cafe in Myeongdong, Gangnam, Hongdae, and Hapjeong. Entry fees, whether a drink is included, ho (Korean: https://mgself414.github.io/keychingu-content-deploy/content/animal-cafe.html)
 - [PC Room·Game Room·VR Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/pc-room-game-vr.en.html): Twelve gaming picks for foreign visitors: PC rooms, the LCK LoL Park esports arena, VR experiences and escape room cafes, with hourly prices (Korean: https://mgself414.github.io/keychingu-content-deploy/content/pc-room-game-vr.html)
-  - ... and 163 more
+  - ... and 162 more
 
 ## C (160)
 
@@ -209,7 +209,7 @@
 - [Gwangjang Market (광장시장) Full Guide for Foreigners](https://mgself414.github.io/keychingu-content-deploy/content/gwangjang-food.en.html): Eight Gwangjang Market food stops compared, from three mung bean pancake stalls to mayak gimbap, beef tartare, hotteok and night stalls, plu (Korean: https://mgself414.github.io/keychingu-content-deploy/content/gwangjang-food.html)
   - ... and 44 more
 
-## G (41)
+## G (40)
 
 - [K-Drama Filming Spots Tour](https://mgself414.github.io/keychingu-content-deploy/content/kdrama.en.html): Filming locations by drama, with addresses, directions and photo tips for recreating scenes, plus visiting etiquette and where to buy drama  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kdrama.html)
 - [K-POP Fan Ultimate Guide](https://mgself414.github.io/keychingu-content-deploy/content/kpop-fan.en.html): A K-POP fan guide: the big four agency buildings including HYBE, official and fan shop merchandise, fan signings and music shows, K-POP cafe (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kpop-fan.html)
@@ -236,12 +236,12 @@
 - [Korea EDM Festival Guide — EDC Korea, S2O Korea, and Waterbomb Happening Now, Plus the Recent Track Record of Ultra Korea and World DJ Festival (Summer and Autumn Seasons)](https://mgself414.github.io/keychingu-content-deploy/content/korea-edm-festivals.en.html): Official values checked Oct 21, 2026: EDC Korea 2026 was held October 3–4 at Inspire Resort in Incheon · S2O Korea 2026 was July 11–12 at Se (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-edm-festivals.html)
 - [Korea Game·Esports·LCK Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/esports-lck-deep.en.html): Korea's gaming and esports scene in twelve parts: LCK venues and teams, game expos, PC cafes and VR, game companies and streaming, hotels an (Korean: https://mgself414.github.io/keychingu-content-deploy/content/esports-lck-deep.html)
 - [7 K-pop Music Video Filming Locations — MV Scenes Confirmed by the Press, and How to Get There Now](https://mgself414.github.io/keychingu-content-deploy/content/kpop-mv-locations.en.html): Ilyeong Station in Yangju for BTS "Spring Day", Jecheon Airfield for "Young Forever", Cheongju's Munhwa Jejochang for "Not Today", Saemangeu (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kpop-mv-locations.html)
-- [Korea K-content OTT Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/kcontent-ott-deep.en.html): Twelve ways to watch Korean content: global services like Netflix, homegrown platforms such as TVING and Wavve, YouTube, caption settings, d (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kcontent-ott-deep.html)
 - [Korea Sports Tourism Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/sports-tourism-deep.en.html): Twelve ways to watch sports in Korea: KBO baseball, K League football, KBL basketball, V-League volleyball and esports, with guides, hotels  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/sports-tourism-deep.html)
 - [Korea Jazz and Blues Festival Guide: Gwacheon Jazz Picnic, Gunsan Craft Beer & Blues Festival, Yuseong Jazz & Beer Festa, Suwon Jazz Festival, and Gapyeong Jara Island](https://mgself414.github.io/keychingu-content-deploy/content/jazz-blues-sub-deep.en.html): Dates, hours, fees and lineups of 4 outdoor jazz and blues festivals held in 2026, plus Jara Island, home of a jazz festival, from Korea Tou (Korean: https://mgself414.github.io/keychingu-content-deploy/content/jazz-blues-sub-deep.html)
 - [Korea Musical Theater Guide: Daehangno (Daehangno Arts Theater, Daehangno Free Theater, Daehangno TOM), Blue Square, Charlotte Theater, Sejong Center, Chungmu Arts Center, Seoul Arts Center, and the Daegu International Musical Festival](https://mgself414.github.io/keychingu-content-deploy/content/musical-ai-subtitle-deep.en.html): Seat counts, closed days and parking fees of 3 Daehangno theaters and 5 large Seoul venues, plus the 2026 Daegu International Musical Festiv (Korean: https://mgself414.github.io/keychingu-content-deploy/content/musical-ai-subtitle-deep.html)
 - [Korea's Film Festival Calendar: 7 Festivals Worth Visiting as a Foreigner, with 2026 Official Dates and How to Go](https://mgself414.github.io/keychingu-content-deploy/content/film-festival-sub-deep.en.html): Korea's film-festival calendar 2026 (official dates checked Oct 7) — Jeonju JIFF Apr 29–May 8, Bucheon BIFAN Jul 2–12, Seoul International W (Korean: https://mgself414.github.io/keychingu-content-deploy/content/film-festival-sub-deep.html)
-  - ... and 11 more
+- [7 Seoul Clubs — 4 Techno and House in Itaewon, 2 Hip-hop and Live in Hongdae, 1 EDM in Cheongdam](https://mgself414.github.io/keychingu-content-deploy/content/k-club-edm-cluster.en.html): 4 techno and house clubs in Itaewon (Cakeshop, Volnost, FAUST, Soap Seoul), NB2 and Club FF near Sangsu Station, and LION SUPER CLUB in Cheo (Korean: https://mgself414.github.io/keychingu-content-deploy/content/k-club-edm-cluster.html)
+  - ... and 10 more
 
 ## E (34)
 
@@ -299,7 +299,7 @@
 
 ## Metadata
 
-- **Coverage**: 1102 curated guides as of 2026-12-16
+- **Coverage**: 1100 curated guides as of 2026-12-16
 - **Languages**: KR (full), EN (full), CN (full), JP (full)
 - **Update frequency**: Weekly
 - **Data sources**: Korea Tourism Organization (VisitKorea), Seoul Tourism Foundation (Visit Seoul), Cultural Heritage Administration, UNESCO World Heritage, Korea Open Government License (KOGL), Naver Maps, Reddit r/koreatravel + user curation
