@@ -8161,27 +8161,28 @@
   {
     "id": "402",
     "slug": "kpop-concert-ticket",
-    "title_kr": "K-pop 콘서트 예매 티켓 외국인 풀가이드",
-    "title_en": "K-pop Concerts·Tickets·Festivals Full Guide",
+    "title_kr": "K-pop 콘서트 티켓 예매 (외국인용, 2026-27) — NOL World·멜론티켓 글로벌, 여권 본인확인·페이스패스 입장, 바뀐 암표 처벌",
+    "title_en": "Booking K-pop Concert Tickets in Korea (for Foreign Visitors, 2026-27) — NOL World and Melon Ticket Global, Passport ID Checks and FacePass Entry, New Scalping Penalties",
     "category": "D",
     "tags": [
       "foreigner",
       "kpop",
-      "kspo",
-      "mama",
-      "kcon"
+      "concert",
+      "ticket",
+      "nol-world",
+      "facepass"
     ],
-    "summary_kr": "KSPO돔, 고척스카이돔, 올림픽홀 등 공연장 정보와 인터파크·멜론티켓·위버스샵 예매 방법을 정리했다. KCON·MAMA 같은 행사와 음악방송 방청까지 외국인이 부딪히는 예매 문제를 짚는다.",
-    "summary_en": "K-pop venues like KSPO Dome, Gocheok Sky Dome and Olympic Hall, booking via Interpark, Melon Ticket and Weverse Shop, and events like KCON and MAMA, with hurdles foreigners meet.",
+    "summary_kr": "외국인용 예매 사이트(NOL World·멜론티켓 글로벌)와 여권 인증 계정, 2026-11-16 수수료 인상, 공연 당일 여권 원본·페이스패스 입장, 공연까지 10일 미만 취소 수수료, 2026-08-28 시행 공연법의 암표 처벌을 정리했다.",
+    "summary_en": "Foreigner booking sites (NOL World, Melon Ticket Global), passport-verified accounts, the 2026-11-16 fee rise, entry with an original passport or FacePass, cancellation fees under 10 days out, and scalping penalties under the Performance Act from 2026-08-28.",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
     "jp_available": true,
     "date_published": "2026-05-26",
-    "title_ja": "K-POPコンサート・チケット外国人向けフルガイド",
-    "title_zh": "K-pop演唱会门票外国人指南",
-    "summary_zh": "整理KSPO Dome、高尺天空巨蛋、奥林匹克Hall等场馆信息，以及通过Interpark、Melon Ticket、Weverse Shop订票的方法，并涵盖KCON、MAMA等活动与外国人订票难点。",
-    "summary_ja": "KSPO DOME、高尺スカイドーム、オリンピックホールなど会場情報と、Interpark・Melon Ticket・Weverse Shopでの予約方法を整理。KCONやMAMAなどのイベントと、外国人がつまずく予約の注意点も扱います。"
+    "title_ja": "韓国でK-POPコンサートのチケットを予約する (外国人向け、2026-27年) — NOL World・Melon Ticket Global、パスポート本人確認・フェイスパス入場、変わったダフ屋処罰",
+    "title_zh": "在韩国预订K-pop演唱会门票（外国人篇，2026-27）— NOL World·Melon Ticket Global、护照身份核验·FacePass入场、新的黄牛处罚",
+    "summary_zh": "整理外国人订票网站（NOL World、Melon Ticket Global）与护照认证账号、2026-11-16手续费上调、演出当天凭护照原件或FacePass入场、距演出不足10天的取消手续费，以及2026-08-28施行的公演法黄牛处罚。",
+    "summary_ja": "外国人向け予約サイト(NOL World・Melon Ticket Global)とパスポート認証アカウント、2026-11-16の手数料値上げ、当日のパスポート原本・フェイスパス入場、公演まで10日未満の取消手数料、2026-08-28施行の公演法によるダフ屋処罰をまとめた。"
   },
   {
     "id": "403",
