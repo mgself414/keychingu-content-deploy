@@ -2,7 +2,7 @@
 
 > Comprehensive curated Korea travel guides for foreign MZ travelers, covering 1,200+ topics across 60+ cities (Seoul·Busan·Jeju·Gyeongju·Andong·Jeonju·etc), 4 languages (KR·EN·CN·JP), covering food, culture, K-content, shopping, seasons, transport, sports and practical essentials for solo, couple, family and budget travelers. Updated 2026-12-16.
 
-> Total guides: **1099** | EN: 1099 | CN: 1099 | JP: 1099 | og:image: 1,125 | sitemap URLs: 4,290
+> Total guides: **1098** | EN: 1098 | CN: 1098 | JP: 1098 | og:image: 1,124 | sitemap URLs: 4,286
 
 
 ## A (323)
@@ -243,7 +243,7 @@
 - [7 Seoul Clubs — 4 Techno and House in Itaewon, 2 Hip-hop and Live in Hongdae, 1 EDM in Cheongdam](https://mgself414.github.io/keychingu-content-deploy/content/k-club-edm-cluster.en.html): 4 techno and house clubs in Itaewon (Cakeshop, Volnost, FAUST, Soap Seoul), NB2 and Club FF near Sangsu Station, and LION SUPER CLUB in Cheo (Korean: https://mgself414.github.io/keychingu-content-deploy/content/k-club-edm-cluster.html)
   - ... and 10 more
 
-## E (33)
+## E (32)
 
 - [Personal Color & Beauty Consulting](https://mgself414.github.io/keychingu-content-deploy/content/personal-color.en.html): Why personal color analysis is so popular in Korea, where to get one in Seoul, how to book, what the session involves, and how to use your r (Korean: https://mgself414.github.io/keychingu-content-deploy/content/personal-color.html)
 - [Korea K-beauty Spa Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/kbeauty-spa-full.en.html): Ten Korean beauty stops: Myeongdong cosmetics, Olive Young, Amorepacific HQ and flagships, duty-free, jjimjilbang spas, massage and personal (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kbeauty-spa-full.html)
@@ -255,7 +255,6 @@
 - [Seoul K-beauty Map: Seoul K-beauty Guide for Foreign Visitors — 12 Picks](https://mgself414.github.io/keychingu-content-deploy/content/seoul-kbeauty-map.en.html): Twelve Seoul K-beauty stops: Olive Young and Myeongdong pharmacies, dermatology treatments, hair and makeup, and personal color consultation (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-kbeauty-map.html)
 - [Seoul Health Map: Seoul Medical Tourism Guide for Foreign Visitors — 12 Picks](https://mgself414.github.io/keychingu-content-deploy/content/seoul-health-tour.en.html): Twelve medical tourism options in Seoul, from health checkups to plastic surgery, dermatology, dental, eye and Korean medicine clinics, with (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-health-tour.html)
 - [Seoul Hotel Spa & Wellness Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/hotel-spa-wellness.en.html): Seoul hotel spas at Banyan Tree, Shilla's Guerlain, Signiel and Four Seasons, with day passes for non-guests and booking tips, set beside a  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/hotel-spa-wellness.html)
-- [Korea Korean Medicine·Herbal Pharmacy·Traditional Medicine Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/korean-medicine.en.html): Korean medicine for visitors: foreigner-friendly clinics like Kyung Hee, Gyeongdong Market herb stalls and Cheongdam herbal spas, with Engli (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korean-medicine.html)
 - [K-Beauty Hair Salon Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/k-beauty-salon.en.html): Twelve K-beauty hair salons, from big chains such as Juno Hair and Chahong to trendy shops in Cheongdam and Hongdae and English-friendly opt (Korean: https://mgself414.github.io/keychingu-content-deploy/content/k-beauty-salon.html)
 - [How to Get a Korean-Style ID or Profile Photo in Seoul (December 2026) — 9 Studios in Hongdae, Myeongdong and Apgujeong: Prices, Booking, Passport Cautions](https://mgself414.github.io/keychingu-content-deploy/content/photo-studio-selfie.en.html): Nine Seoul photo studios (Studio Photobi, Recorded, odt.mode and others in Hongdae, plus Myeongdong and Apgujeong): locations, hours and boo (Korean: https://mgself414.github.io/keychingu-content-deploy/content/photo-studio-selfie.html)
 - [Gym·Fitness·Boxing Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/gym-fitness-boxing.en.html): Twelve places to work out in Seoul, from gym chains and hotel fitness centers in Gangnam, Hongdae and Itaewon to boxing gyms and taekwondo o (Korean: https://mgself414.github.io/keychingu-content-deploy/content/gym-fitness-boxing.html)
@@ -275,7 +274,8 @@
 - [Half a Day at Yuseong Hot Springs in Daejeon — A Free Foot Bath, How to Choose Among Three Public Baths, How to Take a Hot Spring Bath as Yuseong-gu Explains It, Getting to Yuseong Hot Spring Station on Line 1](https://mgself414.github.io/keychingu-content-deploy/content/korea-daejeon-yuseong-hot-springs.en.html): How to spend half a day at Yuseong hot springs in Daejeon. It relays the Yuseong hot spring water written on the Yuseong-gu website and in K (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-daejeon-yuseong-hot-springs.html)
 - [Seoul Gyeongui Forest Park 1-Day Course Foreign Guide](https://mgself414.github.io/keychingu-content-deploy/content/seoul-gyeongui-park-1day.en.html): A seven-stop day along the 6 km Gyeongui Line Forest Park, a former rail line closed in 2016, linking cafes, workshops, walks and night view (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-gyeongui-park-1day.html)
 - [Korea Ceramic·Craft Class 5 Foreign Guide](https://mgself414.github.io/keychingu-content-deploy/content/korea-ceramic-craft-class-5.en.html): Hongdae Yeonnam Itaewon Gyeongju Icheon ceramic·craft 5 spots (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-ceramic-craft-class-5.html)
-  - ... and 3 more
+- [Korea Cooking Class 5 Foreign Guide](https://mgself414.github.io/keychingu-content-deploy/content/korea-cooking-class-5.en.html): Hongdae Itaewon Jongno Jeonju Busan Korean cooking class 5 spots (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-cooking-class-5.html)
+  - ... and 2 more
 
 ## I (16)
 
@@ -299,7 +299,7 @@
 
 ## Metadata
 
-- **Coverage**: 1099 curated guides as of 2026-12-16
+- **Coverage**: 1098 curated guides as of 2026-12-16
 - **Languages**: KR (full), EN (full), CN (full), JP (full)
 - **Update frequency**: Weekly
 - **Data sources**: Korea Tourism Organization (VisitKorea), Seoul Tourism Foundation (Visit Seoul), Cultural Heritage Administration, UNESCO World Heritage, Korea Open Government License (KOGL), Naver Maps, Reddit r/koreatravel + user curation
