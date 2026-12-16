@@ -2,7 +2,7 @@
 
 > Comprehensive curated Korea travel guides for foreign MZ travelers, covering 1,200+ topics across 60+ cities (Seoul·Busan·Jeju·Gyeongju·Andong·Jeonju·etc), 4 languages (KR·EN·CN·JP), covering food, culture, K-content, shopping, seasons, transport, sports and practical essentials for solo, couple, family and budget travelers. Updated 2026-12-16.
 
-> Total guides: **1105** | EN: 1105 | CN: 1105 | JP: 1105 | og:image: 1,131 | sitemap URLs: 4,314
+> Total guides: **1104** | EN: 1104 | CN: 1104 | JP: 1104 | og:image: 1,130 | sitemap URLs: 4,310
 
 
 ## A (323)
@@ -243,7 +243,7 @@
 - [Korea Musical Theater Guide: Daehangno (Daehangno Arts Theater, Daehangno Free Theater, Daehangno TOM), Blue Square, Charlotte Theater, Sejong Center, Chungmu Arts Center, Seoul Arts Center, and the Daegu International Musical Festival](https://mgself414.github.io/keychingu-content-deploy/content/musical-ai-subtitle-deep.en.html): Seat counts, closed days and parking fees of 3 Daehangno theaters and 5 large Seoul venues, plus the 2026 Daegu International Musical Festiv (Korean: https://mgself414.github.io/keychingu-content-deploy/content/musical-ai-subtitle-deep.html)
   - ... and 12 more
 
-## E (35)
+## E (34)
 
 - [Personal Color & Beauty Consulting](https://mgself414.github.io/keychingu-content-deploy/content/personal-color.en.html): Why personal color analysis is so popular in Korea, where to get one in Seoul, how to book, what the session involves, and how to use your r (Korean: https://mgself414.github.io/keychingu-content-deploy/content/personal-color.html)
 - [Korea K-beauty Spa Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/kbeauty-spa-full.en.html): Ten Korean beauty stops: Myeongdong cosmetics, Olive Young, Amorepacific HQ and flagships, duty-free, jjimjilbang spas, massage and personal (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kbeauty-spa-full.html)
@@ -274,8 +274,8 @@
 - [8 Seoul Meditation Places — From Seon Sitting in Temples to One-Day Classes at City Centers: English Classes, Single-Visit Prices, How to Book](https://mgself414.github.io/keychingu-content-deploy/content/k-meditation-mindfulness.en.html): A free Saturday English vipassana meditation at the Lotus Lantern International Meditation Center, a Sunday Seon sitting at Hwagyesa's inter (Korean: https://mgself414.github.io/keychingu-content-deploy/content/k-meditation-mindfulness.html)
 - [9 Day-Pass Gyms and Workouts in Seoul — Train for Just One Day in Hongdae, Itaewon, Gangnam, and Seongsu](https://mgself414.github.io/keychingu-content-deploy/content/k-fitness-gym-cluster.en.html): 6 gyms, 2 climbing gyms, and 1 K-pop dance studio near Hongik Univ. Station, Itaewon, Gangnam Station, and Seongsu where you pay only a one- (Korean: https://mgself414.github.io/keychingu-content-deploy/content/k-fitness-gym-cluster.html)
 - [Half a Day at Yuseong Hot Springs in Daejeon — A Free Foot Bath, How to Choose Among Three Public Baths, How to Take a Hot Spring Bath as Yuseong-gu Explains It, Getting to Yuseong Hot Spring Station on Line 1](https://mgself414.github.io/keychingu-content-deploy/content/korea-daejeon-yuseong-hot-springs.en.html): How to spend half a day at Yuseong hot springs in Daejeon. It relays the Yuseong hot spring water written on the Yuseong-gu website and in K (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-daejeon-yuseong-hot-springs.html)
-- [Korea Hanok Experience·Tea Ceremony 6 Foreign Guide](https://mgself414.github.io/keychingu-content-deploy/content/korea-hanok-tea-experience-6.en.html): Bukchon Ikseon Insadong Seochon Jeonju Gyeongju hanok experience·tea ceremony 6 spots (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-hanok-tea-experience-6.html)
-  - ... and 5 more
+- [Seoul Gyeongui Forest Park 1-Day Course Foreign Guide](https://mgself414.github.io/keychingu-content-deploy/content/seoul-gyeongui-park-1day.en.html): A seven-stop day along the 6 km Gyeongui Line Forest Park, a former rail line closed in 2016, linking cafes, workshops, walks and night view (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-gyeongui-park-1day.html)
+  - ... and 4 more
 
 ## I (16)
 
@@ -299,7 +299,7 @@
 
 ## Metadata
 
-- **Coverage**: 1105 curated guides as of 2026-12-16
+- **Coverage**: 1104 curated guides as of 2026-12-16
 - **Languages**: KR (full), EN (full), CN (full), JP (full)
 - **Update frequency**: Weekly
 - **Data sources**: Korea Tourism Organization (VisitKorea), Seoul Tourism Foundation (Visit Seoul), Cultural Heritage Administration, UNESCO World Heritage, Korea Open Government License (KOGL), Naver Maps, Reddit r/koreatravel + user curation
