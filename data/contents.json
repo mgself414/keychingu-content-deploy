@@ -17689,8 +17689,8 @@
   {
     "id": "1043",
     "slug": "korea-chungcheong-gongju-unesco-baekje",
-    "title_kr": "공주 UNESCO 백제",
-    "title_en": "Gongju UNESCO Baekje 2015",
+    "title_kr": "공주·부여 백제역사유적지구 가이드 — 공산성·무령왕릉, 정림사지·부소산성, 겨울 관람 09:00~17:00, 입장료, 공주→부여 버스",
+    "title_en": "Gongju and Buyeo Baekje Historic Areas Guide: Gongsanseong and the Royal Tombs of King Muryeong, Jeongnimsa Temple Site and Busosanseong, Winter Hours 09:00–17:00, Fees, Gongju to Buyeo by Bus",
     "category": "D",
     "tags": [
       "foreign-tourist",
@@ -17698,8 +17698,8 @@
       "chungcheong",
       "unesco"
     ],
-    "summary_kr": "공산성·무령왕릉과 왕릉원·마곡사 등 유네스코 유산을 중심으로 공주 6곳을 정리했다. 국립공주박물관, 공주 알밤, 2026년 10월 백제문화제와 KTX 당일 코스(약 1시간 30분)를 안내한다.",
-    "summary_en": "Six Gongju stops built around UNESCO sites: Gongsanseong, King Muryeong's Tomb and Magoksa, plus the museum, chestnuts, the 2026 Baekje Festival and a KTX day trip of about 1.5 hours.",
+    "summary_kr": "2015년 유네스코 세계유산 백제역사유적지구의 공주(공산성·무령왕릉과 왕릉원)와 부여(부소산성·정림사지·부여 왕릉원)를 겨울 관람시간 09:00~17:00, 입장료·통합권, 국립공주·부여박물관(부여는 2027-01-25까지 백제대향로관·어린이박물관만 운영), 공주→부여 시외버스, 관광안내소 외국어 통역과 함께 2026년 12월 공식값으로 정리한다.",
+    "summary_en": "The 2015 UNESCO Baekje Historic Areas in Gongju (Gongsanseong, Royal Tombs of King Muryeong) and Buyeo (Busosanseong, Jeongnimsa Temple Site, Royal Tombs in Buyeo) by official December 2026 values: winter hours 09:00–17:00, fees and the combo ticket, the Gongju and Buyeo national museums (Buyeo opens only the Baekje Incense Burner Hall and the Children's Museum until 2027-01-25), intercity buses from Gongju to Buyeo and interpreters at tourist information centers.",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
@@ -17707,35 +17707,10 @@
     "image": "assets/og/korea-chungcheong-gongju-unesco-baekje.jpg",
     "image_credit": "Korea Tourism Organization (공공누리 1유형)",
     "date_published": "2026-06-12",
-    "title_ja": "公州 UNESCO 百済",
-    "title_zh": "公州UNESCO百济",
-    "summary_ja": "公山城、武寧王陵と王陵園、麻谷寺などユネスコ遺産を中心に公州の6か所を紹介。国立公州博物館、公州の栗グルメ、2026年の百済文化祭、KTXで約1時間30分の日帰りコースも案内します。",
-    "summary_zh": "公州6处，以公山城、武宁王陵与王陵园、麻谷寺等UNESCO遗产为主，另含国立公州博物馆、公州栗子、2026年百济文化祭，以及KTX约1.5小时的当日往返路线。"
-  },
-  {
-    "id": "1044",
-    "slug": "korea-chungcheong-buyeo-unesco-baekje",
-    "title_kr": "부여 UNESCO 백제",
-    "title_en": "Buyeo UNESCO Baekje 2015",
-    "category": "D",
-    "tags": [
-      "foreign-tourist",
-      "province",
-      "chungcheong",
-      "unesco"
-    ],
-    "summary_kr": "2015년 유네스코에 등재된 백제역사유적지구 부여에서 사비 도성의 정림사지 오층석탑, 부소산성, 낙화암, 백제문화단지를 4~5시간에 돌아본다.",
-    "summary_en": "Buyeo, part of the Baekje Historic Areas on the UNESCO list since 2015: Jeongnimsa's five-story stone pagoda, Busosanseong, Nakhwaam and Baekje Culture Land in 4-5 hours.",
-    "en_available": true,
-    "cn_available": true,
-    "jp_available": true,
-    "instagram_posted": false,
-    "image_credit": "Korea Tourism Organization (공공누리 1유형)",
-    "date_published": "2026-06-12",
-    "title_ja": "扶余 UNESCO 百済",
-    "title_zh": "扶余UNESCO百济",
-    "summary_ja": "2015年にユネスコ世界遺産となった百済歴史地区・扶余。定林寺址の五重石塔、扶蘇山城、落花岩、百済文化団地を4〜5時間で巡ります。",
-    "summary_zh": "2015年列入联合国教科文组织名录的百济历史遗迹区扶余：定林寺址五层石塔、扶苏山城、落花岩和百济文化园，约4至5小时。"
+    "title_ja": "公州・扶余 百済歴史遺跡地区ガイド — 公山城・武寧王陵、定林寺址・扶蘇山城、冬の観覧09:00~17:00、入場料、公州→扶余バス",
+    "title_zh": "公州·扶余百济历史遗迹区指南 — 公山城·武宁王陵，定林寺址·扶苏山城，冬季参观09:00~17:00，门票，公州→扶余巴士",
+    "summary_ja": "2026年12月の公式値で、2015年ユネスコ世界遺産の百済歴史遺跡地区をまとめます。公州(公山城・武寧王陵と王陵園)と扶余(扶蘇山城・定林寺址・扶余王陵園)の冬の観覧時間09:00~17:00、入場料と統合券、国立公州・扶余博物館(扶余は2027-01-25まで百済大香炉館と子ども博物館のみ)、公州→扶余の市外バス、観光案内所の外国語通訳。",
+    "summary_zh": "按2026年12月官方数据整理2015年列入联合国教科文组织世界遗产的百济历史遗迹区：公州(公山城·武宁王陵与王陵园)和扶余(扶苏山城·定林寺址·扶余王陵园)的冬季参观时间09:00~17:00、门票与联票，国立公州·扶余博物馆(扶余到2027-01-25只开放百济大香炉馆和儿童博物馆)，公州→扶余长途巴士，以及旅游咨询处的外语翻译服务。"
   },
   {
     "id": "1046",
