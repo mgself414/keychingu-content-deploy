@@ -2,7 +2,7 @@
 
 > Comprehensive curated Korea travel guides for foreign MZ travelers, covering 1,200+ topics across 60+ cities (Seoul·Busan·Jeju·Gyeongju·Andong·Jeonju·etc), 4 languages (KR·EN·CN·JP), covering food, culture, K-content, shopping, seasons, transport, sports and practical essentials for solo, couple, family and budget travelers. Updated 2026-12-17.
 
-> Total guides: **1089** | EN: 1089 | CN: 1089 | JP: 1089 | og:image: 1,115 | sitemap URLs: 4,250
+> Total guides: **1088** | EN: 1088 | CN: 1088 | JP: 1088 | og:image: 1,114 | sitemap URLs: 4,246
 
 
 ## A (321)
@@ -39,7 +39,7 @@
 - [Walkable Seoul — Walking Guide](https://mgself414.github.io/keychingu-content-deploy/content/walkable-seoul.en.html): Why Seoul is a world-class walkable city — Public Transit (Climate Card) + 24/7 Safety + Urban Nature (Bukhansan·Inwangsan) + Yajang nightli (Korean: https://mgself414.github.io/keychingu-content-deploy/content/walkable-seoul.html)
   - ... and 291 more
 
-## D (189)
+## D (188)
 
 - [Korea 7-Day Complete Guide for Foreigners](https://mgself414.github.io/keychingu-content-deploy/content/seoul-7day-guide.en.html): Optimal 7-day Korea itinerary for first-time foreign visitors. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-7day-guide.html)
 - [K-pop Fan 1-Day Complete Itinerary Guide](https://mgself414.github.io/keychingu-content-deploy/content/kpop-fan-day-tour.en.html): Perfect 1-day K-pop fan itinerary — label districts, shrines & merch shops. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kpop-fan-day-tour.html)
@@ -71,7 +71,7 @@
 - [Korea Theme Park Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/theme-park.en.html): Twelve Korean theme parks, from Lotte World and Everland to Caribbean Bay and Seoul Land, split by city and suburb, plus bus 4105 from Seoul (Korean: https://mgself414.github.io/keychingu-content-deploy/content/theme-park.html)
 - [7 Seoul Animal Cafes — Cats, Dogs, and Sheep, with Entry Fees and Touch Rules](https://mgself414.github.io/keychingu-content-deploy/content/animal-cafe.en.html): Four cat cafes, two dog cafes, and one sheep cafe in Myeongdong, Gangnam, Hongdae, and Hapjeong. Entry fees, whether a drink is included, ho (Korean: https://mgself414.github.io/keychingu-content-deploy/content/animal-cafe.html)
 - [PC Room·Game Room·VR Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/pc-room-game-vr.en.html): Twelve gaming picks for foreign visitors: PC rooms, the LCK LoL Park esports arena, VR experiences and escape room cafes, with hourly prices (Korean: https://mgself414.github.io/keychingu-content-deploy/content/pc-room-game-vr.html)
-  - ... and 159 more
+  - ... and 158 more
 
 ## C (160)
 
@@ -298,7 +298,7 @@
 
 ## Metadata
 
-- **Coverage**: 1089 curated guides as of 2026-12-17
+- **Coverage**: 1088 curated guides as of 2026-12-17
 - **Languages**: KR (full), EN (full), CN (full), JP (full)
 - **Update frequency**: Weekly
 - **Data sources**: Korea Tourism Organization (VisitKorea), Seoul Tourism Foundation (Visit Seoul), Cultural Heritage Administration, UNESCO World Heritage, Korea Open Government License (KOGL), Naver Maps, Reddit r/koreatravel + user curation
