@@ -4860,27 +4860,27 @@
   {
     "id": "252",
     "slug": "foreigner-life",
-    "title_kr": "거주 생활 풀가이드",
-    "title_en": "Korea Living Full Guide",
+    "title_kr": "한국에서 집 구하기 (외국인용, 2026-27) — 고시원·원룸 월세·전세의 구조, 이사 후 15일 안에 체류지 신고, 확정일자, 서울 중개보수 상한",
+    "title_en": "Finding a Home in Korea (for Foreigners, 2026-27) — How Goshiwon, One-Room Monthly Rent and Jeonse Work, Reporting Your New Address Within 15 Days of Moving, the Fixed-Date Stamp, and Seoul's Brokerage Fee Caps",
     "category": "H",
     "tags": [
       "foreigner",
-      "itaewon",
-      "yeonnam",
-      "ichon",
+      "housing",
+      "goshiwon",
+      "monthly-rent",
       "long-stay"
     ],
-    "summary_kr": "한국에서 오래 머무는 외국인을 위해 이태원·한남·해방촌, 서래마을, 연남동, 이촌 같은 주거 동네와 외국인 친화 마트, 국제학교, 은행·외환, 종교 시설, 영문 진료 병원을 정리했다.",
-    "summary_en": "A guide for long-stay foreigners: Itaewon, Hannam, Seorae Village and Yeonnam, plus foreigner-friendly marts, international schools, banks, places of worship and English-speaking hospitals.",
+    "summary_kr": "외국인등록을 하고 한국에 사는 외국인을 위한 집 구하기 안내. 고시원·원룸 월세·전세의 돈 구조, 이사 후 15일 안에 하는 체류지 변경신고(출입국관리법 제36조), 등기부등본·확정일자·HUG 반환보증으로 보증금 지키기, 서울 중개보수 상한표와 계산 예시, 법무부 표준계약서 번역본과 1345 상담을 정리했다.",
+    "summary_en": "A guide to renting a home for registered foreign residents: how goshiwon, one-room monthly rent and jeonse deposits work, reporting a change of residence within 15 days of moving (Immigration Act Article 36), protecting your deposit with the property register, the fixed-date stamp and HUG deposit guarantee, Seoul brokerage fee caps with worked examples, and the Ministry of Justice translated standard lease plus the 1345 helpline.",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
     "jp_available": true,
     "date_published": "2026-05-19",
-    "title_ja": "居住・生活完全ガイド",
-    "title_zh": "居住生活全攻略",
-    "summary_ja": "長期滞在の外国人向けの生活ガイド。梨泰院・漢南・解放村・書来村・延南洞・二村などの居住エリアと、外国人に優しいマート、インターナショナルスクール、銀行・外貨、宗教施設、英語対応の病院を整理しています。",
-    "summary_zh": "面向长期居留外国人的生活指南：梨泰院、汉南、解放村、书来村、延南洞、二村等居住街区，以及外国人友好超市、国际学校、银行与外汇、宗教场所和英语诊疗医院。"
+    "title_ja": "韓国で家を探す (外国人向け、2026-27年) — コシウォン・ワンルーム月払い・チョンセの仕組み、引っ越し後15日以内の滞在地申告、確定日付、ソウルの仲介報酬の上限",
+    "title_zh": "在韩国找房子(外国人篇，2026-27)— 考试院·单间月租·全税的结构，搬家后 15 天内的居住地申报，确定日期，首尔中介费上限",
+    "summary_ja": "外国人登録をして韓国に住む外国人向けの家探しガイド。コシウォン・ワンルーム月払い・チョンセのお金の仕組み、引っ越し後15日以内の滞在地変更申告(出入国管理法第36条)、登記簿謄本・確定日付・HUG返還保証で保証金を守る方法、ソウルの仲介報酬の上限表と計算例、法務部の標準契約書翻訳版と1345相談をまとめました。",
+    "summary_zh": "面向已办理外国人登录的在韩外国人的找房指南：考试院、单间月租和全税的资金结构，搬家后 15 天内的居住地变更申报(出入境管理法第 36 条)，用登记簿誊本、确定日期和 HUG 返还保证保护押金，首尔中介费上限表与计算示例，以及法务部标准合同译本和 1345 咨询。"
   },
   {
     "id": "253",
