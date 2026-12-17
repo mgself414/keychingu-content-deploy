@@ -2,10 +2,10 @@
 
 > Comprehensive curated Korea travel guides for foreign MZ travelers, covering 1,200+ topics across 60+ cities (Seoul·Busan·Jeju·Gyeongju·Andong·Jeonju·etc), 4 languages (KR·EN·CN·JP), covering food, culture, K-content, shopping, seasons, transport, sports and practical essentials for solo, couple, family and budget travelers. Updated 2026-12-17.
 
-> Total guides: **1082** | EN: 1082 | CN: 1082 | JP: 1082 | og:image: 1,108 | sitemap URLs: 4,222
+> Total guides: **1080** | EN: 1080 | CN: 1080 | JP: 1080 | og:image: 1,106 | sitemap URLs: 4,214
 
 
-## A (318)
+## A (316)
 
 - [Gangnam Cafe Phase 2 Guide](https://mgself414.github.io/keychingu-content-deploy/content/gangnam-cafe-phase2.en.html): Gangnam Phase 2 cafes — specialty coffee, desserts & atmosphere. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/gangnam-cafe-phase2.html)
 - [Seongsu Pop-Up Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/seongsu.en.html): How to find pop-ups in Seongsu, a district of converted factories, using Instagram, with five-plus-one must-visit spots, a three-hour route, (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seongsu.html)
@@ -37,7 +37,7 @@
 - [SNU Sharosu-gil Guide](https://mgself414.github.io/keychingu-content-deploy/content/snu-sharosu.en.html): Seoul National University and the 1.5 km Sharosu-gil toward Nakseongdae in 12 picks: Korean BBQ, cafes, pubs and campus sites, plus Gwanaksa (Korean: https://mgself414.github.io/keychingu-content-deploy/content/snu-sharosu.html)
 - [Magok Gimpo Airport Guide](https://mgself414.github.io/keychingu-content-deploy/content/magok-gimpo.en.html): Twelve stops from Gimpo Airport transit and duty-free to Seoul Botanic Park, LG Arts Center and Magok's cafes and restaurants. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/magok-gimpo.html)
 - [Walkable Seoul — Walking Guide](https://mgself414.github.io/keychingu-content-deploy/content/walkable-seoul.en.html): Why Seoul is a world-class walkable city — Public Transit (Climate Card) + 24/7 Safety + Urban Nature (Bukhansan·Inwangsan) + Yajang nightli (Korean: https://mgself414.github.io/keychingu-content-deploy/content/walkable-seoul.html)
-  - ... and 288 more
+  - ... and 286 more
 
 ## D (186)
 
@@ -298,7 +298,7 @@
 
 ## Metadata
 
-- **Coverage**: 1082 curated guides as of 2026-12-17
+- **Coverage**: 1080 curated guides as of 2026-12-17
 - **Languages**: KR (full), EN (full), CN (full), JP (full)
 - **Update frequency**: Weekly
 - **Data sources**: Korea Tourism Organization (VisitKorea), Seoul Tourism Foundation (Visit Seoul), Cultural Heritage Administration, UNESCO World Heritage, Korea Open Government License (KOGL), Naver Maps, Reddit r/koreatravel + user curation
