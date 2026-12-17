@@ -7021,25 +7021,28 @@
   {
     "id": "354",
     "slug": "workholiday-internship",
-    "title_kr": "워홀 인턴십 완벽 가이드",
-    "title_en": "Korea Working Holiday & Internship Full Guide",
+    "title_kr": "한국 워킹홀리데이(H-1) 비자로 오는 법 (외국인용, 2026-27) — 협정국 30곳과 나라별 나이·쿼터, 잔고 300만원·보험 4천만원, 본국 공관 신청, 주 25시간 취업과 금지 직종, 90일 안에 외국인등록",
+    "title_en": "How to Come to Korea on a Working Holiday (H-1) Visa (for Foreigners, 2026-27) — 30 Partner Countries with Age Limits and Quotas, KRW 3,000,000 Balance and KRW 40,000,000 Insurance, Applying at Your Home Embassy, the 25-Hour Work Week and Banned Jobs, Alien Registration Within 90 Days",
     "category": "H",
     "tags": [
       "foreigner",
       "working-holiday",
-      "hi-korea"
+      "h1-visa",
+      "alien-registration",
+      "visa",
+      "work"
     ],
-    "summary_kr": "워킹홀리데이(F-2-2)와 인턴십(D-10-3) 비자의 조건을 정리했다. K-ETA·무비자 체류로는 일할 수 없는 이유와 Hi Korea 1345 안내센터 활용법까지, 장기 체류 준비에 필요한 내용이다.",
-    "summary_en": "What the Working Holiday (F-2-2) and internship (D-10-3) visas involve, why K-ETA and visa-free stays do not allow work, and how to use the Hi Korea 1345 helpline when preparing a long stay.",
+    "summary_kr": "한국 워킹홀리데이(관광취업 H-1)로 오려는 외국인을 위한 안내. 재외동포청 워킹홀리데이 인포센터 2026-27 기준 협정국 30곳의 나라별 나이 상한과 연간 쿼터, 잔고 300만원·보험 4천만원·최대 12개월·동반가족 불가 같은 공통 조건, 본국 한국 공관 신청 서류와 공관별 수수료 예, 주 25시간 취업과 금지 직종, 입국 후 90일 안 외국인등록과 15일 안 변경 신고, 연장·비자 변경 문의처를 정리했다.",
+    "summary_en": "A guide for foreigners coming to Korea on a Working Holiday (Tourism Employment, H-1) visa: the 30 partner countries and regions with each one's age limit and annual quota (Overseas Koreans Agency Working Holiday Info Center, 2026-27), common conditions such as KRW 3 million in funds, KRW 40 million in insurance, a 12-month maximum and no accompanying family, applying at the Korean mission in your home country with fee examples, the 25-hour weekly work limit and banned jobs, alien registration within 90 days and 15-day change reports, and where to ask about extensions or changing status.",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
     "jp_available": true,
     "date_published": "2026-05-21",
-    "title_ja": "韓国ワーホリ・インターンシップ完全ガイド",
-    "title_zh": "打工度假实习完整指南",
-    "summary_zh": "整理打工度假（F-2-2）与实习（D-10-3）签证的条件，说明为何K-ETA和免签停留不能工作，并介绍如何使用Hi Korea 1345咨询热线，为长期停留做准备。",
-    "summary_ja": "ワーキングホリデー（F-2-2）とインターンシップ（D-10-3）ビザの条件を整理。K-ETAや無査証滞在では働けない理由と、Hi Korea 1345の使い方まで、長期滞在の準備に役立つ内容です。"
+    "title_ja": "韓国ワーキングホリデー(H-1)ビザで来る方法 (外国人向け、2026-27) — 協定国30か国と国別の年齢・割当数、残高300万ウォン・保険4,000万ウォン、本国の公館で申請、週25時間の就労と禁止職種、90日以内に外国人登録",
+    "title_zh": "持打工度假(H-1)签证来韩国的方法(外国人篇，2026-27)— 协定国 30 个及各国年龄·名额，存款 300万韩元·保险 4,000万韩元，向本国使领馆申请，每周 25 小时的就业与禁止职业，90 天内办理外国人登录",
+    "summary_zh": "面向持打工度假(观光就业 H-1)签证来韩国的外国人的指南：在外同胞厅打工度假信息中心 2026-27 标准下 30 个协定国家·地区各自的年龄上限与年度名额，300万韩元存款、4,000万韩元保险、最长 12 个月、不可携带家属等共同条件，在本国韩国使领馆申请的材料与各使领馆费用示例，每周 25 小时的工作上限与禁止职业，入境后 90 天内办理外国人登录与 15 天内变更申报，以及延期和变更签证的咨询窗口。",
+    "summary_ja": "韓国のワーキングホリデー(観光就業 H-1)で来韓したい外国人向けのガイド。在外同胞庁ワーキングホリデーインフォセンター2026-27基準の協定国30か国・地域ごとの年齢上限と年間定員、残高300万ウォン・保険4,000万ウォン・最長12か月・家族同伴不可などの共通条件、本国の韓国公館での申請書類と公館別の手数料例、週25時間の就労上限と禁止職種、入国後90日以内の外国人登録と15日以内の変更届、延長・ビザ変更の問い合わせ先をまとめました。"
   },
   {
     "id": "355",
