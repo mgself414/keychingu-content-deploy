@@ -18049,8 +18049,8 @@
   {
     "id": "1055",
     "slug": "korea-gyeongsang-jinju-chokseokru",
-    "title_kr": "진주 촉석루+유등축제",
-    "title_en": "Jinju Chokseokru + Yudeung Festival",
+    "title_kr": "진주 가이드 — 진주성·촉석루·의암, 국립진주박물관, 겨울에도 여는 진주남강유등전시관, 유등축제 일정, 진주냉면·진주비빔밥",
+    "title_en": "Jinju Guide: Jinjuseong Fortress, Chokseongnu and Uiam Rock, Jinju National Museum, the Yudeung Exhibition Hall Open in Winter, Lantern Festival Dates, Jinju Naengmyeon and Bibimbap",
     "category": "D",
     "tags": [
       "foreign-tourist",
@@ -18058,8 +18058,8 @@
       "gyeongsang",
       "jinju"
     ],
-    "summary_kr": "임진왜란 진주대첩의 현장 진주성과 촉석루, 의기 논개 이야기, 진주냉면, 매년 10월 남강에서 열리는 유등축제를 하루 코스로 묶었다.",
-    "summary_en": "Jinju Fortress and Chokseokru pavilion, sites of the 1592 Imjin War battles, the story of Nongae, Jinju cold noodles, and the October lantern festival on the Nam River.",
+    "summary_kr": "진주성(유료 관람 09:00~18:00·어른 2,000원·한복 착용자 면제)과 촉석루·의암, 월요일에 쉬는 국립진주박물관, 겨울 10:00~18:00에 여는 진주남강유등전시관(12/31까지 메리유등마스), 2026년 10/3~10/18에 열린 남강유등축제, 진주냉면·진주비빔밥을 2026년 12월 공식값으로 정리한다.",
+    "summary_en": "Jinju by official December 2026 values: Jinjuseong Fortress (paid hours 09:00–18:00, adults 2,000 won, free in hanbok) with Chokseongnu Pavilion and Uiam Rock, the Jinju National Museum (closed Mondays), the Yudeung Exhibition Hall open 10:00–18:00 in winter (Merry Yudeungmas until 12/31), the 2026 Namgang Lantern Festival held 10/3–10/18, and Jinju naengmyeon and bibimbap.",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
@@ -18067,10 +18067,10 @@
     "image": "assets/og/korea-gyeongsang-jinju-chokseokru.jpg",
     "image_credit": "Korea Tourism Organization (공공누리 1유형)",
     "date_published": "2026-06-12",
-    "title_ja": "晋州 矗石楼・儒燈祭り",
-    "title_zh": "晋州矗石楼+流灯节",
-    "summary_ja": "壬辰倭乱の晋州大捷の舞台・晋州城と矗石楼、義妓・論介の物語、晋州冷麺、毎年10月に南江で開かれる儒燈祭りを1日で巡ります。",
-    "summary_zh": "壬辰倭乱晋州大捷的现场晋州城与矗石楼、义妓论介的故事、晋州冷面，以及每年10月在南江举行的流灯节，一日路线。"
+    "title_ja": "晋州ガイド — 晋州城・矗石楼・義巌、国立晋州博物館、冬も開く晋州南江流灯展示館、流灯祭りの日程、晋州冷麺・晋州ビビンバ",
+    "title_zh": "晋州指南 — 晋州城、矗石楼、义岩，国立晋州博物馆，冬季也开放的晋州南江流灯展示馆，流灯节日程，晋州冷面与晋州拌饭",
+    "summary_ja": "2026年12月の公式値で晋州をまとめます。晋州城(有料観覧09:00~18:00・大人2,000ウォン・韓服着用者は免除)と矗石楼・義巌、月曜休館の国立晋州博物館、冬は10:00~18:00に開く晋州南江流灯展示館(12/31までメリーユドゥンマス)、2026年10/3~10/18に開かれた南江流灯祭り、晋州冷麺・晋州ビビンバ。",
+    "summary_zh": "按2026年12月官方数据整理晋州：晋州城（收费参观09:00~18:00、成人2,000韩元、穿韩服免费）与矗石楼、义岩，周一休馆的国立晋州博物馆，冬季10:00~18:00开放的晋州南江流灯展示馆（圣诞活动至12/31），2026年10/3~10/18举行的南江流灯节，以及晋州冷面和晋州拌饭。"
   },
   {
     "id": "1056",
@@ -18333,31 +18333,6 @@
     "title_zh": "江陵端午祭 UNESCO",
     "summary_ja": "2005年にユネスコ無形文化遺産となった江陵端午祭を紹介。官奴仮面劇と山神祭、ぶらんこ・シルム・菖蒲の洗髪体験、韓服レンタル、江陵1泊の流れを案内します。",
     "summary_zh": "介绍2005年列入联合国教科文组织名录的江陵端午祭：官奴假面剧与山神祭，荡秋千、摔跤、菖蒲洗发体验，韩服租借及江陵一晚行程。"
-  },
-  {
-    "id": "1067",
-    "slug": "korea-jinju-lantern-festival",
-    "title_kr": "진주 유등축제 가을",
-    "title_en": "Jinju Lantern Festival",
-    "category": "D",
-    "tags": [
-      "foreign-tourist",
-      "festival",
-      "fall",
-      "jinju"
-    ],
-    "summary_kr": "매년 10월 남강에서 열리는 진주 유등축제를 소개한다. 촉석루와 진주성 일대의 야간 유등, 유등 보트, 입장 무료·일부 유료 구분을 1박 일정으로 정리했다.",
-    "summary_en": "Jinju Lantern Festival on the Nam River each October: evening lanterns around Chokseokru and Jinju Fortress, lantern boat rides, and which parts are free or paid, in an overnight plan.",
-    "en_available": true,
-    "cn_available": true,
-    "jp_available": true,
-    "instagram_posted": false,
-    "image_credit": "Korea Tourism Organization (공공누리 1유형)",
-    "date_published": "2026-06-13",
-    "title_ja": "晋州 儒燈祭り 秋",
-    "title_zh": "晋州流灯节",
-    "summary_ja": "毎年10月に南江で開かれる晋州の儒燈祭りを紹介。矗石楼と晋州城周辺の夜の灯篭、灯篭ボート、無料・有料の区分を1泊プランでまとめます。",
-    "summary_zh": "介绍每年10月在南江举行的晋州流灯节：矗石楼与晋州城一带的夜间灯笼、灯笼游船，以及免费与收费项目，附一晚行程。"
   },
   {
     "id": "1068",
