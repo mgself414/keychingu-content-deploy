@@ -10205,24 +10205,28 @@
   {
     "id": "504",
     "slug": "foreigner-jobs",
-    "title_kr": "직장 취업 아르바이트 인턴십 풀가이드",
-    "title_en": "Jobs·Employment·Part-time·Internship Full Guide",
+    "title_kr": "외국인이 한국에서 합법적으로 일하는 법 (2027) — 관광·무비자로는 취업 불가, 유학생 아르바이트 허가와 주당 시간, 2027 최저임금 10,700원, 근로계약서·임금체불 신고",
+    "title_en": "How Foreigners Can Legally Work in Korea (2027) — No Work on a Tourist or Visa-Free Stay, Part-Time Work Permits and Weekly Hours for Students, the 2027 Minimum Wage of KRW 10,700, Employment Contracts and Reporting Unpaid Wages",
     "category": "H",
     "tags": [
       "foreigner",
-      "kotra"
+      "work",
+      "part-time-job",
+      "student-visa",
+      "minimum-wage",
+      "labor-rights"
     ],
-    "summary_kr": "외국인이 한국에서 일하려면 알아야 할 비자와 자격, 채용 플랫폼, 아르바이트와 인턴십, 근로 매너와 법률 정보를 12항목으로 정리했다.",
-    "summary_en": "A 12-item guide for foreigners who want to work in Korea, covering visas and eligibility, job platforms, part-time jobs and internships, workplace etiquette and labor law.",
+    "summary_kr": "한국에서 일하려는 외국인을 위한 안내. 무비자·관광 체류로는 취업할 수 없는 이유와 처벌(출입국관리법), 유학생·어학연수생이 체류자격 외 활동허가를 받는 순서와 주당 허용 시간(2023년 7월 시행 기준과 2026년 10월 개편 발표), 체류자격별 취업 가능 여부, 2027년 최저임금 시간당 10,700원, 근로계약서·주휴·임금 지급 규칙, 임금을 못 받았을 때 1350 신고까지 정리했다.",
+    "summary_en": "A guide for foreigners who want to work in Korea: why visa-free and tourist stays do not allow work and the penalties under the Immigration Act, how international and language students get permission for activities outside their status and the weekly hour limits (the July 2023 rules and the October 2026 reform announcement), which statuses allow work, the 2027 minimum wage of KRW 10,700 an hour, rules on written contracts, weekly paid holidays and wage payment, and reporting unpaid wages to 1350.",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
     "jp_available": true,
     "date_published": "2026-05-27",
-    "title_ja": "職場・就職・アルバイト・インターンシップ完全ガイド",
-    "title_zh": "职场就业兼职实习攻略",
-    "summary_zh": "为想在韩国工作的外国人整理12项信息，涵盖签证与资格、求职平台、兼职与实习、职场礼仪和劳动法律。",
-    "summary_ja": "韓国で働きたい外国人向けに、ビザと資格、求人プラットフォーム、アルバイトとインターン、職場マナーと法律の情報を12項目で整理しました。"
+    "title_ja": "外国人が韓国で合法的に働く方法 (2027) — 観光・ノービザでは就労不可、留学生アルバイト許可と週の時間、2027年最低賃金10,700ウォン、労働契約書・賃金未払いの申告",
+    "title_zh": "外国人如何在韩国合法工作(2027)— 旅游·免签不能就业，留学生打工许可与每周时间，2027 年最低工资 10,700韩元，劳动合同与拖欠工资申诉",
+    "summary_zh": "面向想在韩国工作的外国人的指南：免签和旅游停留为何不能工作及《出入境管理法》的处罚，留学生和语言研修生申请滞留资格外活动许可的流程与每周允许工时(2023年7月施行标准与2026年10月改革发布)，各类滞留资格能否就业，2027年最低工资每小时10,700韩元，书面劳动合同、周休与工资支付规则，以及拿不到工资时向1350举报。",
+    "summary_ja": "韓国で働きたい外国人向けのガイド。ビザなし・観光滞在では就労できない理由と出入国管理法の罰則、留学生・語学研修生が在留資格外活動許可を受ける手順と週あたりの許容時間(2023年7月施行の基準と2026年10月の改編発表)、在留資格ごとの就労可否、2027年の最低賃金時給10,700ウォン、労働契約書・週休・賃金支払いのルール、賃金未払い時の1350への相談までをまとめました。"
   },
   {
     "id": "508",
