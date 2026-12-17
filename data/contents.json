@@ -4957,29 +4957,6 @@
     "summary_zh": "整理全州12处看点与美食：韩屋村、丰南门、庆基殿、殿洞圣堂等传统景点，全州拌饭、韩定食、豆芽汤饭，以及韩屋住宿。"
   },
   {
-    "id": "256",
-    "slug": "gyeongju",
-    "title_kr": "경주 풀가이드",
-    "title_en": "Gyeongju Full Guide",
-    "category": "A",
-    "tags": [
-      "foreigner",
-      "gyeongju",
-      "bulguksa"
-    ],
-    "summary_kr": "신라 1000년 도성(BC 57~AD 935) 한국 유네스코 1번지 도시 12선 — 불국사·석굴암(유네스코 1995)·첨성대(세계 1번지 천문대 632)·동궁과월지(안압지 야경)·황룡사 9층 목탑 터·대릉원·천마총·양동민속마을(유네스코 2010)·황리단길·황남빵",
-    "summary_en": "Gyeongju 12-pick (Silla 1000-year capital BC57-AD935, Korea's #1 UNESCO city) — Bulguksa (UNESCO 1995, Silla 751) + Seokguram Grotto (UNESCO 1995) + Cheomseongdae (world's oldest astronomical observatory 632) + Donggung & Wolji (Anapji night view) + Hwangnyongsa pagoda site + Daereungwon + Cheonmachong + Yangdong Folk Village (UNESCO 2010) + Hwangnidan-gil + Hwangnam-bread",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-19",
-    "title_ja": "慶州完全ガイド",
-    "title_zh": "庆州全攻略",
-    "summary_ja": "新羅1000年の都（BC 57年～AD 935年）、韓国ユネスコNo.1の都市 12選。仏国寺・石窟庵（ユネスコ 1995年）、瞻星台（世界No.1の天文台 632年）、東宮と月池（雁鴨池の夜景）、皇龍寺9層木塔跡、大陵苑・天馬塚、良洞民俗村（ユネスコ 2010年）、皇理団通り、皇南パンなど。",
-    "summary_zh": "新罗千年古都庆州12选——佛国寺·石窟庵(UNESCO)、瞻星台、东宫与月池夜景、大陵苑天马冢、皇理团路与皇南面包。"
-  },
-  {
     "id": "257",
     "slug": "tongyeong-yeosu",
     "title_kr": "통영 여수 남해안 풀가이드",
@@ -7755,8 +7732,8 @@
   {
     "id": "386",
     "slug": "gyeongju-travel-map",
-    "title_kr": "경주 여행 가이드 (Gyeongju Travel Map) — 외국인 경주 UNESCO·신라·역사 12곳",
-    "title_en": "Gyeongju Travel Map: Gyeongju Travel Guide for Foreign Visitors — 12 Picks",
+    "title_kr": "경주 하루 가이드 — 서울에서 KTX 2시간 10분, 대릉원·첨성대·동궁과 월지·국립경주박물관·불국사, 겨울 시간과 입장료",
+    "title_en": "Gyeongju Day Trip Guide: 2 Hours 10 Minutes by KTX from Seoul, Daereungwon, Cheomseongdae, Donggung Palace and Wolji Pond, Gyeongju National Museum and Bulguksa, Winter Hours and Fees",
     "category": "A",
     "tags": [
       "foreigner",
@@ -7768,17 +7745,17 @@
       "heritage",
       "meta-category"
     ],
-    "summary_kr": "불국사·석굴암, 첨성대·대릉원·천마총이 있는 경주역사지구, 안압지 야경, 양동마을 한옥스테이까지 신라 천년 도읍 경주의 유네스코 유산 12곳을 2박 3일로 안내한다.",
-    "summary_en": "Twelve UNESCO and Silla history picks in Gyeongju: Bulguksa and Seokguram, the Historic Areas with Cheomseongdae and Daereungwon, Anapji at night and a hanok stay in Yangdong Village, over three days.",
+    "summary_kr": "서울에서 KTX 2시간 10분인 경주를 하루에 도는 법. 대릉원 무료·천마총 3,000원, 첨성대 동절기 21:00까지, 동궁과 월지 매표 21:30까지·3,000원, 국립경주박물관 10:00~18:00 무료, 불국사·석굴암 무료·11~1월 입장 마감 17:00, 10·11번 버스와 시내버스 요금, 관광안내소 외국어 지원을 2026년 12월 공식값으로 정리한다.",
+    "summary_en": "How to see Gyeongju in a day, 2 hours 10 minutes from Seoul by KTX, by official December 2026 values: Daereungwon free with Cheonmachong 3,000 won, Cheomseongdae until 21:00 in winter, Donggung Palace and Wolji Pond tickets until 21:30 at 3,000 won, Gyeongju National Museum 10:00–18:00 free, Bulguksa and Seokguram free with last entry 17:00 in November–January, buses 10 and 11 and city bus fares, and tourist information centers with foreign-language help.",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
     "jp_available": true,
     "date_published": "2026-05-25",
-    "title_ja": "慶州旅行ガイド (Gyeongju Travel Map) — 外国人観光客向け慶州ユネスコ・新羅・歴史 12か所",
-    "title_zh": "庆州旅行指南 (Gyeongju Travel Map) — 外国游客庆州世界遗产·新罗·历史 12处",
-    "summary_ja": "新羅千年の都・慶州のユネスコ遺産と史跡12か所。仏国寺・石窟庵、瞻星台や大陵苑のある慶州歴史地区、雁鴨池の夜景、良洞村の韓屋ステイを2泊3日で案内します。",
-    "summary_zh": "整理庆州12处世界遗产与新罗历史景点：佛国寺、石窟庵，有瞻星台、大陵苑的庆州历史遗迹区，安鸭池夜景和良洞村韩屋住宿，附2晚3天行程。"
+    "title_ja": "慶州日帰りガイド — ソウルからKTX 2時間10分、大陵苑・瞻星台・東宮と月池・国立慶州博物館・仏国寺、冬の時間と入場料",
+    "title_zh": "庆州一日游指南 — 从首尔乘KTX 2小时10分，大陵苑·瞻星台·东宫与月池·国立庆州博物馆·佛国寺，冬季时间与门票",
+    "summary_ja": "2026年12月の公式値で、ソウルからKTX 2時間10分の慶州を1日で回る方法をまとめます。大陵苑は無料で天馬塚3,000ウォン、瞻星台は冬21:00まで、東宮と月池はチケット販売21:30まで・3,000ウォン、国立慶州博物館10:00~18:00無料、仏国寺・石窟庵は無料で11~1月の入場締切17:00、10・11番バスと市内バス運賃、外国語対応の観光案内所。",
+    "summary_zh": "按2026年12月官方数据整理庆州一日游：从首尔乘KTX 2小时10分，大陵苑免费·天马冢3,000韩元，瞻星台冬季开放至21:00，东宫与月池售票至21:30·3,000韩元，国立庆州博物馆10:00~18:00免费，佛国寺·石窟庵免费·11~1月17:00停止入场，10·11路巴士与市内巴士票价，以及提供外语服务的旅游咨询处。"
   },
   {
     "id": "387",
