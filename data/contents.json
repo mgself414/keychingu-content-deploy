@@ -10701,24 +10701,27 @@
   {
     "id": "529",
     "slug": "volunteer-exchange",
-    "title_kr": "자원봉사·문화교류 심층 가이드",
-    "title_en": "Volunteer·Cultural Exchange Deep Dive",
+    "title_kr": "한국 여행 중 자원봉사 (외국인용, 2026-27) — 1365 포털은 외국인등록증 정보를 입력하게 되어 있다, 여행자가 알아볼 곳과 비자 확인",
+    "title_en": "Volunteering While Traveling in Korea (for Foreign Visitors, 2026-27) — The 1365 Portal Asks for Alien Registration Card Details, Where Travelers Can Ask, and Visa Checks",
     "category": "H",
     "tags": [
       "foreigner",
-      "seoul-global-center"
+      "volunteer",
+      "1365",
+      "habitat",
+      "visa"
     ],
-    "summary_kr": "정부 프로그램, 민간 단체, 봉사 활동, 문화·통합 프로그램으로 나누어 한국에서 자원봉사와 문화교류에 참여하는 방법을 12항목으로 정리했다.",
-    "summary_en": "A 12-item guide to volunteering and cultural exchange in Korea, grouped into government programs, private organizations, volunteer work and cultural integration programs.",
+    "summary_kr": "정부 자원봉사 포털 1365는 외국인 가입 때 외국인등록증 정보를 입력하게 되어 있어 단기 여행자는 신청이 어려울 수 있다. 승인 최대 2~3일·자원봉사종합보험, 지역 자원봉사센터·한국해비타트 문의처, WWOOF Korea 현황, 출입국관리법 제17·18·20조와 1345 확인을 정리했다.",
+    "summary_en": "Korea's 1365 volunteer portal asks foreigners for alien registration card details, so short-stay travelers may struggle to sign up. Approval of up to 2-3 days, volunteer insurance, local centers and Habitat Korea contacts, WWOOF Korea status, and Immigration Act Articles 17, 18 and 20 with the 1345 helpline.",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
     "jp_available": true,
     "date_published": "2026-05-28",
-    "title_zh": "志愿服务文化交流深度探索",
-    "title_ja": "ボランティア・文化交流 深掘りガイド",
-    "summary_ja": "政府のプログラム、民間団体、ボランティア活動、文化交流・統合プログラムに分けて、韓国でボランティアや文化交流に参加する方法を12項目で整理しました。",
-    "summary_zh": "用12项内容介绍在韩国参加志愿服务与文化交流的方法，分为政府项目、民间机构、志愿活动和文化融合项目。"
+    "title_zh": "在韩国旅行期间做志愿者（外国人篇，2026-27）— 1365门户要求填写外国人登录证信息、旅行者可咨询的地方与签证确认",
+    "title_ja": "韓国旅行中のボランティア (外国人向け、2026-27年) — 1365ポータルは外国人登録証の情報入力が必要、旅行者が問い合わせられる所とビザの確認",
+    "summary_ja": "韓国政府のボランティアポータル1365は外国人の加入時に外国人登録証の情報入力を求めるため、短期旅行者は申し込みが難しい場合がある。承認最大2~3日・ボランティア総合保険、地域ボランティアセンター・韓国ハビタットの問い合わせ先、WWOOF Koreaの現状、出入国管理法第17・18・20条と1345での確認をまとめた。",
+    "summary_zh": "韩国政府志愿服务门户1365要求外国人注册时填写外国人登录证信息，短期游客可能难以申请。整理审批最长2~3天、志愿者综合保险、地区志愿服务中心与韩国仁人家园咨询方式、WWOOF Korea现状，以及出入境管理法第17·18·20条与1345确认。"
   },
   {
     "id": "530",
