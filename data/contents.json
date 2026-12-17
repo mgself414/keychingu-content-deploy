@@ -10827,26 +10827,30 @@
   {
     "id": "538",
     "slug": "long-term-residence",
-    "title_kr": "한국 거주 1년+ 장기 체류 심층 가이드",
-    "title_en": "Long-term Residence Deep Dive",
+    "title_kr": "한국에 1년 넘게 사는 외국인의 행정 체크리스트 (2027) — 체류기간 연장, 외국인등록 변경 신고, 건강보험 6개월 가입, 국민연금 반환일시금, 19% 단일세율, 운전면허 교환, 영주(F-5)로 가는 큰 틀",
+    "title_en": "An Administrative Checklist for Foreigners Living in Korea for Over a Year (2027) — Extending Your Stay, Reporting Registration Changes, Health Insurance After 6 Months, Pension Lump-Sum Refund, the 19% Flat Tax, Driver's License Exchange, and the Big Picture Toward Permanent Residence (F-5)",
     "category": "H",
     "tags": [
       "foreigner",
-      "hi-korea",
-      "seoul-global-center",
-      "family"
+      "long-term-stay",
+      "visa-extension",
+      "alien-registration",
+      "health-insurance",
+      "national-pension",
+      "driving-licence",
+      "permanent-residence"
     ],
-    "summary_kr": "F-2 점수제와 F-5 영주권 같은 비자, 고시텔·셰어하우스 등 거주 형태, 운전면허·세금 처리, 가족과 커뮤니티까지 1년 넘게 사는 데 필요한 정보를 모았다.",
-    "summary_en": "What you need to live in Korea for a year or more: visas like the F-2 points system and F-5 permanent residency, housing, driving and taxes, family and community.",
+    "summary_kr": "한국에 1년 넘게 사는 외국인을 위한 행정 체크리스트. 체류기간 연장허가(출입국관리법 제25조·수수료 6만원)와 기간 초과 시 처벌, 여권 변경·이사 15일 신고, 외국인등록증 재발급 35,000원과 출국 시 반납, 입국 6개월 뒤 건강보험 지역가입과 2026년 외국인 최저 보험료 월 158,630원, 국민연금 반환일시금 조건, 연말정산과 19% 단일세율(현행 조문상 2026년 말까지 첫 근로자), 외국 운전면허 교환 서류·비용, 영주(F-5)·거주(F-2) 점수제의 큰 틀을 정리했다.",
+    "summary_en": "An admin checklist for foreigners living in Korea for more than a year: extending your period of stay before it ends (Immigration Act Article 25, 60,000 won) and the penalty for overstaying, 15-day reports for a new passport or a move, re-issuing your residence card (35,000 won) and returning it when you leave, automatic National Health Insurance after six months and the 2026 minimum premium for foreigners (158,630 won a month), when the National Pension lump-sum refund applies, year-end tax settlement and the 19% flat tax rate (for those who first start work by the end of 2026 under the current law), exchanging a foreign driving licence, and the basic path to permanent residence (F-5) and the F-2 points system.",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
     "jp_available": true,
     "date_published": "2026-05-28",
-    "title_zh": "长期居住深度探索",
-    "title_ja": "長期滞在ファン 深掘りガイド",
-    "summary_ja": "F-2のポイント制やF-5永住権などのビザ、住まい、運転免許と税金、家族やコミュニティまで、韓国に1年以上暮らすための情報をまとめました。",
-    "summary_zh": "在韩国居住一年以上所需的信息：F-2积分制与F-5永久居留等签证、住所、驾照与税务，以及家庭和社群。"
+    "title_zh": "在韩国居住超过1年的外国人行政清单(2027)— 延长停留期限、外国人登记事项变更申报、6个月后加入健康保险、国民年金返还一次性金、19%单一税率、驾照换发、通往永住(F-5)的大框架",
+    "title_ja": "韓国に1年以上住む外国人の行政チェックリスト (2027) — 滞在期間の延長、外国人登録の変更届、健康保険6か月加入、国民年金の返還一時金、19%単一税率、運転免許の切替、永住(F-5)への大きな流れ",
+    "summary_ja": "韓国に1年以上住む外国人向けの行政チェックリスト。在留期間が切れる前の延長許可(出入国管理法第25条・手数料6万ウォン)と超過滞在の罰則、パスポート変更・引っ越しの15日以内の届出、外国人登録証の再発行35,000ウォンと出国時の返納、入国6か月後の国民健康保険の自動加入と2026年の外国人最低保険料月158,630ウォン、国民年金の返還一時金の条件、年末調整と19%単一税率(現行条文では2026年末までに初めて働き始めた人が対象)、外国運転免許の切り替え書類と費用、永住(F-5)・居住(F-2)ポイント制の大枠をまとめました。",
+    "summary_zh": "面向在韩国居住一年以上外国人的行政清单：在滞留期限届满前申请延长(出入境管理法第25条，手续费6万韩元)及逾期滞留的处罚，护照变更与搬家须在15天内申报，外国人登录证补办35,000韩元及出境时交还，入境6个月后自动加入国民健康保险及2026年外国人最低保险费每月158,630韩元，国民年金返还一次性金的条件，年末结算与19%单一税率(按现行条文适用于2026年底前首次就业者)，外国驾照换领的材料与费用，以及永住(F-5)与居住(F-2)积分制的基本框架。"
   },
   {
     "id": "539",
