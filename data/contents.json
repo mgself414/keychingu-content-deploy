@@ -17356,8 +17356,8 @@
   {
     "id": "1028",
     "slug": "korea-gwangju-mudeungsan-np",
-    "title_kr": "광주 무등산 국립공원",
-    "title_en": "Gwangju Mudeungsan NP",
+    "title_kr": "광주 무등산 국립공원 가이드 — 증심사 출발 코스 2개(4.0km·6.8km), 입석대·서석대, 겨울 입산 04:00~16:00, 통제 구간",
+    "title_en": "Gwangju Mudeungsan National Park Guide: Two Trails from Jeungsimsa (4.0km and 6.8km), Ipseokdae and Seoseokdae, Winter Entry 04:00–16:00, Closed Sections",
     "category": "B",
     "tags": [
       "foreign-tourist",
@@ -17366,8 +17366,8 @@
       "mudeungsan",
       "nature"
     ],
-    "summary_kr": "해발 1187m 무등산 국립공원의 서석대·입석대 주상절리(천연기념물), 증심사, 전라도 차 문화를 보여 주는 차밭을 걷는 코스를 안내한다.",
-    "summary_en": "Mudeungsan National Park (1187 m): the columnar joints of Seoseokdae and Ipseokdae (a natural monument), Jeungsimsa temple, and tea fields reflecting Jeolla's tea culture.",
+    "summary_kr": "해발 1,187m 무등산의 당산나무 코스(4.0km·1시간 35분)와 새인봉–입석대 코스(6.8km·3시간 30분), 2005년 천연기념물 입석대·서석대, 겨울 입산 04:00~16:00, 공단 통제정보에 올라 있는 원효광장 쪽 구간과 출발 주차장을 2026년 12월 국립공원공단 공식값으로 정리한다.",
+    "summary_en": "Mudeungsan (1,187m) by official Korea National Park Service values as of December 2026: the Dangsan Tree trail (4.0km, 1 hr 35 min) and the Saeinbong–Ipseokdae trail (6.8km, 3 hr 30 min), Ipseokdae and Seoseokdae (natural monument since 2005), winter entry 04:00–16:00, the partly closed sections near Wonhyo Plaza and the trailhead parking lots.",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
@@ -17375,10 +17375,10 @@
     "image": "assets/og/korea-gwangju-mudeungsan-np.jpg",
     "image_credit": "Korea Tourism Organization (공공누리 1유형)",
     "date_published": "2026-06-12",
-    "title_ja": "光州 無等山国立公園",
-    "title_zh": "光州无等山国立公园",
-    "summary_ja": "標高1187mの無等山国立公園。天然記念物の瑞石台・立石台の柱状節理、證心寺、全羅道の茶文化を伝える茶畑を歩くコースを案内します。",
-    "summary_zh": "无等山国立公园（海拔1187米）：瑞石台、立石台的柱状节理（天然纪念物）、证心寺，以及体现全罗道茶文化的茶园。"
+    "title_ja": "光州 無等山国立公園ガイド — 証心寺発の2コース(4.0km・6.8km)、立石台・瑞石台、冬の入山04:00~16:00、規制区間",
+    "title_zh": "光州无等山国立公园指南 — 从证心寺出发的2条路线(4.0km·6.8km)，立石台·瑞石台，冬季入山04:00~16:00，管制路段",
+    "summary_ja": "2026年12月の国立公園公団の公式値で、標高1,187mの無等山をまとめます。タンサンナムコース(4.0km・1時間35分)とセインボン–立石台コース(6.8km・3時間30分)、2005年天然記念物の立石台・瑞石台、冬の入山04:00~16:00、公団の規制情報に載る元曉広場側の区間、出発地の駐車場。",
+    "summary_zh": "按2026年12月国立公园管理公团官方数据整理海拔1,187m的无等山：堂山树路线(4.0km·1小时35分)和玺印峰–立石台路线(6.8km·3小时30分)，2005年指定为天然纪念物的立石台·瑞石台，冬季入山04:00~16:00，公团管制信息中元晓广场一带的路段，以及出发停车场。"
   },
   {
     "id": "1029",
