@@ -8269,8 +8269,8 @@
   {
     "id": "407",
     "slug": "tongyeong-travel-map",
-    "title_kr": "통영 여행 가이드 (Tongyeong Travel Map) — 외국인 관광객 통영 한려수도·이순신 12곳",
-    "title_en": "Tongyeong Travel Map: Tongyeong Travel Guide for Foreign Visitors — 12 Picks",
+    "title_kr": "통영 가이드 — 케이블카·디피랑·세병관·동피랑·한산도, 12월 운영시간과 겨울 맛 물메기탕",
+    "title_en": "Tongyeong Guide: Cable Car, Dpirang, Sebyeonggwan, Dongpirang and Hansando, with December Hours and Winter Mulmegi-tang",
     "category": "A",
     "tags": [
       "foreigner",
@@ -8278,17 +8278,17 @@
       "non-seoul",
       "meta-category"
     ],
-    "summary_kr": "한산도와 세병관, 충렬사로 이순신의 해전을 따라가고, 동피랑·서피랑 벽화마을과 미륵산 케이블카에서 한려수도를 내려다보는 통영 12곳. 굴, 다찌, 꿀빵, 충무김밥도 있다.",
-    "summary_en": "Twelve Tongyeong stops: follow Admiral Yi Sun-sin at Hansando and Chungnyeolsa, see the Dongpirang murals, ride the Mireuksan cable car, and eat oysters, dajji and kkulppang.",
+    "summary_kr": "통영케이블카(12월 평일 10:00·주말 09:30 개시, 매표 16:30 마감, 대인 왕복 17,000원)와 수요일에 쉬는 야간 빛 전시 디피랑(동계 18:30~22:00), 세병관·동피랑·중앙시장, 배로 가는 한산도 제승당을 2026년 12월 공식값으로 정리한다.",
+    "summary_en": "Tongyeong by official December 2026 values: the cable car (weekdays from 10:00, weekends from 09:30, tickets until 16:30, adult round trip 17,000 won), the Dpirang night light walk that closes on Wednesdays (winter 18:30–22:00), Sebyeonggwan, Dongpirang, the central market and Jeseungdang on Hansando by ferry.",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
     "jp_available": true,
     "date_published": "2026-05-26",
-    "title_ja": "統営旅行ガイド (Tongyeong Travel Map) — 外国人観光客向け統営閑麗水道・李舜臣 12か所",
-    "title_zh": "统营旅行指南 (Tongyeong Travel Map) — 外国游客统营闲丽水道·李舜臣 12处",
-    "summary_ja": "閑山島・洗兵館・忠烈祠で李舜臣の海戦をたどり、東ピラン・西ピランの壁画村、弥勒山ロープウェイから閑麗水道を望む統営12か所。牡蠣、タッチ、蜜パン、忠武キンパも紹介します。",
-    "summary_zh": "统营12处：经闲山岛、洗兵馆、忠烈祠追寻李舜臣的海战，游东皮朗、西皮朗壁画村，乘弥勒山缆车俯瞰闲丽水道，还有生蚝、多智、蜂蜜面包和忠武紫菜饭卷。"
+    "title_ja": "統営ガイド — ケーブルカー・ディピラン・洗兵館・トンピラン・閑山島、12月の運営時間と冬の味ムルメギ鍋",
+    "title_zh": "统营指南 — 缆车、Dpirang、洗兵馆、东皮朗、闲山岛，12月营业时间与冬季狮子鱼汤",
+    "summary_ja": "2026年12月の公式値で統営をまとめます。統営ケーブルカー(12月は平日10:00・週末09:30開始、発券16:30まで、大人往復17,000ウォン)、水曜休みの夜の光の展示ディピラン(冬季18:30~22:00)、洗兵館・トンピラン・中央市場、船で行く閑山島の制勝堂。",
+    "summary_zh": "按2026年12月官方数据整理统营：统营缆车（12月平日10:00、周末09:30开始，售票至16:30，成人往返17,000韩元）、周三休息的夜间灯光展Dpirang（冬季18:30~22:00）、洗兵馆、东皮朗、中央市场，以及坐船前往的闲山岛制胜堂。"
   },
   {
     "id": "408",
@@ -18073,33 +18073,6 @@
     "title_zh": "安东UNESCO河回村",
     "summary_ja": "2010年に世界遺産となった河回村と良洞村、儒学者・李滉（退渓）ゆかりの陶山書院、河回別神クッ仮面劇、安東チムタクと塩サバを1日で巡ります。",
     "summary_zh": "2010年列入世界遗产的河回村与良洞村、学者李滉（退溪）的陶山书院、河回别神祭假面舞，以及安东炖鸡和盐渍青花鱼，一日路线。"
-  },
-  {
-    "id": "1054",
-    "slug": "korea-gyeongsang-tongyeong-hansando",
-    "title_kr": "통영 한산도+이순신",
-    "title_en": "Tongyeong Hansando + Lee Sun-sin",
-    "category": "A",
-    "tags": [
-      "foreign-tourist",
-      "province",
-      "gyeongsang",
-      "tongyeong",
-      "regional"
-    ],
-    "summary_kr": "이순신 장군을 기리는 한산도, 1968년 지정된 해상국립공원, 벽화마을 동피랑, 통영 우동과 충무김밥을 1일 코스로 정리했다.",
-    "summary_en": "Hansando island tied to Admiral Yi Sun-sin, the marine national park designated in 1968, Dongpirang mural village, and Tongyeong udon and chungmu gimbap in a one-day route.",
-    "en_available": true,
-    "cn_available": true,
-    "jp_available": true,
-    "instagram_posted": false,
-    "image": "assets/og/korea-gyeongsang-tongyeong-hansando.jpg",
-    "image_credit": "Korea Tourism Organization (공공누리 1유형)",
-    "date_published": "2026-06-12",
-    "title_ja": "統営 閑山島・李舜臣",
-    "title_zh": "统营闲山岛+李舜臣",
-    "summary_ja": "李舜臣ゆかりの閑山島、1968年に指定された海上国立公園、壁画の村・東皮朗、統営ウドンと忠武キンパを1日コースにまとめました。",
-    "summary_zh": "与李舜臣将军相关的闲山岛、1968年指定的海上国家公园、东皮朗彩绘村，以及统营乌冬和忠武紫菜饭卷，编成一日路线。"
   },
   {
     "id": "1055",
