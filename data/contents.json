@@ -6278,30 +6278,6 @@
     "summary_zh": "为K-movie粉丝整理12个去处：《寄生虫》《老男孩》《釜山行》《出租车司机》等影片的取景地，BIFF、JIFF、BFFC电影节，以及奉俊昊、朴赞郁、李沧东导演的作品。"
   },
   {
-    "id": "319",
-    "slug": "gwangju",
-    "title_kr": "광주 풀가이드",
-    "title_en": "Gwangju Full Guide",
-    "category": "A",
-    "tags": [
-      "foreigner",
-      "gwangju",
-      "biennale",
-      "mudeungsan"
-    ],
-    "summary_kr": "광주 12선 — 5·18 민주광장·국립5·18민주묘지·금남로·국립아시아문화전당(ACC)·광주비엔날레·양림동·충장로·KIA 챔피언스 필드(#1 우승팀)·송정역 시장(1913)·무등산·담양 죽녹원·소쇄원",
-    "summary_en": "Gwangju Full Guide 12-pick (Korea's democracy capital + arts city, KTX Yongsan-Gwangju Songjeong 2h): 5·18 Democracy Plaza + National 5·18 Democratic Cemetery + Geumnamno + Asia Culture Center ACC (Korea's #1) + Gwangju Biennale (biennial September) + Yangrim-dong + Chungjangno + KIA Champions Field (Korea's #1 with 11 titles) + Songjeong Station Market (1913) + Mudeungsan + Damyang Juknokwon bamboo + Soswaewon",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-20",
-    "title_ja": "光州フルガイド",
-    "title_zh": "光州完整攻略",
-    "summary_ja": "光州12選 — 5・18民主広場・国立5・18民主墓地・錦南路・国立アジア文化殿堂（ACC）・光州ビエンナーレ・楊林洞・忠壮路・KIAチャンピオンズフィールド（優勝回数1位チーム）・松汀駅市場（1913年）・無等山・潭陽竹緑苑・瀟灑園",
-    "summary_zh": "光州12选：5·18民主广场、国立5·18民主墓地、锦南路、国立亚洲文化殿堂（ACC）、光州双年展、杨林洞、忠壮路、KIA冠军场（冠军次数第一）、松汀站市场（1913）、无等山、潭阳竹绿苑、潇洒园。"
-  },
-  {
     "id": "322",
     "slug": "persona-anglo",
     "title_kr": "미국 캐나다 외국인 페르소나",
@@ -7995,32 +7971,6 @@
     "title_zh": "外国游客1周·2周完整路线 (Korea 1-2 Week Courses) — 7天·14天共12条路线",
     "summary_zh": "12条路线分为1周3条、2周3条、郊外2天1夜3条，以及蜜月、家庭、独自旅行等特别路线3条，含在首尔7天基础上加上釜山、全州、济州的14天行程。",
     "summary_ja": "1週間3コース、2週間3コース、郊外1泊2日3コース、新婚・家族・一人旅などの特別3コースの計12コース。ソウル7日に釜山・全州・済州を加えた14日間の行程なども紹介します。"
-  },
-  {
-    "id": "395",
-    "slug": "gwangju-travel-map",
-    "title_kr": "광주 여행 가이드 (Gwangju Travel Map) — 외국인 관광객 광주 12곳",
-    "title_en": "Gwangju Travel Map: Gwangju Travel Guide for Foreign Visitors — 12 Picks",
-    "category": "A",
-    "tags": [
-      "foreigner",
-      "gwangju",
-      "biennale",
-      "mudeungsan",
-      "non-seoul",
-      "meta-category"
-    ],
-    "summary_kr": "한국 민주화 #1·예향 (KTX 1.5h) — 5·18 민주광장·국립5·18민주묘지·국립아시아문화전당 + 광주비엔날레 (격년 9~11월) + 양림동 근대문화 + 무등산·증심사·약사사 + 송정 떡갈비·육전·홍어삼합. 2박3일 풀패키지. 서울 외 #8.",
-    "summary_en": "Korea democratization #1 + arts hub (KTX 1.5h) — 5·18 Memorial·Asia Culture Complex + Gwangju Biennale (biennial Sep-Nov) + Yangnim modern culture village + Mudeungsan·Jeungsimsa·Yaksasa + Songjeong tteokgalbi·yukjeon·hongeo. 2N3D. Non-Seoul #8.",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-26",
-    "title_ja": "光州旅行ガイド (Gwangju Travel Map) — 外国人観光客向け光州 12か所",
-    "title_zh": "光州旅行指南 (Gwangju Travel Map) — 外国游客光州 12处",
-    "summary_zh": "光州是韩国民主化第一地和艺术之乡（KTX 1.5小时可达），汇集了5·18民主广场、国立5·18民主墓地、国立亚洲文化殿堂、每两年9-11月举办的光州双年展、杨林洞近代文化等历史艺术景点，以及无等山、证心寺、药师寺等自然风光，并可品尝松汀炭烤排骨饼、肉煎、洪鱼三合等特色美食。提供2晚3天完整套餐。",
-    "summary_ja": "KTXで1.5時間の光州。5・18民主広場、国立アジア文化殿堂、光州ビエンナーレ、無等山、松汀トッカルビまで2泊3日。"
   },
   {
     "id": "396",
@@ -17380,8 +17330,8 @@
   {
     "id": "1026",
     "slug": "korea-gwangju-1day-essential",
-    "title_kr": "광주 1일 가이드",
-    "title_en": "Gwangju 1-Day Essential",
+    "title_kr": "광주 하루 가이드 — 국립아시아문화전당(ACC) 시간·요금, 5·18 유적과 시장, 양림동, 송정역에서 도심 가는 법, 관광안내소",
+    "title_en": "Gwangju One-Day Guide: National Asian Culture Center (ACC) Hours and Fares, May 18 Sites and Markets, Yangnim-dong, Getting from Songjeong Station to Downtown, Tourist Information Centers",
     "category": "A",
     "tags": [
       "foreign-tourist",
@@ -17390,8 +17340,8 @@
       "meta-guide",
       "regional"
     ],
-    "summary_kr": "1980년 5·18 민주화운동의 현장, 2014년 개관한 국립아시아문화전당(ACC), 해발 1187m 무등산, 광주 한식을 하루 동선으로 엮은 광주 가이드.",
-    "summary_en": "A one-day Gwangju route linking the sites of the May 18 democracy movement (1980), the Asia Culture Center (opened 2014), 1187 m Mudeungsan and Gwangju's Korean cuisine.",
+    "summary_kr": "국립아시아문화전당(ACC) 내부시설 10:00~18:00·수·토 일부 20:00·매주 월요일과 1월 1일 휴관, 무료인 아시아문화박물관, 2026년 5월 개관한 민주평화교류원(옛 전남도청), 광주송정역에서 지하철로 문화전당역 가는 법, 관광안내소 주소·전화를 2026년 12월 공식값으로 정리하고 5·18 유적·시장·양림동으로 잇는다.",
+    "summary_en": "Gwangju for a day by official December 2026 values: National Asian Culture Center (ACC) indoor hours 10:00–18:00, some halls to 20:00 on Wed and Sat, closed Mondays and Jan 1, the free Asia Culture Museum, the Democracy and Peace Exchange Center (old South Jeolla Provincial Office) opened May 2026, the subway from Gwangju Songjeong Station to Munhwajeondang Station and tourist information centers, linked to the May 18 sites, markets and Yangnim-dong.",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
@@ -17399,36 +17349,10 @@
     "image": "assets/og/korea-gwangju-1day-essential.jpg",
     "image_credit": "Korea Tourism Organization (공공누리 1유형)",
     "date_published": "2026-06-12",
-    "title_zh": "光州一日精华",
-    "title_ja": "光州1日必須",
-    "summary_ja": "1980年の5・18民主化運動の現場、2014年開館のアジア文化殿堂(ACC)、標高1187mの無等山、光州の韓国料理を1日でめぐるコースです。",
-    "summary_zh": "光州一日路线：1980年5·18民主化运动遗址、2014年开馆的亚洲文化殿堂、海拔1187米的无等山，以及光州韩餐。"
-  },
-  {
-    "id": "1027",
-    "slug": "korea-gwangju-acc-asia-culture",
-    "title_kr": "광주 ACC (국립아시아문화전당)",
-    "title_en": "Gwangju ACC Asia Culture Center",
-    "category": "D",
-    "tags": [
-      "foreign-tourist",
-      "city",
-      "gwangju",
-      "culture"
-    ],
-    "summary_kr": "2014년 개관한 국립아시아문화전당(ACC)을 소개한다. 5·18 당시 옛 도청 부지에 들어선 배경과 어린이문화원 등 가족이 둘러보기 좋은 공간을 다룬다.",
-    "summary_en": "The Asia Culture Center, opened in 2014 on the former provincial government site tied to May 18, with its children's culture center and other spaces suited to families.",
-    "en_available": true,
-    "cn_available": true,
-    "jp_available": true,
-    "instagram_posted": false,
-    "image": "assets/og/korea-gwangju-acc-asia-culture.jpg",
-    "image_credit": "Korea Tourism Organization (공공누리 1유형)",
-    "date_published": "2026-06-12",
-    "title_zh": "光州ACC 亚洲文化殿堂",
-    "title_ja": "光州ACC",
-    "summary_ja": "2014年開館のアジア文化殿堂(ACC)。5・18ゆかりの旧道庁跡地に建つ背景と、子ども文化院など家族で楽しめる施設を紹介します。",
-    "summary_zh": "2014年开馆的亚洲文化殿堂，建在与5·18相关的原道厅旧址上，另有儿童文化院等适合家庭参观的空间。"
+    "title_zh": "光州一日指南 — 国立亚洲文化殿堂(ACC)时间·费用，5·18遗址与市场，杨林洞，从松汀站到市中心的方法，旅游咨询处",
+    "title_ja": "光州 一日ガイド — 国立アジア文化殿堂(ACC)の時間・料金、5・18の遺跡と市場、楊林洞、松汀駅から中心部への行き方、観光案内所",
+    "summary_ja": "2026年12月の公式値で光州の一日をまとめます。国立アジア文化殿堂(ACC)屋内施設10:00~18:00・水・土は一部20:00まで・毎週月曜と1月1日休館、無料のアジア文化博物館、2026年5月開館の民主平和交流院(旧全南道庁)、光州松汀駅から地下鉄で文化殿堂駅への行き方、観光案内所の住所・電話を整理し、5・18の遺跡・市場・楊林洞へつなぎます。",
+    "summary_zh": "按2026年12月官方数据整理光州一日游：国立亚洲文化殿堂(ACC)室内设施10:00~18:00、周三·周六部分场馆至20:00、每周一和1月1日休馆，免费的亚洲文化博物馆，2026年5月开馆的民主和平交流院（旧全南道厅），从光州松汀站坐地铁到文化殿堂站的方法，旅游咨询处地址和电话，并连接5·18遗址、市场和杨林洞。"
   },
   {
     "id": "1028",
@@ -17483,33 +17407,6 @@
     "title_zh": "光州5·18民主化运动遗址指南 — 国立5·18民主墓地·5·18民主化运动记录馆·旧全南道厅·锦南路，开放时间与518路巴士",
     "summary_ja": "公式値で光州の5・18史跡をまとめます。09:00~18:00・年中無休(入場は17:00まで)の国立5・18民主墓地、月曜休館で定時解説は無料、音声ガイドが韓・英・中・日の5・18民主化運動記録館、2026年5月に正式開館した旧全南道庁、その間を結ぶ518番バス。",
     "summary_zh": "按官方数据整理光州5·18遗址：09:00~18:00全年无休（17:00前入场）的国立5·18民主墓地、周一休馆且定时讲解免费、语音导览有韩英中日四语的5·18民主化运动记录馆、2026年5月正式开放的旧全南道厅，以及连接两地的518路公交。"
-  },
-  {
-    "id": "1030",
-    "slug": "korea-gwangju-hanjeongsik-songjeong",
-    "title_kr": "광주 한정식 + 송정역시장",
-    "title_en": "Gwangju Hanjeongsik + Songjeong",
-    "category": "C",
-    "tags": [
-      "foreign-tourist",
-      "city",
-      "gwangju",
-      "hanjeongsik",
-      "food"
-    ],
-    "summary_kr": "5~7가지 반찬이 오르는 광주 한정식, 광주송정역 인근 송정역시장, 충장로, 1899년 선교사 사택이 있는 양림동을 한 동선으로 묶었다.",
-    "summary_en": "Gwangju hanjeongsik with five to seven side dishes, Songjeong Station Market, Chungjang-ro, and Yangnim-dong with its 1899 missionary residences, combined into one route.",
-    "en_available": true,
-    "cn_available": true,
-    "jp_available": true,
-    "instagram_posted": false,
-    "image": "assets/og/korea-gwangju-hanjeongsik-songjeong.jpg",
-    "image_credit": "Korea Tourism Organization (공공누리 1유형)",
-    "date_published": "2026-06-12",
-    "title_ja": "光州 韓定食 松汀駅市場",
-    "title_zh": "光州韩定食+松汀站市场",
-    "summary_ja": "5〜7品のおかずが並ぶ光州の韓定食、光州松汀駅近くの松汀駅市場、忠壮路、1899年の宣教師の住宅が残る楊林洞を一つの動線にまとめました。",
-    "summary_zh": "含5至7道小菜的光州韩定食，光州松汀站附近的松汀站市场、忠壮路，以及留有1899年传教士住宅的杨林洞，串成一条路线。"
   },
   {
     "id": "1031",
@@ -18077,8 +17974,8 @@
   {
     "id": "1058",
     "slug": "korea-jeju-seongsan-ilchulbong-unesco",
-    "title_kr": "제주 성산일출봉 UNESCO",
-    "title_en": "Jeju Seongsan UNESCO 2007",
+    "title_kr": "제주 성산일출봉 가이드 — 계절별 관람시간·어른 5,000원·첫째 월요일 휴무, 해녀 물질 공연, 우도 배 시간, 공항 111번 버스",
+    "title_en": "Jeju Seongsan Ilchulbong Guide: Seasonal Hours, 5,000 Won for Adults, Closed the First Monday, Haenyeo Diving Show, Udo Ferry Times, Airport Bus 111",
     "category": "B",
     "tags": [
       "foreign-tourist",
@@ -18086,8 +17983,8 @@
       "jeju",
       "unesco"
     ],
-    "summary_kr": "약 5,000년 전 화산 분화로 생긴 성산일출봉에서 30분 등반으로 일출과 분화구를 보고, 우도와 광치기 해변까지 이어 가는 코스.",
-    "summary_en": "Seongsan Ilchulbong, a UNESCO site formed by a volcanic eruption about 5,000 years ago: the 30-minute climb to the crater and sunrise, then Udo island and Gwangchigi Beach.",
+    "summary_kr": "성산일출봉 계절별 관람시간(동절기 06:00~18:00)·어른 5,000원·매달 첫 번째 월요일 휴무, 12월 일출·일몰 시각, 제34회 성산일출축제(12/31~1/1, 해맞이 등반 사전 신청 600명), 해녀 물질 공연 14:00, 우도에서 나오는 마지막 배(겨울 17:00), 공항 111번 버스를 2026년 12월 공식값으로 정리한다.",
+    "summary_en": "Seongsan Ilchulbong by official December 2026 values: seasonal hours (winter 06:00–18:00), adults 5,000 won, closed the first Monday of each month, December sunrise and sunset times, the 34th Seongsan Sunrise Festival (Dec 31–Jan 1, 600 pre-registered places for the sunrise climb), the 14:00 haenyeo diving show, the last ferry back from Udo (17:00 in winter) and Bus 111 from the airport.",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
@@ -18095,10 +17992,10 @@
     "image": "assets/og/korea-jeju-seongsan-ilchulbong-unesco.jpg",
     "image_credit": "Korea Tourism Organization (공공누리 1유형)",
     "date_published": "2026-06-12",
-    "title_ja": "済州 城山日出峰 UNESCO",
-    "title_zh": "济州城山日出峰 UNESCO",
-    "summary_ja": "約5000年前の火山噴火でできた世界遺産・城山日出峰。約30分の登山で日の出と火口を眺め、牛島や広峙其ビーチへ足を延ばすコースです。",
-    "summary_zh": "约5000年前火山喷发形成的世界遗产城山日出峰：步行约30分钟登顶观日出与火山口，再前往牛岛和广峙其海滩。"
+    "title_ja": "済州 城山日出峰ガイド — 季節別の観覧時間・大人5,000ウォン・第1月曜日休み、海女の素潜り公演、牛島の船の時間、空港111番バス",
+    "title_zh": "济州城山日出峰指南 — 分季节开放时间·成人5,000韩元·每月第一个周一休息，海女潜水表演，牛岛船班时间，机场111路巴士",
+    "summary_ja": "2026年12月の公式値で城山日出峰をまとめます。季節別の観覧時間(冬季06:00~18:00)・大人5,000ウォン・毎月第1月曜日休み、12月の日の出・日の入り時刻、第34回城山日出祭(12/31~1/1、初日の出登山は事前申込600人)、海女の素潜り公演14:00、牛島から戻る最終便(冬17:00)、空港からの111番バス。",
+    "summary_zh": "按2026年12月官方数据整理城山日出峰：分季节开放时间（冬季06:00~18:00）、成人5,000韩元、每月第一个周一休息，12月日出日落时间，第34届城山日出节（12/31~1/1，登山迎日出事先报名600人），海女潜水表演14:00，从牛岛返回的末班船（冬季17:00），以及机场111路巴士。"
   },
   {
     "id": "1059",
