@@ -11190,29 +11190,28 @@
   {
     "id": "554",
     "slug": "expo-mice-deep",
-    "title_kr": "한국 박람회·엑스포·MICE 심층 가이드",
-    "title_en": "Korea Expo·MICE Deep Dive",
+    "title_kr": "한국 박람회 가는 법 (외국인용, 2026-27) — 코엑스·킨텍스·벡스코 공식 일정 찾기, 사전등록과 현장등록, 가는 길, 2027년 상반기 일정",
+    "title_en": "How to Go to a Trade Fair in Korea (for Foreigners, 2026-27) — Finding Official Schedules at COEX, KINTEX and BEXCO, Pre-Registration vs. On-Site Registration, Getting There, and the First-Half 2027 Lineup",
     "category": "H",
     "tags": [
       "foreigner",
       "expo",
+      "trade-fair",
       "coex",
-      "g-star",
-      "kcon",
-      "mama",
-      "kotra"
+      "kintex",
+      "bexco"
     ],
-    "summary_kr": "킨텍스·코엑스 같은 컨벤션 센터, 게임·IT 행사, 뷰티·푸드·K-콘텐츠·K-pop 박람회, 통역 정보까지 한국 박람회와 MICE 12가지를 안내한다.",
-    "summary_en": "A guide to Korean expos and MICE in twelve parts: convention centers such as KINTEX and COEX, game and IT events, beauty, food, K-content and K-pop fairs, and interpretation.",
+    "summary_kr": "한국 여행 중 박람회를 보러 가는 외국인을 위한 안내. 코엑스·킨텍스·벡스코 영어 일정 페이지에서 전시를 찾고 전시 누리집에서 일반 관람·요금을 확인하는 순서, 2027년 상반기 공식 일정 8건, 사전등록과 현장등록 요금 예시(부산국제보트쇼), 해외 바이어 등록과 KOTRA 지원, 인증전시회의 뜻, 세 전시장 가는 길을 정리했다.",
+    "summary_en": "A guide for foreign visitors attending trade fairs in Korea: finding events on the COEX, KINTEX and BEXCO English schedules and checking public access and fees on each fair's own site, eight fairs on the official H1 2027 schedules, pre-registration vs on-site pricing (Busan International Boat Show), buyer registration and KOTRA support, what certified exhibitions mean, and how to reach the three venues.",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
     "jp_available": true,
     "date_published": "2026-05-30",
-    "title_zh": "韩国博览会·会展·MICE深度探索",
-    "title_ja": "韓国博覧会・EXPO・MICE 深掘りガイド",
-    "summary_ja": "KINTEX・COEXなどのコンベンションセンター、ゲーム・IT関連イベント、美容・フード・K-コンテンツ・K-POPの博覧会、通訳情報まで、12件で案内します。",
-    "summary_zh": "分12项介绍韩国博览会与会展：KINTEX、COEX等会展中心，游戏与IT活动，美妆、美食、K-内容和K-pop展会，以及翻译信息。"
+    "title_zh": "韩国博览会怎么去(外国人篇，2026-27)— 查找 COEX·KINTEX·BEXCO 的官方日程，预先登记与现场登记，交通路线，2027 年上半年日程",
+    "title_ja": "韓国の博覧会への行き方 (外国人向け、2026-27年) — コエックス・キンテックス・ベクスコの公式日程の探し方、事前登録と現場登録、アクセス、2027年上半期の日程",
+    "summary_ja": "韓国旅行中に展示会を見に行く外国人向けのガイド。COEX・KINTEX・BEXCOの英語日程ページで展示会を探し、各展示会の公式サイトで一般入場・料金を確認する手順、2027年上半期の公式日程8件、事前登録と当日登録の料金例(釜山国際ボートショー)、海外バイヤー登録とKOTRAの支援、認証展示会の意味、3会場への行き方をまとめました。",
+    "summary_zh": "面向在韩国旅行期间参观展会的外国人的指南：如何在 COEX、KINTEX、BEXCO 英文日程页查找展会并在各展会官网确认是否对公众开放和门票，2027 年上半年官方日程中的 8 个展会，预登记与现场登记的票价示例(釜山国际游艇展)，海外买家登记与 KOTRA 支持，认证展会的含义，以及前往三大展馆的交通。"
   },
   {
     "id": "865",
