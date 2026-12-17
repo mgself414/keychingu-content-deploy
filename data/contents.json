@@ -6302,31 +6302,6 @@
     "summary_zh": "光州12选：5·18民主广场、国立5·18民主墓地、锦南路、国立亚洲文化殿堂（ACC）、光州双年展、杨林洞、忠壮路、KIA冠军场（冠军次数第一）、松汀站市场（1913）、无等山、潭阳竹绿苑、潇洒园。"
   },
   {
-    "id": "321",
-    "slug": "suwon-yongin",
-    "title_kr": "수원 화성 용인 풀가이드",
-    "title_en": "Suwon Hwaseong Yongin Full Guide",
-    "category": "A",
-    "tags": [
-      "foreigner",
-      "suwon",
-      "hwaseong",
-      "unesco",
-      "everland"
-    ],
-    "summary_kr": "수원 화성 용인 12선 — 수원 화성(UNESCO 1997)·화성행궁·행궁동 카페·KT 위즈 파크·광교호수공원·수원 통닭거리·한국민속촌(1974)·에버랜드(1976 한국 #1 테마파크)·캐리비안 베이·호암미술관·삼성 리움",
-    "summary_en": "Suwon Hwaseong Yongin Full Guide 12-pick: Suwon Hwaseong Fortress (UNESCO 1997, Korea's #1 Joseon fortress) + Hwaseong Haenggung + Haenggung-dong cafe street + KT Wiz Park + Gwanggyo Lake Park + Suwon Tongdak (Korea's #1 fried chicken street) + Korean Folk Village (1974 in Yongin, foreigner family #1) + Everland (1976 Korea's #1 theme park) + Caribbean Bay water park + Hoam Art Museum + Samsung Leeum",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-20",
-    "title_ja": "水原華城龍仁フルガイド",
-    "title_zh": "水原华城龙仁完整攻略",
-    "summary_ja": "水原・華城・龍仁12選 — 水原華城（ユネスコ1997年）・華城行宮・行宮洞カフェ通り・KTウィズパーク・光教湖水公園・水原フライドチキン通り・韓国民俗村（1974年）・エバーランド（1976年韓国No.1テーマパーク）・カリビアンベイ・湖巌美術館・サムスン・リウム",
-    "summary_zh": "水原华城龙仁12选：水原华城（1997年联合国教科文组织）、华城行宫、行宫洞咖啡街、KT Wiz Park、光教湖水公园、水原炸鸡街、韩国民俗村（1974）、爱宝乐园（1976年韩国第一主题公园）、加勒比海湾、湖岩美术馆、三星Leeum。"
-  },
-  {
     "id": "322",
     "slug": "persona-anglo",
     "title_kr": "미국 캐나다 외국인 페르소나",
@@ -17568,8 +17543,8 @@
   {
     "id": "1032",
     "slug": "korea-gyeonggi-suwon-hwaseong-unesco",
-    "title_kr": "경기도 수원 화성 UNESCO",
-    "title_en": "Gyeonggi Suwon Hwaseong UNESCO",
+    "title_kr": "수원 화성 가이드 — 성곽길 5.7km 무료, 화성행궁·통합관람권, 화성어차·국궁·무예24기, 수원화성박물관, 겨울 운영시간",
+    "title_en": "Suwon Hwaseong Guide: 5.7km of Free Fortress Walls, Hwaseong Haenggung Palace and the Combined Ticket, Hwaseong Eocha, Archery and Muye 24-gi, the Hwaseong Museum, Winter Hours",
     "category": "D",
     "tags": [
       "foreign-tourist",
@@ -17579,18 +17554,18 @@
       "hwaseong",
       "unesco"
     ],
-    "summary_kr": "1997년 유네스코 세계유산에 오른 수원 화성. 정조가 1796년에 쌓은 5.7km 성벽과 48개 시설물, 행궁, 화성열차, 한복, 수원 갈비를 안내한다.",
-    "summary_en": "Suwon Hwaseong, a UNESCO site since 1997: King Jeongjo's 5.7 km fortress wall of 1796 with 48 structures, the Haenggung palace, the Hwaseong train, hanbok, and Suwon galbi.",
+    "summary_kr": "상시 개방·무료인 수원화성 성곽길(둘레 5,744m), 겨울에도 09:00~18:00에 여는 화성행궁(어른 2,000원·3종 통합관람권 4,000원), 월요일에 쉬는 수원화성박물관·무예24기·화성어차, 국궁체험(10발 3,000원), 서울에서 가는 직행버스를 2026년 12월 공식값으로 정리한다.",
+    "summary_en": "Suwon Hwaseong by official December 2026 values: the fortress walls (5,744m around) open at all hours for free, Hwaseong Haenggung Palace open 09:00–18:00 even in winter (adults 2,000 won, three-site combined ticket 4,000 won), the Hwaseong Museum, Muye 24-gi and Hwaseong Eocha that rest on Mondays, archery (10 arrows 3,000 won) and direct buses from Seoul.",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
     "instagram_posted": false,
     "image_credit": "Korea Tourism Organization (공공누리 1유형)",
     "date_published": "2026-06-12",
-    "title_ja": "京畿道 水原華城 UNESCO",
-    "title_zh": "京畿道水原华城UNESCO",
-    "summary_ja": "1997年に世界遺産となった水原華城。正祖が1796年に築いた5.7kmの城壁と48の施設、行宮、華城列車、韓服、水原カルビを紹介します。",
-    "summary_zh": "1997年列入联合国教科文组织世界遗产的水原华城：正祖于1796年修筑的5.7公里城墙与48处设施、行宫、华城列车、韩服和水原烤排骨。"
+    "title_ja": "水原華城ガイド — 城郭道5.7km無料、華城行宮・統合観覧券、華城御車・国弓体験・武芸二十四技、水原華城博物館、冬の営業時間",
+    "title_zh": "水原华城指南 — 城郭步道5.7km免费，华城行宫与联票，华城御车、国弓体验、武艺二十四技，水原华城博物馆，冬季营业时间",
+    "summary_ja": "2026年12月の公式値で水原華城をまとめます。常時開放・無料の城郭道(周囲5,744m)、冬も09:00~18:00に開く華城行宮(大人2,000ウォン・3館統合観覧券4,000ウォン)、月曜休みの水原華城博物館・武芸二十四技・華城御車、国弓体験(10本3,000ウォン)、ソウルからの直行バス。",
+    "summary_zh": "按2026年12月官方数据整理水原华城：全天开放、免费的城郭步道（周长5,744m），冬季也是09:00~18:00开放的华城行宫（成人2,000韩元、三处联票4,000韩元），周一休息的水原华城博物馆、武艺二十四技和华城御车，国弓体验（10箭3,000韩元），以及从首尔出发的直达巴士。"
   },
   {
     "id": "1034",
