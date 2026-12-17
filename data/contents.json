@@ -17488,8 +17488,8 @@
   {
     "id": "1029",
     "slug": "korea-gwangju-may18-democracy",
-    "title_kr": "광주 5·18 민주광장 + 민주화",
-    "title_en": "Gwangju May 18 Democracy",
+    "title_kr": "광주 5·18 민주화운동 유적 가이드 — 국립5·18민주묘지·5·18기록관·옛 전남도청·금남로, 시간과 518번 버스",
+    "title_en": "Gwangju May 18 Democratic Uprising Sites: May 18th National Cemetery, May 18 Archives, the Former South Jeolla Provincial Office and Geumnam-ro, with Hours and Bus 518",
     "category": "D",
     "tags": [
       "foreign-tourist",
@@ -17498,8 +17498,8 @@
       "history",
       "unesco"
     ],
-    "summary_kr": "1980년 5월 18일부터 27일까지 이어진 광주 민주화운동을 다룬다. 2011년 유네스코 기록유산에 오른 배경과 박물관·기념공원·광장을 2~3시간에 돌아보는 법을 안내한다.",
-    "summary_en": "The Gwangju democratic uprising of May 18-27, 1980, its 2011 UNESCO documentary heritage listing, and a two-to-three-hour visit to the museum, memorial park and square.",
+    "summary_kr": "09:00~18:00 연중무휴(17:00까지 입장)인 국립5·18민주묘지, 월요일에 쉬고 정기해설은 무료이며 오디오해설이 한·영·중·일인 5·18민주화운동기록관, 2026년 5월 정식 개관한 옛 전남도청, 이 둘을 잇는 518번 버스를 공식값으로 정리한다.",
+    "summary_en": "The May 18 sites in Gwangju by official values: the May 18th National Cemetery (09:00–18:00, open all year, entry until 17:00), the May 18 Archives (closed Mondays, free guided tours, audio guide in Korean, English, Chinese and Japanese), the former South Jeolla Provincial Office that formally opened in May 2026, and bus 518 linking them.",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
@@ -17507,10 +17507,10 @@
     "image": "assets/og/korea-gwangju-may18-democracy.jpg",
     "image_credit": "Korea Tourism Organization (공공누리 1유형)",
     "date_published": "2026-06-12",
-    "title_ja": "光州 5・18民主広場 民主化",
-    "title_zh": "光州5·18民主广场",
-    "summary_ja": "1980年5月18日から27日の光州民主化運動と、2011年のユネスコ世界記憶遺産登録を紹介。博物館・記念公園・広場を2〜3時間で巡る方法も案内します。",
-    "summary_zh": "介绍1980年5月18日至27日的光州民主化运动、2011年列入联合国教科文组织档案遗产的缘由，以及用2至3小时参观博物馆、纪念公园和广场的方式。"
+    "title_ja": "光州5・18民主化運動の史跡ガイド — 国立5・18民主墓地・5・18民主化運動記録館・旧全南道庁・錦南路、開館時間と518番バス",
+    "title_zh": "光州5·18民主化运动遗址指南 — 国立5·18民主墓地·5·18民主化运动记录馆·旧全南道厅·锦南路，开放时间与518路巴士",
+    "summary_ja": "公式値で光州の5・18史跡をまとめます。09:00~18:00・年中無休(入場は17:00まで)の国立5・18民主墓地、月曜休館で定時解説は無料、音声ガイドが韓・英・中・日の5・18民主化運動記録館、2026年5月に正式開館した旧全南道庁、その間を結ぶ518番バス。",
+    "summary_zh": "按官方数据整理光州5·18遗址：09:00~18:00全年无休（17:00前入场）的国立5·18民主墓地、周一休馆且定时讲解免费、语音导览有韩英中日四语的5·18民主化运动记录馆、2026年5月正式开放的旧全南道厅，以及连接两地的518路公交。"
   },
   {
     "id": "1030",
