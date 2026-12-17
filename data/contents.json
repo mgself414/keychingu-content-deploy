@@ -7798,8 +7798,8 @@
   {
     "id": "385",
     "slug": "gangneung-sokcho-travel-map",
-    "title_kr": "강릉·속초 여행 가이드 (Gangneung·Sokcho Travel Map) — 외국인 동해·강릉·속초 12곳",
-    "title_en": "Gangneung·Sokcho Travel Map: Gangneung and Sokcho Travel Guide for Foreign Visitors — 12 Picks",
+    "title_kr": "강릉 가이드 — 오죽헌·선교장·경포대·안목 커피거리·정동진, 12월 운영시간과 2027 새해 해맞이",
+    "title_en": "Gangneung Guide: Ojukheon, Seongyojang, Gyeongpodae, Anmok Coffee Street and Jeongdongjin, with December Hours and the 2027 New Year Sunrise",
     "category": "A",
     "tags": [
       "foreigner",
@@ -7811,17 +7811,17 @@
       "non-seoul",
       "meta-category"
     ],
-    "summary_kr": "동해 — 강릉 안목 커피거리·정동진·경포대·도깨비 + 속초 설악산·중앙시장·청초호 + 양양 서핑 (인구·죽도) + 평창 동계올림픽 스키. KTX 서울→강릉 2h. 2박3일 풀패키지/겨울 스키/K-drama 1박. 시리즈 4편.",
-    "summary_en": "East coast — Gangneung Anmok coffee·Jeongdongjin·Gyeongpo·Goblin spot + Sokcho Seoraksan·Jungang Market·Cheongchoho + Yangyang surfing (Ingu·Jukdo) + Pyeongchang Olympic skiing. KTX 2h. 2N3D + winter ski + K-drama 1N. Non-Seoul #4.",
+    "summary_kr": "입장 09:00~17:00에 연중무휴인 오죽헌(어른 3,000원), 선교장, 늘 열려 있고 입장료 없는 경포대·안목 커피거리·정동진, 12/31~1/1 주문진·경포·정동진 해맞이를 2026년 12월 공식값으로 정리하고 속초·양양 편으로 잇는다.",
+    "summary_en": "Gangneung by official December 2026 values: Ojukheon (entry 09:00–17:00, open all year, adult 3,000 won), Seongyojang, the always-open, free Gyeongpodae, Anmok Coffee Street and Jeongdongjin, and the 12/31–1/1 sunrise events at Jumunjin, Gyeongpo and Jeongdongjin, with links on to Sokcho and Yangyang.",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
     "jp_available": true,
     "date_published": "2026-05-25",
-    "title_ja": "江陵・束草旅行ガイド (Gangneung·Sokcho Travel Map) — 外国人観光客向け東海・江陵・束草 12か所",
-    "title_zh": "江陵·束草旅行指南 (Gangneung·Sokcho Travel Map) — 外国游客东海·江陵·束草 12处",
-    "summary_ja": "東海岸。江陵安木コーヒー通り、正東津、鏡浦台、トッケビ（ドラマロケ地）。束草雪岳山、中央市場、青草湖。襄陽サーフィン（仁具、チュクト）。平昌冬季オリンピックスキー。KTXでソウルから江陵まで2時間。2泊3日フルパッケージ、冬はスキー、Kドラマ1泊。シリーズ第4弾。",
-    "summary_zh": "韩国东海岸拥有江陵安木咖啡街、正东津、镜浦台、鬼怪拍摄地，束草雪岳山、中央市场、青草湖，襄阳冲浪（仁九、Jukdo）以及平昌冬奥滑雪场。从首尔乘坐KTX前往江陵仅需2小时。"
+    "title_ja": "江陵ガイド — 烏竹軒・船橋荘・鏡浦台・安木コーヒー通り・正東津、12月の開館時間と2027年の初日の出",
+    "title_zh": "江陵指南 — 乌竹轩·船桥庄·镜浦台·安木咖啡街·正东津，12月开放时间与2027新年看日出",
+    "summary_ja": "2026年12月の公式値で江陵をまとめます。入場09:00~17:00・年中無休の烏竹軒(大人3,000ウォン)、船橋荘、いつでも開いていて入場無料の鏡浦台・安木コーヒー通り・正東津、12/31~1/1の注文津・鏡浦・正東津の初日の出行事。束草・襄陽編へもつなぎます。",
+    "summary_zh": "按2026年12月官方数据整理江陵：入场09:00~17:00、全年无休的乌竹轩（成人3,000韩元）、船桥庄、随时开放且免费的镜浦台·安木咖啡街·正东津，以及12/31~1/1注文津·镜浦·正东津的迎新日出活动，并连接束草·襄阳篇。"
   },
   {
     "id": "386",
@@ -17677,34 +17677,6 @@
     "title_zh": "江原道一日精华",
     "summary_ja": "ソウルからKTXで1時間56分の江陵と平昌を軸に、安木海岸のコーヒー、鏡浦台、草堂豆腐、大関嶺の羊牧場を1日でつなぐ江原道のモデルコースです。",
     "summary_zh": "以乘KTX从首尔1小时56分钟可达的江陵和平昌为主线，一天串联安木海边咖啡、镜浦台、草堂豆腐和大关岭牧羊场。"
-  },
-  {
-    "id": "1037",
-    "slug": "korea-gangwon-gangneung-anmok-coffee",
-    "title_kr": "강원도 강릉 안목해변 커피",
-    "title_en": "Gangwon Gangneung Anmok Coffee",
-    "category": "B",
-    "tags": [
-      "foreign-tourist",
-      "city",
-      "gangwon",
-      "gangneung",
-      "coffee",
-      "beach"
-    ],
-    "summary_kr": "카페 40여 곳이 늘어선 안목해변 커피거리와 테라로사·보헤미안 같은 카페, 경포대, 정동진 일출, 초당두부까지 강릉을 4~5시간에 돌아보는 코스.",
-    "summary_en": "Gangneung's Anmok Beach coffee street with its 40-plus cafes, including Terarosa and Bohemian, plus Gyeongpo, Jeongdongjin sunrise and Chodang tofu in a 4-5 hour route.",
-    "en_available": true,
-    "cn_available": true,
-    "jp_available": true,
-    "instagram_posted": false,
-    "image": "assets/og/korea-gangwon-gangneung-anmok-coffee.jpg",
-    "image_credit": "Korea Tourism Organization (공공누리 1유형)",
-    "date_published": "2026-06-12",
-    "title_ja": "江原道 江陵 安木海岸コーヒー",
-    "title_zh": "江原道江陵安木海边咖啡",
-    "summary_ja": "40軒以上のカフェが並ぶ江陵・安木海岸のコーヒー通りを中心に、テラロッサやボヘミアン、鏡浦台、正東津の日の出、草堂豆腐を4〜5時間で巡ります。",
-    "summary_zh": "介绍江陵安木海边40多家咖啡馆组成的咖啡街，包括Terarosa和Bohemian，并串联镜浦台、正东津日出和草堂豆腐，约4至5小时路线。"
   },
   {
     "id": "1038",
