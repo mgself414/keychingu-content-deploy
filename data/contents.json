@@ -6399,32 +6399,6 @@
     "summary_zh": "春川12精选：南怡岛 (冬季恋歌)、昭阳江、衣岩湖、春川明洞辣炒鸡排胡同 (韩国第一)、荞麦面博物馆、金裕贞文学村、江村铁路公园。"
   },
   {
-    "id": "330",
-    "slug": "changwon-jinhae",
-    "title_kr": "창원 진해 풀가이드",
-    "title_en": "Changwon Jinhae Full Guide",
-    "category": "A",
-    "tags": [
-      "foreigner",
-      "changwon",
-      "jinhae",
-      "cherry-blossom",
-      "masan",
-      "gyeongnam"
-    ],
-    "summary_kr": "창원 진해 12선 — 진해 군항제(한국 #1 벚꽃축제 4월)·여좌천·경화역·진해 해군 사관학교·NC 파크(2019 신축)·마산 무학산·창원 용지호수공원·김해 가야 유적",
-    "summary_en": "Changwon Jinhae Full Guide 12-pick (Gyeongnam provincial capital, KTX Masan 2h50m): Jinhae Gunhangje (Korea's #1 cherry blossom festival, April peak) + Yeojwacheon stream + Gyeonghwa Station cherry tunnel + Naval Academy + Jinhae Maritime Museum + NC Park (Korea's newest 2019, NC Dinos) + Masan Muhaksan + Masan Fish Market + Changwon Yongji Lake Park + Gimhae Gaya relics",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-20",
-    "title_ja": "昌原鎮海フルガイド",
-    "title_zh": "昌原镇海完整攻略",
-    "summary_ja": "昌原鎮海12選。鎮海軍港祭（韓国No.1桜祭り、4月）、余佐川、慶和駅、鎮海海軍士官学校、NCパーク（2019年新築）、馬山舞鶴山、昌原龍池湖水公園、金海伽耶遺跡。",
-    "summary_zh": "昌原镇海12精选：镇海军港节 (韩国第一樱花节，4月)、余佐川、庆和站、镇海军官学校、NC Park (2019年新建)、马山舞鹤山、昌原龙池湖水公园、金海伽倻遗址。"
-  },
-  {
     "id": "331",
     "slug": "pohang",
     "title_kr": "포항 경주 외곽 풀가이드",
@@ -8197,8 +8171,8 @@
   {
     "id": "410",
     "slug": "changwon-jinhae-travel-map",
-    "title_kr": "창원·진해 여행 가이드 (Changwon·Jinhae Travel Map) — 외국인 창원·진해 벚꽃·해군 12곳",
-    "title_en": "Changwon·Jinhae Travel Map: Changwon and Jinhae Travel Guide for Foreign Visitors — 12 Picks",
+    "title_kr": "창원·진해 하루 가이드 — 주남저수지 겨울 철새, 진해 해양공원·제황산 모노레일·근대문화역사길, 창원의집, 겨울 시간과 요금",
+    "title_en": "Changwon and Jinhae Day Trip Guide: Winter Migratory Birds at Junam Reservoir, Jinhae Marine Park, the Jehwangsan Monorail and the Modern History Walk, Changwon House, Winter Hours and Fees",
     "category": "A",
     "tags": [
       "foreigner",
@@ -8209,17 +8183,17 @@
       "non-seoul",
       "meta-category"
     ],
-    "summary_kr": "4월 진해 군항제와 여좌천 벚꽃, 해군기지, 창원 로봇랜드, 마산 합포만의 아귀찜까지 창원·진해 12곳을 소개한다. 벚꽃철이 아닌 때 즐길 거리도 함께 짚었고 KTX로 서울에서 3시간이다.",
-    "summary_en": "Twelve Changwon and Jinhae stops: the April Jinhae cherry blossom festival, the naval base, Robot Land and Masan's monkfish stew, with off-season ideas; 3 hours from Seoul by KTX.",
+    "summary_kr": "창원·진해를 겨울 하루에 도는 법. 주남저수지 겨울철새 10월~이듬해 3월·생태학습관 09:30~17:30 무료, 진해해양공원 09:00~18:00·매표 17:00까지, 제황산 모노레일 20분 간격·12~13시 미운행·마지막 17:40, 진해 근대문화역사길 해설 투어 매일 09:30·13:30, 창원의집 무료, 월요일 휴관 주의, 시내버스 요금과 외국어 해설을 2026년 12월 공식값으로 정리한다.",
+    "summary_en": "How to see Changwon and Jinhae in a winter day, by official December 2026 values: winter birds at Junam Reservoir from October to March with the free eco-learning center open 09:30–17:30, Jinhae Marine Park 09:00–18:00 with tickets until 17:00, the Jehwangsan monorail every 20 minutes (no runs 12:00–13:00, last at 17:40), the free daily Jinhae modern history walk at 09:30 and 13:30, free Changwon House, Monday closures, city bus fares and foreign-language guides.",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
     "jp_available": true,
     "date_published": "2026-05-26",
-    "title_ja": "昌原・鎮海旅行ガイド (Changwon·Jinhae Travel Map) — 外国人観光客向け昌原・鎮海の桜・海軍 12か所",
-    "title_zh": "昌原·镇海旅行指南 (Changwon·Jinhae Travel Map) — 外国游客昌原·镇海樱花·海军 12处",
-    "summary_ja": "4月の鎮海軍港祭と汝佐川の桜、海軍基地、昌原ロボットランド、馬山合浦湾のアグチム（アンコウ蒸し）まで昌原・鎮海12か所を紹介。桜の季節以外の楽しみ方も触れ、ソウルからKTXで約3時間です。",
-    "summary_zh": "昌原、镇海12处：4月镇海军港节与余佐川樱花、海军基地、昌原机器人乐园、马山合浦湾的鮟鱇鱼锅，也介绍非樱花季的玩法，首尔乘KTX约3小时。"
+    "title_ja": "昌原・鎮海日帰りガイド — 注南貯水池の冬の渡り鳥、鎮海海洋公園・帝皇山モノレール・近代文化歴史通り、昌原の家、冬の時間と料金",
+    "title_zh": "昌原·镇海一日游指南 — 注南水库冬季候鸟，镇海海洋公园·帝皇山单轨列车·近代文化历史街，昌原之家，冬季时间与费用",
+    "summary_ja": "2026年12月の公式値で、昌原・鎮海を冬の1日で回る方法をまとめます。注南貯水池の冬の渡り鳥は10月~翌3月、生態学習館09:30~17:30無料、鎮海海洋公園09:00~18:00・チケット販売17:00まで、帝皇山モノレールは20分間隔・12~13時運休・最終17:40、鎮海近代文化歴史通りの解説ツアー毎日09:30・13:30、昌原の家無料、月曜休館の注意、市内バス運賃と外国語解説。",
+    "summary_zh": "按2026年12月官方数据整理昌原·镇海冬季一日游：注南水库冬季候鸟10月至次年3月·生态学习馆09:30~17:30免费，镇海海洋公园09:00~18:00·售票至17:00，帝皇山单轨列车每20分钟一班·12~13点停运·末班17:40，镇海近代文化历史街讲解游每天09:30·13:30，昌原之家免费，周一闭馆提醒，市内巴士票价与外语讲解。"
   },
   {
     "id": "411",
