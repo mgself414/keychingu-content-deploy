@@ -18024,17 +18024,21 @@
   {
     "id": "1065",
     "slug": "korea-gangneung-danoje-unesco-2005",
-    "title_kr": "강릉 단오제 UNESCO 2005",
-    "title_en": "Gangneung Danoje UNESCO 2005",
+    "title_kr": "강릉단오제 외국인 가이드 (2027 초여름) — 2026년 일정으로 보는 축제 기간, 단옷날 굿·관노가면극 시간표, 단오체험촌, 유네스코 등재 내력, 서울에서 강릉 가는 법",
+    "title_en": "A Foreigner's Guide to the Gangneung Danoje Festival (Early Summer 2027) — Festival Dates Seen Through the 2026 Schedule, the Danoje Day Shaman Rites and Gwanno Mask Drama Timetable, the Danoje Experience Village, the UNESCO Listing, and Getting from Seoul to Gangneung",
     "category": "D",
     "tags": [
       "foreign-tourist",
       "festival",
       "summer",
-      "unesco"
+      "unesco",
+      "danoje",
+      "gangneung",
+      "gangwon",
+      "intangible-heritage"
     ],
-    "summary_kr": "2005년 유네스코 무형문화유산에 오른 강릉 단오제를 소개한다. 관노가면극과 산신제, 그네뛰기·씨름·창포 머리감기 체험, 한복 대여, 강릉 1박 일정을 담았다.",
-    "summary_en": "Gangneung Danoje, UNESCO-listed since 2005: the Gwanno mask play, mountain spirit rite, swing, ssireum wrestling and iris hair washing, with hanbok rental and a Gangneung overnight.",
+    "summary_kr": "강릉단오제를 외국인이 보러 갈 때 필요한 정보를 모았다. 2026년 일정(6월 15일~22일, 남대천 일원, 주최 측 추산 110만 명)과 2027년 공지 전 상황, 신주빚기부터 소제까지 의례 순서, 단옷날(6월 19일) 굿·관노가면극 시간표, 단오체험촌과 그 밖의 행사, 유네스코 걸작 선포(2005)·대표목록(2008) 내력, 서울에서 KTX·버스로 가는 법과 강릉시 관광안내소 통역 안내를 정리했다.",
+    "summary_en": "What foreign visitors need for the Gangneung Danoje Festival: the 2026 dates (15 to 22 June, along Namdaecheon Stream, about 1.1 million visitors by organizer estimate) and the status of 2027, the ritual sequence from sacred-wine brewing to the closing rite, the Dano Day (19 June) timetable of shaman rituals and the Gwanno Mask Drama, the Dano experience village and other events, its UNESCO Masterpiece (2005) and Representative List (2008) history, getting there from Seoul by KTX or bus, and interpreter help at Gangneung tourist information centers.",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
@@ -18042,10 +18046,10 @@
     "image": "assets/og/korea-gangneung-danoje-unesco-2005.jpg",
     "image_credit": "Korea Tourism Organization (공공누리 1유형)",
     "date_published": "2026-06-13",
-    "title_ja": "江陵 端午祭 UNESCO 2005",
-    "title_zh": "江陵端午祭 UNESCO",
-    "summary_ja": "2005年にユネスコ無形文化遺産となった江陵端午祭を紹介。官奴仮面劇と山神祭、ぶらんこ・シルム・菖蒲の洗髪体験、韓服レンタル、江陵1泊の流れを案内します。",
-    "summary_zh": "介绍2005年列入联合国教科文组织名录的江陵端午祭：官奴假面剧与山神祭，荡秋千、摔跤、菖蒲洗发体验，韩服租借及江陵一晚行程。"
+    "title_ja": "江陵端午祭 外国人向けガイド (2027年初夏) — 2026年の日程で見る開催期間、端午の日の巫祭・官奴仮面劇の時間割、端午体験村、ユネスコ登録の経緯、ソウルから江陵へ行く方法",
+    "title_zh": "江陵端午祭外国人指南(2027初夏)— 以2026年日程看节庆时间、端午当天巫祭·官奴假面剧时间表、端午体验村、联合国教科文组织列入的来历、从首尔去江陵的方法",
+    "summary_ja": "江陵端午祭を外国人が見に行くための情報をまとめました。2026年の日程(6月15日~22日、南大川一帯、主催者推計110万人)と2027年の発表前の状況、神酒造りから焼祭までの儀礼の順序、端午の日(6月19日)のクッ・官奴仮面劇の時間表、端午体験村などの行事、ユネスコ傑作宣言(2005)・代表一覧表(2008)の経緯、ソウルからKTX・バスで行く方法、江陵市観光案内所の通訳案内。",
+    "summary_zh": "外国游客前往江陵端午祭所需的信息：2026年日程(6月15日~22日，南大川一带，主办方估计110万人)与2027年尚未公布的情况，从酿神酒到烧祭的仪式顺序，端午当天(6月19日)巫祭与官奴假面剧时间表，端午体验村与其他活动，联合国教科文组织代表作宣布(2005)与代表名录(2008)的由来，从首尔乘KTX或巴士前往的方法，以及江陵市旅游咨询处的翻译服务。"
   },
   {
     "id": "1068",
