@@ -17134,8 +17134,8 @@
   {
     "id": "1015",
     "slug": "korea-incheon-airport-transit",
-    "title_kr": "인천공항 환승",
-    "title_en": "Incheon Airport Transit",
+    "title_kr": "인천공항 환승 가이드 — 내 비행기는 T1인가 T2인가(아시아나는 대한항공으로 통합), 터미널 간 셔틀, 환승 시간별 할 일, 무료 환승투어 요일표, 서울 가는 법 (2026년 12월 확인)",
+    "title_en": "Incheon Airport Transit Guide — Is Your Flight at T1 or T2 (Asiana Has Merged into Korean Air), Shuttles Between Terminals, What to Do by Layover Length, the Free Transit Tour Weekday Chart, Getting to Seoul (Checked December 2026)",
     "category": "H",
     "tags": [
       "foreign-tourist",
@@ -17143,8 +17143,8 @@
       "incheon",
       "airport"
     ],
-    "summary_kr": "인천공항 환승 실전 가이드(2026-10 공식 기준) — 항공사별 터미널(아시아나·진에어는 T2), 무료 셔틀버스 15~18분, 환승 시간별 할 일(2h 샤워·4h 공항 환승투어 무료~$4·6h 인천·12h 서울·24h 다락휴), 공항철도 직통 13,000원·심야버스 17,000~18,000원, 미쉐린 빕 구르망 황생가칼국수 T1.",
-    "summary_en": "A practical Incheon Airport layover guide (official info, Oct 2026) — which terminal your airline uses (Asiana and Jin Air are now T2), the free 15–18 min shuttle, what to do by layover length (2h shower, 3–5h free airport transit tours, 6h Incheon, 12h Seoul, 24h capsule hotel), AREX express ₩13,000, night buses ₩17,000–18,000, and Bib Gourmand Hwangsaengga Kalguksu in T1.",
+    "summary_kr": "인천공항 환승 가이드(2026-12-19 공식 페이지 확인) — 아시아나는 2026-12-17 대한항공으로 통합돼 T2, 가루다인도네시아도 T2. T1 3층 8번↔T2 3층 7번 무료 셔틀(04:30~), 환승투어(일반 코스 무료~$4)와 코스별 운행 요일(DMZ 목·애기봉 월·임진각 수·금), 공항철도 직통 13,000원, 심야버스 17,000~18,000원, 리무진 6015는 교통카드·현금 탑승, T1 다락휴는 2027-01-19부터 리뉴얼로 예약 불가.",
+    "summary_en": "Incheon Airport transit guide (official pages checked 2026-12-19) — Asiana merged into Korean Air on 2026-12-17 and so is at T2, and Garuda Indonesia is also at T2. Free shuttle between T1 3F Gate 8 and T2 3F Gate 7 (from 04:30), transit tours (regular courses free to $4) with each course's operating days (DMZ Thu, Aegibong Mon, Imjingak Wed and Fri), AREX non-stop 13,000 won, late-night buses 17,000-18,000 won, Limousine 6015 boarded with a transit card or cash, and T1 Darakhyu closed to bookings from 2027-01-19 for renovation.",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
@@ -17152,10 +17152,10 @@
     "image": "assets/og/korea-incheon-airport-transit.jpg",
     "image_credit": "Korea Tourism Organization (공공누리 1유형)",
     "date_published": "2026-06-12",
-    "title_zh": "仁川机场换乘",
-    "title_ja": "仁川空港トランジット",
-    "summary_ja": "仁川空港トランジット実践ガイド（2026年10月公式基準）— 航空会社別ターミナル（アシアナ・ジンエアーはT2）、無料シャトル15〜18分、乗り継ぎ時間別の過ごし方（2hシャワー・3〜5h無料の空港トランジットツアー・6h仁川・12hソウル・24hカプセルホテル）、空港鉄道直通13,000ウォン、深夜バス17,000〜18,000ウォン、ビブグルマン「黄生家カルグクス」T1。",
-    "summary_zh": "仁川机场中转实用指南（2026年10月官方信息）— 各航空公司所在航站楼（韩亚·真航空现为T2）、免费摆渡车15~18分钟、按中转时长安排（2h淋浴·3~5h免费机场中转游·6h仁川·12h首尔·24h胶囊酒店）、机场铁路直达13,000韩元、深夜巴士17,000~18,000韩元、必比登推介“黄生家刀削面”T1。"
+    "title_zh": "仁川机场中转指南 — 我的航班是T1还是T2(韩亚航空已并入大韩航空)、航站楼之间的接驳巴士、按中转时间安排行程、免费中转观光日程表、去首尔的方法 (2026年12月确认)",
+    "title_ja": "仁川空港 乗り継ぎガイド — 自分の飛行機はT1かT2か(アシアナは大韓航空に統合)、ターミナル間シャトル、乗り継ぎ時間別のやること、無料乗り継ぎツアー曜日表、ソウルへの行き方 (2026年12月確認)",
+    "summary_ja": "仁川空港 乗り継ぎガイド(2026-12-19 公式ページ確認) — アシアナは2026-12-17に大韓航空へ統合されT2、ガルーダインドネシア航空もT2。T1 3階8番↔T2 3階7番の無料シャトル(04:30~)、乗り継ぎツアー(一般コース無料~$4)とコース別の運行曜日(DMZ 木·愛妓峰 月·臨津閣 水·金)、空港鉄道 直通13,000ウォン、深夜バス17,000~18,000ウォン、リムジン6015は交通カード·現金で乗車、T1ダラクヒュは2027-01-19からリニューアルで予約不可。",
+    "summary_zh": "仁川机场中转指南(2026-12-19确认机场官方页面) — 韩亚航空于2026-12-17并入大韩航空，位于T2，印尼鹰航也在T2。T1 3层8号↔T2 3层7号免费接驳巴士(04:30起)、中转观光(普通线路免费~$4)及各线路运行星期(DMZ周四·爱妓峰周一·临津阁周三·五)、机场铁路直达列车13,000韩元、深夜巴士17,000~18,000韩元、机场大巴6015用交通卡·现金上车、T1 Darakhyu自2027-01-19起因翻新无法预订。"
   },
   {
     "id": "1016",
