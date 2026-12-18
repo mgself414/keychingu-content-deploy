@@ -6399,30 +6399,6 @@
     "summary_zh": "春川12精选：南怡岛 (冬季恋歌)、昭阳江、衣岩湖、春川明洞辣炒鸡排胡同 (韩国第一)、荞麦面博物馆、金裕贞文学村、江村铁路公园。"
   },
   {
-    "id": "331",
-    "slug": "pohang",
-    "title_kr": "포항 경주 외곽 풀가이드",
-    "title_en": "Pohang Gyeongju Outskirts Full Guide",
-    "category": "A",
-    "tags": [
-      "foreigner",
-      "pohang",
-      "posco",
-      "homigot"
-    ],
-    "summary_kr": "철강 도시 포항을 호미곶 해돋이와 상생의 손, 죽도시장, 영일대, 내연산, 포스코로 나눠 소개한다. 서울에서 KTX로 2시간 30분, 경주와 묶어 1박 2일로 다녀오는 법도 담았다.",
-    "summary_en": "Pohang beyond its steel mills: sunrise at Homigot and the Hand of Harmony, Jukdo Market, Youngildae, Naeyeonsan and POSCO, reached in about 2.5 hours by KTX and easy to pair with Gyeongju overnight.",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-20",
-    "title_ja": "浦項慶州郊外フルガイド",
-    "title_zh": "浦项庆州周边全攻略",
-    "summary_ja": "製鉄の街・浦項を、虎尾串の日の出と相生の手、チュクト市場、迎日台、内延山、ポスコに分けて紹介。ソウルからKTXで約2時間30分、慶州と組み合わせた1泊2日も案内します。",
-    "summary_zh": "介绍制铁之城浦项：虎尾串日出与相生之手、Jukdo市场、迎日台、内延山和浦项制铁，首尔乘KTX约2.5小时，可与庆州合并成两天一夜。"
-  },
-  {
     "id": "333",
     "slug": "jungnang-meokgol-life",
     "title_kr": "중랑 먹골·면목·상봉 라이프스타일 심층 가이드",
@@ -8145,8 +8121,8 @@
   {
     "id": "408",
     "slug": "pohang-travel-map",
-    "title_kr": "포항 여행 가이드 (Pohang Travel Map) — 외국인 관광객 포항 12곳",
-    "title_en": "Pohang Travel Map: Pohang Travel Guide for Foreign Visitors — 12 Picks",
+    "title_kr": "포항 하루 가이드 — 스페이스워크·영일대 해상누각, 죽도시장, 호미곶 상생의 손·국립등대박물관, 구룡포, 겨울 시간과 버스",
+    "title_en": "Pohang Day Trip Guide: Space Walk and the Yeongildae Sea Pavilion, Jukdo Market, Homigot's Hands of Harmony and the National Lighthouse Museum, Guryongpo, Winter Hours and Buses",
     "category": "A",
     "tags": [
       "foreigner",
@@ -8156,17 +8132,17 @@
       "non-seoul",
       "meta-category"
     ],
-    "summary_kr": "포스코 포항제철소, 죽도시장, 호미곶의 일출과 상생의 손, 영일대 해변, 내연산 보경사까지 포항 12곳을 소개한다. 서울에서 KTX로 2시간 30분 거리이며 경주와 가깝다.",
-    "summary_en": "Twelve Pohang stops: the POSCO steelworks, Jukdo Market, Homigot sunrise and the Hand of Harmony, Youngildae beach and Bogyeongsa, 2.5 hours from Seoul by KTX.",
+    "summary_kr": "포항을 겨울 하루에 도는 법. 스페이스워크 동절기 평일 10:00~17:00·평일 16시 입구 차단·무료·매월 첫째주 월요일 휴무, 죽도시장 매일 08:00~22:00, 국립등대박물관 화~일 09:00~18:00 무료, KTX포항역→호미곶 9000번, 구룡포근대역사관 휴관 공지, 포스코 Park1538 3일 전 예약, 시내버스 1,300원, 호미곶 해맞이축전을 2026년 12월 공식값으로 정리한다.",
+    "summary_en": "How to see Pohang in a winter day, by official December 2026 values: Space Walk open 10:00–17:00 on winter weekdays with the gate closing at 16:00, free, closed the first Monday of each month; Jukdo Market daily 08:00–22:00; the free National Lighthouse Museum Tuesday to Sunday 09:00–18:00; bus 9000 from KTX Pohang Station to Homigot; the Guryongpo museum closure notice; POSCO Park1538 tours booked 3 days ahead; 1,300 won city buses; and the Homigot sunrise festival.",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
     "jp_available": true,
     "date_published": "2026-05-26",
-    "title_ja": "浦項旅行ガイド (Pohang Travel Map) — 外国人観光客向け浦項 12か所",
-    "title_zh": "浦项旅行指南 (Pohang Travel Map) — 外国游客浦项 12处",
-    "summary_ja": "ポスコ浦項製鉄所、チュクト市場、虎尾串の日の出と相生の手、迎日台海水浴場、内延山の宝鏡寺まで浦項12か所を紹介。ソウルからKTXで約2時間30分、慶州にも近い街です。",
-    "summary_zh": "浦项12处：浦项制铁厂、Jukdo市场、虎尾串日出与相生之手、迎日台海滩、内延山宝镜寺，首尔乘KTX约2.5小时，离庆州也近。"
+    "title_ja": "浦項日帰りガイド — スペースウォーク・迎日台海上楼閣、竹島市場、虎尾串の相生の手・国立灯台博物館、九龍浦、冬の時間とバス",
+    "title_zh": "浦项一日游指南 — 太空步道·迎日台海上楼阁，竹岛市场，虎尾串相生之手·国立灯塔博物馆，九龙浦，冬季时间与巴士",
+    "summary_ja": "2026年12月の公式値で、浦項を冬の1日で回る方法をまとめます。スペースウォークは冬の平日10:00~17:00・平日16時に入口閉鎖・無料・毎月第1月曜休み、竹島市場は毎日08:00~22:00、国立灯台博物館は火~日09:00~18:00無料、KTX浦項駅→虎尾串は9000番、九龍浦近代歴史館の休館告知、POSCO Park1538は3日前までに予約、市内バス1,300ウォン、虎尾串の日の出祭り。",
+    "summary_zh": "按2026年12月官方数据整理浦项冬季一日游：太空步道冬季平日10:00~17:00·平日16点关闭入口·免费·每月第一个周一休息，竹岛市场每天08:00~22:00，国立灯塔博物馆周二至周日09:00~18:00免费，KTX浦项站→虎尾串9000路，九龙浦近代历史馆闭馆公告，POSCO Park1538须提前3天预约，市内巴士1,300韩元，虎尾串迎日出庆典。"
   },
   {
     "id": "410",
