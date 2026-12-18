@@ -17995,17 +17995,20 @@
   {
     "id": "1064",
     "slug": "korea-boryeong-mud-festival",
-    "title_kr": "보령 머드축제 여름",
-    "title_en": "Boryeong Mud Festival",
+    "title_kr": "보령 머드축제 외국인 가이드 (2027 여름) — 2026년 일정으로 보는 축제 기간, 체험존 입장권·운영시간, 무료 머드 마사지존, 서울에서 열차·버스·셔틀로 가는 법",
+    "title_en": "A Foreigner's Guide to the Boryeong Mud Festival (Summer 2027) — Festival Dates Seen Through the 2026 Schedule, Experience Zone Tickets and Hours, the Free Mud Massage Zone, and Getting There from Seoul by Train, Bus, and Shuttle",
     "category": "D",
     "tags": [
       "foreign-tourist",
       "festival",
       "summer",
-      "boryeong"
+      "boryeong",
+      "mud-festival",
+      "beach",
+      "chungnam"
     ],
-    "summary_kr": "매년 7월 중순 대천해수욕장에서 열리는 보령 머드축제를 소개한다. 머드 풀·슬라이드·마사지 체험, 입장 무료에 체험 유료인 이용 방식, 3.5km 백사장과 야경을 다룬다.",
-    "summary_en": "Boryeong Mud Festival at Daecheon Beach each mid-July: mud pools, slides and massages, free entry with paid activities, and the 3.5 km beach with its night views and fireworks.",
+    "summary_kr": "보령 머드축제를 외국인이 보러 갈 때 필요한 정보를 모았다. 2026년 제29회 일정(7월 24일~8월 9일, 대천해수욕장 일원)과 다음 회 공지 상황, 머드체험존 입장권(성인 평일 12,000원·주말 16,000원, 5,000원 상품권 포함)과 운영시간, 무료 머드캐스크존, 날짜를 골라 갈 공연, 서울에서 열차·시외버스·k.ride 셔틀로 가는 법, 준비물과 외국인 안내 창구를 정리했다.",
+    "summary_en": "What foreign visitors need for the Boryeong Mud Festival: the 2026 (29th) dates (24 July to 9 August, around Daecheon Beach) and the status of the next edition, Mud Experience Zone tickets (adults KRW 12,000 weekdays / 16,000 weekends, KRW 5,000 local voucher included) and opening hours, the free Mud Cask Zone, dated concerts and shows, getting there from Seoul by train, intercity bus or k.ride shuttle, what to bring, and help lines for foreigners.",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
@@ -18013,10 +18016,10 @@
     "image": "assets/og/korea-boryeong-mud-festival.jpg",
     "image_credit": "Korea Tourism Organization (공공누리 1유형)",
     "date_published": "2026-06-13",
-    "title_ja": "保寧 マッド祭り 夏",
-    "title_zh": "保宁泥浆节",
-    "summary_ja": "毎年7月中旬に大川海水浴場で開かれる保寧マッド祭りを紹介。マッドプール、スライド、マッサージ体験、入場無料・体験有料の仕組み、3.5kmの砂浜と夜景花火を扱います。",
-    "summary_zh": "介绍每年7月中旬在大川海水浴场举行的保宁泥浆节：泥浆池、滑梯和按摩体验，免费入场、体验另收费，以及3.5公里长的沙滩夜景与烟花。"
+    "title_ja": "保寧マッドフェスティバル 外国人向けガイド (2027年夏) — 2026年の日程で見る開催期間、体験ゾーンの入場券・営業時間、無料のマッドマッサージゾーン、ソウルから列車・バス・シャトルで行く方法",
+    "title_zh": "保宁泥浆节外国人指南(2027夏季)— 以2026年日程看节庆时间、泥浆体验区门票与营业时间、免费泥浆按摩区、从首尔乘列车·巴士·接驳车前往的方法",
+    "summary_ja": "保寧マッドフェスティバルを外国人が見に行くための情報をまとめました。2026年第29回の日程(7月24日~8月9日、大川海水浴場一帯)と次回の発表状況、マッド体験ゾーンの入場券(大人平日12,000ウォン・週末16,000ウォン、5,000ウォン地域商品券付き)と運営時間、無料のマッドキャスクゾーン、日程で選ぶ公演、ソウルから列車・市外バス・k.rideシャトルで行く方法、持ち物と外国人向け案内窓口。",
+    "summary_zh": "外国游客前往保宁泥浆节所需的信息：2026年第29届日程(7月24日~8月9日，大川海水浴场一带)与下一届公布情况，泥浆体验区门票(成人平日12,000韩元·周末16,000韩元，含5,000韩元地方商品券)与开放时间，免费的泥浆桶区，按日期安排的演出，从首尔乘火车、长途巴士或k.ride接驳车前往的方法，必备物品与外国人咨询窗口。"
   },
   {
     "id": "1065",
