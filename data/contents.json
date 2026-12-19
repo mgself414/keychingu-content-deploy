@@ -17886,17 +17886,20 @@
   {
     "id": "1060",
     "slug": "korea-jeju-blackpork-haenyeo-galchi",
-    "title_kr": "제주 흑돼지+해녀+갈치회",
-    "title_en": "Jeju Black Pork + Haenyeo + Hairtail",
+    "title_kr": "제주 대표 음식 외국인 가이드 — 흑돼지와 흑돼지거리, 고기국수·몸국, 갈치·옥돔·자리물회·성게국의 제철, 해녀박물관, 동문시장 야시장, 비짓제주에 오른 식당 6곳과 식이 안내",
+    "title_en": "A Foreigner's Guide to Jeju's Signature Foods — Black Pork and Black Pork Street, Pork Noodles and Mom-guk, the Seasons of Cutlassfish, Tilefish, Jari-mulhoe and Sea Urchin Soup, the Haenyeo Museum, the Dongmun Night Market, 6 Restaurants Listed on Visit Jeju, and Dietary Notes",
     "category": "C",
     "tags": [
       "foreign-tourist",
-      "province",
+      "food",
       "jeju",
-      "food"
+      "black-pork",
+      "haenyeo",
+      "seafood",
+      "market"
     ],
-    "summary_kr": "제주 흑돼지 구이, 유네스코 무형문화유산 해녀와 전복·소라 같은 해녀 음식, 갈치회·갈치구이·갈치국을 하루 음식 코스로 안내한다.",
-    "summary_en": "A one-day eating route in Jeju: black pork barbecue, dishes from UNESCO-listed haenyeo divers such as abalone and conch, and hairtail raw, grilled or in soup.",
+    "summary_kr": "제주에서 무엇을 먹을지 외국인 눈높이로 정리했다. 흑돼지 천연기념물과 식당 흑돼지의 차이, 흑돼지거리, 고기국수·몸국, 제주도청 기준 갈치·옥돔·자리돔·성게·전복의 제철, 제주해녀문화(유네스코 2016)와 제주해녀박물관 시간·요금, 동문시장 야시장 시간, 비짓제주에 오른 식당 6곳, 돼지고기·해산물을 피할 때의 식이 안내를 담았다.",
+    "summary_en": "What to eat in Jeju, for foreign visitors: how the natural-monument Jeju black pig differs from restaurant black pork, Black Pork Street, pork noodles and momguk, the seasons for hairtail, tilefish, damselfish, sea urchin and abalone per the Jeju provincial government, Jeju Haenyeo culture (UNESCO 2016) and the Haenyeo Museum's hours and fees, Dongmun Market night market hours, six restaurants listed on VisitJeju, and dietary notes for avoiding pork or seafood.",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
@@ -17904,10 +17907,10 @@
     "image": "assets/og/korea-jeju-blackpork-haenyeo-galchi.jpg",
     "image_credit": "Korea Tourism Organization (공공누리 1유형)",
     "date_published": "2026-06-12",
-    "title_ja": "済州 黒豚・海女・太刀魚の刺身",
-    "title_zh": "济州黑猪肉·海女·带鱼刺身",
-    "summary_ja": "済州の1日グルメコース。黒豚の焼肉、ユネスコ無形文化遺産の海女とアワビ・サザエの料理、太刀魚の刺身・焼き魚・スープを紹介します。",
-    "summary_zh": "济州一日美食路线：黑猪肉烧烤、联合国教科文组织认定的海女及其鲍鱼、海螺料理，以及带鱼刺身、烤带鱼和带鱼汤。"
+    "title_ja": "済州の代表グルメ 外国人向けガイド — 黒豚と黒豚通り、肉そば・モムグク、タチウオ・アマダイ・ジャリムルフェ・ウニスープの旬、海女博物館、東門市場の夜市、ビジットチェジュ掲載の食堂6軒と食事の注意",
+    "title_zh": "济州代表美食外国人指南 — 黑猪肉与黑猪肉街、肉汤面·马尾藻汤、带鱼·方头鱼·雀鲷冷汤·海胆汤的时令、海女博物馆、东门市场夜市、Visit Jeju收录的6家餐厅与饮食提示",
+    "summary_ja": "済州で何を食べるかを外国人向けにまとめました。天然記念物の済州黒豚と食堂の黒豚の違い、黒豚通り、コギグクス・モムグク、済州道庁による太刀魚・アマダイ・スズメダイ・ウニ・アワビの旬、済州海女文化(ユネスコ2016)と済州海女博物館の時間・料金、東門市場夜市の時間、VisitJejuに載る食堂6軒、豚肉・海産物を避けるときの食事案内。",
+    "summary_zh": "为外国游客整理的济州美食指南：天然纪念物济州黑猪与餐厅黑猪的区别、黑猪肉一条街、肉汤面与海藻汤，济州道厅说明的带鱼·方头鱼·雀鲷·海胆·鲍鱼当季时间，济州海女文化(联合国教科文组织2016)与济州海女博物馆开放时间·门票，东门市场夜市时间，VisitJeju收录的6家餐厅，以及不吃猪肉或海鲜时的饮食提示。"
   },
   {
     "id": "1061",
