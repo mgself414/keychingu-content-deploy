@@ -17431,8 +17431,8 @@
   {
     "id": "1036",
     "slug": "korea-gangwon-1day-essential",
-    "title_kr": "강원도 1일 가이드",
-    "title_en": "Gangwon 1-Day Essential",
+    "title_kr": "강원도 하루 코스 16곳 — 강릉·속초 설악·평창·동해 삼척 네 갈래, 설악산 탐방로 통제·겨울 마감 시간·월요일과 18일 휴무 (2026년 12월 확인)",
+    "title_en": "16 Gangwon Day-Trip Stops — Gangneung, Sokcho and Seoraksan, Pyeongchang, Donghae and Samcheok: Four Winter Routes, Seoraksan Trail Controls, Winter Closing Times and Monday and 18th Closures (Confirmed December 2026)",
     "category": "A",
     "tags": [
       "foreign-tourist",
@@ -17441,8 +17441,8 @@
       "meta-guide",
       "regional"
     ],
-    "summary_kr": "서울에서 KTX로 1시간 56분이면 닿는 강릉과 평창을 중심으로 안목해변 커피, 경포대, 초당두부, 대관령 양떼목장을 하루에 잇는 강원도 동선.",
-    "summary_en": "A Gangwon day built around Gangneung and Pyeongchang, reached by the 1 hour 56 minute KTX from Seoul: Anmok Beach coffee, Gyeongpo, Chodang tofu and Daegwallyeong sheep ranch.",
+    "summary_kr": "강원도 하루 코스(2026-12-19 공식 페이지 확인) — 강릉 오죽헌 입장 17:00까지·3,000원, 선교장 겨울 종료 17:00/18:00 출처 충돌, 설악산 대설 뒤 소공원~권금성 포함 탐방로 통제(12/18 기준)·설악케이블카 왕복 16,000원(할인은 국내인만), 대관령양떼목장 9,000원·매표 16:00, 평창올림픽기념관 무료·월요일 휴관, 도째비골 3,000원, 환선굴 4,500원·대금굴 12,000원·매월 18일 휴관, 2027 송어·눈꽃·산천어 축제 일정.",
+    "summary_en": "Gangwon day trips (official pages confirmed 2026-12-19) — Gangneung Ojukheon entry until 17:00, ₩3,000; Seongyojang winter closing time conflicts between sources (17:00/18:00); Seoraksan trails under control after heavy snow, including Sogongwon to Gwongeumseong (as of 12/18); Seorak Cable Car ₩16,000 round trip (discounts for Korean citizens only); Daegwallyeong Sheep Ranch ₩9,000, ticket sales until 16:00; Pyeongchang Olympic Memorial Hall free, closed Mondays; Docheobigol ₩3,000; Hwanseongul ₩4,500 and Daegeumgul ₩12,000, closed on the 18th of every month; 2027 Trout, Snow Flower and Sancheoneo festival dates.",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
@@ -17450,10 +17450,10 @@
     "image": "assets/og/korea-gangwon-1day-essential.jpg",
     "image_credit": "Korea Tourism Organization (공공누리 1유형)",
     "date_published": "2026-06-12",
-    "title_ja": "江原道1日必須",
-    "title_zh": "江原道一日精华",
-    "summary_ja": "ソウルからKTXで1時間56分の江陵と平昌を軸に、安木海岸のコーヒー、鏡浦台、草堂豆腐、大関嶺の羊牧場を1日でつなぐ江原道のモデルコースです。",
-    "summary_zh": "以乘KTX从首尔1小时56分钟可达的江陵和平昌为主线，一天串联安木海边咖啡、镜浦台、草堂豆腐和大关岭牧羊场。"
+    "title_ja": "江原道の一日コース16か所 — 江陵・束草 雪岳山・平昌・東海 三陟の四つの方面、雪岳山の登山道の通行止め・冬の閉まる時間・月曜日と18日の休み (2026年12月確認)",
+    "title_zh": "江原道一日游16处 — 江陵·束草雪岳·平昌·东海三陟四条路线，雪岳山登山路管制·冬季关门时间·周一和18日休息 (2026年12月确认)",
+    "summary_ja": "江原道の一日コース(2026-12-19に公式ページで確認) — 江陵の烏竹軒は入場17:00まで・3,000ウォン、船橋荘は冬の終了時刻が17:00と18:00で出典が食い違い、雪岳山は大雪のあとソゴンウォン~権金城を含む登山道が通行止め(12/18基準)・雪岳山ケーブルカー往復16,000ウォン(割引は国内居住者のみ)、大関嶺羊牧場9,000ウォン・発券16:00、平昌オリンピック記念館は無料・月曜休館、トッケビゴル3,000ウォン、環仙窟4,500ウォン・大金窟12,000ウォン・毎月18日休館、2027年のマス・雪花・ヤマメ祭りの日程。",
+    "summary_zh": "江原道一日游(2026-12-19官方页面确认) — 江陵乌竹轩入场到17:00·3,000韩元，船桥庄冬季结束时间17:00/18:00出处冲突，大雪之后雪岳山登山路(含小公园~权金城)管制(截至12/18)·雪岳缆车往返16,000韩元(优惠仅限韩国国民)，大关岭羊群牧场9,000韩元·售票到16:00，平昌奥林匹克纪念馆免费·周一闭馆，Dokkaebigol 3,000韩元，幻仙窟4,500韩元·大金窟12,000韩元·每月18日闭馆，2027年鳟鱼·雪花·山川鱼庆典日程。"
   },
   {
     "id": "1038",
@@ -17496,8 +17496,8 @@
       "pyeongchang",
       "ski"
     ],
-    "summary_kr": "대관령 목장 3곳(겨울 매표 16:00~16:30)·발왕산 케이블카(왕복 27,000원)·평창올림픽기념관·월정사·봉평의 겨울 운영 시간과 요금, 2027 평창송어축제(1/1~1/31)·대관령눈꽃축제(1/29~2/9 예정), 모나용평·휘닉스 평창·알펜시아 2026-27 개장과 리프트 요금, 서울에서 가는 법과 횡계 황태 식당.",
-    "summary_en": "Winter hours and prices for three Daegwallyeong ranches (ticket sales end 16:00~16:30), the Balwangsan cable car (27,000 won round trip), the Pyeongchang Olympic Memorial Hall, Woljeongsa and Bongpyeong; the 2027 Pyeongchang Trout Festival (1/1~1/31) and Daegwallyeong Snow Festival (1/29~2/9, planned); 2026-27 openings and lift prices at Mona Yongpyong, Phoenix Pyeongchang and Alpensia; getting there from Seoul and hwangtae restaurants in Hoenggye.",
+    "summary_kr": "대관령 목장 3곳(겨울 매표 16:00~16:30)·발왕산 케이블카(왕복 27,000원)·평창올림픽기념관·월정사·봉평의 겨울 운영 시간과 요금, 2027 평창송어축제(1/8~2/9)·대관령눈꽃축제(1/29~2/9 예정), 모나용평·휘닉스 평창·알펜시아 2026-27 개장과 리프트 요금, 서울에서 가는 법과 횡계 황태 식당.",
+    "summary_en": "Winter hours and prices for three Daegwallyeong ranches (ticket sales end 16:00~16:30), the Balwangsan cable car (27,000 won round trip), the Pyeongchang Olympic Memorial Hall, Woljeongsa and Bongpyeong; the 2027 Pyeongchang Trout Festival (1/8~2/9) and Daegwallyeong Snow Festival (1/29~2/9, planned); 2026-27 openings and lift prices at Mona Yongpyong, Phoenix Pyeongchang and Alpensia; getting there from Seoul and hwangtae restaurants in Hoenggye.",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
@@ -17507,8 +17507,8 @@
     "date_published": "2026-06-12",
     "title_ja": "平昌の冬の旅 (2026-27) — 大関嶺の牧場3か所・発王山ロープウェイ・雪の花祭り・マス祭り・スキー場3か所、何時までいくらか",
     "title_zh": "平昌冬季旅行 (2026-27) — 大关岭牧场 3 处、发旺山缆车、雪花节、鳟鱼节、滑雪场 3 处,开到几点、多少钱",
-    "summary_ja": "大関嶺の牧場3か所(冬のチケット販売は16:00~16:30まで)・発王山ロープウェイ(往復27,000ウォン)・平昌オリンピック記念館・月精寺・蓬坪の冬の営業時間と料金、2027年平昌マス祭り(1/1~1/31)・大関嶺雪の花祭り(1/29~2/9予定)、モナ龍平・フェニックス平昌・アルペンシアの2026-27シーズン開業とリフト料金、ソウルからの行き方と横渓のファンテ食堂。",
-    "summary_zh": "大关岭 3 处牧场(冬季售票到 16:00~16:30)、发旺山缆车(往返 27,000 韩元)、平昌奥运纪念馆、月精寺、蓬坪的冬季开放时间与费用;2027 平昌鳟鱼节(1/1~1/31)、大关岭雪花节(1/29~2/9,预定);Mona Yongpyong、凤凰平昌、Alpensia 2026-27 开业与缆车票价;从首尔怎么去,以及横溪的黄太鱼餐厅。"
+    "summary_ja": "大関嶺の牧場3か所(冬のチケット販売は16:00~16:30まで)・発王山ロープウェイ(往復27,000ウォン)・平昌オリンピック記念館・月精寺・蓬坪の冬の営業時間と料金、2027年平昌マス祭り(1/8~2/9)・大関嶺雪の花祭り(1/29~2/9予定)、モナ龍平・フェニックス平昌・アルペンシアの2026-27シーズン開業とリフト料金、ソウルからの行き方と横渓のファンテ食堂。",
+    "summary_zh": "大关岭 3 处牧场(冬季售票到 16:00~16:30)、发旺山缆车(往返 27,000 韩元)、平昌奥运纪念馆、月精寺、蓬坪的冬季开放时间与费用;2027 平昌鳟鱼节(1/8~2/9)、大关岭雪花节(1/29~2/9,预定);Mona Yongpyong、凤凰平昌、Alpensia 2026-27 开业与缆车票价;从首尔怎么去,以及横溪的黄太鱼餐厅。"
   },
   {
     "id": "1040",
@@ -18042,8 +18042,8 @@
       "winter",
       "gangwon"
     ],
-    "summary_kr": "지금 갈 수 있는 강원 얼음낚시 축제 두 곳 · 2027 화천 1/9~1/31·평창 1/1~1/31, 얼음낚시 25,000원 · 인제 빙어축제는 3년 연속 취소",
-    "summary_en": "Two Gangwon ice fishing festivals you can still visit · 2027 Hwacheon 1/9–1/31, Pyeongchang 1/1–1/31, ice fishing ₩25,000 · Inje Smelt Festival cancelled 3 years running",
+    "summary_kr": "지금 갈 수 있는 강원 얼음낚시 축제 두 곳 · 2027 화천 1/9~1/31·평창 1/8~2/9, 얼음낚시 25,000원 · 인제 빙어축제는 3년 연속 취소",
+    "summary_en": "Two Gangwon ice fishing festivals you can still visit · 2027 Hwacheon 1/9–1/31, Pyeongchang 1/8–2/9, ice fishing ₩25,000 · Inje Smelt Festival cancelled 3 years running",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
@@ -18052,8 +18052,8 @@
     "date_published": "2026-06-13",
     "title_ja": "江原の氷上釣り祭り — 華川ヤマメ・平昌マス",
     "title_zh": "江原冰钓节 — 华川山鳟鱼·平昌鳟鱼",
-    "summary_ja": "今行ける江原の氷上釣り祭り二か所。2027年は華川1/9〜1/31・平昌1/1〜1/31、氷上釣り25,000ウォン。麟蹄ワカサギ祭りは3年連続中止。",
-    "summary_zh": "目前可去的两个江原冰钓节，2027年华川1/9~1/31、平昌1/1~1/31，冰钓25,000韩元，麟蹄胡瓜鱼节连续3年取消。"
+    "summary_ja": "今行ける江原の氷上釣り祭り二か所。2027年は華川1/9〜1/31・平昌1/8〜2/9、氷上釣り25,000ウォン。麟蹄ワカサギ祭りは3年連続中止。",
+    "summary_zh": "目前可去的两个江原冰钓节，2027年华川1/9~1/31、平昌1/8~2/9，冰钓25,000韩元，麟蹄胡瓜鱼节连续3年取消。"
   },
   {
     "id": "1070",
