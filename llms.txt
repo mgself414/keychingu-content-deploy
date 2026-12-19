@@ -2,7 +2,7 @@
 
 > Comprehensive curated Korea travel guides for foreign MZ travelers, covering 1,200+ topics across 60+ cities (Seoul·Busan·Jeju·Gyeongju·Andong·Jeonju·etc), 4 languages (KR·EN·CN·JP), covering food, culture, K-content, shopping, seasons, transport, sports and practical essentials for solo, couple, family and budget travelers. Updated 2026-12-19.
 
-> Total guides: **1075** | EN: 1075 | CN: 1075 | JP: 1075 | og:image: 1,101 | sitemap URLs: 4,194
+> Total guides: **1074** | EN: 1074 | CN: 1074 | JP: 1074 | og:image: 1,100 | sitemap URLs: 4,190
 
 
 ## A (313)
@@ -276,14 +276,13 @@
 - [Same Brand, Different Formula — Korea-Japan Cosmetic Regulation Grammar and How to Read Ingredient Labels](https://mgself414.github.io/keychingu-content-deploy/content/kbeauty-ingredient-rules.en.html): Why the Korean version of your usual product may be formulated differently: Japan's quasi-drug approval system vs Korea's functional-cosmeti (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kbeauty-ingredient-rules.html)
 - [Seoul Men's Beauty and Grooming Guide: the Men's Brow Bar at Olive Young N Seongsu, Skin Diagnosis at Central Gangnam Town and Beauty Play, Sulwhasoo Beauty Counseling and a Barbershop You Can Book in English, 10 Places in Seoul](https://mgself414.github.io/keychingu-content-deploy/content/seoul-mens-grooming-guide.en.html): Nine Seoul spots from the 'Glow Up, Men's Beauty' theme of Korea Tourism Organization's 100x100 public vote, plus one barbershop you can boo (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-mens-grooming-guide.html)
 
-## I (16)
+## I (15)
 
 - [Jongno 3-ga Pocha and Open-Air Dining Guide — How to Walk the Time Out 2026 'Coolest Neighbourhood in the World' No. 1: Pocha Street, Ikseon-dong, Songhae-gil, Jongmyo](https://mgself414.github.io/keychingu-content-deploy/content/jongno3ga-pocha-deep.en.html): Jongno 3-ga pocha night street on official values checked Oct 8, 2026: Time Out's coolest neighbourhood in the world for 2026 (article of Se (Korean: https://mgself414.github.io/keychingu-content-deploy/content/jongno3ga-pocha-deep.html)
 - [Seoul Dawn Wholesale Market Guide: Noryangjin Fisheries Wholesale Market Auction and Noryangjin Cup-bap Street, Gangseo Agricultural Wholesale Market and Suhyup Gangseo Fish Market](https://mgself414.github.io/keychingu-content-deploy/content/dawn-market-deep.en.html): A Seoul dawn wholesale market guide that lists the dawn auction and sales hours of Noryangjin Fisheries Wholesale Market, Noryangjin Cup-bap (Korean: https://mgself414.github.io/keychingu-content-deploy/content/dawn-market-deep.html)
 - [K-Drama 2026-27 New Releases: 11 Titles — Platforms and Release Dates](https://mgself414.github.io/keychingu-content-deploy/content/korea-kdrama-2026-2027.en.html): 11 Korean dramas that came out in 2026 or have a 2027 release announced. We confirmed platform, release date and cast from official announce (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-kdrama-2026-2027.html)
 - [Korea BTS NewJeans MV Locations 2026 Top 12](https://mgself414.github.io/keychingu-content-deploy/content/korea-bts-newjeans-mv-locations-2026.en.html): Twelve BTS and NewJeans music video locations, including Jeongdongjin Station, Gyeongbokgung, Hongdae alleys and Incheon Airport, with acces (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-bts-newjeans-mv-locations-2026.html)
 - [Korea Movie Drama Follow-up 2026 Top 12](https://mgself414.github.io/keychingu-content-deploy/content/korea-movie-drama-followup-2026.en.html): Twelve real locations tied to 2026 Korean film and drama follow-ups, from the Parasite alley in Ssangmun-dong to Squid Game Season 3, with d (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-movie-drama-followup-2026.html)
-- [Seoul Yajang Foreign Guide — Korean Outdoor Bench Night Dining 8 Spots](https://mgself414.github.io/keychingu-content-deploy/content/seoul-yajang-foreign-guide.en.html): Yajang explained: outdoor bench seating at real restaurants, not street food, with eight picks from Ikseon, Gwangjang, Euljiro, Sinchon, Ins (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-yajang-foreign-guide.html)
 - [Yongsan Hannam Foreign Night Bar 7 Spots](https://mgself414.github.io/keychingu-content-deploy/content/yongsan-hannam-night-bar-7.en.html): Seven night bars in Yongsan, Hannam and Itaewon, covering atmosphere, CatchTable reservations and a route along Hannam-daero and Daesagwan-r (Korean: https://mgself414.github.io/keychingu-content-deploy/content/yongsan-hannam-night-bar-7.html)
 - [Seoul Hanok Tea Night 6 Foreign Guide](https://mgself414.github.io/keychingu-content-deploy/content/seoul-hanok-tea-night-6.en.html): Bukchon Ikseon Insadong Seochon hanok night cafe·tea ceremony 6 spots + etiquette (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-hanok-tea-night-6.html)
 - [Seoul Day-Drink Wine Bar 9 Foreign Guide](https://mgself414.github.io/keychingu-content-deploy/content/seoul-day-wine-bar-9.en.html): Seoul day-drink wine bar 9 spots + pairing·sommelier·foreign etiquette (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-day-wine-bar-9.html)
@@ -298,7 +297,7 @@
 
 ## Metadata
 
-- **Coverage**: 1075 curated guides as of 2026-12-19
+- **Coverage**: 1074 curated guides as of 2026-12-19
 - **Languages**: KR (full), EN (full), CN (full), JP (full)
 - **Update frequency**: Weekly
 - **Data sources**: Korea Tourism Organization (VisitKorea), Seoul Tourism Foundation (Visit Seoul), Cultural Heritage Administration, UNESCO World Heritage, Korea Open Government License (KOGL), Naver Maps, Reddit r/koreatravel + user curation
