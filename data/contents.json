@@ -17970,16 +17970,19 @@
   {
     "id": "1063",
     "slug": "korea-hampyeong-butterfly",
-    "title_kr": "함평 나비축제 봄",
-    "title_en": "Hampyeong Butterfly Festival",
+    "title_kr": "함평 나비대축제 외국인 가이드 (2027 봄) — 2026년 일정으로 보는 축제 기간, 입장료·사전예매, 나비 날리기와 생태관, 서울에서 KTX 임시정차·셔틀로 가는 법, 축제 철이 아닐 때",
+    "title_en": "A Foreigner's Guide to the Hampyeong Butterfly Festival (Spring 2027) — Festival Dates Seen Through the 2026 Schedule, Admission and Advance Booking, Butterfly Release and the Ecology Hall, Getting There from Seoul by KTX Temporary Stop and Shuttle, and What to Do Outside Festival Season",
     "category": "D",
     "tags": [
       "foreign-tourist",
       "festival",
-      "spring"
+      "spring",
+      "hampyeong",
+      "butterfly",
+      "jeolla"
     ],
-    "summary_kr": "매년 4월 말~5월 초 전라남도 함평에서 열리는 나비축제를 소개한다. 나비·곤충 생태관과 꽃밭, 2008년 엑스포 공원의 분수 등 아이와 가기 좋은 구성이다.",
-    "summary_en": "Hampyeong Butterfly Festival, held in late April and early May: butterfly and insect halls, flower fields and the 2008 Expo park fountains, well suited to families with children.",
+    "summary_kr": "함평 나비대축제를 외국인이 보러 갈 때 필요한 정보를 모았다. 2026년 제28회 일정(4월 24일~5월 5일, 함평엑스포공원)과 2027년 공지 전 상황, 입장료와 사전예매·쿠폰, 나비 날리기와 생태관 등 볼거리, 서울에서 KTX 임시정차와 무료 셔틀로 가는 법, 축제 철이 아닐 때 공원을 즐기는 법을 정리했다.",
+    "summary_en": "What foreign visitors need for the Hampyeong Butterfly Festival: the 2026 dates of the 28th festival (24 April to 5 May at Hampyeong Expo Park) and the status of 2027, admission, advance booking and coupons, butterfly release and the ecology hall, getting there from Seoul by KTX temporary stop and free shuttle, and visiting the park outside festival season.",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
@@ -17987,10 +17990,10 @@
     "image": "assets/og/korea-hampyeong-butterfly.jpg",
     "image_credit": "Korea Tourism Organization (공공누리 1유형)",
     "date_published": "2026-06-13",
-    "title_ja": "咸平 蝶祭り 春",
-    "title_zh": "咸平蝴蝶节",
-    "summary_ja": "毎年4月末から5月初め、全羅南道・咸平で開かれる蝶祭りを紹介。蝶と昆虫の生態館、花畑、2008年の博覧会公園の噴水など、子ども連れ向けの内容です。",
-    "summary_zh": "介绍每年4月底至5月初在全罗南道咸平举行的蝴蝶节：蝴蝶与昆虫生态馆、花田和2008年世博公园的喷泉，适合亲子同游。"
+    "title_ja": "咸平蝶大祭り 外国人向けガイド (2027年春) — 2026年の日程で見る開催期間、入場料・事前予約、蝶の放蝶と生態館、ソウルからKTX臨時停車・シャトルで行く方法、祭りの時期でないとき",
+    "title_zh": "咸平蝴蝶大节外国人指南(2027春季)— 以2026年日程看节庆时间、门票与预售、放飞蝴蝶和生态馆、从首尔乘KTX临时停靠·接驳车前往的方法、非节庆季怎么玩",
+    "summary_ja": "咸平蝶大祭りを外国人が見に行くための情報をまとめました。2026年第28回の日程(4月24日~5月5日、咸平エキスポ公園)と2027年の発表前の状況、入場料・事前予約・クーポン、蝶の放蝶や生態館などの見どころ、ソウルからKTX臨時停車と無料シャトルで行く方法、祭りの時期以外の公園の楽しみ方。",
+    "summary_zh": "外国游客前往咸平蝴蝶大节所需的信息：2026年第28届日程(4月24日~5月5日，咸平世博公园)与2027年尚未公布的情况，门票、预售与优惠券，放飞蝴蝶和生态馆等看点，从首尔乘KTX临时停靠与免费接驳车前往的方法，以及非节庆季游览公园的方式。"
   },
   {
     "id": "1064",
