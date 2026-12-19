@@ -65932,220 +65932,187 @@ ISSUE 04 · #1071 · 2026-06-13
 
 ---
 
-## [1070] Korea UNESCO Index
+## [1070] A Complete Guide to Korea's UNESCO Heritage — The Lists of 17 World Heritage Sites, 24 Intangible Cultural Heritage Elements and 20 Memory of the World Items, Their Inscription Years, and Where to Find Each One in KeyChinGu Articles
 
-- KR: 한국 UNESCO 인덱스
+- KR: 한국의 UNESCO 유산 총정리 — 세계유산 17건·인류무형문화유산 24건·세계기록유산 20건 목록과 등재 연도, 키친구에서 각 유산을 다룬 편 찾기
 - URL (KR): https://mgself414.github.io/keychingu-content-deploy/content/korea-unesco-full-package-index.html
 - URL (EN): https://mgself414.github.io/keychingu-content-deploy/content/korea-unesco-full-package-index.en.html
 - Slug: korea-unesco-full-package-index
 
-# 한국 UNESCO 인덱스 — 16 시그너·팬 가이드
+# 한국의 UNESCO 유산 총정리 — 세계유산 17건·인류무형문화유산 24건·세계기록유산 20건 목록과 등재 연도, 키친구에서 각 유산을 다룬 편 찾기
 
-> 부제: 외국인 관광객용 한국 UNESCO 풀세트 16 시그너 (세계유산 + 무형문화유산) 매트릭스 + 매니아 풀세트 인덱스
+> 부제: 2026년 12월 기준 한국의 UNESCO 세계유산은 17건(문화 15·자연 2)이다(UNESCO 세계유산센터) · 인류무형문화유산 대표목록은 2026년 한지 등재로 24건이 됐다(UNESCO) · 세계기록유산 국제목록은 20건이다(국가유산청 보도) · 세계유산을 하루씩 묶는 동선은 #461에 있고, 이 글은 세 목록 전체와 키친구 관련 편을 잇는 길잡이다
 
-ISSUE 04 · #1070 · 2026-06-13
-
----
-
-## 🎯 왜 UNESCO 풀세트 인덱스인가
-
-한국 UNESCO 풀세트 = 세계유산 15 + 무형문화유산 22 + 세계기록유산 18 + 세계지질공원 5 = 60+ 시그너·외국인 매니아 매트릭스 #1. 외국인 페인포인트 = (a) "한국 UNESCO = 경복궁만" 잘못된 인식 (b) 한국 = 세계 UNESCO 매트릭스 상위 10·매니아 매트릭스 #1 (c) 시그너 + 시즌 + 도시 cross 풀세트 (d) 전국 60편 cluster cross (#1001~#1060) (e) UNESCO + 한복 + 매니아 매트릭스 #1.
-
-본 가이드는 5축 16 시그너 + 4언어 + 도시 cross + segment 동선 추천.
+#1070 · 2026-06-13 (2026-12-19 개정)
 
 ---
 
-## ★ 한눈에 16 UNESCO 시그너 매트릭스
+## 🎯 이 글을 읽으면
 
-### 🏛 세계유산 (15 시그너)
-
-| # | UNESCO | 등재 | 도시 | 매니아 매트릭스 |
-|---|---|:-:|---|---|
-| 1 | 종묘 | 1995 | 서울 | 조선 왕가 매트릭스 |
-| 2 | 불국사·석굴암 | 1995 | 경주 (#1052) | 신라 #1 매트릭스 |
-| 3 | 해인사 장경판전 | 1995 | 합천 | 팔만대장경 |
-| 4 | 수원 화성 | 1997 | 수원 (#1032) | 정조 1796 |
-| 5 | 창덕궁 | 1997 | 서울 | 비원 매니아 |
-| 6 | 경주역사유적지구 | 2000 | 경주 (#1052) | 신라 천년고도 |
-| 7 | 고창·화순·강화 고인돌 | 2000 | 고창 | 청동기 |
-| 8 | 제주 화산섬·용암동굴 | 2007 | 제주 (#1057·#1058) | 한라산·성산일출봉 |
-| 9 | 조선왕릉 | 2009 | 서울·경기 | 40기 |
-| 10 | 하회·양동 마을 | 2010 | 안동 (#1053) | 한국 #1 양반 |
-| 11 | 남한산성 | 2014 | 광주 (경기) | 조선 산성 |
-| 12 | 백제역사유적지구 | 2015 | 공주·부여·익산 (#1043) | 백제 8 cluster |
-| 13 | 산사·한국의 산지승원 | 2018 | 7개 사찰 | 통도사·부석사·해인사 등 |
-| 14 | 한국의 서원 | 2019 | 9개 서원 | 도산서원 (#1053) 등 |
-| 15 | 한국의 갯벌 | 2021 | 서천·고창·신안·보성 | 자연 매트릭스 |
-
-### 🎭 무형문화유산 시그너 (22선·매니아 매트릭스 #1)
-
-| # | 무형문화유산 | 등재 | 시즌 | cluster |
-|---|---|:-:|---|---|
-| A | 종묘제례·종묘제례악 | 2001 | 5월 | 서울 종묘 |
-| B | 판소리 | 2003 | 연중 | 전주 (#384) |
-| C | 강릉 단오제 | 2005 | 6월 | 강릉 (#1065) |
-| D | 남사당놀이 | 2009 | 연중 | 전국 |
-| E | 영산재 | 2009 | 연중 | 사찰 |
-| F | 제주 칠머리당 영등굿 | 2009 | 2월 | 제주 |
-| G | 처용무 | 2009 | 연중 | 궁중 |
-| H | 가곡 | 2010 | 연중 | 궁중 |
-| I | 대목장 | 2010 | 연중 | 전국 |
-| J | 매사냥 | 2010 | 겨울 | 전국 |
-| K | 택견·줄타기·한산모시짜기 | 2011 | 연중 | 전국 |
-| L | 아리랑 | 2012 | 연중 | 전국 |
-| M | 김장 (Kimjang) | 2013 | 11-12월 | 전국 (#751) |
-| N | 농악 | 2014 | 연중 | 전국 |
-| O | 줄다리기 | 2015 | 연중 | 영광·당진 |
-| P | 제주 해녀 | 2016 | 연중 | 제주 (#1058·#1060) |
-| Q | 씨름 (남북 공동) | 2018 | 연중 | 전국 |
-| R | 연등회 (Yeon Deung Hoe) | 2020 | 4-5월 | 서울 (#1061) |
-| S | 한국의 탈춤 | 2022 | 연중 | 안동 (#1053 하회) 등 |
-| T | 장 담그기 | 2024 | 연중 | 전국 |
-| U-V | 추가 매트릭스 | 후속 | - | 매니아 풀세트 |
+- 한국의 UNESCO 유산이 세 가지 목록(세계유산·인류무형문화유산·세계기록유산)으로 나뉜다는 것을 안다.
+- 목록마다 몇 건이고 언제 올랐는지 한 표로 본다.
+- 보고 싶은 유산을 다룬 키친구 편으로 바로 넘어간다.
+- 최근 등재(반구천의 암각화 2025, 한지 2026)를 놓치지 않는다.
 
 ---
 
-## 🗺 외국인 5 Segment 동선 추천
+## ★ 한눈에 — 세 목록
 
-### Segment 1 — 입문 (3박)
-- 서울 + 경주 풀세트: 종묘·창덕궁·불국사·석굴암 = UNESCO 4 시그너
-- 예산: 500,000~800,000원/인
+| 목록 | 무엇을 올리나 | 한국 건수 | 최근 등재 | 근거 |
+|---|---|---|---|---|
+| 세계유산 | 건축·유적·자연 같은 장소 | 17건 (문화 15·자연 2) | 반구천의 암각화(2025) | UNESCO 세계유산센터 |
+| 인류무형문화유산 대표목록 | 축제·공연·기술 같은 살아 있는 전통 | 24건 | 한지 제작의 전통지식과 기술(2026) | UNESCO 무형유산 |
+| 세계기록유산 국제목록 | 문서·책·기록물 | 20건 | 산림녹화기록물·제주4·3기록물(2025) | 국가유산청 보도(2026-11) |
 
-### Segment 2 — 매니아 (1주)
-- 서울 + 경주 + 안동 + 공주·부여 = 7 시그너
-- 예산: 1,200,000~2,000,000원/인
-
-### Segment 3 — 글로벌 매니아 (2주)
-- 전국 UNESCO 풀세트 + 무형문화유산 시즌: 15+ 시그너
-- 예산: 2,500,000~4,500,000원/인
-
-### Segment 4 — 시즌 매니아 (매니아·시즌별)
-- 봄: 연등회 (#1061·4월 매니아 매트릭스 #1)
-- 여름: 강릉 단오제 (#1065·6월)
-- 가을: BIFF + 백제문화제 (10월) + 무형문화유산 매트릭스
-- 겨울: 김장 (#751) + 강원 빙어·송어 매트릭스
-
-### Segment 5 — 자연 매니아
-- 제주 화산섬·용암동굴 (#1057·#1058)·한국의 갯벌·한국의 서원 + 산사
+> 세계기록유산 아시아태평양 지역목록(8건)은 국제목록과 다른 목록이라 위 20건에 넣지 않았다.
 
 ---
 
-## 📅 시즌별 UNESCO 매트릭스
+## ① 세계유산 17건
 
-| 시즌 | UNESCO 매니아 | 매니아 매트릭스 |
-|---|---|---|
-| 봄 (3-5월) | 연등회 (4-5월·#1061) + 종묘제례 (5월) + 한복 매트릭스 | ★★★★★ |
-| 여름 (6-8월) | 강릉 단오제 (6월·#1065) + 자연 매트릭스 | ★★★★ |
-| 가을 (9-11월) | 백제문화제 (10월·#1068) + BIFF (#482) + 단풍 매트릭스 | ★★★★★ |
-| 겨울 (12-2월) | 김장 (#751) + 강원 빙어·송어 (#1069) | ★★★★ |
+정식 영문명과 연도는 UNESCO 세계유산센터 한국 페이지 값이다(2026-12-19 확인). "한 건"은 유산 단위라서 산사·서원·조선왕릉처럼 여러 곳이 한 건으로 묶인 것도 있다.
 
----
+| 유산 | UNESCO 영문명 | 연도 | 구분 | 지역 | 키친구 편 |
+|---|---|---|---|---|---|
+| 석굴암과 불국사 | Seokguram Grotto and Bulguksa Temple | 1995 | 문화 | 경북 경주 | #1052 |
+| 해인사 장경판전 | Haeinsa Temple Janggyeong Panjeon, the Depositories for the Tripitaka Koreana Woodblocks | 1995 | 문화 | 경남 합천 | 편 없음 |
+| 종묘 | Jongmyo Shrine | 1995 | 문화 | 서울 | #484 |
+| 창덕궁 | Changdeokgung Palace Complex | 1997 | 문화 | 서울 | 전용 편 없음 |
+| 수원 화성 | Hwaseong Fortress | 1997 | 문화 | 경기 수원 | #1032 |
+| 경주역사유적지구 | Gyeongju Historic Areas | 2000 | 문화 | 경북 경주 | #386 · #1115 |
+| 고창·화순·강화 고인돌 유적 | Gochang, Hwasun and Ganghwa Dolmen Sites | 2000 | 문화 | 전북 고창·전남 화순·인천 강화 | 편 없음 |
+| 제주 화산섬과 용암동굴 | Jeju Volcanic Island and Lava Tubes | 2007 | 자연 | 제주 | #1057 · #1058 |
+| 조선왕릉 | Royal Tombs of the Joseon Dynasty | 2009 | 문화 | 서울·경기 등 | #792 (서울 왕릉 6곳) |
+| 한국의 역사마을: 하회와 양동 | Historic Villages of Korea: Hahoe and Yangdong | 2010 | 문화 | 경북 안동·경주 | #397 (하회) |
+| 남한산성 | Namhansanseong | 2014 | 문화 | 경기 광주 일대 | #792 |
+| 백제역사유적지구 | Baekje Historic Areas | 2015 | 문화 | 충남 공주·부여, 전북 익산 | #1043 (공주·부여) |
+| 산사, 한국의 산지승원 | Sansa, Buddhist Mountain Monasteries in Korea | 2018 | 문화 | 여러 지역 | 전용 편 없음 |
+| 한국의 서원 | Seowon, Korean Neo-Confucian Academies | 2019 | 문화 | 여러 지역 | 편 없음 |
+| 한국의 갯벌 | Getbol, Korean Tidal Flats | 2021, 2026(확대) | 자연 | 서남해안 | 편 없음 |
+| 가야고분군 | Gaya Tumuli | 2023 | 문화 | 영호남 여러 곳 | 편 없음 |
+| 반구천의 암각화 | Petroglyphs along the Bangucheon Stream | 2025 | 문화 | 울산 | #1016 |
 
-## 🌍 외국인 매니아 매트릭스 #1
-
-### 한국 UNESCO 글로벌 매트릭스
-- 세계 UNESCO 순위: 한국 = 상위 10·세계유산 15·무형 22
-- 글로벌 매니아: 일본·중국·동남아·서양 매니아 매트릭스
-- 외국인 매트릭스 #1: 한국 + 한복 + UNESCO = MZ 매니아 매트릭스 #1
-
-### 다른 한국 UNESCO 매트릭스 추가
-- 세계기록유산 (18): 훈민정음 (1997)·조선왕조실록 (1997)·일성록 (2011)·동의보감 (2009) 등
-- 세계지질공원 (5): 제주 (#1058)·청송·무등산·한탄강·전북 서해안
-
----
-
-## ⚠ 외국인 자주 실수 5가지
-
-1. "한국 UNESCO = 경복궁": 경복궁 = UNESCO X·창덕궁 = UNESCO·한국 UNESCO 풀세트 60+ 시그너.
-
-2. "UNESCO = 옛 것": 외국인 매니아 매트릭스 #1·MZ + 인스타 매니아.
-
-3. "시즌 = 연중 동일": 무형문화유산 = 시즌 매트릭스 (연등 4-5월·단오 6월·김장 11-12월).
-
-4. "풀세트 = 1박": 2주+ 권장·시그너 매트릭스 매니아 매트릭스 #1.
-
-5. "입문 = X": 3박 = 서울 + 경주 풀세트 = 4 시그너 매트릭스 #1.
+- 한국의 갯벌은 2026년에 구역이 넓어진 것이다. 새 유산이 늘어난 것은 아니라서 전체는 17건 그대로다.
+- 휴관일·예약·하루 동선은 #461을 본다.
 
 ---
 
-## ⚙ FAQ 6개
+## ② 인류무형문화유산 24건
 
-1. 외국인 입문 1순위: 종묘·창덕궁 + 경주 (불국사·석굴암) = 3박.
-2. 매니아 풀세트: 서울 + 경주 + 안동 + 공주·부여 = 7 시그너·1주.
-3. 시즌 매트릭스: 연등회 (4-5월)·단오제 (6월)·BIFF·백제 (10월)·김장 (11-12월).
-4. 무형문화유산: 시즌 매트릭스 + 사전 일정 확인·매니아 매트릭스 #1.
-5. 세계지질공원: 제주 (#1058)·청송·무등산·한탄강 등 5개·자연 매트릭스.
-6. 추천 페르소나: 가족 = 서울 + 경주 / MZ = 한복 + 한옥 / 매니아 = 전국 풀세트 + 시즌.
+영문명과 연도는 UNESCO 무형유산 한국 페이지 값이다(2026-12-19 확인, 영문명 끝의 'in the Republic of Korea'는 줄였다). 국문명은 흔히 쓰는 이름이다.
 
----
+| 연도 | 국문명 | UNESCO 영문명 | 키친구 편 |
+|---|---|---|---|
+| 2026 | 한지 제작의 전통지식과 기술 및 문화적 실천 | Traditional knowledge and skills associated with the production of hanji and related cultural practices | #601 · #1202 |
+| 2024 | 한국의 장 담그기 문화 | Knowledge, beliefs and practices related to jang making | 편 없음 |
+| 2022 | 탈춤 | Talchum, mask dance drama | #721 |
+| 2021 | 매사냥 (여러 나라 공동) | Falconry, a living human heritage | 편 없음 |
+| 2020 | 연등회 | Yeondeunghoe, lantern lighting festival | #1061 |
+| 2018 | 씨름 (남북 공동) | Traditional Korean wrestling (Ssirum/Ssireum) | 편 없음 |
+| 2016 | 제주해녀문화 | Culture of Jeju Haenyeo (women divers) | #1060 · #1058 |
+| 2015 | 줄다리기 (여러 나라 공동) | Tugging rituals and games | 편 없음 |
+| 2014 | 농악 | Nongak, community band music, dance and rituals | #694 |
+| 2013 | 김장, 김치를 만들고 나누는 문화 | Kimjang, making and sharing kimchi | #751 |
+| 2012 | 아리랑 | Arirang, lyrical folk song | #1203 |
+| 2011 | 줄타기 | Jultagi, tightrope walking | 편 없음 |
+| 2011 | 택견 | Taekkyeon, a traditional Korean martial art | #722 |
+| 2011 | 한산 모시짜기 | Weaving of Mosi (fine ramie) in the Hansan region | 편 없음 |
+| 2010 | 가곡 | Gagok, lyric song cycles accompanied by an orchestra | 편 없음 |
+| 2010 | 대목장 | Daemokjang, traditional wooden architecture | 편 없음 |
+| 2009 | 남사당놀이 | Namsadang Nori | #694 |
+| 2009 | 영산재 | Yeongsanjae | 편 없음 |
+| 2009 | 제주 칠머리당영등굿 | Jeju Chilmeoridang Yeongdeunggut | 편 없음 |
+| 2009 | 강강술래 | Ganggangsullae | #721 |
+| 2009 | 처용무 | Cheoyongmu | 편 없음 |
+| 2008 | 종묘제례 및 종묘제례악 | Royal ancestral ritual in the Jongmyo shrine and its music | #484 |
+| 2008 | 판소리 | Pansori epic chant | #693 |
+| 2008 | 강릉단오제 | Gangneung Danoje festival | #1065 |
 
-## ⚠ 의료·안전·식이 disclaimer
+- 종묘제례·판소리·강릉단오제는 대표목록이 생기기 전 '걸작'으로 먼저 선포됐고, 2008년에 대표목록으로 옮겨졌다. 그래서 강릉단오제 편 #1065에는 2005년이 함께 나온다.
 
-UNESCO 매트릭스 = 안전 매트릭스 #1·외국인 친화. 사찰음식 = 채식·할랄·코셔 OK·식이 제한 매트릭스. 응급 ☎ 119·1330.
+### 날짜를 맞춰 볼 수 있는 것
 
----
-
-## ✈️ 외국인 페인포인트 #1 — UNESCO 풀세트 매니아 매트릭스
-
-- 한국 UNESCO 풀세트: 세계유산 15 + 무형 22 + 기록 18 + 지질 5 = 60+ 시그너
-- 외국인 매니아 매트릭스 #1: 글로벌 매니아·MZ + 가족 + 매니아 매트릭스
-- 3박 입문 → 2주 풀세트 매트릭스: 매니아 매트릭스 #1
-- 시즌 매트릭스: 봄·여름·가을·겨울 무형문화유산 매니아
-
----
-
-## 💰 Essential Tourist Tips
-
-- UNESCO 풀세트 예산 anchor (2026년 6월 기준):
-  - 3박 (서울 + 경주) = 500,000~800,000원/인
-  - 1주 매니아 (5도시·7 시그너) = 1,200,000~2,000,000원/인
-  - 2주 글로벌 매니아 (15+ 시그너) = 2,500,000~4,500,000원/인
-  - 입장료 평균 = 3,000~10,000원/시그너
-  - KTX·시외버스·항공 = 별도
-- 결제·팁: 카드 OK·팁 X
-- 응급: ☎ 119·1330
-
----
-
-## 🌐 외부 SOURCES
-
-- UNESCO Korea Heritage: https://en.unesco.org/countries/republic-korea
-- UNESCO 세계유산 한국 (World Heritage): https://whc.unesco.org/en/statesparties/kr
-- UNESCO 무형문화유산 (Intangible Heritage): https://ich.unesco.org/en/state/republic-of-korea-KR
-- 문화재청 (Cultural Heritage Administration): https://english.cha.go.kr/
-- 한국문화재재단 (KCHF): https://www.chf.or.kr/en/
-- 한국관광공사 (VisitKorea UNESCO): https://english.visitkorea.or.kr/
+- 연등회: 매년 부처님오신날 전후 서울에서 열린다 → #1061
+- 강릉단오제: 음력 5월 5일 전후 강릉에서 열린다 → #1065
+- 종묘제례: 종묘대제 일정 → #484
+- 제주해녀문화: 제주해녀박물관과 해녀 물질 공연 → #1060 · #1058
 
 ---
 
-## 🔗 관련 (전국 cluster cross)
+## ③ 세계기록유산 20건
 
-### 광역시·도 cluster index (60편)
-- #1001 대구·#1006 대전·#1011 인천·#1016 울산·#1021 부산·#1026 광주 — 광역시
-- #1031 경기도·#1036 강원도·#1041 충청도·#1046 전라도·#1051 경상도·#1056 제주도 — 도 cluster
+건수(20건)는 국가유산청 보도(2026-11)에서 확인했다. 개별 항목·연도·영문명은 언론 보도 표기를 따랐고, 국문명은 흔히 쓰는 이름이다.
 
-### UNESCO 시그너 deep dive
-- #1032 수원 화성 UNESCO 1997 — 정조
-- #1052 경주 UNESCO 1995 — 불국사·석굴암
-- #1053 안동 UNESCO 2010 — 하회마을
-- #1057 한라산 UNESCO 2007·#1058 성산일출봉 UNESCO 2007 — 제주 자연
+| 연도 | 기록유산 | 영문명 | 키친구 편 |
+|---|---|---|---|
+| 1997 | 훈민정음 | Hunminjeongeum | 편 없음 |
+| 1997 | 조선왕조실록 | Annals of the Joseon Dynasty | 편 없음 |
+| 2001 | 직지심체요절 | Jikji | #411 · #625 |
+| 2001 | 승정원일기 | Diaries of the Royal Secretariat | 편 없음 |
+| 2007 | 조선왕조 의궤 | Uigwe, Royal Protocols of the Joseon Dynasty | 편 없음 |
+| 2007 | 고려대장경판 및 제경판 | Tripitaka Koreana woodblocks | 편 없음 |
+| 2009 | 동의보감 | Dongui Bogam | 편 없음 |
+| 2011 | 일성록 | Ilseongnok | 편 없음 |
+| 2011 | 5·18 민주화운동 기록물 | May 18 Gwangju Democratization Records | 편 없음 |
+| 2013 | 난중일기 | Nanjung Ilgi | 편 없음 |
+| 2013 | 새마을운동 기록물 | Saemaul Undong Records | 편 없음 |
+| 2015 | 한국의 유교책판 | Confucian Woodblocks of Korea | 편 없음 |
+| 2015 | KBS 특별생방송 '이산가족을 찾습니다' 기록물 | KBS special live broadcast "Finding Separated Families" | 편 없음 |
+| 2017 | 조선왕실 어보와 어책 | Royal Seals and Books of the Joseon Dynasty | 편 없음 |
+| 2017 | 국채보상운동기록물 | National Debt Redemption Movement Records | 편 없음 |
+| 2017 | 조선통신사기록물 | Records of Korean Diplomatic Missions to Japan | 편 없음 |
+| 2023 | 4·19혁명기록물 | April 19 Revolution Records | 편 없음 |
+| 2023 | 동학농민혁명기록물 | Donghak Peasant Revolution Records | 편 없음 |
+| 2025 | 산림녹화기록물 | Forest Greening Records | 편 없음 |
+| 2025 | 제주4·3기록물 | Jeju 4·3 Records | 편 없음 |
 
-### 무형문화유산 시즌
-- #751 김장 UNESCO 2013 — 11-12월
-- #1061 연등회 UNESCO 2020 — 4-5월
-- #1065 강릉 단오제 UNESCO 2005 — 6월
-- #1060 제주 해녀 UNESCO 2016 — 연중
+- 고려대장경판은 세계유산인 해인사 장경판전에 보관된 목판이다. 장소(세계유산)와 목판(기록유산)이 따로 올라 있다.
+
+---
+
+## ⚠ 자주 하는 실수
+
+1. 세계유산 17건을 방문지 17곳으로 생각한다 — 산사·서원·조선왕릉처럼 한 건 안에 여러 곳이 있다.
+2. 한국의 갯벌을 2026년 새 유산으로 쓴다 — 2026년은 구역 확대다. 가장 최근 새 세계유산은 반구천의 암각화(2025)다.
+3. 세계기록유산 국제목록과 아시아태평양 지역목록을 더한다 — 두 목록은 다르다. 국제목록은 20건이다.
+4. 무형유산을 23건으로 적는다 — 2026년 한지 등재로 24건이 됐다.
+
+---
+
+## ❓ 자주 묻는 질문
+
+Q. 서울에서 볼 수 있는 세계유산은?
+종묘, 창덕궁, 조선왕릉 일부(서울 시내 왕릉)가 서울에 있다. 남한산성은 서울 동남쪽 경기 광주에 있다. 하루 묶는 법은 #461을 본다.
+
+Q. 무형유산은 어디서 볼 수 있나요?
+축제형(연등회·강릉단오제)은 정해진 날짜에 맞춰 간다. 농악·탈춤은 위 표의 각 편에서 공연장과 일정을, 판소리는 #693에서 박물관·전수관을 본다.
+
+Q. 기록유산은 실물을 볼 수 있나요?
+직지는 청주고인쇄박물관을 다룬 #625를 본다. 다른 기록유산의 전시 여부는 이 글에서 확인하지 않았다.
+
+---
+
+## 🌐 출처
+
+- UNESCO 세계유산센터 — Republic of Korea: https://whc.unesco.org/en/statesparties/kr
+- UNESCO 무형유산 — Republic of Korea, elements on the lists: https://ich.unesco.org/en/state/republic-of-korea-KR?info=elements-on-the-lists
+- 정책브리핑(국가유산청) — 기록유산 관련 보도(2026-11-06): https://www.korea.kr/news/policyNewsView.do?newsId=148975195
+- 뉴시스 — 세계기록유산 등재(2025-04-11): https://www.newsis.com/view/NISX202504110003135395
+- 뉴시스 — 한국의 갯벌 확대등재(2026-07-25): https://www.newsis.com/view/NISX202607240003722847
+
+---
+
+## 🔗 관련
+
+- #461 한국 세계유산 17곳을 하루씩 묶는 법 — 동선·휴관·예약
+- #1052 경주 — 석굴암과 불국사
+- #397 안동 여행 가이드 — 역사마을
+- #1061 연등회 — 무형유산 축제
+- #1065 강릉단오제 — 무형유산 축제
 
 ## 🏷 태그
 
-#한국UNESCO풀세트60시그너세계유산15무형22기록18지질5상위10 #KoreaUNESCOPackage60World15Intangible22 #종묘1995창덕궁1997경주1995수원1997하회2010백제2015제주2007산사2018서원2019갯벌2021 #연등회2020단오제2005김장2013해녀2016 #3박입문서울경주1주매니아2주글로벌풀세트 #봄연등회45월여름단오6월가을백제10월겨울김장1112월 #외국인매니아매트릭스1글로벌MZ가족 #한복UNESCO인스타1번지 #일본인관광객 #중국인관광객 #키친구
-
-## 🔗 관련 콘텐츠
-
-- 한국 김치 cluster 통합 인덱스 — 9편 entry point + 5 segment 동선
-- 외국인 한국 김장 김치 체험 겨울 12선 deep dive
-- 광주 5·18 민주광장 + 민주화
-- 경기도 수원 화성 UNESCO
+#유네스코 #UNESCO #세계유산 #인류무형문화유산 #세계기록유산 #한지 #반구천암각화 #키친구
 
 ---
 

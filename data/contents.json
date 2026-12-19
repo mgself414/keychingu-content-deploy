@@ -18085,17 +18085,20 @@
   {
     "id": "1070",
     "slug": "korea-unesco-full-package-index",
-    "title_kr": "한국 UNESCO 인덱스",
-    "title_en": "Korea UNESCO Index",
+    "title_kr": "한국의 UNESCO 유산 총정리 — 세계유산 17건·인류무형문화유산 24건·세계기록유산 20건 목록과 등재 연도, 키친구에서 각 유산을 다룬 편 찾기",
+    "title_en": "A Complete Guide to Korea's UNESCO Heritage — The Lists of 17 World Heritage Sites, 24 Intangible Cultural Heritage Elements and 20 Memory of the World Items, Their Inscription Years, and Where to Find Each One in KeyChinGu Articles",
     "category": "D",
     "tags": [
       "foreign-tourist",
       "unesco",
+      "world-heritage",
+      "intangible-heritage",
+      "memory-of-the-world",
       "index",
-      "meta-guide"
+      "culture"
     ],
-    "summary_kr": "종묘·창덕궁·불국사·석굴암을 잇는 서울+경주 코스부터 안동·부여를 더한 일정, 연등회·강릉 단오제·김장 같은 계절별 유산 행사까지 한국 유네스코 유산을 모았다.",
-    "summary_en": "Korea's UNESCO sites in one place: Seoul and Gyeongju via Jongmyo, Changdeokgung, Bulguksa and Seokguram, wider trips adding Andong and Buyeo, and seasonal heritage events.",
+    "summary_kr": "한국의 UNESCO 유산을 세 목록으로 정리했다. 세계유산 17건(문화 15·자연 2, 최근 반구천의 암각화 2025), 인류무형문화유산 24건(최근 한지 2026), 세계기록유산 20건(최근 산림녹화기록물·제주4·3기록물 2025)의 이름·영문명·등재 연도를 표로 보고, 각 유산을 다룬 키친구 편으로 바로 넘어갈 수 있다.",
+    "summary_en": "Korea's UNESCO heritage in three lists: 17 World Heritage properties (15 cultural, 2 natural; most recent, the Bangucheon petroglyphs in 2025), 24 elements on the Intangible Cultural Heritage list (most recent, hanji in 2026) and 20 Memory of the World entries (most recent, the Forest Greening and Jeju 4·3 records in 2025), with names, official English names and inscription years, plus links to the KeyChinGu guides that cover each one.",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
@@ -18103,10 +18106,10 @@
     "image": "assets/og/korea-unesco-full-package-index.jpg",
     "image_credit": "Korea Tourism Organization (공공누리 1유형)",
     "date_published": "2026-06-13",
-    "title_ja": "韓国UNESCOインデックス",
-    "title_zh": "韩国 UNESCO 索引",
-    "summary_ja": "韓国のユネスコ遺産を総覧。宗廟、昌徳宮、仏国寺、石窟庵を結ぶソウル＋慶州コースから安東・扶余を加えた旅程、季節ごとの遺産行事まで紹介します。",
-    "summary_zh": "汇总韩国世界遗产：从宗庙、昌德宫、佛国寺、石窟庵串联的首尔加庆州路线，到加入安东、扶余的扩展行程，以及按季节划分的遗产活动。"
+    "title_ja": "韓国のUNESCO遺産総まとめ — 世界遺産17件・人類無形文化遺産24件・世界の記憶20件の一覧と登録年、KeyChinGuで各遺産を扱った記事の探し方",
+    "title_zh": "韩国联合国教科文组织遗产汇总 — 世界遗产17项·人类非物质文化遗产24项·世界记忆遗产20项的名录与列入年份,以及在Keychingu中查找各遗产对应篇目",
+    "summary_ja": "韓国のユネスコ遺産を3つのリストで整理しました。世界遺産17件(文化15・自然2、最新は2025年の盤亀川の岩刻画)、人類の無形文化遺産24件(最新は2026年の韓紙)、世界の記憶20件(最新は2025年の山林緑化記録物・済州4・3記録物)の名称・英語正式名・登録年を表で見て、各遺産を扱ったKeyChinGuの記事にすぐ移れます。",
+    "summary_zh": "按三个名录整理韩国的联合国教科文组织遗产：世界遗产17项(文化15·自然2，最新为2025年盘龟川岩画)、人类非物质文化遗产24项(最新为2026年韩纸)、世界记忆遗产20项(最新为2025年山林绿化记录·济州4·3记录)，列出名称、英文正式名与登录年份，并可直接跳转到介绍各遗产的KeyChinGu文章。"
   },
   {
     "id": "1071",
