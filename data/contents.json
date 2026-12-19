@@ -18087,17 +18087,18 @@
   {
     "id": "1075",
     "slug": "seoul-day-wine-bar-9",
-    "title_kr": "서울 낮술 와인바 9곳",
-    "title_en": "Seoul Day-Drink Wine Bar 9 Foreign Guide",
+    "title_kr": "서울 와인바 외국인 가이드 — 점심부터 여는 명동 MOWa·종로 VIEW, 오후에 여는 한옥 와인바 Roy Garden·gaga, 서래마을 Mamma KiKi, 술을 살 수 있는 나이와 한국 입국 시 와인 면세 한도",
+    "title_en": "A Seoul Wine Bar Guide for Visitors — MOWa in Myeongdong and VIEW in Jongno That Open at Lunchtime, the Hanok Wine Bars Roy Garden and gaga That Open in the Afternoon, Mamma KiKi in Seorae Village, the Legal Drinking Age, and Korea's Duty-Free Wine Allowance",
     "category": "I",
     "tags": [
       "foreign-tourist",
+      "seoul",
       "wine-bar",
-      "pairing",
-      "meta-guide"
+      "hanok",
+      "nightlife"
     ],
-    "summary_kr": "서울 낮술 와인바 9선 + 페어링·소믈리에·외국인 etiquette",
-    "summary_en": "Seoul day-drink wine bar 9 spots + pairing·sommelier·foreign etiquette",
+    "summary_kr": "비짓서울에 오른 서울 와인바 5곳을 여는 시간대별로 묶었다. 점심부터 여는 명동 MOWa(월~금)와 서순라길 VIEW(매일), 오후에 여는 한옥 와인바 Roy Garden·gaga, 저녁의 서래마을 Mamma KiKi. 술을 살 수 있는 나이(2026년 2007년생까지)와 주류 면세 한도(2L·미화 400달러)도 정리했다.",
+    "summary_en": "Five Seoul wine bars listed on VisitSeoul, grouped by opening time: MOWa in Myeongdong (weekdays from 11:30) and VIEW on Seosulla-gil (daily from 11:00), the hanok wine bars Roy Garden and gaga that open in the afternoon, and Mamma KiKi in Seorae Village for the evening. Also covers the legal drinking age (born in 2007 or earlier in 2026) and the duty-free alcohol allowance (2 L, US$400).",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
@@ -18105,10 +18106,10 @@
     "image": "",
     "image_credit": "",
     "date_published": "2026-06-13",
-    "title_ja": "ソウル昼飲みワインバー9選",
-    "title_zh": "首尔白日酒葡萄酒吧 9选",
-    "summary_ja": "ソウルの昼飲みワインバー9選 + ペアリング・ソムリエ・外国人エチケット",
-    "summary_zh": "首尔日间小酌葡萄酒吧9处精选，附餐酒搭配、侍酒师和外国人礼仪。"
+    "title_ja": "ソウルのワインバー 外国人向けガイド — 昼から開く明洞 MOWa・鍾路 VIEW、午後に開く韓屋ワインバー Roy Garden・gaga、西来村 Mamma KiKi、お酒を買える年齢と韓国入国時のワイン免税限度",
+    "title_zh": "首尔葡萄酒吧外国游客指南 — 中午就营业的明洞MOWa·钟路VIEW,下午开门的韩屋葡萄酒吧Roy Garden·gaga,瑞来村Mamma KiKi,购酒年龄,以及带葡萄酒入境韩国的免税额度",
+    "summary_ja": "VisitSeoulに載っているソウルのワインバー5軒を開店時間帯で整理しました。昼から開く明洞のMOWa(月~金)と西巡邏キルのVIEW(毎日)、午後に開く韓屋ワインバーRoy Garden・gaga、夜の西来村Mamma KiKi。お酒を買える年齢(2026年は2007年生まれまで)と酒類の免税範囲(2L・400米ドル)もまとめました。",
+    "summary_zh": "按营业时间整理VisitSeoul收录的首尔5家葡萄酒吧：中午开门的明洞MOWa(周一至周五)和西巡罗路VIEW(每天)，下午开门的韩屋葡萄酒吧Roy Garden与gaga，以及晚上的瑞来村Mamma KiKi。另附可购酒年龄(2026年为2007年及以前出生)和酒类免税额度(2L·400美元)。"
   },
   {
     "id": "1077",
