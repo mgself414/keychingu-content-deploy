@@ -18114,16 +18114,19 @@
   {
     "id": "1077",
     "slug": "seoul-boutique-hotel-7",
-    "title_kr": "서울 부티크 호텔 7곳",
-    "title_en": "Seoul Boutique Hotel 7 Foreign Guide",
+    "title_kr": "서울 부티크 호텔 외국인 가이드 — 명동 L'Escape·홍대 RYSE·이태원 Imperial Palace·마포 Hotel Naru·서초 Hotel Soseol, 체크인 시각과 숙박비 부가세 환급",
+    "title_en": "A Seoul Boutique Hotel Guide for Visitors — L'Escape in Myeongdong, RYSE in Hongdae, Imperial Palace in Itaewon, Hotel Naru in Mapo, Hotel Soseol in Seocho, Check-in Times and the VAT Refund on Hotel Stays",
     "category": "I",
     "tags": [
       "foreign-tourist",
       "seoul",
-      "meta-guide"
+      "hotel",
+      "boutique-hotel",
+      "accommodation",
+      "tax-refund"
     ],
-    "summary_kr": "1박 15만~40만 원대 서울 부티크 호텔 7곳을 5성급·게스트하우스와 비교하고, 강남·홍대·명동·이태원·종로·여의도·성수 동네별 위치와 예약 방법을 소개한다.",
-    "summary_en": "Seven Seoul boutique hotels at roughly 150,000 to 400,000 won a night, compared with five-star hotels and guesthouses, by neighborhood from Gangnam to Seongsu and how to book.",
+    "summary_kr": "호텔 공식 사이트나 비짓서울·한국관광공사가 스스로 부티크·디자인 호텔로 소개하는 서울 5곳을 동네별로 정리했다. 명동 L'Escape, 홍대 RYSE, 이태원 Imperial Palace, 마포 한강변 Hotel Naru, 서초 Hotel Soseol의 주소·체크인 시각·가까운 역과 함께, 부티크는 법정 등급이 아니라는 점, 최종 결제가로 비교하는 법, 지정 호텔의 외국인 숙박비 부가세 환급도 담았다.",
+    "summary_en": "Five Seoul hotels that call themselves boutique or design hotels on their official sites or on VisitSeoul and the Korea Tourism Organization, by neighborhood: L'Escape in Myeongdong, RYSE in Hongdae, Imperial Palace in Itaewon, Hotel Naru on the Han River in Mapo and Hotel Soseol in Seocho, with addresses, check-in times and nearest stations. Also explains that 'boutique' is not an official hotel grade, why to compare final checkout prices, and the VAT refund on hotel stays for foreign tourists at designated hotels.",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
@@ -18131,10 +18134,10 @@
     "image": "",
     "image_credit": "",
     "date_published": "2026-06-14",
-    "title_ja": "ソウルブティックホテル7選",
-    "title_zh": "外国游客首尔精品酒店7选",
-    "summary_ja": "1泊15万〜40万ウォンのソウルのブティックホテル7軒を、5つ星ホテルやゲストハウスと比較。江南、弘大、明洞、梨泰院、鍾路、汝矣島、聖水の立地と予約方法を紹介します。",
-    "summary_zh": "对比五星级酒店与民宿，介绍每晚15万至40万韩元的首尔精品酒店7家，按江南、弘大、明洞、梨泰院、钟路、汝矣岛、圣水等区域说明位置与预订方式。"
+    "title_ja": "ソウルのブティックホテル 外国人向けガイド — 明洞 L'Escape・弘大 RYSE・梨泰院 Imperial Palace・麻浦 Hotel Naru・瑞草 Hotel Soseol、チェックイン時刻と宿泊費の付加価値税還付",
+    "title_zh": "首尔精品酒店外国游客指南 — 明洞L'Escape·弘大RYSE·梨泰院Imperial Palace·麻浦Hotel Naru·瑞草Hotel Soseol,入住时间与住宿费增值税退税",
+    "summary_ja": "公式サイトやVisitSeoul・韓国観光公社のページで自らブティック・デザインホテルと紹介しているソウルの5軒を街ごとに整理しました。明洞のL'Escape、弘大のRYSE、梨泰院のImperial Palace、麻浦・漢江沿いのHotel Naru、瑞草のHotel Soseolの住所・チェックイン時刻・最寄り駅に加え、ブティックは法定等級ではないこと、最終決済額で比べる方法、指定ホテルでの外国人観光客の宿泊費付加価値税還付もまとめました。",
+    "summary_zh": "按街区整理在官网或VisitSeoul·韩国观光公社页面上自称精品·设计酒店的首尔5家酒店：明洞L'Escape、弘大RYSE、梨泰院Imperial Palace、麻浦汉江边Hotel Naru、瑞草Hotel Soseol，附地址·入住时间·最近车站，并说明\"精品\"不是法定酒店等级、按最终结算价比较的方法，以及指定酒店的外国游客住宿费增值税退税。"
   },
   {
     "id": "1078",
