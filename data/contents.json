@@ -18140,56 +18140,6 @@
     "summary_zh": "按街区整理在官网或VisitSeoul·韩国观光公社页面上自称精品·设计酒店的首尔5家酒店：明洞L'Escape、弘大RYSE、梨泰院Imperial Palace、麻浦汉江边Hotel Naru、瑞草Hotel Soseol，附地址·入住时间·最近车站，并说明\"精品\"不是法定酒店等级、按最终结算价比较的方法，以及指定酒店的外国游客住宿费增值税退税。"
   },
   {
-    "id": "1079",
-    "slug": "seoul-guesthouse-7",
-    "title_kr": "서울 게스트하우스 7곳",
-    "title_en": "Seoul Guesthouse 7 Foreign Guide",
-    "category": "I",
-    "tags": [
-      "foreign-tourist",
-      "backpacker",
-      "meta-guide"
-    ],
-    "summary_kr": "1박 3만~10만 원대 서울 게스트하우스 7곳을 도미토리와 개인실로 나눠 소개한다. 홍대·이태원·명동·종로·강남·신촌·동대문 위치와 Hostelworld 예약 방법을 담았다.",
-    "summary_en": "Seven Seoul guesthouses at roughly 30,000 to 100,000 won a night, dorm or private room, across Hongdae, Itaewon, Myeongdong, Jongno, Gangnam, Sinchon and Dongdaemun, with Hostelworld booking.",
-    "en_available": true,
-    "cn_available": true,
-    "jp_available": true,
-    "instagram_posted": false,
-    "image": "",
-    "image_credit": "",
-    "date_published": "2026-06-14",
-    "title_ja": "ソウルゲストハウス7選",
-    "title_zh": "外国游客首尔民宿7选",
-    "summary_ja": "1泊3万〜10万ウォンのソウルのゲストハウス7軒を、ドミトリーと個室に分けて紹介。弘大、梨泰院、明洞、鍾路、江南、新村、東大門の立地とHostelworldでの予約方法を解説します。",
-    "summary_zh": "介绍每晚3万至10万韩元的首尔民宿7家，分多人间与单人房，涵盖弘大、梨泰院、明洞、钟路、江南、新村、东大门，并说明Hostelworld预订方式。"
-  },
-  {
-    "id": "1080",
-    "slug": "korea-capsule-jjimjilbang",
-    "title_kr": "한국 캡슐 호텔·찜질방 숙박",
-    "title_en": "Korea Capsule Hotel·Jjimjilbang Stay Foreign Guide",
-    "category": "I",
-    "tags": [
-      "foreign-tourist",
-      "jjimjilbang",
-      "meta-guide"
-    ],
-    "summary_kr": "한국 캡슐 호텔·찜질방 숙박 5선 + 24시간 운영·체험·etiquette",
-    "summary_en": "Korea capsule hotel·jjimjilbang stay 5 spots + 24h operation·experience·etiquette",
-    "en_available": true,
-    "cn_available": true,
-    "jp_available": true,
-    "instagram_posted": false,
-    "image": "",
-    "image_credit": "",
-    "date_published": "2026-06-14",
-    "title_ja": "韓国カプセルホテル・チムジルバン宿泊",
-    "title_zh": "外国游客韩国胶囊酒店·汗蒸房住宿",
-    "summary_ja": "韓国のカプセルホテル・チムジルバン宿泊5選。24時間営業、体験、エチケット。",
-    "summary_zh": "韩国胶囊酒店·汗蒸房住宿精选5处，含24小时运营、体验及礼仪。"
-  },
-  {
     "id": "1082",
     "slug": "seoul-gyeongui-park-1day",
     "title_kr": "경의선 숲길 1일 체험 코스",
@@ -21584,25 +21534,25 @@
   {
     "id": "1215",
     "slug": "korea-budget-stay",
-    "title_kr": "저예산 숙소 (게하·호스텔·캡슐·찜질방)",
-    "title_en": "Korea Budget Stay Guide",
+    "title_kr": "한국 저예산 숙소 고르기 — 호스텔·게스트하우스·캡슐호텔·찜질방, 법이 나누는 기준과 인천공항 캡슐호텔 요금",
+    "title_en": "Choosing a Budget Stay in Korea — Hostels, Guesthouses, Capsule Hotels and Jjimjilbang (찜질방): How the Law Draws the Lines, and Incheon Airport Capsule Hotel Rates",
     "category": "H",
     "tags": [
       "foreign-tourist",
       "budget",
       "jjimjilbang"
     ],
-    "summary_kr": "저예산 숙소 가이드 · 찜질방숙박 최저가 · 도미토리 · 캡슐 · 게하 · 모텔 · 위치 전략",
-    "summary_en": "Budget stay guide · jjimjilbang sleepover · dorm · capsule · guesthouse · location strategy",
+    "summary_kr": "한국에서 싸게 자는 네 가지 방법을 비교한다. 법에 정의가 있는 호스텔, 간판 이름일 뿐인 게스트하우스, 인천공항 캡슐호텔 다락휴(요금표와 제1터미널점 2027-01-19 공사 휴업), 숙박업이 아닌 찜질방의 차이와 서울의 등록 숙소를 찾는 서울스테이 쓰는 법을 담았다.",
+    "summary_en": "Compares four ways to sleep cheaply in Korea: hostels, which have a legal definition; guesthouses, which is only a signboard name; the Darakhyu capsule hotels at Incheon Airport (rates, and the Terminal 1 branch closing for renovation from 2027-01-19); and jjimjilbang, which are not lodging businesses. Also shows how to find registered stays in Seoul on Seoul Stay.",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
     "instagram_posted": false,
     "date_published": "2026-07-03",
-    "title_ja": "韓国の格安宿",
-    "title_zh": "平价住宿",
-    "summary_ja": "低予算の宿泊施設ガイド。チムジルバン、ドミトリー、カプセル、ゲストハウス、モーテルなど、最安値の宿泊先と立地戦略を紹介。",
-    "summary_zh": "经济住宿指南：汗蒸房过夜、宿舍、胶囊旅馆、民宿、汽车旅馆及选址策略。"
+    "title_ja": "韓国の格安宿の選び方 — ホステル・ゲストハウス・カプセルホテル・チムジルバン (찜질방)、法律が分ける基準と仁川空港カプセルホテルの料金",
+    "title_zh": "韩国低预算住宿怎么选——青年旅舍、Guesthouse、胶囊酒店、汗蒸房 (jjimjilbang / 찜질방)，法律划分的标准与仁川机场胶囊酒店价格",
+    "summary_ja": "韓国で安く泊まる四つの方法を比べます。法律に定義のあるホステル、看板の名前にすぎないゲストハウス、仁川空港のカプセルホテル「タラッキュ」（料金表と、第1ターミナル店の2027-01-19からの工事休業）、宿泊業ではないチムジルバンの違いと、ソウルの登録済みの宿を探せるソウルステイの使い方をまとめました。",
+    "summary_zh": "比较在韩国省钱住宿的四种方式：法律上有定义的青年旅舍、只是招牌名称的民宿、仁川机场胶囊酒店多乐休（价格表及第1航站楼店自2027-01-19起因施工停业）、不属于住宿业的汗蒸房，并介绍如何用首尔Stay查找首尔的登记住宿。"
   },
   {
     "id": "1216",

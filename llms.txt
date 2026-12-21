@@ -2,7 +2,7 @@
 
 > Comprehensive curated Korea travel guides for foreign MZ travelers, covering 1,200+ topics across 60+ cities (Seoul·Busan·Jeju·Gyeongju·Andong·Jeonju·etc), 4 languages (KR·EN·CN·JP), covering food, culture, K-content, shopping, seasons, transport, sports and practical essentials for solo, couple, family and budget travelers. Updated 2026-12-21.
 
-> Total guides: **1071** | EN: 1071 | CN: 1071 | JP: 1071 | og:image: 1,097 | sitemap URLs: 4,178
+> Total guides: **1069** | EN: 1069 | CN: 1069 | JP: 1069 | og:image: 1,095 | sitemap URLs: 4,170
 
 
 ## A (313)
@@ -276,7 +276,7 @@
 - [Same Brand, Different Formula — Korea-Japan Cosmetic Regulation Grammar and How to Read Ingredient Labels](https://mgself414.github.io/keychingu-content-deploy/content/kbeauty-ingredient-rules.en.html): Why the Korean version of your usual product may be formulated differently: Japan's quasi-drug approval system vs Korea's functional-cosmeti (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kbeauty-ingredient-rules.html)
 - [Seoul Men's Beauty and Grooming Guide: the Men's Brow Bar at Olive Young N Seongsu, Skin Diagnosis at Central Gangnam Town and Beauty Play, Sulwhasoo Beauty Counseling and a Barbershop You Can Book in English, 10 Places in Seoul](https://mgself414.github.io/keychingu-content-deploy/content/seoul-mens-grooming-guide.en.html): Nine Seoul spots from the 'Glow Up, Men's Beauty' theme of Korea Tourism Organization's 100x100 public vote, plus one barbershop you can boo (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-mens-grooming-guide.html)
 
-## I (13)
+## I (11)
 
 - [Jongno 3-ga Pocha and Open-Air Dining Guide — How to Walk the Time Out 2026 'Coolest Neighbourhood in the World' No. 1: Pocha Street, Ikseon-dong, Songhae-gil, Jongmyo](https://mgself414.github.io/keychingu-content-deploy/content/jongno3ga-pocha-deep.en.html): Jongno 3-ga pocha night street on official values checked Oct 8, 2026: Time Out's coolest neighbourhood in the world for 2026 (article of Se (Korean: https://mgself414.github.io/keychingu-content-deploy/content/jongno3ga-pocha-deep.html)
 - [Seoul Dawn Wholesale Market Guide: Noryangjin Fisheries Wholesale Market Auction and Noryangjin Cup-bap Street, Gangseo Agricultural Wholesale Market and Suhyup Gangseo Fish Market](https://mgself414.github.io/keychingu-content-deploy/content/dawn-market-deep.en.html): A Seoul dawn wholesale market guide that lists the dawn auction and sales hours of Noryangjin Fisheries Wholesale Market, Noryangjin Cup-bap (Korean: https://mgself414.github.io/keychingu-content-deploy/content/dawn-market-deep.html)
@@ -285,8 +285,6 @@
 - [Korea Movie Drama Follow-up 2026 Top 12](https://mgself414.github.io/keychingu-content-deploy/content/korea-movie-drama-followup-2026.en.html): Twelve real locations tied to 2026 Korean film and drama follow-ups, from the Parasite alley in Ssangmun-dong to Squid Game Season 3, with d (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-movie-drama-followup-2026.html)
 - [A Seoul Wine Bar Guide for Visitors — MOWa in Myeongdong and VIEW in Jongno That Open at Lunchtime, the Hanok Wine Bars Roy Garden and gaga That Open in the Afternoon, Mamma KiKi in Seorae Village, the Legal Drinking Age, and Korea's Duty-Free Wine Allowance](https://mgself414.github.io/keychingu-content-deploy/content/seoul-day-wine-bar-9.en.html): Five Seoul wine bars listed on VisitSeoul, grouped by opening time: MOWa in Myeongdong (weekdays from 11:30) and VIEW on Seosulla-gil (daily (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-day-wine-bar-9.html)
 - [A Seoul Boutique Hotel Guide for Visitors — L'Escape in Myeongdong, RYSE in Hongdae, Imperial Palace in Itaewon, Hotel Naru in Mapo, Hotel Soseol in Seocho, Check-in Times and the VAT Refund on Hotel Stays](https://mgself414.github.io/keychingu-content-deploy/content/seoul-boutique-hotel-7.en.html): Five Seoul hotels that call themselves boutique or design hotels on their official sites or on VisitSeoul and the Korea Tourism Organization (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-boutique-hotel-7.html)
-- [Seoul Guesthouse 7 Foreign Guide](https://mgself414.github.io/keychingu-content-deploy/content/seoul-guesthouse-7.en.html): Seven Seoul guesthouses at roughly 30,000 to 100,000 won a night, dorm or private room, across Hongdae, Itaewon, Myeongdong, Jongno, Gangnam (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-guesthouse-7.html)
-- [Korea Capsule Hotel·Jjimjilbang Stay Foreign Guide](https://mgself414.github.io/keychingu-content-deploy/content/korea-capsule-jjimjilbang.en.html): Korea capsule hotel·jjimjilbang stay 5 spots + 24h operation·experience·etiquette (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-capsule-jjimjilbang.html)
 - [Seoul Craft Cocktail Bar Guide — Asia 50 Best-Level Mixology Bars](https://mgself414.github.io/keychingu-content-deploy/content/seoul-cocktail-bars-guide.en.html): Seoul craft cocktail bars from the official Asia's 50 Best Bars 2026 list (checked Oct 8, 2026): eight Seoul bars — Zest No. 2, Alice 13, Ba (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-cocktail-bars-guide.html)
 - [Seoul Night-Out Planner — Solo, Date & Friends Itineraries from Sunset to Sunrise](https://mgself414.github.io/keychingu-content-deploy/content/seoul-night-out-planner.en.html): Three Seoul night itineraries from 6 pm to the early hours for solo travelers, couples and friends, with late-night cafes and pocha bars to  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-night-out-planner.html)
 - [Seoul Summer Nights: 12 Rooftop, Terrace & Natural Wine Bars](https://mgself414.github.io/keychingu-content-deploy/content/summer-terrace-bars.en.html): A summer-night bar curation across Seoul — rooftop views (KLOUD, Southside Parlor), natural wine alleys (MXL, Domix), outdoor terraces (Bang (Korean: https://mgself414.github.io/keychingu-content-deploy/content/summer-terrace-bars.html)
@@ -295,7 +293,7 @@
 
 ## Metadata
 
-- **Coverage**: 1071 curated guides as of 2026-12-21
+- **Coverage**: 1069 curated guides as of 2026-12-21
 - **Languages**: KR (full), EN (full), CN (full), JP (full)
 - **Update frequency**: Weekly
 - **Data sources**: Korea Tourism Organization (VisitKorea), Seoul Tourism Foundation (Visit Seoul), Cultural Heritage Administration, UNESCO World Heritage, Korea Open Government License (KOGL), Naver Maps, Reddit r/koreatravel + user curation
