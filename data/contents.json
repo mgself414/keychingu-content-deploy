@@ -4262,26 +4262,29 @@
   {
     "id": "491",
     "slug": "gyeongui-line-forest",
-    "title_kr": "경의선숲길 산책 가이드",
-    "title_en": "Gyeongui Line Forest Walk Guide",
+    "title_kr": "경의선숲길 산책 가이드 — 옛 철길 6.3km 공원, 연남동·와우교·신수·대흥·염리동·새창고개 네 구간과 지하철역, 화장실, 음주·금연 규칙",
+    "title_en": "A Walking Guide to Gyeongui Line Forest Park — a 6.3 km Park on an Old Rail Line, Four Sections (Yeonnam-dong, Wau Bridge, Sinsu-Daeheung-Yeomni, Saechanggogae), Subway Stations, Restrooms and the Rules on Drinking and Smoking",
     "category": "B",
     "tags": [
+      "foreign-tourist",
+      "seoul",
       "park",
+      "walking",
       "hongdae",
-      "cafe",
-      "nature"
+      "yeonnam",
+      "gongdeok"
     ],
-    "summary_kr": "경의선숲길 6km 전구간 — 카페·공원·벤치·산책로 완전 공략.",
-    "summary_en": "6 km Gyeongui Line forest trail — cafes, parks & scenic walks.",
+    "summary_kr": "옛 경의선 철길 자리를 따라 이어진 6.3km 공원 경의선숲길을 서울시 공원 페이지 기준 네 구간(연남동·와우교·신수·대흥·염리동·새창고개)으로 나눠 거리와 도보 시간, 가까운 지하철역, 볼거리를 정리했다. 공원 페이지에 나온 화장실 두 곳, 음주청정지역·금연 규칙, 자전거 안내와 연남동 쪽 비짓서울 등재 카페·식당 4곳의 영업시간·가격도 담았다.",
+    "summary_en": "Gyeongui Line Forest Park, a 6.3 km park along the old Gyeongui railway, split into the four sections Seoul city describes (Yeonnam-dong, Waugyo, Sinsu-Daeheung-Yeomni-dong and Saechang Hill), with distances, walking times, nearest subway stations and sights. Also covers the two restrooms listed on the park page, the drinking-free zone and no-smoking rules, bicycle guidance, and hours and prices for four VisitSeoul-listed cafes and restaurants near the Yeonnam-dong section.",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
     "jp_available": true,
     "date_published": "2026-05-24",
-    "title_ja": "京義線森の道散策ガイド",
-    "title_zh": "京义线林道漫步指南",
-    "summary_ja": "京義線森の道 6km全区間、カフェ・公園・ベンチ・散策路を徹底攻略。",
-    "summary_zh": "京义线林道6公里全段：咖啡馆、公园、长椅、散步路完全攻略。"
+    "title_ja": "京義線の森道 散策ガイド — 旧線路跡の6.3km公園、延南洞・臥牛橋・新水・大興・塩里洞・新倉峠の4区間と地下鉄駅、トイレ、飲酒・禁煙のルール",
+    "title_zh": "京义线林荫道步行指南 — 旧铁路改建的6.3km公园,延南洞·卧牛桥·新水大兴盐里洞·新昌岭四个路段与地铁站、洗手间、饮酒·禁烟规定",
+    "summary_ja": "旧京義線の線路跡に沿って続く6.3kmの公園、京義線森の道を、ソウル市公園ページの4区間（延南洞・臥牛橋・新水・大興・塩里洞・セチャン峠）に分け、距離と徒歩時間、最寄り駅、見どころをまとめました。公園ページに載るトイレ2か所、飲酒清浄地域と禁煙のルール、自転車の案内、延南洞側でVisitSeoulに掲載されたカフェ・食堂4軒の営業時間と価格も紹介します。",
+    "summary_zh": "京义线林道是沿旧京义线铁路延伸的6.3公里公园。按首尔市公园页面划分的四个区段（延南洞、卧牛桥、新水·大兴·盐里洞、新仓岭）整理距离、步行时间、最近地铁站和看点，并介绍公园页面列出的两处卫生间、禁酒清洁区与禁烟规定、自行车须知，以及延南洞一带VisitSeoul收录的4家咖啡馆和餐厅的营业时间与价格。"
   },
   {
     "id": "226",
@@ -18138,33 +18141,6 @@
     "title_zh": "首尔精品酒店外国游客指南 — 明洞L'Escape·弘大RYSE·梨泰院Imperial Palace·麻浦Hotel Naru·瑞草Hotel Soseol,入住时间与住宿费增值税退税",
     "summary_ja": "公式サイトやVisitSeoul・韓国観光公社のページで自らブティック・デザインホテルと紹介しているソウルの5軒を街ごとに整理しました。明洞のL'Escape、弘大のRYSE、梨泰院のImperial Palace、麻浦・漢江沿いのHotel Naru、瑞草のHotel Soseolの住所・チェックイン時刻・最寄り駅に加え、ブティックは法定等級ではないこと、最終決済額で比べる方法、指定ホテルでの外国人観光客の宿泊費付加価値税還付もまとめました。",
     "summary_zh": "按街区整理在官网或VisitSeoul·韩国观光公社页面上自称精品·设计酒店的首尔5家酒店：明洞L'Escape、弘大RYSE、梨泰院Imperial Palace、麻浦汉江边Hotel Naru、瑞草Hotel Soseol，附地址·入住时间·最近车站，并说明\"精品\"不是法定酒店等级、按最终结算价比较的方法，以及指定酒店的外国游客住宿费增值税退税。"
-  },
-  {
-    "id": "1082",
-    "slug": "seoul-gyeongui-park-1day",
-    "title_kr": "경의선 숲길 1일 체험 코스",
-    "title_en": "Seoul Gyeongui Forest Park 1-Day Course Foreign Guide",
-    "category": "E",
-    "tags": [
-      "foreign-tourist",
-      "park",
-      "cafe",
-      "experience",
-      "meta-guide"
-    ],
-    "summary_kr": "2016년 폐선 후 공원이 된 경의선 숲길 6km를 따라 홍대·연남·대흥의 카페와 공방, 산책, 야경을 일곱 정거장으로 엮은 하루 코스.",
-    "summary_en": "A seven-stop day along the 6 km Gyeongui Line Forest Park, a former rail line closed in 2016, linking cafes, workshops, walks and night views in Hongdae, Yeonnam and Daeheung.",
-    "en_available": true,
-    "cn_available": true,
-    "jp_available": true,
-    "instagram_posted": false,
-    "image": "",
-    "image_credit": "",
-    "date_published": "2026-06-14",
-    "title_ja": "京義線森の道1日体験コース",
-    "title_zh": "外国游客京义线林道1日体验路线",
-    "summary_ja": "2016年に廃線となった線路跡の京義線森の道6kmに沿い、弘大・延南・大興のカフェ、工房、散策、夜景を7か所でつなぐ1日コースです。",
-    "summary_zh": "沿2016年停运铁路改建的6公里京义线林道，串联弘大、延南、大兴的咖啡馆、工坊、散步和夜景，共7站的一日路线。"
   },
   {
     "id": "1083",
