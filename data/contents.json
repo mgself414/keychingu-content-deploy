@@ -18145,18 +18145,19 @@
   {
     "id": "1083",
     "slug": "korea-ceramic-craft-class-5",
-    "title_kr": "한국 도자기·공예 클래스 5곳",
-    "title_en": "Korea Ceramic·Craft Class 5 Foreign Guide",
+    "title_kr": "서울 원데이 공예 클래스 가이드 — 북촌전통공예체험관·동림매듭공방·가회민화박물관·세라두 도자기, 겨울 운영시간과 예약법",
+    "title_en": "A One-Day Craft Class Guide to Seoul — Bukchon Traditional Craft Experience Center, Dongrim Knot Workshop, Gahoe Minhwa Museum and Ceradu Ceramics Studio, Winter Hours and How to Book",
     "category": "E",
     "tags": [
       "foreign-tourist",
-      "ceramic",
+      "seoul",
       "craft",
-      "kcontent",
-      "meta-guide"
+      "ceramic",
+      "experience",
+      "bukchon"
     ],
-    "summary_kr": "홍대·연남·이태원·경주·이천 도자기·공예 5선",
-    "summary_en": "Hongdae Yeonnam Itaewon Gyeongju Icheon ceramic·craft 5 spots",
+    "summary_kr": "겨울(12~2월)에도 여는 서울 공예 클래스 네 곳, 북촌전통공예체험관·동림매듭공방·가회민화박물관·세라두 도자기 스튜디오의 위치와 겨울 운영시간, 휴무일, 요금, 영어 응대를 종로구·한국관광공사·비짓서울 페이지 기준으로 비교했다. 예약 플랫폼에만 나오는 성수·망원 공방 두 곳, 도자기 수령 기간과 해외 배송 확인법, 북촌 반나절 동선도 담았다.",
+    "summary_en": "Four Seoul craft classes that stay open in winter (December to February), Bukchon Traditional Craft Experience Center, Donglim Knot Workshop, Gahoe Museum and Ceradu Ceramics Studio, compared by location, winter hours, closing days, fees and English support based on Jongno-gu, Korea Tourism Organization and VisitSeoul pages. Also covers two Seongsu and Mangwon studios listed only on booking platforms, how long pottery takes to collect, what to ask about overseas shipping, and a half-day Bukchon route.",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
@@ -18164,25 +18165,27 @@
     "image": "",
     "image_credit": "",
     "date_published": "2026-06-14",
-    "title_ja": "韓国陶磁器・工芸クラス5選",
-    "title_zh": "外国游客韩国陶瓷·工艺课程5选",
-    "summary_ja": "弘大、延南洞、梨泰院、慶州、利川の陶磁器・工芸5選。",
-    "summary_zh": "弘大、延南、梨泰院、庆州、利川陶瓷·工艺精选5处。"
+    "title_ja": "ソウル ワンデイ工芸クラスガイド — 北村伝統工芸体験館・トンニム結び工房・嘉会民画博物館・セラドゥ陶芸、冬の営業時間と予約方法",
+    "title_zh": "首尔一日手工艺课程指南 — 北村传统工艺体验馆·东林结绳工坊·嘉会民画博物馆·Ceradu陶瓷工作室,冬季营业时间与预约方法",
+    "summary_ja": "冬(12~2月)も開いているソウルの工芸クラス4か所、北村伝統工芸体験館・東林メドゥプ工房・嘉会民画博物館・セラドゥ陶芸スタジオの場所、冬の営業時間、休業日、料金、英語対応を、鍾路区・韓国観光公社・VisitSeoulのページをもとに比較しました。予約プラットフォームにだけ載る聖水・望遠の工房2軒、陶器の受け取りまでの期間と海外発送の確認方法、北村の半日ルートも紹介します。",
+    "summary_zh": "比较冬季(12~2月)也开放的首尔四处工艺课程——北村传统工艺体验馆、东林绳结工坊、嘉会民画博物馆、Ceradu陶艺工作室——的位置、冬季营业时间、休息日、费用和英语服务,依据钟路区、韩国观光公社和VisitSeoul页面。另介绍只在预约平台出现的圣水、望远两家工坊,陶器领取周期与海外配送的确认方法,以及北村半日路线。"
   },
   {
     "id": "1084",
     "slug": "korea-cooking-class-5",
-    "title_kr": "한국 요리 클래스 5곳",
-    "title_en": "Korea Cooking Class 5 Foreign Guide",
+    "title_kr": "서울 쿠킹클래스 5곳 — 영어로 배우는 한식, 요금·시간·메뉴·식이 제한 문의 (O'ngo·Food & Culture Korea·Cooking Delight·서울김치아카데미·오미요리연구소)",
+    "title_en": "5 Seoul Cooking Classes — Learning Korean Food in English, with Prices, Hours, Menus and Dietary Questions (O'ngo, Food & Culture Korea, Cooking Delight Seoul, Seoul Kimchi Academy, OME Cooking Lab)",
     "category": "E",
     "tags": [
       "foreign-tourist",
+      "seoul",
+      "cooking-class",
       "kfood",
-      "experience",
-      "meta-guide"
+      "kimchi",
+      "experience"
     ],
-    "summary_kr": "홍대·이태원·종로·전주·부산 한국 요리 클래스 5선",
-    "summary_en": "Hongdae Itaewon Jongno Jeonju Busan Korean cooking class 5 spots",
+    "summary_kr": "영어로 진행하는 서울 쿠킹클래스 다섯 곳, O'ngo·Food & Culture Korea·Cooking Delight Seoul·서울김치아카데미·오미요리연구소의 위치와 요금, 소요 시간, 요일별 메뉴, 예약 방법을 업체 공식 사이트·한국관광공사·비짓서울 페이지 기준으로 비교했다. 1시간 김치 수업 48,000원부터 3시간 코스 150,000원 이상까지의 요금대, 채식·알레르기 대응과 할랄 확인법, 예약 확인이 필요한 곳도 담았다.",
+    "summary_en": "Five Seoul cooking classes taught in English, O'ngo, Food & Culture Korea, Cooking Delight Seoul, Seoul Kimchi Academy and OME Cooking Lab, compared by location, fees, length, menus by weekday and how to book, based on the studios' own sites and Korea Tourism Organization and VisitSeoul pages. Covers the price range from a 48,000-won one-hour kimchi class to three-hour courses from 150,000 won, vegetarian and allergy handling, how to check halal needs, and places to confirm before booking.",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
@@ -18190,10 +18193,10 @@
     "image": "",
     "image_credit": "",
     "date_published": "2026-06-14",
-    "title_ja": "韓国料理クラス5選",
-    "title_zh": "外国游客韩国料理课程5选",
-    "summary_ja": "弘大、梨泰院、鍾路、全州、釜山の韓国料理クラス5選。",
-    "summary_zh": "弘大、梨泰院、钟路、全州、釜山韩国料理课程精选5处。"
+    "title_ja": "ソウル クッキングクラス5選 — 英語で学ぶ韓国料理、料金・時間・メニュー・食事制限の問い合わせ (O'ngo・Food & Culture Korea・Cooking Delight・ソウルキムチアカデミー・オミ料理研究所)",
+    "title_zh": "首尔烹饪课5家 — 用英语学韩餐,费用·时间·菜单·饮食限制咨询 (O'ngo·Food & Culture Korea·Cooking Delight·首尔泡菜学院·OME料理研究所)",
+    "summary_ja": "英語で行うソウルの料理教室5か所、O'ngo・Food & Culture Korea・Cooking Delight Seoul・ソウルキムチアカデミー・オミ料理研究所の場所、料金、所要時間、曜日別メニュー、予約方法を、各教室の公式サイトと韓国観光公社・VisitSeoulのページをもとに比較しました。1時間のキムチ教室48,000ウォンから3時間コース150,000ウォン以上までの料金帯、ベジタリアン・アレルギー対応とハラールの確認方法、予約前に確認が必要な場所もまとめました。",
+    "summary_zh": "比较五家以英语授课的首尔烹饪课——O'ngo、Food & Culture Korea、Cooking Delight Seoul、首尔泡菜学院、五味料理研究所——的位置、费用、时长、各星期菜单和预约方式,依据各工作室官网及韩国观光公社、VisitSeoul页面。另整理从1小时泡菜课48,000韩元到3小时课程150,000韩元以上的价格区间,素食与过敏应对、清真需求的确认方法,以及需要先确认预约的地方。"
   },
   {
     "id": "1085",
