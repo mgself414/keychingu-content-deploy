@@ -18255,18 +18255,20 @@
   {
     "id": "1088",
     "slug": "seoul-golmok-select-shop-7",
-    "title_kr": "안국·익선·연남 골목 편집샵 7곳",
-    "title_en": "Seoul Golmok Select Shop 7 Foreign Guide",
+    "title_kr": "안국·북촌·삼청 디자인·라이프스타일숍 5곳 + 인사동 쌈지길 — 문구·향·생활용품, 영업시간·휴무·온라인 해외배송 (오브젝트·오이뮤·콜린스·PLACE 1-3·그랑핸드)",
+    "title_en": "5 Design and Lifestyle Shops in Anguk, Bukchon and Samcheong + Ssamziegil in Insadong — Stationery, Scents and Home Goods, with Hours, Closing Days and Overseas Shipping Online (Object, OIMU, Collins, PLACE 1-3, Granhand)",
     "category": "F",
     "tags": [
       "foreign-tourist",
+      "seoul",
       "select-shop",
       "design",
-      "fashion",
-      "meta-guide"
+      "bukchon",
+      "anguk",
+      "shopping"
     ],
-    "summary_kr": "안국·익선·연남·삼청·인사·서촌·성수 골목 편집샵 7선",
-    "summary_en": "Anguk Ikseon Yeonnam Samcheong Insa Seochon Seongsu golmok select shop 7",
+    "summary_kr": "안국역 주변 북촌·삼청 골목의 디자인 문구·향·생활용품 가게 5곳(오브젝트 삼청점·오이뮤 북촌·콜린스 북촌·PLACE 1-3·그랑핸드 북촌)과 인사동 쌈지길의 영업시간·휴무·대표 품목·온라인 해외배송을 정리했다. 다섯 곳이 모두 여는 시간은 12:00~17:00.",
+    "summary_en": "Five design stationery, fragrance and homeware shops in the Bukchon and Samcheong alleys near Anguk Station (Object Samcheong, OIMU Bukchon, Collins Bukchon, PLACE 1-3, Granhand Bukchon) plus Ssamziegil in Insadong, with opening hours, closing days, signature items and online overseas shipping. All five are open 12:00-17:00.",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
@@ -18274,10 +18276,10 @@
     "image": "",
     "image_credit": "",
     "date_published": "2026-06-14",
-    "title_ja": "安国・益善・延南 路地裏セレクトショップ7選",
-    "title_zh": "外国游客安国·益善·延南胡同选品店7选",
-    "summary_ja": "アンゴク・イクソン・ヨンナム・サムチョン・インサ・ソチョン・ソンスの路地裏セレクトショップ7選",
-    "summary_zh": "安国、益善、延南、三清、仁寺、西村、圣水街巷7家选品店"
+    "title_ja": "ソウル 安国・北村・三清のデザイン・ライフスタイルショップ5選 + 仁寺洞サムジギル — 文具・香り・生活雑貨、営業時間・定休日・オンライン海外発送 (Object・OIMU・Collins・PLACE 1-3・Granhand)",
+    "title_zh": "安国·北村·三清设计与生活方式店5家 + 仁寺洞Ssamziegil — 文具·香氛·生活用品,营业时间·休息日·线上海外配送 (Object·Oimu·Collins·PLACE 1-3·Granhand)",
+    "summary_ja": "安国駅周辺の北村・三清の路地にあるデザイン文具・香り・生活雑貨の店5か所(Object三清店・OIMU北村・Collins北村・PLACE 1-3・Granhand北村)と仁寺洞サムジギルの営業時間・定休日・代表商品・オンライン海外配送をまとめた。5か所すべてが開いているのは12:00〜17:00。",
+    "summary_zh": "整理了安国站周边北村·三清胡同里的设计文具·香氛·生活用品店5家(Object三清店·OIMU北村·Collins北村·PLACE 1-3·Granhand北村)和仁寺洞双契街的营业时间·休息日·代表商品·线上海外配送。五家同时营业的时间为12:00~17:00。"
   },
   {
     "id": "1091",
