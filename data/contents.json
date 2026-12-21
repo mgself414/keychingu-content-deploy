@@ -18201,17 +18201,19 @@
   {
     "id": "1085",
     "slug": "seoul-k-escape-room-7",
-    "title_kr": "K-방탈출 7곳 + 영어 가능",
-    "title_en": "Seoul K-Escape Room 7 English-Available Foreign Guide",
+    "title_kr": "서울 영어 방탈출 4곳 — 홍대·신촌, 영어 힌트·요금·인원·공포도·예약법 (REC·딥씽커·노이스케이프·룸이스케이프 블랙)",
+    "title_en": "4 English-Friendly Escape Rooms in Seoul — Hongdae and Sinchon, with English Hints, Prices, Group Sizes, Scare Levels and How to Book (REC, DeepThinker, No Escape, Room Excape Black)",
     "category": "G",
     "tags": [
       "foreign-tourist",
+      "seoul",
       "escape-room",
-      "kdrama",
-      "meta-guide"
+      "hongdae",
+      "sinchon",
+      "indoor"
     ],
-    "summary_kr": "홍대·강남·신촌·이태원·종로·건대·잠실 K-방탈출 7선",
-    "summary_en": "Hongdae Gangnam Sinchon Itaewon Jongno Konkuk Jamsil K-escape room 7 spots",
+    "summary_kr": "영어로 플레이할 수 있다고 적힌 서울 방탈출 4곳(REC 홍대·딥씽커·노이스케이프·룸이스케이프 블랙 신촌)을 테마·인원·시간·요금·공포도·예약·취소 규칙으로 비교했다. 공식 요금표는 REC 1인 18,000~23,000원.",
+    "summary_en": "Four Seoul escape rooms listed as playable in English (REC Hongdae, DeepThinker, No Escape, Room Excape Black Sinchon), compared by theme, group size, time, price, scare level and booking and cancellation rules. REC lists 18,000-23,000 won per person.",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
@@ -18219,10 +18221,10 @@
     "image": "",
     "image_credit": "",
     "date_published": "2026-06-14",
-    "title_ja": "K-脱出ゲーム7選＋英語対応",
-    "title_zh": "外国游客K-密室逃脱7选附英语服务",
-    "summary_ja": "弘大、江南、新村、梨泰院、鍾路、建大、蚕室のK-脱出ゲーム7選。",
-    "summary_zh": "弘大、江南、新村、梨泰院、钟路、建大、蚕室K-密室逃脱精选7处。"
+    "title_ja": "ソウル 英語で遊べる脱出ゲーム4選 — 弘大・新村、英語ヒント・料金・人数・怖さ・予約方法 (REC・DeepThinker・No Escape・Room Excape Black)",
+    "title_zh": "首尔英语密室逃脱4家 — 弘大·新村,英语提示·费用·人数·恐怖度·预约方法 (REC·DeepThinker·No Escape·Room Excape Black)",
+    "summary_ja": "英語でプレイできると記載のあるソウルの脱出ゲーム4か所(REC弘大・DeepThinker・No Escape・Room Excape Black新村)を、テーマ・人数・時間・料金・怖さ・予約とキャンセル規定で比べた。RECの公式料金は1人18,000〜23,000ウォン。",
+    "summary_zh": "比较了标注可用英语游玩的首尔密室逃脱4家(REC弘大·DeepThinker·No Escape·Room Excape Black新村)的主题·人数·时间·费用·恐怖度·预约与取消规定。REC官方价格为每人18,000~23,000韩元。"
   },
   {
     "id": "1087",
