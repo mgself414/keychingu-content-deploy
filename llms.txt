@@ -2,7 +2,7 @@
 
 > Comprehensive curated Korea travel guides for foreign MZ travelers, covering 1,200+ topics across 60+ cities (Seoul·Busan·Jeju·Gyeongju·Andong·Jeonju·etc), 4 languages (KR·EN·CN·JP), covering food, culture, K-content, shopping, seasons, transport, sports and practical essentials for solo, couple, family and budget travelers. Updated 2026-12-24.
 
-> Total guides: **1056** | EN: 1056 | CN: 1056 | JP: 1056 | og:image: 1,082 | sitemap URLs: 4,118
+> Total guides: **1055** | EN: 1055 | CN: 1055 | JP: 1055 | og:image: 1,081 | sitemap URLs: 4,114
 
 
 ## A (308)
@@ -39,7 +39,7 @@
 - [Walkable Seoul — Walking Guide](https://mgself414.github.io/keychingu-content-deploy/content/walkable-seoul.en.html): Why Seoul is a world-class walkable city — Public Transit (Climate Card) + 24/7 Safety + Urban Nature (Bukhansan·Inwangsan) + Yajang nightli (Korean: https://mgself414.github.io/keychingu-content-deploy/content/walkable-seoul.html)
   - ... and 278 more
 
-## D (183)
+## D (182)
 
 - [Korea 7-Day Complete Guide for Foreigners](https://mgself414.github.io/keychingu-content-deploy/content/seoul-7day-guide.en.html): Optimal 7-day Korea itinerary for first-time foreign visitors. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-7day-guide.html)
 - [K-pop Fan 1-Day Complete Itinerary Guide](https://mgself414.github.io/keychingu-content-deploy/content/kpop-fan-day-tour.en.html): Perfect 1-day K-pop fan itinerary — label districts, shrines & merch shops. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kpop-fan-day-tour.html)
@@ -67,11 +67,11 @@
 - [Korea Festival Guide 2027 by Month: Festivals with Announced Dates and Those Not Yet Announced, Tickets, Getting There and Foreign-Language Information (Checked December 2026)](https://mgself414.github.io/keychingu-content-deploy/content/korea-festivals.en.html): Korea Festival Guide (official pages checked 2026-12-23) — Six festivals have 2027 dates written by their organizers (Hwacheon Sancheoneo Ic (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-festivals.html)
 - [Korea Casino Guide: 17 Foreigner-Only Casinos and Kangwon Land, Passport and Entry Conditions, Customs Declaration of Cash, Tax, Prohibited Acts and Counseling Phone Lines (Checked December 2026)](https://mgself414.github.io/keychingu-content-deploy/content/casino.en.html): Korea Casino Guide (official pages checked 2026-12-23) — Of 18 casinos, 17 are for foreigners only and just 1, Kangwon Land, admits both Kor (Korean: https://mgself414.github.io/keychingu-content-deploy/content/casino.html)
 - [12 Daytime Photo Spots in Seoul (Winter 2026-27) — Gyeongbokgung, Bukchon, DDP, Seoul Sky: Opening Hours and Photo Rules](https://mgself414.github.io/keychingu-content-deploy/content/instagram-spots.en.html): Locations, winter hours and admission for Gyeongbokgung, Changdeokgung, Bukchon Hanok Village, Ikseon-dong, DDP, Seoul Sky, Starfield Librar (Korean: https://mgself414.github.io/keychingu-content-deploy/content/instagram-spots.html)
-- [Noraebang·Coin Karaoke Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/noraebang-coin.en.html): Twelve karaoke picks: big chains like Su Noraebang, coin karaoke at around 500 to 1,000 won per song, K-pop sing-along rooms and English-fri (Korean: https://mgself414.github.io/keychingu-content-deploy/content/noraebang-coin.html)
 - [Korea Theme Park Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/theme-park.en.html): Twelve Korean theme parks, from Lotte World and Everland to Caribbean Bay and Seoul Land, split by city and suburb, plus bus 4105 from Seoul (Korean: https://mgself414.github.io/keychingu-content-deploy/content/theme-park.html)
 - [7 Seoul Animal Cafes — Cats, Dogs, and Sheep, with Entry Fees and Touch Rules](https://mgself414.github.io/keychingu-content-deploy/content/animal-cafe.en.html): Four cat cafes, two dog cafes, and one sheep cafe in Myeongdong, Gangnam, Hongdae, and Hapjeong. Entry fees, whether a drink is included, ho (Korean: https://mgself414.github.io/keychingu-content-deploy/content/animal-cafe.html)
 - [PC Room·Game Room·VR Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/pc-room-game-vr.en.html): Twelve gaming picks for foreign visitors: PC rooms, the LCK LoL Park esports arena, VR experiences and escape room cafes, with hourly prices (Korean: https://mgself414.github.io/keychingu-content-deploy/content/pc-room-game-vr.html)
-  - ... and 153 more
+- [Board Game Cafe Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/board-game-cafe.en.html): How to use a board game café in Seoul — checked Oct 8, 2026: Red Button has 124+ branches nationwide with an English site (official); pricin (Korean: https://mgself414.github.io/keychingu-content-deploy/content/board-game-cafe.html)
+  - ... and 152 more
 
 ## C (157)
 
@@ -292,7 +292,7 @@
 
 ## Metadata
 
-- **Coverage**: 1056 curated guides as of 2026-12-24
+- **Coverage**: 1055 curated guides as of 2026-12-24
 - **Languages**: KR (full), EN (full), CN (full), JP (full)
 - **Update frequency**: Weekly
 - **Data sources**: Korea Tourism Organization (VisitKorea), Seoul Tourism Foundation (Visit Seoul), Cultural Heritage Administration, UNESCO World Heritage, Korea Open Government License (KOGL), Naver Maps, Reddit r/koreatravel + user curation
