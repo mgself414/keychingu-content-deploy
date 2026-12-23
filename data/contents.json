@@ -7998,25 +7998,25 @@
   {
     "id": "413",
     "slug": "taean-travel-map",
-    "title_kr": "태안 여행 가이드 (Taean Travel Map) — 외국인 관광객 태안 서해안·안면도 12곳",
-    "title_en": "Taean Travel Map: Taean Travel Guide for Foreign Visitors — 12 Picks",
+    "title_kr": "태안 가이드 — 꽃지·안면도자연휴양림·천리포수목원·신두리 해안사구·태안 빛축제, 겨울에 여는 곳과 막차 전에 돌아오는 법, 겨울 운영시간 (2026년 12월 확인)",
+    "title_en": "Taean Guide: Kkotji Beach, Anmyeondo Recreational Forest, Chollipo Arboretum, Sinduri Coastal Dunes and the Taean Light Festival, What Is Open in Winter and How to Get Back Before the Last Bus, Winter Hours (Checked December 2026)",
     "category": "A",
     "tags": [
       "foreigner",
       "non-seoul",
       "meta-category"
     ],
-    "summary_kr": "안면도 꽃지 해변의 일몰, 만리포·천리포·백리포 해변, 천리포수목원, 태안해안국립공원까지 서해안 태안 12곳을 소개한다. 격년 4~5월의 안면도 국제꽃박람회 시기와 서울 고속버스 2시간 거리도 안내한다.",
-    "summary_en": "Twelve west-coast Taean stops: Kkotji Beach sunset on Anmyeondo, Manripo and Cheollipo beaches, Chollipo Arboretum and the biennial spring flower expo; 2 hours by bus from Seoul.",
+    "summary_kr": "태안 가이드(2026-12-23 공식 페이지 확인) — 꽃지 일몰 12월 말 17:24~17:28(태안군 관광, 안흥 기준) · 꽃지→태안터미널 군내버스 막차 18:20(태안군대중교통정보) · 안면도자연휴양림·수목원 09:00~17:00, 입장 16:00까지, 매월 첫 번째 수요일 휴관, 1,500원(안면도자연휴양림 공식) · 천리포수목원 09:00~17:00, 입장 16:00까지, 13,000원(천리포수목원 공식) · 신두리 해안사구 09:00~17:00, 무료(태안군 관광·TourAPI) · 태안 빛축제 17:30~21:00 입장(2월은 18:00~21:30), 10,000원, 비 오면 점등하지 않음(네이처월드 공식) · 군내 농어촌버스 1,500원(태안군) · 센트럴시티→태안 고속버스 하루 14~16편, 우등 17,200원, 돌아오는 막차 19:30(코버스, 2026-12-26·12-29·2027-01-01 출발편 조회)",
+    "summary_en": "Taean Guide (official pages checked 2026-12-23) — Kkotji Beach sunset 17:24~17:28 in late December (Taean County Tourism, based on Anheung) · last county bus Kkotji Beach→Taean Terminal 18:20 (Taean County Public Transport Information) · Anmyeondo Recreational Forest and Arboretum 09:00~17:00, last entry 16:00, closed the first Wednesday of each month, 1,500 won (Anmyeondo Recreational Forest official) · Chollipo Arboretum 09:00~17:00, last entry 16:00, 13,000 won (Chollipo Arboretum official) · Sinduri Coastal Dunes 09:00~17:00, free (Taean County Tourism and TourAPI) · Taean Light Festival entry 17:30~21:00, in February 18:00~21:30, 10,000 won, lights are not switched on when it rains (Nature World official) · rural county bus 1,500 won (Taean County) · Central City→Taean express bus 14~16 runs a day, premium (udeung) class 17,200 won, last bus back 19:30 (KOBUS, searched for departures on 2026-12-26, 12-29 and 2027-01-01)",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
     "jp_available": true,
     "date_published": "2026-05-26",
-    "title_ja": "泰安旅行ガイド (Taean Travel Map) — 外国人観光客向け泰安西海岸・安眠島 12か所",
-    "title_zh": "泰安旅行指南 (Taean Travel Map) — 外国游客泰安西海岸·安眠岛 12处",
-    "summary_ja": "安眠島・花地海岸の夕日、萬里浦・千里浦・百里浦の海岸、千里浦樹木園、泰安海岸国立公園まで西海岸の泰安12か所。隔年4〜5月の花博の時期と、ソウルから高速バスで約2時間の行き方も案内します。",
-    "summary_zh": "西海岸泰安12处：安眠岛花地海滩日落、万里浦、千里浦、百里浦海滩、千里浦树木园和泰安海岸国家公园，另介绍隔年4至5月的花卉博览会，首尔乘巴士约2小时。"
+    "title_ja": "泰安ガイド — コッチ・安眠島自然休養林・千里浦樹木園・シンドゥリ海岸砂丘・泰安光の祭り、冬に開いている所と最終バスまでに戻る方法、冬の営業時間 (2026年12月確認)",
+    "title_zh": "泰安指南 — Kkotji·安眠岛自然休养林·千里浦树木园·Sinduri海岸沙丘·泰安灯光节，冬季开放的地方和赶末班车前返回的方法，冬季营业时间 (2026年12月确认)",
+    "summary_ja": "泰安ガイド(2026-12-23 公式ページ確認) — コッチの日の入りは12月末で17:24~17:28(泰安郡観光、アンフン基準) · コッチ→泰安ターミナルの郡内バスの最終は18:20(泰安郡公共交通情報) · 安眠島自然休養林・樹木園は09:00~17:00、入場は16:00まで、毎月第1水曜日が休み、1,500ウォン(安眠島自然休養林公式) · 千里浦樹木園は09:00~17:00、入場は16:00まで、13,000ウォン(千里浦樹木園公式) · シンドゥリ海岸砂丘は09:00~17:00、無料(泰安郡観光・TourAPI) · 泰安光の祭りの入場は17:30~21:00(2月は18:00~21:30)、10,000ウォン、雨の日は点灯しない(ネイチャーワールド公式) · 郡内の農漁村バスは1,500ウォン(泰安郡) · セントラルシティ→泰安の高速バスは1日14~16便、優等17,200ウォン、帰りの最終は19:30(KOBUS、2026-12-26・12-29・2027-01-01出発便を照会)",
+    "summary_zh": "泰安指南 (2026-12-23 官方页面确认) — Kkotji日落 12月末 17:24~17:28 (泰安郡观光，以Anheung为基准) · Kkotji→泰安客运站郡内巴士末班车 18:20 (泰安郡公共交通信息) · 安眠岛自然休养林·树木园 09:00~17:00，入场截止 16:00，每月第一个周三休息，1,500韩元 (安眠岛自然休养林官方) · 千里浦树木园 09:00~17:00，入场截止 16:00，13,000韩元 (千里浦树木园官方) · Sinduri海岸沙丘 09:00~17:00，免费 (泰安郡观光·TourAPI) · 泰安灯光节 17:30~21:00 入场 (2月为 18:00~21:30)，10,000韩元，下雨不亮灯 (NatureWorld官方) · 郡内农渔村巴士 1,500韩元 (泰安郡) · Central City→泰安高速巴士每天 14~16班，优等 17,200韩元，返程末班车 19:30 (KOBUS，查询 2026-12-26·12-29·2027-01-01 出发班次)"
   },
   {
     "id": "414",
