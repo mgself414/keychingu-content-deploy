@@ -10098,8 +10098,8 @@
   {
     "id": "517",
     "slug": "business-hours",
-    "title_kr": "한국 영업시간·휴무일 12가지 (Korea Business Hours) — 매장 카테고리별 영업시간 한눈에",
-    "title_en": "Korea Business Hours: Business Hours and Closed Days in Korea — 12 Shop Categories at a Glance",
+    "title_kr": "한국 영업시간·휴무일 가이드 — 마트는 한 달에 이틀, 궁궐은 화요일·월요일, 은행은 16:00까지 (2026년 12월 확인)",
+    "title_en": "Korea Business Hours and Closed Days Guide — Marts close two days a month, palaces on Tuesdays or Mondays, banks at 16:00 (checked December 2026)",
     "category": "H",
     "tags": [
       "foreigner",
@@ -10111,17 +10111,17 @@
       "chuseok",
       "practical"
     ],
-    "summary_kr": "24시간 매장, 식당과 카페, 문화시설, 명절과 특수일까지 한국 매장의 영업시간과 휴무일을 12가지 카테고리로 정리했다.",
-    "summary_en": "Business hours and closed days for 12 kinds of shops in Korea, from 24-hour stores and restaurants to cultural venues and holiday periods.",
+    "summary_kr": "대형마트 의무 휴업, 백화점·시장·박물관·궁궐의 쉬는 날, 은행·우체국 창구 시간, 서울 공공심야약국, 2027년 공휴일까지 한국의 영업시간과 휴무일을 종류별로 정리했다.",
+    "summary_en": "Opening hours and closed days in Korea by type of place: mandatory closing days at big marts, department stores, markets, museums and palaces, bank and post office counters, Seoul's late-night pharmacies, and the 2027 public holidays.",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
     "jp_available": true,
     "date_published": "2026-05-27",
-    "title_zh": "韩国营业时间·休息日 (Korea Business Hours) — 12类店铺营业时间一览",
-    "title_ja": "韓国の営業時間・定休日 (Korea Business Hours) — 12の店舗カテゴリー別に一目で",
-    "summary_ja": "24時間営業の店、飲食店、文化施設、祝祭日や特別な日まで、韓国の店舗の営業時間と定休日を12カテゴリーで整理しました。",
-    "summary_zh": "按12类店铺整理韩国的营业时间与休息日，涵盖24小时营业店、餐饮店、文化设施以及节假日。"
+    "title_zh": "韩国营业时间·休息日指南 — 大型超市每月休两天，宫殿周二或周一休息，银行营业到16:00 (2026年12月确认)",
+    "title_ja": "韓国の営業時間・定休日ガイド — 大型マートは月に2日休み、王宮は火曜日・月曜日、銀行は16:00まで (2026年12月確認)",
+    "summary_ja": "大型マートの義務休業日、百貨店・市場・博物館・王宮の休みの日、銀行と郵便局の窓口時間、ソウルの公共深夜薬局、2027年の祝日まで、韓国の営業時間と定休日を種類別にまとめました。",
+    "summary_zh": "按场所类型整理韩国的营业时间与休息日：大型超市法定休业日，百货店、市场、博物馆、宫殿的休息日，银行和邮局窗口时间，首尔公共深夜药店，以及2027年公休日。"
   },
   {
     "id": "518",
