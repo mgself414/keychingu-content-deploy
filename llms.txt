@@ -2,7 +2,7 @@
 
 > Comprehensive curated Korea travel guides for foreign MZ travelers, covering 1,200+ topics across 60+ cities (Seoul·Busan·Jeju·Gyeongju·Andong·Jeonju·etc), 4 languages (KR·EN·CN·JP), covering food, culture, K-content, shopping, seasons, transport, sports and practical essentials for solo, couple, family and budget travelers. Updated 2026-12-23.
 
-> Total guides: **1058** | EN: 1058 | CN: 1058 | JP: 1058 | og:image: 1,084 | sitemap URLs: 4,126
+> Total guides: **1056** | EN: 1056 | CN: 1056 | JP: 1056 | og:image: 1,082 | sitemap URLs: 4,118
 
 
 ## A (308)
@@ -39,7 +39,7 @@
 - [Walkable Seoul — Walking Guide](https://mgself414.github.io/keychingu-content-deploy/content/walkable-seoul.en.html): Why Seoul is a world-class walkable city — Public Transit (Climate Card) + 24/7 Safety + Urban Nature (Bukhansan·Inwangsan) + Yajang nightli (Korean: https://mgself414.github.io/keychingu-content-deploy/content/walkable-seoul.html)
   - ... and 278 more
 
-## D (184)
+## D (183)
 
 - [Korea 7-Day Complete Guide for Foreigners](https://mgself414.github.io/keychingu-content-deploy/content/seoul-7day-guide.en.html): Optimal 7-day Korea itinerary for first-time foreign visitors. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-7day-guide.html)
 - [K-pop Fan 1-Day Complete Itinerary Guide](https://mgself414.github.io/keychingu-content-deploy/content/kpop-fan-day-tour.en.html): Perfect 1-day K-pop fan itinerary — label districts, shrines & merch shops. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kpop-fan-day-tour.html)
@@ -71,7 +71,7 @@
 - [Korea Theme Park Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/theme-park.en.html): Twelve Korean theme parks, from Lotte World and Everland to Caribbean Bay and Seoul Land, split by city and suburb, plus bus 4105 from Seoul (Korean: https://mgself414.github.io/keychingu-content-deploy/content/theme-park.html)
 - [7 Seoul Animal Cafes — Cats, Dogs, and Sheep, with Entry Fees and Touch Rules](https://mgself414.github.io/keychingu-content-deploy/content/animal-cafe.en.html): Four cat cafes, two dog cafes, and one sheep cafe in Myeongdong, Gangnam, Hongdae, and Hapjeong. Entry fees, whether a drink is included, ho (Korean: https://mgself414.github.io/keychingu-content-deploy/content/animal-cafe.html)
 - [PC Room·Game Room·VR Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/pc-room-game-vr.en.html): Twelve gaming picks for foreign visitors: PC rooms, the LCK LoL Park esports arena, VR experiences and escape room cafes, with hourly prices (Korean: https://mgself414.github.io/keychingu-content-deploy/content/pc-room-game-vr.html)
-  - ... and 154 more
+  - ... and 153 more
 
 ## C (157)
 
@@ -141,7 +141,7 @@
 - [Seoul Foreign Kids Learning & Play](https://mgself414.github.io/keychingu-content-deploy/content/kids-learning.en.html): Twelve family picks: the National Museum of Korea children's museum, Gwacheon science museum, Seoul Botanic Park, Lotte World, aquariums, En (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kids-learning.html)
   - ... and 115 more
 
-## B (113)
+## B (112)
 
 - [Free Night View Spots TOP 10](https://mgself414.github.io/keychingu-content-deploy/content/night-views.en.html): Ten free night-view spots in Seoul, including Eungbongsan, with how to get there and photo tips, plus seasonal picks, night-hiking safety ad (Korean: https://mgself414.github.io/keychingu-content-deploy/content/night-views.html)
 - [Namsan Trail & Night View](https://mgself414.github.io/keychingu-content-deploy/content/namsan.en.html): Namsan Trail walking + N Seoul Tower night view — foreigner 1st-priority night course with Myeongdong/Itaewon access (Korean: https://mgself414.github.io/keychingu-content-deploy/content/namsan.html)
@@ -162,7 +162,6 @@
 - [Korea Summer Map: Korea Summer (6–8) Travel Guide for Foreign Visitors — 12 Picks](https://mgself414.github.io/keychingu-content-deploy/content/korea-summer-map.en.html): Twelve June-to-August picks: Han River fountain shows, Busan beaches, the Boryeong Mud Festival, Yangyang surfing, Yeosu's night sea and sum (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-summer-map.html)
 - [Korea Autumn Map: Korea Autumn (9–11) Travel Guide for Foreign Visitors — 12 Picks](https://mgself414.github.io/keychingu-content-deploy/content/korea-autumn-map.en.html): Twelve autumn picks for September to November: foliage timing from Seoraksan to Naejangsan, silver grass at Mindungsan, festivals like BIFF  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-autumn-map.html)
 - [Korea Winter Travel Guide (2026-27): Light Festivals, Snow, Ice Fishing, Skiing, Hot Springs, and Winter Food — A Hub for Picking by What You Want to Do](https://mgself414.github.io/keychingu-content-deploy/content/korea-winter-map.en.html): A hub for choosing what to do in Korea from December to February: winter night lights, ice fishing (2027 Hwacheon 1/9~1/31, Pyeongchang 1/1~ (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-winter-map.html)
-- [Korea Festivals Map: Korea Festivals Guide for Foreign Visitors — 12 Picks](https://mgself414.github.io/keychingu-content-deploy/content/korea-festivals-map.en.html): Twelve Korean festivals by month, from Hwacheon ice fishing in January and Gwangyang plum blossoms in March to Boryeong Mud in July, BIFF in (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-festivals-map.html)
 - [Boseong Guide: Daehan Dawon Tea Plantation, Yulpo Seawater and Green Tea Center, Beolgyo's Taebaek Mountain Range Literature Museum, Boseong Yeogwan, Jeamsan and Daewonsa, What Closes in Winter and How to Get Back Before the Last Bus, Winter Hours (Checked December 2026)](https://mgself414.github.io/keychingu-content-deploy/content/boseong-travel-map.en.html): Boseong Guide (official pages checked 2026-12-23) — Daehan Dawon winter hours 09:00~17:00, no entry after 17:00, adult 4,000 won (Daehan Daw (Korean: https://mgself414.github.io/keychingu-content-deploy/content/boseong-travel-map.html)
 - [Wando Guide: Wando Tower, Jang Bogo Memorial Hall, Wando Arboretum, Sinji Myeongsasimni Beach, the Marine Healing Center, Cheongsando and Bogildo, What Is Open in Winter and How to Get Back Before the Last Ferry and Last Bus, Winter Hours (Checked December 2026)](https://mgself414.github.io/keychingu-content-deploy/content/wando-travel-map.en.html): Wando Guide (official pages checked 2026-12-23) — Wando Tower winter hours 09:00~21:00, open all year, adults 2,000 won (Wando County Touris (Korean: https://mgself414.github.io/keychingu-content-deploy/content/wando-travel-map.html)
 - [Jindo Guide: Unrimsanbang, Jindo Tower, Myeongnyang Marine Cable Car, Sebang Sunset, Boats from Jindo Port to Jodo and Gwanmaedo, What Is Open in Winter and How to Get Back Before the Last Ferry and Last Bus, Winter Hours (Checked December 2026)](https://mgself414.github.io/keychingu-content-deploy/content/jindo-travel-map.en.html): Jindo Guide (official pages checked 2026-12-23) — Unrimsanbang winter hours 09:00~17:00, closed Mondays, adults 2,000 won (Jindo County Offi (Korean: https://mgself414.github.io/keychingu-content-deploy/content/jindo-travel-map.html)
@@ -173,7 +172,8 @@
 - [Korea Emergency and Safety Guide: Where to Turn in a Hurry — 112, 119 and 1330, Finding ER and Pharmacies, Lost Items, Disaster Alerts](https://mgself414.github.io/keychingu-content-deploy/content/korea-emergency-map.en.html): Who to call and where to go in an emergency, in five parts: police 112, fire and ambulance 119 (1339 is for infectious diseases), the 1330 t (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-emergency-map.html)
 - [Korea Entry, Customs & Tax Refund Checklist: Before Departure, On Arrival and Before Leaving, Settled by the Numbers](https://mgself414.github.io/keychingu-content-deploy/content/korea-practical-map.en.html): K-ETA exemption through 2027-12-31 (KRW 10,000), e-Arrival 3 days before arrival, 42 automated-clearance countries, USD 800 duty-free allowa (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-practical-map.html)
 - [Seoul Department Store, Mall & Outlet Guide — 12 Places incl. Lotte Main Store, Shinsegae Main Store, The Hyundai Seoul and Starfield COEX Mall](https://mgself414.github.io/keychingu-content-deploy/content/seoul-shopping-mall-map.en.html): Official values checked Oct 21, 2026: Lotte and Shinsegae main stores 10:30–20:00, closed one day a month (dates posted on official pages) · (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-shopping-mall-map.html)
-  - ... and 83 more
+- [Seoul Night Guide: Jazz, Cocktail Bars, Lounges, Pocha and Clubs in Five Lanes, With Hours, Age Rules and Taxi Fares Checked](https://mgself414.github.io/keychingu-content-deploy/content/seoul-nightlife-map.en.html): All That Jazz 18:00~24:00 with KRW 5,000 drinks and no cover Mon-Thu, Charles H. No. 7 in Asia's 50 Best Bars 2022, Glam Lounge until 03:00, (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-nightlife-map.html)
+  - ... and 82 more
 
 ## F (72)
 
@@ -292,7 +292,7 @@
 
 ## Metadata
 
-- **Coverage**: 1058 curated guides as of 2026-12-23
+- **Coverage**: 1056 curated guides as of 2026-12-23
 - **Languages**: KR (full), EN (full), CN (full), JP (full)
 - **Update frequency**: Weekly
 - **Data sources**: Korea Tourism Organization (VisitKorea), Seoul Tourism Foundation (Visit Seoul), Cultural Heritage Administration, UNESCO World Heritage, Korea Open Government License (KOGL), Naver Maps, Reddit r/koreatravel + user curation
