@@ -8380,8 +8380,8 @@
   {
     "id": "428",
     "slug": "jindo-travel-map",
-    "title_kr": "진도 여행 가이드 (Jindo Travel Map) — 외국인 관광객 진도 신비의 바닷길·진돗개 11곳",
-    "title_en": "Jindo Travel Map: Jindo Travel Guide for Foreign Visitors — 11 Picks",
+    "title_kr": "진도 가이드 — 운림산방·진도타워·명량해상케이블카·세방낙조·진도항 조도·관매도 배, 겨울에 여는 곳과 막배·막차 전에 돌아오는 법, 겨울 운영시간 (2026년 12월 확인)",
+    "title_en": "Jindo Guide: Unrimsanbang, Jindo Tower, Myeongnyang Marine Cable Car, Sebang Sunset, Boats from Jindo Port to Jodo and Gwanmaedo, What Is Open in Winter and How to Get Back Before the Last Ferry and Last Bus, Winter Hours (Checked December 2026)",
     "category": "B",
     "tags": [
       "foreigner",
@@ -8389,17 +8389,17 @@
       "jeolla",
       "meta-city"
     ],
-    "summary_kr": "갈라지는 신비의 바닷길, 진돗개 테마파크, 진도아리랑, 운림산방, 명량대첩 현장까지 진도 11곳을 담고 바닷길이 열리는 시기에 맞춘 1박 2일 일정을 안내한다.",
-    "summary_en": "Eleven Jindo picks: the parting Mystery Sea Road, the Jindo dog theme park, Jindo Arirang, Unlim Sanbang and the Myeongnyang Battle site, with a two-day plan timed to when the sea path opens.",
+    "summary_kr": "진도 가이드(2026-12-23 공식 페이지 확인) — 운림산방 겨울 09:00~17:00·월요일 휴관·어른 2,000원(진도군청 2025-02 공지·진도군 관광) · 진도타워 겨울 09:00~17:00·매표 16:30까지·1,000원(TourAPI) · 세방낙조 전망대·해상스카이워크 2026년 10월~2028년 5월 공사로 이용 제한, 대체 전망대는 급치산(진도군청) · 진도토요민속여행 2026-12-26이 올해 마지막, 1~2월 휴연(진도군 관광) · 진도항→조도(창유) 배 겨울 하루 7항차·40분·막배 진도항 17:00, 창유 16:50(진도군 관광·KSA 여객선 예매) · 관매도 출발 막배 16:20(진도군 관광) · 서울 센트럴시티→진도 고속버스 하루 4편, 서울행 막차 15:30(코버스, 2026-12-26·12-29·2027-01-02 출발편 조회) · 진도→광주 막차 18:50, 진도→목포 막차 19:30(티머니 시외버스, 2026-12-29 출발편 조회)",
+    "summary_en": "Jindo Guide (official pages checked 2026-12-23) — Unrimsanbang winter hours 09:00~17:00, closed Mondays, adults 2,000 won (Jindo County Office notice of 2025-02 and Jindo County Tourism) · Jindo Tower winter hours 09:00~17:00, ticket sales until 16:30, 1,000 won (TourAPI) · Sebang Sunset Observatory and marine skywalk restricted for construction from October 2026 to May 2028, alternative observatory is Geupchisan (Jindo County Office) · the 2026-12-26 Jindo Saturday Folk Performance is the last of this year, on winter break January~February (Jindo County Tourism) · boats Jindo Port→Jodo (Changyu) 7 sailings a day in winter, 40 minutes, last ferry from Jindo Port 17:00, from Changyu 16:50 (Jindo County Tourism and KSA ferry booking) · last ferry from Gwanmaedo 16:20 (Jindo County Tourism) · express bus Central City in Seoul→Jindo 4 runs a day, last bus to Seoul 15:30 (KOBUS, searched for departures on 2026-12-26, 12-29 and 2027-01-02) · last bus Jindo→Gwangju 18:50, last bus Jindo→Mokpo 19:30 (T-money Intercity Bus, searched for departures on 2026-12-29)",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
     "jp_available": true,
     "date_published": "2026-05-26",
-    "title_ja": "珍島旅行ガイド (Jindo Travel Map) — 外国人観光客向け珍島の神秘の海割れ・珍島犬 11か所",
-    "title_zh": "珍岛旅行指南 (Jindo Travel Map) — 外国游客珍岛神秘海路·珍岛犬 11处",
-    "summary_ja": "海が割れる神秘の海道、珍島犬テーマパーク、珍島アリラン、雲林山房、鳴梁大捷の地など珍島11か所を紹介。海道が開く時期に合わせた1泊2日の行程も掲載します。",
-    "summary_zh": "整理珍岛11处：神秘海路、珍岛犬主题公园、珍岛阿里郎、云林山房和鸣梁大捷遗址，附配合海路开放时间的2天1夜行程。"
+    "title_ja": "珍島ガイド — 雲林山房・珍島タワー・鳴梁海上ケーブルカー・セバン落照・珍島港の鳥島と観梅島行きの船、冬に開いている所と最終便の船・最終バスまでに戻る方法、冬の営業時間 (2026年12月確認)",
+    "title_zh": "珍岛指南 — 云林山房·珍岛塔·鸣梁海上缆车·Sebang落照·珍岛港鸟岛·观梅岛客船，冬季开放的地方和赶末班船·末班车前返回的方法，冬季营业时间 (2026年12月确认)",
+    "summary_ja": "珍島ガイド(2026-12-23 公式ページ確認) — 雲林山房は冬季09:00~17:00、月曜日休館、大人2,000ウォン(珍島郡庁の2025-02のお知らせ・珍島郡観光) · 珍島タワーは冬季09:00~17:00、券の販売は16:30まで、1,000ウォン(TourAPI) · セバン落照の展望台・海上スカイウォークは2026年10月~2028年5月の工事で利用制限、代わりの展望台はクプチサン(珍島郡庁) · 珍島土曜民俗旅行は2026-12-26が今年の最後で、1~2月は休演(珍島郡観光) · 珍島港→鳥島(チャンユ)の船は冬季1日7便、40分、最終便は珍島港発17:00、チャンユ発16:50(珍島郡観光・KSA旅客船予約) · 観梅島発の最終便は16:20(珍島郡観光) · ソウルのセントラルシティ→珍島の高速バスは1日4便、ソウル行きの最終は15:30(KOBUS、2026-12-26・12-29・2027-01-02出発便を照会) · 珍島→光州の最終は18:50、珍島→木浦の最終は19:30(Tmoney市外バス、2026-12-29出発便を照会)",
+    "summary_zh": "珍岛指南 (2026-12-23 官方页面确认) — 云林山房冬季 09:00~17:00·周一休馆·成人 2,000韩元 (珍岛郡厅 2025-02 公告·珍岛郡观光) · 珍岛塔冬季 09:00~17:00·售票截止 16:30·1,000韩元 (TourAPI) · Sebang落照观景台·海上天空步道 2026年10月~2028年5月因施工限制使用，替代观景台为Geupchisan (珍岛郡厅) · 珍岛周六民俗之旅 2026-12-26 是今年最后一场，1~2月停演 (珍岛郡观光) · 珍岛港→鸟岛Changyu客船冬季每天 7班·40分钟·末班船珍岛港 17:00、Changyu 16:50 (珍岛郡观光·KSA 客轮订票) · 观梅岛出发末班船 16:20 (珍岛郡观光) · 首尔Central City→珍岛高速巴士每天 4班，往首尔末班车 15:30 (KOBUS，查询 2026-12-26·12-29·2027-01-02 出发班次) · 珍岛→光州末班车 18:50，珍岛→木浦末班车 19:30 (T-money 市外巴士，查询 2026-12-29 出发班次)"
   },
   {
     "id": "429",
