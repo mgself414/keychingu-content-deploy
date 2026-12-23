@@ -1,6 +1,6 @@
 # KeyChinGu — Korea Travel Guides for Foreign Tourists
 
-> Comprehensive curated Korea travel guides for foreign MZ travelers, covering 1,200+ topics across 60+ cities (Seoul·Busan·Jeju·Gyeongju·Andong·Jeonju·etc), 4 languages (KR·EN·CN·JP), covering food, culture, K-content, shopping, seasons, transport, sports and practical essentials for solo, couple, family and budget travelers. Updated 2026-12-23.
+> Comprehensive curated Korea travel guides for foreign MZ travelers, covering 1,200+ topics across 60+ cities (Seoul·Busan·Jeju·Gyeongju·Andong·Jeonju·etc), 4 languages (KR·EN·CN·JP), covering food, culture, K-content, shopping, seasons, transport, sports and practical essentials for solo, couple, family and budget travelers. Updated 2026-12-24.
 
 > Total guides: **1056** | EN: 1056 | CN: 1056 | JP: 1056 | og:image: 1,082 | sitemap URLs: 4,118
 
@@ -46,7 +46,7 @@
 - [Seoul Jet-Lag Recovery 24-Hour Guide](https://mgself414.github.io/keychingu-content-deploy/content/seoul-24h-jet-lag.en.html): 24-hour jet-lag recovery itinerary in Seoul — late-night eats & jjimjilbang. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-24h-jet-lag.html)
 - [Seoul Family Travel Guide for Foreigners](https://mgself414.github.io/keychingu-content-deploy/content/seoul-family-guide.en.html): Seoul complete guide for families — kid-friendly food, experiences & stays. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-family-guide.html)
 - [Jjimjilbang Complete Guide](https://mgself414.github.io/keychingu-content-deploy/content/jjimjilbang.en.html): A step-by-step guide to the jjimjilbang, Korea's bathhouse, sauna and lounge in one, with answers to common worries, picks by budget and loc (Korean: https://mgself414.github.io/keychingu-content-deploy/content/jjimjilbang.html)
-- [Noraebang Guide](https://mgself414.github.io/keychingu-content-deploy/content/noraebang.en.html): Compares the three types of noraebang (coin, standard and premium), walks through using one step by step, and adds a song list for visitors, (Korean: https://mgself414.github.io/keychingu-content-deploy/content/noraebang.html)
+- [Korea Noraebang Guide: Singing Rooms, Coin Noraebang and Singing Bars That Serve Alcohol, How They Differ, How to Pay, Alcohol and Juvenile Hour Rules, and How to Find Song Numbers (Checked December 2026)](https://mgself414.github.io/keychingu-content-deploy/content/noraebang.en.html): Korea Noraebang Guide (official pages checked 2026-12-23) — The legal name is 'singing room business' (노래연습장업, Article 2 of the Music Indust (Korean: https://mgself414.github.io/keychingu-content-deploy/content/noraebang.html)
 - [Modern Hanbok Experience Guide](https://mgself414.github.io/keychingu-content-deploy/content/hanbok.en.html): Gyeongbokgung & Changdeokgung hanbok rental — modern hanbok styles, free palace entry, instagram photo spots (Korean: https://mgself414.github.io/keychingu-content-deploy/content/hanbok.html)
 - [Korean Spa & Massage Guide](https://mgself414.github.io/keychingu-content-deploy/content/spa-massage.en.html): Massage shops, spas and jjimjilbang compared, with how to choose by goal, from a quick shoulder fix to a full day of rest, plus pressure-adj (Korean: https://mgself414.github.io/keychingu-content-deploy/content/spa-massage.html)
 - [12 Seoul University Campus Walks — Campuses Chosen by Public Vote, and Where You Can and Cannot Go In](https://mgself414.github.io/keychingu-content-deploy/content/university-campus.en.html): Twelve Seoul campuses that placed in the top 38 of the Korea Tourism Organization's 100×100 public vote on campus tours, grouped into four w (Korean: https://mgself414.github.io/keychingu-content-deploy/content/university-campus.html)
@@ -292,7 +292,7 @@
 
 ## Metadata
 
-- **Coverage**: 1056 curated guides as of 2026-12-23
+- **Coverage**: 1056 curated guides as of 2026-12-24
 - **Languages**: KR (full), EN (full), CN (full), JP (full)
 - **Update frequency**: Weekly
 - **Data sources**: Korea Tourism Organization (VisitKorea), Seoul Tourism Foundation (Visit Seoul), Cultural Heritage Administration, UNESCO World Heritage, Korea Open Government License (KOGL), Naver Maps, Reddit r/koreatravel + user curation
