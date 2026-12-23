@@ -2,10 +2,10 @@
 
 > Comprehensive curated Korea travel guides for foreign MZ travelers, covering 1,200+ topics across 60+ cities (Seoul·Busan·Jeju·Gyeongju·Andong·Jeonju·etc), 4 languages (KR·EN·CN·JP), covering food, culture, K-content, shopping, seasons, transport, sports and practical essentials for solo, couple, family and budget travelers. Updated 2026-12-23.
 
-> Total guides: **1062** | EN: 1062 | CN: 1062 | JP: 1062 | og:image: 1,088 | sitemap URLs: 4,142
+> Total guides: **1058** | EN: 1058 | CN: 1058 | JP: 1058 | og:image: 1,084 | sitemap URLs: 4,126
 
 
-## A (309)
+## A (308)
 
 - [Gangnam Cafe Phase 2 Guide](https://mgself414.github.io/keychingu-content-deploy/content/gangnam-cafe-phase2.en.html): Gangnam Phase 2 cafes — specialty coffee, desserts & atmosphere. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/gangnam-cafe-phase2.html)
 - [Seongsu Pop-Up Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/seongsu.en.html): How to find pop-ups in Seongsu, a district of converted factories, using Instagram, with five-plus-one must-visit spots, a three-hour route, (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seongsu.html)
@@ -37,9 +37,9 @@
 - [SNU Sharosu-gil Guide](https://mgself414.github.io/keychingu-content-deploy/content/snu-sharosu.en.html): Seoul National University and the 1.5 km Sharosu-gil toward Nakseongdae in 12 picks: Korean BBQ, cafes, pubs and campus sites, plus Gwanaksa (Korean: https://mgself414.github.io/keychingu-content-deploy/content/snu-sharosu.html)
 - [Magok Gimpo Airport Guide](https://mgself414.github.io/keychingu-content-deploy/content/magok-gimpo.en.html): Twelve stops from Gimpo Airport transit and duty-free to Seoul Botanic Park, LG Arts Center and Magok's cafes and restaurants. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/magok-gimpo.html)
 - [Walkable Seoul — Walking Guide](https://mgself414.github.io/keychingu-content-deploy/content/walkable-seoul.en.html): Why Seoul is a world-class walkable city — Public Transit (Climate Card) + 24/7 Safety + Urban Nature (Bukhansan·Inwangsan) + Yajang nightli (Korean: https://mgself414.github.io/keychingu-content-deploy/content/walkable-seoul.html)
-  - ... and 279 more
+  - ... and 278 more
 
-## D (185)
+## D (184)
 
 - [Korea 7-Day Complete Guide for Foreigners](https://mgself414.github.io/keychingu-content-deploy/content/seoul-7day-guide.en.html): Optimal 7-day Korea itinerary for first-time foreign visitors. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-7day-guide.html)
 - [K-pop Fan 1-Day Complete Itinerary Guide](https://mgself414.github.io/keychingu-content-deploy/content/kpop-fan-day-tour.en.html): Perfect 1-day K-pop fan itinerary — label districts, shrines & merch shops. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kpop-fan-day-tour.html)
@@ -71,9 +71,9 @@
 - [Korea Theme Park Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/theme-park.en.html): Twelve Korean theme parks, from Lotte World and Everland to Caribbean Bay and Seoul Land, split by city and suburb, plus bus 4105 from Seoul (Korean: https://mgself414.github.io/keychingu-content-deploy/content/theme-park.html)
 - [7 Seoul Animal Cafes — Cats, Dogs, and Sheep, with Entry Fees and Touch Rules](https://mgself414.github.io/keychingu-content-deploy/content/animal-cafe.en.html): Four cat cafes, two dog cafes, and one sheep cafe in Myeongdong, Gangnam, Hongdae, and Hapjeong. Entry fees, whether a drink is included, ho (Korean: https://mgself414.github.io/keychingu-content-deploy/content/animal-cafe.html)
 - [PC Room·Game Room·VR Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/pc-room-game-vr.en.html): Twelve gaming picks for foreign visitors: PC rooms, the LCK LoL Park esports arena, VR experiences and escape room cafes, with hourly prices (Korean: https://mgself414.github.io/keychingu-content-deploy/content/pc-room-game-vr.html)
-  - ... and 155 more
+  - ... and 154 more
 
-## C (158)
+## C (157)
 
 - [Seoul Hongdae Select Shop Guide](https://mgself414.github.io/keychingu-content-deploy/content/hongdae-select-shops.en.html): Eight select shops in Hongdae, Seogyo and Yeonnam: lifestyle brands, vintage lanes, an Olive Young megastore, a K-pop collaboration store an (Korean: https://mgself414.github.io/keychingu-content-deploy/content/hongdae-select-shops.html)
 - [Korean Desserts: Korean Dessert Guide — Bingsu, Tteok, Cakes, Macarons, Traditional Sweets](https://mgself414.github.io/keychingu-content-deploy/content/korea-dessert-meta.en.html): All Korean dessert categories — bingsu, tteok, cakes & traditional sweets. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-dessert-meta.html)
@@ -105,7 +105,7 @@
 - [Gangnam Bar Guide](https://mgself414.github.io/keychingu-content-deploy/content/gangnam-bar.en.html): Gangnam bars on official values checked Oct 8, 2026: the old eight venues had no own pages (one may not exist) and are dropped; four picks i (Korean: https://mgself414.github.io/keychingu-content-deploy/content/gangnam-bar.html)
 - [Seoul Jongno Brunch Guide](https://mgself414.github.io/keychingu-content-deploy/content/jongno-brunch.en.html): Eight Jongno brunch places grouped as hanok brunch, modern brunch, bagel and American-style, and photo spots, with weekend wait times, cash  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/jongno-brunch.html)
 - [Seoul Hongdae Brunch Guide](https://mgself414.github.io/keychingu-content-deploy/content/hongdae-brunch.en.html): Twelve brunch spots in Hongdae, Yeonnam, Hapjeong and Mangwon: Yeonnam, modern Hapjeong cafes, pancakes and bagels, Mangwon neighborhood pla (Korean: https://mgself414.github.io/keychingu-content-deploy/content/hongdae-brunch.html)
-  - ... and 128 more
+  - ... and 127 more
 
 ## H (145)
 
@@ -209,14 +209,13 @@
 - [Gwangjang Market (광장시장) Full Guide for Foreigners](https://mgself414.github.io/keychingu-content-deploy/content/gwangjang-food.en.html): Eight Gwangjang Market food stops compared, from three mung bean pancake stalls to mayak gimbap, beef tartare, hotteok and night stalls, plu (Korean: https://mgself414.github.io/keychingu-content-deploy/content/gwangjang-food.html)
   - ... and 42 more
 
-## G (40)
+## G (39)
 
 - [K-Drama Filming Spots Tour](https://mgself414.github.io/keychingu-content-deploy/content/kdrama.en.html): Filming locations by drama, with addresses, directions and photo tips for recreating scenes, plus visiting etiquette and where to buy drama  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kdrama.html)
 - [K-POP Fan Ultimate Guide](https://mgself414.github.io/keychingu-content-deploy/content/kpop-fan.en.html): A K-POP fan guide: the big four agency buildings including HYBE, official and fan shop merchandise, fan signings and music shows, K-POP cafe (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kpop-fan.html)
 - [K-pop Fan Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/kpop-fan-full.en.html): Seoul spots for K-pop fans: agency buildings of HYBE, YG and JYP, goods shops, collab cafes and four restaurants idols have recommended, wit (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kpop-fan-full.html)
 - [K-drama Filming Spots](https://mgself414.github.io/keychingu-content-deploy/content/kdrama-spots-full.en.html): Twelve K-drama filming locations grouped as youth romance, Korean nostalgia, fantasy and upscale, and young-adult stories, from Itaewon and  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kdrama-spots-full.html)
 - [Korea Arts Performance Guide](https://mgself414.github.io/keychingu-content-deploy/content/arts-performance.en.html): Korea arts·performance·cinema fan 12-pick — Seoul Arts Center (Hangaram Art Museum complex) + LG Arts Center Magok 2022 + Sejong Center + Da (Korean: https://mgself414.github.io/keychingu-content-deploy/content/arts-performance.html)
-- [Korea Baseball KBO Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/korea-baseball.en.html): KBO ballparks in Seoul, the capital area and other cities, including Jamsil, Gocheok, Incheon and Sajik, covering cheering culture, chicken  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-baseball.html)
 - [Busan International Film Festival and Centum City·Old Downtown — 7 Spots: Busan Cinema Center, Spa Land, Art Museum, Movie Museum, Hours and Fares](https://mgself414.github.io/keychingu-content-deploy/content/busan-biff.en.html): The basics of the Busan International Film Festival (1st edition in 1996, 31st edition 2026-10-06 to 15, regular screenings 10,000 won, seat (Korean: https://mgself414.github.io/keychingu-content-deploy/content/busan-biff.html)
 - [Watching a Lotte Giants Game at Sajik Baseball Stadium in Busan — Busan Metro Line 3 Sajik Station Exit 1, and General Sale Opens at 2 p.m., Two Weeks Before the Series: How to Buy Tickets, On-Site Sales, Carry-In Rules and the Reconstruction Plan, Plus Basketball at Sajik Indoor Gymnasium in Winter](https://mgself414.github.io/keychingu-content-deploy/content/busan-sajik.en.html): For travelers who want to watch a Lotte Giants game at Sajik Baseball Stadium in Busan: Metro Line 3 Sajik Station Exit 1, member booking an (Korean: https://mgself414.github.io/keychingu-content-deploy/content/busan-sajik.html)
 - [BTS Fan Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/bts-fan.en.html): Eleven places for BTS fans: the HYBE building exterior, BT21 stores, Banpo Hangang Park and members' hometowns Busan, Daegu and Gwangju, wit (Korean: https://mgself414.github.io/keychingu-content-deploy/content/bts-fan.html)
@@ -241,7 +240,8 @@
 - [Korea Musical Theater Guide: Daehangno (Daehangno Arts Theater, Daehangno Free Theater, Daehangno TOM), Blue Square, Charlotte Theater, Sejong Center, Chungmu Arts Center, Seoul Arts Center, and the Daegu International Musical Festival](https://mgself414.github.io/keychingu-content-deploy/content/musical-ai-subtitle-deep.en.html): Seat counts, closed days and parking fees of 3 Daehangno theaters and 5 large Seoul venues, plus the 2026 Daegu International Musical Festiv (Korean: https://mgself414.github.io/keychingu-content-deploy/content/musical-ai-subtitle-deep.html)
 - [Korea's Film Festival Calendar: 7 Festivals Worth Visiting as a Foreigner, with 2026 Official Dates and How to Go](https://mgself414.github.io/keychingu-content-deploy/content/film-festival-sub-deep.en.html): Korea's film-festival calendar 2026 (official dates checked Oct 7) — Jeonju JIFF Apr 29–May 8, Bucheon BIFAN Jul 2–12, Seoul International W (Korean: https://mgself414.github.io/keychingu-content-deploy/content/film-festival-sub-deep.html)
 - [7 Seoul Clubs — 4 Techno and House in Itaewon, 2 Hip-hop and Live in Hongdae, 1 EDM in Cheongdam](https://mgself414.github.io/keychingu-content-deploy/content/k-club-edm-cluster.en.html): 4 techno and house clubs in Itaewon (Cakeshop, Volnost, FAUST, Soap Seoul), NB2 and Club FF near Sangsu Station, and LION SUPER CLUB in Cheo (Korean: https://mgself414.github.io/keychingu-content-deploy/content/k-club-edm-cluster.html)
-  - ... and 10 more
+- [7 Seoul Rooftop Bars — Namsan Views in Hoehyeon and Haebangchon, 15th-Floor Rooftops in Hannam and Hongdae, Seongsu, and a 17th-Floor Rooftop in Gangnam](https://mgself414.github.io/keychingu-content-deploy/content/k-rooftop-bar-cluster.en.html): 7 rooftop bars in Hoehyeon and Haebangchon (Namsan views), Hannam, Hongdae, Sangsu, Seongsu, and Gangnam. Only places open on Kakao Map with (Korean: https://mgself414.github.io/keychingu-content-deploy/content/k-rooftop-bar-cluster.html)
+  - ... and 9 more
 
 ## E (29)
 
@@ -292,7 +292,7 @@
 
 ## Metadata
 
-- **Coverage**: 1062 curated guides as of 2026-12-23
+- **Coverage**: 1058 curated guides as of 2026-12-23
 - **Languages**: KR (full), EN (full), CN (full), JP (full)
 - **Update frequency**: Weekly
 - **Data sources**: Korea Tourism Organization (VisitKorea), Seoul Tourism Foundation (Visit Seoul), Cultural Heritage Administration, UNESCO World Heritage, Korea Open Government License (KOGL), Naver Maps, Reddit r/koreatravel + user curation

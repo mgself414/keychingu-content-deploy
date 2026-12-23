@@ -4590,37 +4590,6 @@
     "summary_zh": "一张T-money卡从头到尾——购买（旅行卡4,000韩元·WOWPASS结合型6,000韩元，卡片费用不退）、充值（现金，每次1,000~90,000韩元·余额最高50万韩元，银行卡充值仅限友利银行发行的卡）、刷卡规则（上车、下车都要刷，换乘30分钟·夜间60分钟·最多4次，漏刷下车会多收基本票价）、使用范围（全国地铁·公交·高速巴士·出租车·便利店·咖啡店，市外巴士不可用）、余额查询、退款（手续费500韩元，便利店限额GS25未满2万韩元·7-Eleven 2万韩元以下·CU和Emart24 3万韩元以下，超过5万韩元去Tmoney Town）、挂失（未事先登记则不返还余额）·客服中心1644-0088——选卡、售票机、乘公交请看专门篇目的链接。"
   },
   {
-    "id": "240",
-    "slug": "korea-baseball",
-    "title_kr": "한국 야구 풀가이드",
-    "title_en": "Korea Baseball KBO Full Guide",
-    "category": "G",
-    "tags": [
-      "foreigner",
-      "baseball",
-      "kbo",
-      "jamsil",
-      "lg",
-      "doosan",
-      "kt",
-      "lotte",
-      "samsung",
-      "kia"
-    ],
-    "summary_kr": "잠실, 고척, 인천, 수원, 대전, 광주, 대구, 창원, 사직 등 KBO 야구장을 서울·수도권·지방별로 소개하고, 응원 문화와 치맥, 외국인 티켓 예매 방법을 담았다.",
-    "summary_en": "KBO ballparks in Seoul, the capital area and other cities, including Jamsil, Gocheok, Incheon and Sajik, covering cheering culture, chicken and beer, and how to buy tickets.",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "image": "assets/og/korea-baseball.jpg",
-    "date_published": "2026-05-19",
-    "title_ja": "韓国野球完全ガイド",
-    "title_zh": "韩国棒球完全指南",
-    "summary_ja": "蚕室、高尺、仁川、水原、大田、光州、大邱、昌原、社稷など、KBOの球場をソウル・首都圏・地方別に紹介し、応援文化、チメク、チケットの買い方も解説します。",
-    "summary_zh": "按首尔、首都圈和外地介绍KBO棒球场，包括蚕室、高尺、仁川、社稷等，并讲解应援文化、炸鸡啤酒和购票方法。"
-  },
-  {
     "id": "242",
     "slug": "medical-tourism",
     "title_kr": "한국 의료 관광 풀가이드",
@@ -5585,30 +5554,6 @@
     "title_zh": "首尔瑜伽普拉提冥想",
     "summary_ja": "ソウルヨガ・ピラティス・瞑想12選：YogaTribe（梨泰院）、YogaJang（漢南）、梨泰院・漢南の外国人向けヨガ、ピラティスG・M（江南）、瞑想（テンプルステイ：津寛寺・奉恩寺）、ホットヨガ。",
     "summary_zh": "首尔瑜伽、普拉提、冥想12选：YogaTribe（梨泰院）、YogaJang（汉南洞）、梨泰院、汉南洞外国人友好瑜伽、普拉提G·M（江南）、冥想（寺庙寄宿：津宽寺、奉恩寺）、热瑜伽。"
-  },
-  {
-    "id": "291",
-    "slug": "vegan",
-    "title_kr": "서울 채식 비건 풀가이드",
-    "title_en": "Seoul Vegan Full Guide",
-    "category": "C",
-    "tags": [
-      "foreigner",
-      "vegan",
-      "temple-food",
-      "jinkwansa"
-    ],
-    "summary_kr": "서울 채식·비건 12선 — 사찰음식 진관사·산촌·발우공양(인사동)·The Bread Blue(한남)·Plant(이태원)·러빙헛·Veg-able·Soulful Life·외국인 친화 비건 카페·다이소·올리브영 비건",
-    "summary_en": "Seoul Vegan 12-pick — Temple food Jinkwansa (Korea's #1 since 1018) + Sancheon + Balwoo Gongyang (Insadong) + The Bread Blue (Hannam, vegan bakery) + Plant Itaewon (foreigner #1 vegan) + Loving Hut (Gangnam/Jongno, Korea's #1 vegan chain) + Veg-able (Hannam) + Soulful Life (Itaewon) + Foreigner vegan cafes + Daiso/Olive Young vegan + Foreign Mart vegan",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-20",
-    "title_ja": "ソウル ベジタリアン・ヴィーガン フルガイド",
-    "title_zh": "首尔素食纯素攻略",
-    "summary_ja": "ソウル菜食・ヴィーガン12選 — 寺院料理 眞觀寺・山村・鉢盂供養(仁寺洞)・The Bread Blue(漢南)・Plant(梨泰院)・Loving Hut・Veg-able・Soulful Life・外国人フレンドリーなヴィーガンカフェ・ダイソー・オリーブヤングのヴィーガン商品",
-    "summary_zh": "首尔素食/纯素精选12处，包括寺庙素食（津宽寺、山村、钵盂供养）、The Bread Blue、Plant、Loving Hut等纯素餐厅，以及外国人友好纯素咖啡馆、大创和欧利芙洋的纯素产品。"
   },
   {
     "id": "292",
@@ -7477,32 +7422,6 @@
     "title_zh": "首尔咖啡馆街步行7处 — 圣水·延南·益善洞·安国·望远·汉南·文来，从地铁出口到17家街区咖啡馆",
     "summary_ja": "ソンス、ヨンナム、イクソンドン、アングク・サムチョン、マンウォン、ハンナム、ムンネの7つの街を歩く案内。街ごとに降りる駅と出口、歩く範囲、混む時間を書き、VisitSeoul・VisitKoreaの掲載やKorea JoongAng Dailyの記事に出たカフェ17軒を付けました。Onion・Dongbaek Yanggwajeom・Blue Bottle Samcheong・Anthracite・Passion 5・Rust Bakeryなど、カフェごとにカカオマップに登録された住所・営業時間・休みの日・料金とビーガンミルクの案内。",
     "summary_zh": "步行圣水、延南、益善洞、安国·三清、望远、汉南、文来七个街区的指南。每个街区都写了下车的站和出口、步行范围、人多的时段，并配上VisitSeoul·VisitKorea收录或出现在Korea JoongAng Daily报道里的17家咖啡馆。每家咖啡馆都有Kakao地图登记的地址·营业时间·休息日·价格和纯素牛奶提示，包括Onion·Dongbaek Yanggwajeom·Blue Bottle Samcheong·Anthracite·Passion 5·Rust Bakery等。"
-  },
-  {
-    "id": "383",
-    "slug": "jeju-travel-map",
-    "title_kr": "제주 여행 가이드 (Jeju Travel Map) — 외국인 관광객 제주 12곳",
-    "title_en": "Jeju Travel Map: Jeju Travel Guide for Foreign Visitors — 12 Picks",
-    "category": "A",
-    "tags": [
-      "foreigner",
-      "jeju",
-      "unesco",
-      "hallasan",
-      "non-seoul",
-      "meta-category"
-    ],
-    "summary_kr": "유네스코 지정을 세 가지 받은 섬에서 한라산, 올레길 도보 여행, 해녀 체험, 흑돼지와 동문시장 회, 우도·비양도까지 제주 12곳을 3박 4일로 정리했다.",
-    "summary_en": "Twelve Jeju picks on an island with three UNESCO designations: Hallasan, Olle walking trails, haenyeo diver experiences, black pork, Dongmun Market seafood, and Udo and Biyangdo, in a four-day plan.",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-25",
-    "title_ja": "済州旅行ガイド (Jeju Travel Map) — 外国人観光客向け済州 12か所",
-    "title_zh": "济州旅行指南 (Jeju Travel Map) — 外国游客济州 12处",
-    "summary_ja": "ユネスコの3つの指定を受けた済州の12か所。漢拏山、オルレ道、海女体験、黒豚、東門市場の海鮮、牛島・飛揚島までを3泊4日の行程で紹介します。",
-    "summary_zh": "在拥有三项联合国教科文组织认定的济州岛，整理汉拿山、偶来小径、海女体验、黑猪肉、东门市场海鲜以及牛岛、飞扬岛等12处，附3晚4天行程。"
   },
   {
     "id": "384",
@@ -14662,32 +14581,6 @@
     "title_zh": "韩国新年日出指南 — 江陵正东津·Anmok迎日公园，浦项虎尾串迎日广场，蔚山艮绝串，盈德迎日公园，济州城山日出峰",
     "summary_ja": "正東津、アンモク日の出公園、虎尾串日の出広場、艮絶串、盈徳日の出公園、城山日出峰の開く時間と休みを、韓国観光公社の観光情報(TourAPI)に登録された値でまとめたガイドです。2026-27年の行事は艮絶串と江陵が登録済みで、ほかはまだ登録されていません。",
     "summary_zh": "汇集韩国新年看日出的地方: 江陵正东津·Anmok迎日公园、浦项虎尾串迎日广场、蔚山艮绝串、盈德迎日公园、济州城山日出峰。已对照韩国观光公社旅游信息，整理开放时间、休息日与艮绝串·江陵的2026-27年迎日活动(其余尚未登记)。"
-  },
-  {
-    "id": "751",
-    "slug": "korea-kimjang-winter",
-    "title_kr": "한국 김장 김치 체험 겨울 12선",
-    "title_en": "Korea Kimjang Kimchi Experience Top 12",
-    "category": "D",
-    "tags": [
-      "foreign-tourist",
-      "winter",
-      "kimchi",
-      "unesco",
-      "jeonju",
-      "sub-deep"
-    ],
-    "summary_kr": "김장 체험 12선·UNESCO·인사동·전주·서울김장체험관·외국인 EN cooking",
-    "summary_en": "Kimjang Kimchi UNESCO Top 12·Insadong/Jeonju/Seoul Kimjang Center/EN Cooking",
-    "en_available": true,
-    "cn_available": true,
-    "jp_available": true,
-    "instagram_posted": false,
-    "date_published": "2026-06-05",
-    "title_ja": "冬のキムジャン体験12選",
-    "title_zh": "韩国冬季腌泡菜体验12选",
-    "summary_ja": "ユネスコ登録のキムジャン体験12選。仁寺洞、全州、ソウルキムジャン体験館などで外国人向け英語クッキングも楽しめます。",
-    "summary_zh": "探索12个泡菜制作体验地，包括仁寺洞、全州和首尔泡菜文化体验馆，提供外国人英语烹饪课程。泡菜制作已被列入联合国教科文组织名录。"
   },
   {
     "id": "753",
