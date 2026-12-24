@@ -2,10 +2,10 @@
 
 > Comprehensive curated Korea travel guides for foreign MZ travelers, covering 1,200+ topics across 60+ cities (Seoul·Busan·Jeju·Gyeongju·Andong·Jeonju·etc), 4 languages (KR·EN·CN·JP), covering food, culture, K-content, shopping, seasons, transport, sports and practical essentials for solo, couple, family and budget travelers. Updated 2026-12-25.
 
-> Total guides: **1052** | EN: 1052 | CN: 1052 | JP: 1052 | og:image: 1,078 | sitemap URLs: 4,102
+> Total guides: **1051** | EN: 1051 | CN: 1051 | JP: 1051 | og:image: 1,078 | sitemap URLs: 4,098
 
 
-## A (308)
+## A (307)
 
 - [Gangnam Cafe Phase 2 Guide](https://mgself414.github.io/keychingu-content-deploy/content/gangnam-cafe-phase2.en.html): Gangnam Phase 2 cafes — specialty coffee, desserts & atmosphere. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/gangnam-cafe-phase2.html)
 - [Seongsu Pop-Up Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/seongsu.en.html): How to find pop-ups in Seongsu, a district of converted factories, using Instagram, with five-plus-one must-visit spots, a three-hour route, (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seongsu.html)
@@ -17,7 +17,7 @@
 - [Incheon Airport Arrival & City Transfer Complete Guide](https://mgself414.github.io/keychingu-content-deploy/content/incheon-airport.en.html): Incheon Airport arrival: Terminals 1 and 2, currency exchange, four ways into the city (AREX Express, AREX all-stop, airport bus, Kakao T ta (Korean: https://mgself414.github.io/keychingu-content-deploy/content/incheon-airport.html)
 - [Fall Foliage TOP 8 Spots + Season-by-Season Foliage Calendar](https://mgself414.github.io/keychingu-content-deploy/content/autumn-foliage.en.html): Eight autumn foliage spots, from Changdeokgung's rear garden, Namsan and Bukhansan to Seoraksan, Naejangsan and Nami Island, with a calendar (Korean: https://mgself414.github.io/keychingu-content-deploy/content/autumn-foliage.html)
 - [Seoul Makgeolli (막걸리) & Traditional Liquor Intro](https://mgself414.github.io/keychingu-content-deploy/content/seoul-makgeolli.en.html): Learn how makgeolli, yakju, cheongju and soju differ in strength, then taste them at eight Seoul venues: brewery tasting rooms, a traditiona (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-makgeolli.html)
-- [Seoul Yajang (야장) Culture Top 10](https://mgself414.github.io/keychingu-content-deploy/content/seoul-yajang.en.html): Seoul outdoor-seating (yajang) on official values checked Oct 8, 2026: the old ten restaurants had no own pages and are dropped; three liste (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-yajang.html)
+- [How to Choose a Yajang (야장) in Seoul: Start with the Outdoor-Seating Streets the District Manages, Go Indoors If It Is Cold, with 3 Streets, 9 Places, Winter Seats and Korean to Show (Checked December 2026)](https://mgself414.github.io/keychingu-content-deploy/content/seoul-yajang.en.html): How to choose a yajang (outdoor seat at a Seoul eatery): two Jongno 3-ga lanes designated by the district (18:00 to 04:00 the next day), why (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-yajang.html)
 - [Seoul Gangnam Western Food Guide](https://mgself414.github.io/keychingu-content-deploy/content/gangnam-western.en.html): Twelve Gangnam Western restaurants grouped as wine-pairing dining, modern dining, steak and grill, and casual brunch, with advice on linking (Korean: https://mgself414.github.io/keychingu-content-deploy/content/gangnam-western.html)
 - [Seoul Itaewon Restaurant Guide](https://mgself414.github.io/keychingu-content-deploy/content/itaewon-restaurant.en.html): Twelve restaurants in Itaewon, Hannam and Sinyongsan: global cuisine, modern dining, grill and steak, and views. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/itaewon-restaurant.html)
 - [Seoul Yeonhui-dong Guide](https://mgself414.github.io/keychingu-content-deploy/content/yeonhui.en.html): Twelve bookshop, shop, cafe and restaurant picks in quiet Yeonhui-dong, plus five sights such as a ridge trail. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/yeonhui.html)
@@ -37,7 +37,7 @@
 - [SNU Sharosu-gil Guide](https://mgself414.github.io/keychingu-content-deploy/content/snu-sharosu.en.html): Seoul National University and the 1.5 km Sharosu-gil toward Nakseongdae in 12 picks: Korean BBQ, cafes, pubs and campus sites, plus Gwanaksa (Korean: https://mgself414.github.io/keychingu-content-deploy/content/snu-sharosu.html)
 - [Magok Gimpo Airport Guide](https://mgself414.github.io/keychingu-content-deploy/content/magok-gimpo.en.html): Twelve stops from Gimpo Airport transit and duty-free to Seoul Botanic Park, LG Arts Center and Magok's cafes and restaurants. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/magok-gimpo.html)
 - [Walkable Seoul — Walking Guide](https://mgself414.github.io/keychingu-content-deploy/content/walkable-seoul.en.html): Why Seoul is a world-class walkable city — Public Transit (Climate Card) + 24/7 Safety + Urban Nature (Bukhansan·Inwangsan) + Yajang nightli (Korean: https://mgself414.github.io/keychingu-content-deploy/content/walkable-seoul.html)
-  - ... and 278 more
+  - ... and 277 more
 
 ## D (181)
 
@@ -292,7 +292,7 @@
 
 ## Metadata
 
-- **Coverage**: 1052 curated guides as of 2026-12-25
+- **Coverage**: 1051 curated guides as of 2026-12-25
 - **Languages**: KR (full), EN (full), CN (full), JP (full)
 - **Update frequency**: Weekly
 - **Data sources**: Korea Tourism Organization (VisitKorea), Seoul Tourism Foundation (Visit Seoul), Cultural Heritage Administration, UNESCO World Heritage, Korea Open Government License (KOGL), Naver Maps, Reddit r/koreatravel + user curation

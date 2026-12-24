@@ -4,7 +4,7 @@
 <script>
 // 내린 편의 옛 주소 → 대체 편 (언어 접미 유지)
 (function() {
-  var moved = {"korea-theme-park-map": "theme-park", "noraebang-coin": "noraebang", "fall-festivals": "korea-festivals"};
+  var moved = {"korea-theme-park-map": "theme-park", "noraebang-coin": "noraebang", "fall-festivals": "korea-festivals", "seoul-yajang-restaurants": "seoul-yajang"};
   var m = location.pathname.match(/^(.*\/content\/)([^\/.]+)((?:\.(?:en|zh|ja))?\.html)$/);
   if (m && Object.prototype.hasOwnProperty.call(moved, m[2])) location.replace(m[1] + moved[m[2]] + m[3]);
 })();
