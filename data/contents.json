@@ -23910,8 +23910,8 @@
   {
     "id": "1325",
     "slug": "busan-transit-guide",
-    "title_kr": "부산 대중교통 문법 — 두 개의 선만 읽으면 되는 도시",
-    "title_en": "Busan Transit Grammar — A City You Can Read with Just Two Lines",
+    "title_kr": "부산 지하철·버스 타는 법 — 교통카드, 1회권, 버스 QR, 1일권 가운데 먼저 고르고, 공항·부산역에서 가는 길과 막차를 본다 (2026년 12월 확인)",
+    "title_en": "How to Ride Busan's Metro and Buses: First Choose Between a Transit Card, a Single-Ride Ticket, Bus QR and a 1-Day Pass, Then Check the Way from the Airport and Busan Station and the Last Trains (Checked December 2026)",
     "category": "H",
     "tags": [
       "foreign-tourist",
@@ -23925,17 +23925,17 @@
       "practical",
       "workflow"
     ],
-    "summary_kr": "남북 1호선 + 해안 2호선이면 관광 동선의 90%. 공항철도 없는 김해공항 진입법, 교통카드 문법, 해변열차(블루라인파크), 산복도로 버스까지 — 부산에서 이동으로 당황하지 않는 실전 가이드.",
-    "summary_en": "Line 1 north-south plus Line 2 along the coast covers 90% of sightseeing. How to get in from Gimhae Airport (no airport express), transit card grammar, the Blueline beach train, and hillside buses — move around Busan without panic.",
+    "summary_kr": "부산 지하철·버스를 교통카드, 1회권, 버스 QR, 1일권 가운데 골라 타는 법. 2027년 1월 1일부터 시내버스 146개 노선은 현금을 받지 않는다. 갈아타기 할인, 공항에서 해운대·서면 가는 길, 역별 막차, 짐 기준, 보여 줄 한국어(2026-12-25 확인) — 2027년 1월 1일부터 부산 시내버스 146개 노선은 현금을 받지 않는다(부산시) · 교통카드로 내면 도시철도 1,600원부터, 일반버스 1,550원이고 30분 안에 2번까지 갈아탈 수 있다 · 버스 QR은 1인 1,700원이고 환승 할인이 없다 · 도시철도 1일권은 6,000원이고 버스에서는 쓸 수 없다 · 2026년 12월 31일 첫차부터 양산선이 다니고 2호선의 끝은 양산중앙역이 된다(부산교통공사) · 공항에서 해운대까지 도시철도로 가려면 늦어도 밤 11시 20분에는 경전철을 탄다(편집자 권장)",
+    "summary_en": "How to ride Busan's metro and buses with a transit card, single-ride ticket, bus QR or 1-day pass. From January 1, 2027, 146 city bus routes stop taking cash. Transfer discounts, getting from the airport to Haeundae and Seomyeon, last trains by station, luggage limits and Korean to show (checked 2026-12-25) — From January 1, 2027, 146 Busan city bus routes do not accept cash (Busan Metropolitan City) · paying by transit card, fares start at 1,600 won on the metro (dosi cheoldo, 도시철도) and are 1,550 won on a regular bus, and you can transfer up to 2 times within 30 minutes · bus QR is 1,700 won per person with no transfer discount · the metro 1-day pass is 6,000 won and cannot be used on buses · from the first train on December 31, 2026 the Yangsan Line (양산선) runs and Line 2 ends at Yangsan Jungang Station (양산중앙역) (Busan Transportation Corporation) · to get from the airport to Haeundae (해운대) by rail, board the Busan–Gimhae Light Rail (BGL) by 11:20 p.m. at the latest (editor's suggestion)",
     "date_published": "2026-08-23",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
     "instagram_posted": false,
-    "title_ja": "釜山交通の文法 — 二本の線だけ読めばいい街",
-    "title_zh": "釜山大众交通语法 — 只需读懂两条线的城市",
-    "summary_ja": "釜山の地下鉄路線図はソウルよりずっとシンプルだ——**南北に走る1号線、海岸をなぞる2号線**、この二本の線が観光動線の90%をカバーする。問題は最初の関門:金海空港には空港鉄道がない。軽電鉄の乗り換え一つで解ける空港アクセスから、交通でありながら観光でもある海辺列車、サンボクドロ のバス文法まで——釜山で移動に戸惑わないコツ。",
-    "summary_zh": "釜山地铁线路图远比首尔单纯——**南北纵贯的1号线、沿海岸线运行的2号线**,这两条线覆盖了游客动线的90%。问题出在第一关:金海机场 没有机场铁路。从只需掌握一次轻轨换乘就能解决的机场进城,到本身就是观光项目的海边列车,再到山腰路 一带的公交语法——这是在釜山移动不慌乱的方法。"
+    "title_ja": "釜山の地下鉄・バスの乗り方 — 交通カード・1回券・バスQR・1日券からまず選び、空港・釜山駅からの行き方と終電を確かめる (2026年12月確認)",
+    "title_zh": "釜山地铁和公交车怎么坐 — 先在交通卡、单程票、公交QR、一日券中选一种，再看从机场·釜山站出发的路线和末班车 (2026年12月确认)",
+    "summary_ja": "釜山の地下鉄・バスを、交通カード、1回券、バスQR、1日券から選んで乗る方法。2027年1月1日から市内バス146路線は現金を受け取らない。乗り換え割引、空港から海雲台・西面への行き方、駅ごとの終電、荷物の基準、見せる韓国語(2026-12-25確認) — 2027年1月1日から、釜山の市内バス146路線は現金を受け付けません (釜山市 (부산시)) · 交通カードで払うと都市鉄道は1,600ウォンから、一般バスは1,550ウォンで、30分以内なら2回まで乗り換えられます · バスQRは1人1,700ウォンで、乗り換え割引はありません · 都市鉄道の1日券は6,000ウォンで、バスでは使えません · 2026年12月31日の始発から梁山線 (양산선) が走り、2号線の終点はヤンサンジュンアン駅 (梁山中央駅・양산중앙역) になります (釜山交通公社 (부산교통공사)) · 空港から海雲台 (해운대) まで都市鉄道で行くなら、遅くとも夜11時20分には軽電鉄に乗ります (編集者のおすすめ)",
+    "summary_zh": "釜山地铁和公交车怎么坐：交通卡、单程票、公交QR、一日券怎么选。自2027年1月1日起，146条公交线路不收现金。换乘优惠、从机场去海云台和西面、各站末班车、行李标准与可出示的韩语 (2026-12-25 确认) — 自2027年1月1日起，釜山公交车146条线路不再收现金 (釜山市) · 用交通卡支付，地铁1,600韩元起，普通公交车1,550韩元，30分钟以内最多可换乘2次 · 公交QR每人1,700韩元，没有换乘优惠 · 地铁一日券6,000韩元，公交车上不能使用 · 自2026年12月31日首班车起梁山线开始运行，2号线的终点变为梁山中央站 (釜山交通公社) · 从机场乘地铁去海云台，最晚要在晚上11时20分乘上轻轨 (编者建议)"
   },
   {
     "id": "1326",
