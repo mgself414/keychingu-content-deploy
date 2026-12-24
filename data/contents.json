@@ -2293,8 +2293,8 @@
   {
     "id": "148",
     "slug": "hiking",
-    "title_kr": "서울 등산 가이드",
-    "title_en": "Seoul Hiking Guide",
+    "title_kr": "서울 등산 가이드 — 산 9곳의 거리·시간·역으로 고르기: 북악산은 24시간 개방, 북한산·도봉산은 겨울 16:00 입산 마감, 지금 막힌 길과 장비 대여 (2026년 12월 확인)",
+    "title_en": "Seoul Hiking Guide: Choosing Among 9 Mountains by Distance, Time and Station. Bugaksan Is Open 24 Hours, Bukhansan and Dobongsan Stop Entry at 16:00 in Winter, Plus Trails Closed Now and Gear Rental (Checked December 2026)",
     "category": "H",
     "tags": [
       "activity",
@@ -2304,17 +2304,17 @@
       "inwangsan",
       "bukhansan"
     ],
-    "summary_kr": "남산·낙산 같은 도심 입문 산부터 한양도성 구간, 북한산·도봉산 같은 본격 명산, 외곽 산까지 서울 등산 8곳. 등산화 준비와 북악산 출입증, 한양도성 인증 스탬프 요령을 담았다.",
-    "summary_en": "Eight Seoul hikes from easy city peaks like Namsan and Naksan to the Hanyangdoseong fortress wall, Bukhansan and Dobongsan, and outlying mountains, with footwear, Bugaksan permit and wall-stamp tips.",
+    "summary_kr": "서울 산 9곳의 거리·시간·역·출입 시간(2026-12-24 공식 페이지 확인) — 북악산·인왕산·낙산·남산은 24시간 개방이고 남산 일부 구간만 09:00~18:00(서울한양도성 누리집) · 북한산·도봉산 입산시간은 12월~2월 04:00~16:00, 3월~11월 04:00~17:00(국립공원공단) · 북한산 백운대는 백운대탐방지원센터에서 편도 1.9km 1시간 30분, 북한산성탐방지원센터에서 편도 3.4km 2시간 40분(국립공원공단) · 외국인 관광객이 장비를 빌리는 서울 등산관광센터는 북한산·북악산·관악산 3곳(서울관광재단) · 조난 신고는 119",
+    "summary_en": "Nine Seoul mountains: distances, times, stations and access hours (official pages checked 2026-12-24) — Bugaksan (북악산), Inwangsan (인왕산), Naksan (낙산) and Namsan (남산) are open 24 hours, except one part of Namsan open only 09:00~18:00 (Seoul City Wall website) · Entry hours for Bukhansan (북한산) and Dobongsan (도봉산) are 04:00~16:00 from December to February and 04:00~17:00 from March to November (Korea National Park Service) · To Baegundae (백운대) on Bukhansan it is 1.9km, 1 hour 30 minutes one way from the Baegundae Trail Support Center and 3.4km, 2 hours 40 minutes one way from the Bukhansanseong Trail Support Center (Korea National Park Service) · The Seoul Hiking Tourism Centers where foreign tourists rent gear are at 3 mountains, Bukhansan, Bugaksan and Gwanaksan (관악산) (Seoul Tourism Organization) · For distress calls, dial 119",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
     "jp_available": true,
     "date_published": "2026-05-13",
-    "title_ja": "ソウル登山ガイド",
-    "title_zh": "首尔登山攻略",
-    "summary_ja": "南山・駱山など都心の入門コースから漢陽都城、北漢山・道峰山、郊外の山まで、ソウルの登山8コース。登山靴の準備、北岳山の入山証、城郭スタンプの集め方も案内します。",
-    "summary_zh": "介绍首尔8座山：从南山、骆山等市区入门山，到汉阳都城城郭、北汉山、道峰山及外围山峰，并附登山鞋、北岳山出入证和城郭盖章提示。"
+    "title_ja": "ソウル登山ガイド — 9つの山を距離・時間・駅で選ぶ: 北岳山は24時間開放、北漢山・道峰山は冬は16:00入山締切、いま通れない道と装備レンタル (2026年12月確認)",
+    "title_zh": "首尔登山指南 — 按距离·时间·车站挑选9座山: 北岳山24小时开放，北汉山·道峰山冬季16:00截止入山，当前封闭路段与装备租赁 (2026年12月确认)",
+    "summary_ja": "ソウルの山9か所の距離・時間・駅・入山時間(2026-12-24 公式ページ確認) — 北岳山・仁王山・駱山・南山は24時間開放で、南山の一部区間のみ09:00~18:00(ソウル漢陽都城の公式サイト) · 北漢山・道峰山の入山時間は12月~2月が04:00~16:00、3月~11月が04:00~17:00(国立公園公団 (국립공원공단)) · 北漢山の白雲台は白雲台探訪支援センターから片道1.9km・1時間30分、北漢山城探訪支援センターから片道3.4km・2時間40分(国立公園公団) · 外国人観光客が装備を借りられるソウル登山観光センターは北漢山・北岳山・冠岳山の3か所(ソウル観光財団 (서울관광재단)) · 遭難の通報は119",
+    "summary_zh": "首尔9座山的距离、时间、车站与开放时间 (2026-12-24 官方页面确认) — 北岳山·仁王山·骆山·南山24小时开放，仅南山部分路段为09:00~18:00 (首尔汉阳都城官网) · 北汉山·道峰山入山时间12月~2月为04:00~16:00，3月~11月为04:00~17:00 (国立公园公团) · 北汉山白云台从白云台探访支援中心出发单程1.9km 1小时30分钟，从北汉山城探访支援中心出发单程3.4km 2小时40分钟 (国立公园公团) · 外国游客可租借装备的首尔登山观光中心有北汉山·北岳山·冠岳山3处 (首尔观光财团) · 遇险报警拨打119"
   },
   {
     "id": "149",
