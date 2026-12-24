@@ -14303,8 +14303,8 @@
       "gangnam",
       "sub-deep"
     ],
-    "summary_kr": "2026년 12월~2027년 1월 서울 겨울 조명 행사 10곳을 기간·시간 순으로 정리했다. 청계천 빛초롱은 1/31까지 매일 18:00~23:00 무료, 서울라이트 광화문은 1/10에 끝나고, 12월 31일 밤에는 광화문·DDP 카운트다운과 보신각 타종이 있다.",
-    "summary_en": "Ten Seoul winter light events from December 2026 to January 2027, sorted by dates and hours. The Cheonggyecheon Lantern Festival runs daily 18:00~23:00 until 1/31 for free, Seoul Light Gwanghwamun ends on 1/10, and on the night of December 31 there are countdowns at Gwanghwamun and DDP plus the Bosingak bell ringing.",
+    "summary_kr": "2026년 12월~2027년 1월 서울 겨울 조명 행사 10곳을 기간·시간 순으로 정리했다. 청계천 빛초롱은 1/31까지 매일 18:00~23:00 무료, 광화문 미디어 파사드는 1/3, 빛 조형물·마켓은 1/10에 끝나고, 12월 31일 밤에는 광화문·DDP 카운트다운과 보신각 타종이 있다.",
+    "summary_en": "Ten Seoul winter light events from December 2026 to January 2027, sorted by dates and hours. The Cheonggyecheon Lantern Festival runs daily 18:00~23:00 until 1/31 for free, the Gwanghwamun media facade ends on 1/3 and the light installations and market on 1/10, and on the night of December 31 there are countdowns at Gwanghwamun and DDP plus the Bosingak bell ringing.",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
@@ -14312,8 +14312,8 @@
     "date_published": "2026-06-05",
     "title_ja": "ソウル冬の光スポット10選 (2026-27) — 清渓川ライトランタン・ソウルライト光化門・DDP・明洞メディアファサード、いつ何時まで",
     "title_zh": "首尔冬季灯光景点 10 处 (2026-27) — 清溪川灯笼节、Seoul Light 光化门、DDP、明洞媒体立面,什么时候去、开到几点",
-    "summary_ja": "2026年12月〜2027年1月のソウルの冬のライトアップ10か所を期間・時間順に整理。清渓川ライトランタンは1/31まで毎日18:00〜23:00で無料、ソウルライト光化門は1/10で終了、12月31日の夜は光化門・DDPのカウントダウンと普信閣の除夜の鐘がある。",
-    "summary_zh": "按日期和时间整理 2026 年 12 月至 2027 年 1 月首尔 10 处冬季灯光活动。清溪川灯笼节至 1/31 每天 18:00~23:00 免费,Seoul Light 光化门 1/10 结束,12 月 31 日夜晚有光化门·DDP 跨年倒数和普信阁敲钟。"
+    "summary_ja": "2026年12月〜2027年1月のソウルの冬のライトアップ10か所を期間・時間順に整理。清渓川ライトランタンは1/31まで毎日18:00〜23:00で無料、光化門のメディアファサードは1/3、光のオブジェとマーケットは1/10で終了、12月31日の夜は光化門・DDPのカウントダウンと普信閣の除夜の鐘がある。",
+    "summary_zh": "按日期和时间整理 2026 年 12 月至 2027 年 1 月首尔 10 处冬季灯光活动。清溪川灯笼节至 1/31 每天 18:00~23:00 免费,光化门媒体立面 1/3 结束，灯光装置和市集 1/10 结束,12 月 31 日夜晚有光化门·DDP 跨年倒数和普信阁敲钟。"
   },
   {
     "id": "746",
@@ -21537,8 +21537,8 @@
   {
     "id": "1234",
     "slug": "seoul-night-out-planner",
-    "title_kr": "서울 나이트아웃 플래너 — 혼자·데이트·친구들 상황별 저녁~새벽 코스",
-    "title_en": "Seoul Night-Out Planner — Solo, Date & Friends Itineraries from Sunset to Sunrise",
+    "title_kr": "서울 나이트아웃 플래너 — 누구와, 날씨, 몇 시까지로 고르는 겨울 저녁 6가지, 막차에서 거꾸로 짜는 법 (2026년 12월 확인)",
+    "title_en": "Seoul Night-Out Planner: 6 Winter Evenings Chosen by Company, Weather and End Time, and How to Plan Backward from the Last Train (Checked December 2026)",
     "category": "I",
     "tags": [
       "foreign-tourist",
@@ -21548,17 +21548,17 @@
       "noraebang",
       "seoul-wide"
     ],
-    "summary_kr": "혼자, 데이트, 친구들과 함께하는 세 가지 상황별로 저녁 6시부터 새벽까지 따라갈 수 있는 서울 밤 코스를 짜고, 심야 카페와 포차, 심야 교통·안전·결제 정보를 더했다.",
-    "summary_en": "Three Seoul night itineraries from 6 pm to the early hours for solo travelers, couples and friends, with late-night cafes and pocha bars to mix in, plus night bus, safety and payment basics.",
+    "summary_kr": "겨울밤 서울을 누구와·날씨·끝나는 시각으로 고르고, 막차에서 거꾸로 짜는 저녁 일정 6가지(2026-12-24 기관·운영사 안내 확인) — 겨울밤에 여는 곳은 요일마다 다르다. 국립중앙박물관과 국립현대미술관 서울은 수·토요일에만 21:00까지 연다(각 기관) · 지하철이 종착역 기준 01:00까지 다니는 것은 평일이다. 토·일·공휴일은 더 이르다(서울시 2022년 발표·서울교통공사 시간표) · 택시 할증은 22:00에 20%, 23:00에 40%가 된다(서울시) · N서울타워 전망대는 2027년 1~3월에 쉬고 4월에 다시 열 예정이다(운영사) · 빛초롱축제는 1월 31일, 서울광장 스케이트장은 2월 9일에 끝난다(서울시) · 2027년 1월 1일부터 술을 살 수 있는 나이는 2008년생까지다(청소년 보호법, 편집자 계산)",
+    "summary_en": "Pick a winter night out in Seoul by company, weather and finishing time: six evening plans worked back from the last train (official guidance checked 2026-12-24) — What is open on a winter night depends on the day of the week. The National Museum of Korea and the National Museum of Modern and Contemporary Art (MMCA) Seoul stay open until 21:00 only on Wednesdays and Saturdays (each institution) · the subway runs until 01:00, measured at the terminus, on weekdays. It ends earlier on Saturdays, Sundays and public holidays (Seoul Metropolitan Government 2022 announcement; Seoul Metro timetable) · the taxi surcharge is 20% from 22:00 and 40% from 23:00 (Seoul Metropolitan Government) · the N Seoul Tower observatory closes from January to March 2027 and is scheduled to reopen in April (operator) · the Seoul Lantern Festival ends on January 31 and the Seoul Plaza skating rink on February 9 (Seoul Metropolitan Government) · from January 1, 2027, the legal age to buy alcohol covers people born in 2008 or earlier (Youth Protection Act, editor's calculation)",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
     "instagram_posted": false,
     "date_published": "2026-07-09",
-    "title_ja": "ソウル ナイトアウトプランナー",
-    "title_zh": "首尔夜生活攻略",
-    "summary_ja": "一人旅・デート・友人同士の3つの場面別に、夕方6時から明け方まで辿れるソウルの夜コースを提案。深夜カフェやポチャ（屋台風居酒屋）、深夜バス・安全・支払いの情報も載せています。",
-    "summary_zh": "为独自出行、约会和朋友聚会三种情境设计从傍晚6点到凌晨的首尔夜游路线，附深夜咖啡馆、路边酒馆搭配，以及深夜交通、安全与支付须知。"
+    "title_ja": "ソウル・ナイトアウトプランナー — 誰と、天気、何時までで選ぶ冬の夜6プラン、終電から逆算する組み方 (2026年12月確認)",
+    "title_zh": "首尔夜间出行计划 — 按同伴、天气、结束时间挑选的6种冬夜玩法，以及从末班车倒推行程的方法 (2026年12月确认)",
+    "summary_ja": "誰と・天気・終わる時刻で選ぶ冬のソウルの夜。終電から逆算した6つの夕方プラン(2026-12-24 各機関・運営会社の案内を確認) — 冬の夜に開いている場所は曜日ごとに違います。国立中央博物館 (국립중앙박물관) と国立現代美術館ソウル (국립현대미술관 서울) が21:00まで開くのは水・土曜日だけです(各機関) · 地下鉄が終着駅基準で01:00まで走るのは平日です。土・日・祝日はもっと早く終わります(ソウル市の2022年の発表・ソウル交通公社の時刻表) · タクシーの割増は22:00に20%、23:00に40%になります(ソウル市) · Nソウルタワー (N서울타워) の展望台は2027年1~3月に休み、4月に再開する予定です(運営会社) · ソウルランタンフェスティバル (서울빛초롱축제) は1月31日、ソウル広場 (서울광장) のスケート場は2月9日に終わります(ソウル市) · 2027年1月1日からお酒を買える年齢は2008年生まれまでです(青少年保護法、編集者の計算)",
+    "summary_zh": "按同行的人、天气和结束时间挑选首尔冬夜去处，从末班车倒推的6种晚间安排 (2026-12-24 官方信息确认) — 冬夜开放的地方因星期而异。国立中央博物馆 (국립중앙박물관) 和国立现代美术馆首尔馆 (국립현대미술관 서울) 只在周三·周六开到21:00 (各机构) · 地铁按终点站计运行到01:00的是平日。周六·周日·公休日更早 (首尔市2022年发布·首尔交通公社时刻表) · 出租车加价在22:00起为20%，23:00起为40% (首尔市) · N首尔塔 (N서울타워) 观景台2027年1~3月暂停开放，预定4月重新开放 (运营方) · 首尔灯笼节 (서울빛초롱축제) 1月31日结束，首尔广场滑冰场 (서울광장 스케이트장) 2月9日结束 (首尔市) · 自2027年1月1日起，可以买酒的年龄为2008年出生者及以前 (《青少年保护法》，编辑计算)"
   },
   {
     "id": "1235",
