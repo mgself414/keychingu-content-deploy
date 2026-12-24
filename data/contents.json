@@ -2331,8 +2331,8 @@
       "banpo",
       "yeouido"
     ],
-    "summary_kr": "한강 자전거길 130km와 따릉이를 중심으로 입문, 야경, 일주·종주, 외곽·도심 코스 8곳을 소개하고, 따릉이 가입 조건과 여름 라이딩 시간대, 자전거·보행자 도로 구분법을 안내한다.",
-    "summary_en": "Eight Seoul cycling routes around the 130 km Han River bike path and Ttareungi bike share: beginner rides, night views, long loops, outer routes, plus sign-up rules and summer hours.",
+    "summary_kr": "한강공원 자전거도로 78km와 따릉이를 중심으로 입문, 야경, 일주·종주, 외곽·도심 코스 8곳을 소개하고, 외국인의 따릉이 이용권 구매 방법과 여름 라이딩 시간대, 자전거·보행자 도로 구분법을 안내한다.",
+    "summary_en": "Eight Seoul cycling routes built around 78 km of Hangang Park bike paths and Ttareungi bike share: beginner rides, night views, long loops and outer routes, plus how foreigners buy a pass and when to ride in summer.",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
@@ -2340,8 +2340,8 @@
     "date_published": "2026-05-13",
     "title_ja": "ソウルサイクリングガイド",
     "title_zh": "首尔自行车·骑行攻略",
-    "summary_ja": "漢江の自転車道130kmと公共自転車タルンイを軸に、入門、夜景、周回・縦走、郊外・都心の8コースを紹介。利用登録の条件や夏の走行時間帯、歩行者道との見分け方も案内します。",
-    "summary_zh": "以汉江130公里自行车道和公共自行车Ttareungi为主，介绍入门、夜景、环游、外围及市区共8条骑行路线，并说明注册条件与夏季骑行时段。"
+    "summary_ja": "漢江公園の自転車道78kmと公共自転車タルンイを軸に、入門、夜景、周回・縦走、郊外・都心の8コースを紹介。外国人の利用券の買い方や夏の走行時間帯、歩行者道との見分け方も案内します。",
+    "summary_zh": "以汉江公园78公里自行车道和公共自行车Ttareungi为主，介绍入门、夜景、环游、外围及市区共8条骑行路线，并说明外国人购买使用券的方法与夏季骑行时段。"
   },
   {
     "id": "150",
@@ -5240,7 +5240,7 @@
       "luxury"
     ],
     "summary_kr": "외국인 신혼·커플 12선 — 반포 달빛무지개분수·N서울타워·남산·응봉산·시그니엘·K-Wedding 청담·한복 사진관·럭셔리 호텔",
-    "summary_en": "Seoul Honeymoon 12-pick — Banpo Moonlight Rainbow Fountain (Korea's #1 night view) + N Seoul Tower + Love Locks + Namsan night walk + Eungbongsan + Rooftop bars + Signiel + Life4Cuts + K-Wedding Cheongdam + Hanbok photo studios + Bukchon hanok + Luxury hotels (Signiel/Banyan Tree/Shilla)",
+    "summary_en": "Seoul Honeymoon 12-pick — Banpo Moonlight Rainbow Fountain (Korea's #1 night view) + N Seoul Tower + Namsan night walk + Eungbongsan + Rooftop bars + Signiel + Life4Cuts + K-Wedding Cheongdam + Hanbok photo studios + Bukchon hanok + Luxury hotels (Signiel/Banyan Tree/Shilla)",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
@@ -23127,12 +23127,12 @@
     "series": "korea-first-timer",
     "content_type": "howto-manual",
     "date_published": "2026-08-16",
-    "title_ja": "韓国タルンイ公共自転車、パニックゼロマニュアル — 画面通りに実践",
-    "title_zh": "韩国\"塔罗宁依\"公共自行车，零慌张流程手册 — 照着屏幕操作",
-    "summary_ja": "アプリ設定(foreigner=英語モード)・利用券(1時間1,000ウォン~)・QRレンタル(位置情報・Bluetooth ON)・返却レバー+通知確認(最大の罠)・QR失敗3原因・漢江ライド",
-    "summary_zh": "App设置(foreigner=英文模式) · 使用券(1小时1,000韩元起) · QR租借(定位·蓝牙开启) · 归还拉杆+通知确认(最大陷阱) · QR失败3原因 · 汉江骑行",
-    "title_kr": "서울 따릉이 자전거, 당황 제로 매뉴얼 — 반납 알림까지 확인해야 끝난다",
-    "title_en": "Seoul's Ddareungi Bike Share: The No-Panic Manual — It's Not Returned Until the App Says So",
+    "title_ja": "外国人がソウルのタルンイ (따릉이) に乗る手順 — 会員登録なしで海外カードを使って利用券を買う、借りる、走るルール、返却の確認、困ったときの対処 (2026年12月確認)",
+    "title_zh": "外国人在首尔骑首尔公共自行车Ddareungi (따릉이) 的步骤 — 免注册用境外卡买使用券、租车、骑行规则、确认还车、遇到问题时怎么办 (2026年12月确认)",
+    "summary_ja": "会員登録なしで海外発行カードを使ってタルンイの利用券を買い、借り、返却を確認する手順と、困ったときにすること(2026-12-24 ソウル自転車の案内・約款を確認) — 外国人は会員登録なしで、海外で発行されたカードを使って1,000~5,000ウォンの利用券を買います(ソウル自転車 (서울자전거)) · 1時間券は24時間使え、1回1時間以内に返却すれば追加料金なしでまた借りられます(ソウル自転車) · 時間を超えると5分ごとに200ウォン、貸出1回につき最大30,000ウォンです(利用約款) · ラックが満杯でもその貸出所に返却できます(ソウル自転車) · 大雪警報が出ると運営を停止します(ソウル市)",
+    "summary_zh": "不注册会员，用海外信用卡购买首尔公共自行车使用券、租车、确认还车的步骤和遇到问题时的做法 (2026-12-24 首尔自行车官方说明·条款确认) — 外国人无需注册会员，即可用境外发行的卡购买1,000~5,000韩元的使用券 (首尔自行车 / 서울자전거) · 1小时券在24小时内有效，只要每次在1小时内还车，再次租借不另收费 (首尔自行车) · 超时后每5分钟200韩元，单次租借最多30,000韩元 (使用条款) · 停车架满了也可以在该租赁点还车 (首尔自行车) · 发布大雪警报时停止运营 (首尔市)",
+    "title_kr": "외국인이 서울 따릉이 타는 순서 — 회원가입 없이 해외 카드로 이용권 사기, 빌리기, 타는 규칙, 반납 확인, 막혔을 때 할 일 (2026년 12월 확인)",
+    "title_en": "How Foreigners Ride Ddareungi (따릉이), Seoul's Public Bikes: Buying a Pass with an Overseas Card and No Sign-Up, Renting, Riding Rules, Confirming the Return and What to Do When You Get Stuck (Checked December 2026)",
     "category": "H",
     "tags": [
       "foreign-tourist",
@@ -23141,8 +23141,8 @@
       "bike",
       "transport"
     ],
-    "summary_kr": "앱 셋업(foreigner=영어 모드) · 이용권(1시간 1,000원~) · QR 대여(위치·블루투스 ON) · 반납 레버+알림 확인(최대 함정) · QR 실패 3원인 · 한강 라이딩 연계",
-    "summary_en": "App setup in English, passes from 1,000 won, QR unlocking (location and Bluetooth on), the return-lever-plus-notification trap, three reasons a QR scan fails, and the Han River ride connection.",
+    "summary_kr": "회원가입 없이 해외 카드로 따릉이 이용권을 사고, 빌리고, 반납을 확인하는 순서와 막혔을 때 할 일(2026-12-24 서울자전거 안내·약관 확인) — 외국인은 회원가입 없이 해외에서 발급한 카드로 1,000~5,000원짜리 이용권을 산다(서울자전거) · 1시간권은 24시간 동안 쓸 수 있고, 한 번에 1시간 안에 반납하면 추가 요금 없이 다시 빌린다(서울자전거) · 시간을 넘기면 5분마다 200원, 대여 한 번에 최대 30,000원이다(이용약관) · 거치대가 꽉 차도 그 대여소에 반납할 수 있다(서울자전거) · 대설경보가 나면 운영을 멈춘다(서울시)",
+    "summary_en": "How to buy a Ddareungi pass with an overseas card and no sign-up, rent, confirm the return, and what to do when stuck (Seoul Bike guidance and terms checked 2026-12-24) — Foreigners buy a pass costing 1,000 to 5,000 won without signing up, using a card issued abroad (Seoul Bike) · the 1-hour pass is valid for 24 hours, and if you return the bike within 1 hour each time, you can rent again at no extra charge (Seoul Bike) · going over the time costs 200 won per 5 minutes, up to 30,000 won per rental (Terms of Use) · even if the racks are full, you can return the bike at that station (Seoul Bike) · operation stops when a heavy snow warning is issued (Seoul Metropolitan Government)",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
