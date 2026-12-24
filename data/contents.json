@@ -24183,8 +24183,8 @@
   {
     "id": "1333",
     "slug": "china-payment-survival",
-    "title_kr": "중화권 여행자 한국 결제 생존 매뉴얼 — 알리페이는 되고, 위챗은 제로페이 가맹점만 되고, 은련은 준비가 필요하다",
-    "title_en": "Korea Payment Survival Manual for Chinese-Speaking Travelers — Alipay Works, WeChat Only at Zero Pay Merchants, UnionPay Needs Prep First",
+    "title_kr": "중화권 여행자의 한국 결제 — 알리페이·위챗페이·은련, 홍콩·대만·마카오 지갑: 내 지갑이 되는 곳, 교통카드가 필요한 곳, 막혔을 때 할 일 (2026년 12월 확인)",
+    "title_en": "Paying in Korea for Travelers From Mainland China, Hong Kong, Taiwan and Macau — Alipay, WeChat Pay, UnionPay and Local Wallets: Where Your Wallet Works, Where You Need a Transit Card, What to Do When Payment Fails (Checked December 2026)",
     "category": "H",
     "tags": [
       "foreign-tourist",
@@ -24198,23 +24198,23 @@
       "matrix",
       "workflow"
     ],
-    "summary_kr": "알리페이가 되는 곳과 안 되는 곳, 출발 전 은련 카드 해외사용 활성화, 위챗페이는 제로페이 가맹점에서만 되는 이유, ATM 인출과 현금 비상선까지 — 중화권 여행자의 상황별 결제 사다리 한 장.",
-    "summary_en": "Where Alipay works and where it doesn't, activating your UnionPay card for overseas use before departure, why WeChat Pay works only at Zero Pay merchants, ATM withdrawals and the cash safety net — one payment ladder for every situation.",
+    "summary_kr": "본토·홍콩·대만·마카오 지갑별로 한국에서 되는 곳, 서울·부산·제주 교통 결제, 아이폰 은련 티머니 충전, 은련 카드 비밀번호와 ATM 한도, 택시·배달앱·세금 환급, 결제가 안 될 때 할 일과 전화번호(2026-12-24 확인) — 지갑마다 되는 가게가 다르니 내 지갑의 줄부터 본다 · 서울 지하철 개찰구는 교통카드나 1회권으로 통과한다 · 부산 시내버스는 2026-09-21부터 제로페이 QR로 1,700원, 환승 할인은 없다 · 은련 직불카드는 한국에서 비밀번호를 넣는다 · 해외 결제가 잠긴 은련 카드도 있으니 출발 전에 확인한다",
+    "summary_en": "Where each mainland, Hong Kong, Taiwan and Macau wallet works in Korea, paying for transit in Seoul, Busan and Jeju, topping up T-money on an iPhone with UnionPay, UnionPay PINs and ATM limits, taxis, delivery apps and tax refunds, and what to do when a payment fails (checked 2026-12-24) — Each wallet works at different shops, so start with the row for your own wallet · pass Seoul subway ticket gates with a transit card or a single-journey ticket · Busan city buses take ZeroPay QR at 1,700 won from 2026-09-21, with no transfer discount · you enter your PIN for a UnionPay debit card in Korea · some UnionPay cards are locked for overseas payment, so check before you leave",
     "date_published": "2026-08-24",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
     "instagram_posted": false,
-    "title_ja": "中華圏旅行者のための韓国決済サバイバルマニュアル — アリペイは使えて、ウィーチャットペイはゼロペイ加盟店のみ、銀聯は事前準備が必要",
-    "title_zh": "中华圈游客韩国支付生存手册 — 支付宝能用，微信仅限ZeroPay商户，银联要提前准备",
-    "summary_ja": "アリペイが使える場所と使えない場所、出発前の銀聯カード海外利用の有効化、ウィーチャットペイがゼロペイ加盟店でしか使えない理由、ATM引き出しと現金の安全網まで — 状況別の決済ラダー一枚。",
-    "summary_zh": "支付宝能用和不能用的地方、出发前开通银联卡境外用卡服务、为什么微信支付只能在ZeroPay商户使用、ATM取现与现金保底 — 中华圈游客的分场景支付阶梯一张表。"
+    "title_ja": "中華圏からの旅行者の韓国決済 — Alipay・WeChat Pay・銀聯、香港・台湾・マカオのウォレット：自分のウォレットが使える場所、交通カードが必要な場所、支払えないときの対処 (2026年12月確認)",
+    "title_zh": "华语圈旅行者在韩国支付指南 — 支付宝·微信支付·银联与香港、台湾、澳门钱包: 我的钱包能用的地方、需要交通卡的地方、付不了款时怎么办 (2026年12月确认)",
+    "summary_ja": "中国本土・香港・台湾・マカオのウォレット別に韓国で使える場所、ソウル・釜山・済州の交通の支払い、iPhoneで銀聯からT-moneyにチャージ、銀聯の暗証番号とATM限度額、タクシー・配達アプリ・税金還付、決済できないときの対処と電話番号(2026-12-24確認) — ウォレットによって使える店が違うので、まず自分のウォレットの行を見ます · ソウル地下鉄の改札は交通カードか1回券で通ります · 釜山の市内バスは2026-09-21からゼロペイ (제로페이)のQRで1,700ウォン、乗り換え割引はありません · 銀聯デビットカードは韓国で暗証番号を入力します · 海外決済がロックされている銀聯カードもあるので出発前に確認します",
+    "summary_zh": "中国内地、香港、台湾、澳门各钱包在韩国的可用场所，首尔、釜山、济州交通付款，iPhone用银联给T-money充值，银联卡密码与ATM限额，出租车、外卖应用与退税，付款失败时的处理和电话 (2026-12-24 确认) — 不同钱包能用的店铺不同，先看自己钱包那一行 · 首尔地铁闸机请用交通卡或单程票通过 · 釜山市内公交车自2026-09-21起可用零支付 (ZeroPay / 제로페이) 二维码支付1,700韩元，没有换乘优惠 · 银联借记卡在韩国要输入密码 · 有些银联卡的境外支付是锁住的，出发前请确认"
   },
   {
     "id": "1334",
     "slug": "solo-female-safety-checklist",
-    "title_kr": "여성 혼자 한국 여행 — 겁주기 없는 안전 체크리스트",
-    "title_en": "Solo Female Travel in Korea — A No-Fear Safety Checklist",
+    "title_kr": "여성 혼자 한국 여행 안전 가이드 — 지금 위험할 때, 방금 일이 있었을 때, 떠나기 전에: 112, 해바라기센터, 통역, 대사관 순서 (2026년 12월 확인)",
+    "title_en": "Korea Safety Guide for Women Traveling Alone — In Danger Now, Just After Something Happened, Before You Go: 112, Sunflower Center, Interpreters, Embassy, in That Order (checked December 2026)",
     "category": "H",
     "tags": [
       "foreign-tourist",
@@ -24228,17 +24228,17 @@
       "survival",
       "workflow"
     ],
-    "summary_kr": "한국은 안전한 여행지다 — 그리고 안전한 곳에서도 기본 수칙은 같다. 숙소 기준·밤 이동 규칙·음료 관리·온라인 만남의 선·긴급 번호 세 개까지, 불안 대신 체크리스트로 정리한 여성 솔로 매뉴얼.",
-    "summary_en": "Korea is one of the safer places to travel — and the basics still apply. Accommodation criteria, night-movement rules, drink habits, online-meetup boundaries, and the three numbers to save: a checklist instead of anxiety.",
+    "summary_kr": "지금 위험할 때 112 전화·문자, 성폭력 피해 뒤 해바라기센터와 증거채취 72시간, HIV 예방약과 응급피임약 시한, 시간대별 통역 번호, 대사관 전화, 불법촬영·스토킹 신고, 밤길과 숙소 준비(2026-12-24 확인) — 지금 위험하면 112가 먼저다 · 말할 수 없으면 전화가 연결된 뒤 안내에 따라 숫자 버튼을 두 번 누르거나 문자를 보낸다 · 성폭력 피해 뒤에는 해바라기센터에서 진료, 증거채취, 상담, 수사 지원을 받을 수 있다 · 증거채취 응급키트는 72시간 안에 방문하도록 안내돼 있지만, 그 뒤에도 연락한다 · 통역은 1330에 묻는다(영어·일본어·중국어 07:00~24:00, 러시아어·베트남어·태국어·인도네시아어 08:00~19:00). 그 밖의 시간에는 1577-1366이나 1588-5644에 묻는다 · 피해자의 잘못이 아니다",
+    "summary_en": "Calling or texting 112 in danger, Sunflower Centers and the 72-hour evidence window after sexual violence, time limits for HIV prevention and emergency contraception, interpretation numbers by hour, embassy phones, reporting illegal filming and stalking, and preparing for nights and lodging (checked 2026-12-24) — If you are in danger now, 112 comes first · If you cannot speak, once the call connects, press a number button twice as instructed, or send a text message · After sexual violence, a Sunflower Center (해바라기센터) can give you medical care, evidence collection, counseling and help with the investigation · You are advised to visit within 72 hours for the evidence collection kit, but contact them even after that · For interpretation, ask 1330 (English, Japanese and Chinese 07:00~24:00; Russian, Vietnamese, Thai and Indonesian 08:00~19:00). At other times, ask 1577-1366 or 1588-5644 · It is not the victim's fault",
     "date_published": "2026-08-26",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
     "instagram_posted": false,
-    "title_ja": "女性一人旅の韓国 — 不安を煽らない安全チェックリスト",
-    "title_zh": "女性独自韩国旅行 — 不吓人的安全清单",
-    "summary_ja": "韓国は安全な旅行先 — それでも基本のルールは同じ。宿の選び方、夜の移動ルール、ドリンク管理、オンラインで会う時の線引き、保存すべき3つの番号まで。不安の代わりにチェックリストを。",
-    "summary_zh": "韩国是安全的旅行目的地 — 但基本守则在哪都一样。住宿标准、夜间出行规则、饮品管理、线上见面的界限、要存的3个号码 — 用清单代替焦虑。"
+    "title_ja": "女性一人の韓国旅行 安全ガイド — 今危険なとき、何かが起きた直後、出発前に：112、ひまわりセンター、通訳、大使館の順 (2026年12月確認)",
+    "title_zh": "女性独自赴韩旅行安全指南 — 现在有危险时、刚刚出事时、出发之前: 112、向日葵中心、口译、大使馆的顺序 (2026年12月确认)",
+    "summary_ja": "危険なときの112への電話・SMS、性暴力被害後のひまわりセンターと72時間の証拠採取、HIV予防薬と緊急避妊薬の時間、時間帯別の通訳番号、大使館の電話、盗撮・ストーカーの通報、夜道と宿の準備(2026-12-24確認) — 今危険なら、まず112です · 話せないときは、電話がつながった後に案内に従って数字ボタンを2回押すか、SMSを送ります · 性暴力の被害の後は、ひまわりセンターで診療、証拠採取、相談、捜査の支援を受けられます · 証拠採取キットは72時間以内の来所が案内されていますが、それを過ぎても連絡してください · 通訳は1330に頼みます(英語・日本語・中国語は07:00~24:00、ロシア語・ベトナム語・タイ語・インドネシア語は08:00~19:00)。それ以外の時間は1577-1366か1588-5644に頼みます · 被害にあった人のせいではありません",
+    "summary_zh": "遇到危险时拨打或发短信至112、遭受性暴力后的向日葵中心与72小时取证、HIV预防药和紧急避孕药的时限、各时段翻译电话、使馆电话、偷拍与跟踪骚扰报警、夜间出行和住宿准备 (2026-12-24 确认) — 现在有危险，先打112 · 无法说话时，电话接通后按提示按两次数字键，或发短信 · 遭受性暴力后，可以在向日葵中心 (haebaragi senteo / 해바라기센터)接受诊疗、取证、咨询和调查协助 · 取证急救包的说明是在72小时内到访，但超过之后也要联系 · 口译问1330 (英语·日语·中文07:00~24:00，俄语·越南语·泰语·印尼语08:00~19:00)。其余时间问1577-1366或1588-5644 · 这不是受害者的错"
   },
   {
     "id": "1335",
