@@ -1752,28 +1752,6 @@
     "summary_zh": "以乐天世界、乐天塔和石村湖为主线的蚕室一日行程，另含乐天世界商场、Garak Market、奥林匹克公园、Songridan-gil，以及12家餐厅咖啡馆和12小时日程。"
   },
   {
-    "id": "87",
-    "slug": "incheon-airport",
-    "title_kr": "인천공항 입국·도심 이동 풀가이드",
-    "title_en": "Incheon Airport Arrival & City Transfer Complete Guide",
-    "category": "A",
-    "tags": [
-      "foreigner",
-      "seoul"
-    ],
-    "summary_kr": "인천공항 T1·T2 구분과 환전, 도심으로 가는 AREX 직통·일반열차, 공항버스, 카카오T 택시 4가지 이동 수단을 비교하고, 도착 첫 6시간 동선을 안내한다.",
-    "summary_en": "Incheon Airport arrival: Terminals 1 and 2, currency exchange, four ways into the city (AREX Express, AREX all-stop, airport bus, Kakao T taxi) and a plan for your first six hours.",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-14",
-    "title_ja": "仁川空港入国・市内移動完全ガイド",
-    "title_zh": "仁川机场入境·市区交通完全指南",
-    "summary_ja": "仁川空港のT1・T2の見分け方と両替、市内へのAREX直通・一般列車、空港バス、カカオTタクシーの4つの移動手段を比較し、到着後6時間の動き方を案内します。",
-    "summary_zh": "仁川机场入境指南：区分T1与T2航站楼、换汇要点，比较AREX直达列车、AREX普通列车、机场巴士和Kakao T出租车四种进城方式，并规划抵达后的头6小时。"
-  },
-  {
     "id": "89",
     "slug": "autumn-foliage",
     "title_kr": "한국 단풍 8곳 — 여행 날짜로 고르고, 표 사는 법과 돌아오는 시각 확인하기 (2026년 12월 확인)",
@@ -3859,31 +3837,6 @@
     "title_zh": "韩国市场全攻略",
     "summary_ja": "広蔵市場、鷺梁津水産市場、東大門総合市場、平和市場、馬場畜産物市場、可楽市場など、ソウルの市場12カ所を卸売市場から夜市まで特色別に紹介します。",
     "summary_zh": "按特色整理首尔12家市场，包括广藏市场、鹭梁津水产市场、东大门综合市场、平和市场、马场畜产品市场和可乐市场，从批发市场到夜市。"
-  },
-  {
-    "id": "209",
-    "slug": "hangang-summer-master",
-    "title_kr": "여름 한강 마스터 가이드",
-    "title_en": "Hangang Summer Master Guide",
-    "category": "H",
-    "tags": [
-      "han-river",
-      "summer",
-      "picnic",
-      "camping",
-      "cycling"
-    ],
-    "summary_kr": "5-9월 시즌 specific — 한강 11공원+피크닉·치맥·자전거·캠핑·수상스포츠 시즌 마스터",
-    "summary_en": "May-Sep season — 11 parks + picnic, chimaek, cycling, camping, water sports",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-22",
-    "title_ja": "夏の漢江マスターガイド",
-    "title_zh": "夏季汉江达人攻略",
-    "summary_ja": "5月から9月限定！漢江の11公園で楽しむピクニック、チメク、サイクリング、キャンプ、水上スポーツなど、夏の漢江を遊び尽くすガイド。",
-    "summary_zh": "5-9月限定，汉江11个公园的野餐、炸鸡啤酒、自行车、露营、水上运动季节攻略。"
   },
   {
     "id": "212",
