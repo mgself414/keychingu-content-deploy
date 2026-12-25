@@ -6690,8 +6690,8 @@
   {
     "id": "375",
     "slug": "seoul-senior-map",
-    "title_kr": "서울 시니어 여행 가이드 (Seoul Senior Map) — 외국인 시니어·은퇴자·여유 여행 12곳",
-    "title_en": "Seoul Senior Map: Seoul Senior Travel Guide for Foreign Visitors — 12 Picks",
+    "title_kr": "서울 시니어 여행 가이드 — 65세 무료·할인이 외국인에게도 되는 곳, 덜 걷고 다니는 법, 휠체어 빌리는 곳, 아플 때 걸 전화 (2026년 12월 확인)",
+    "title_en": "Seoul Travel Guide for Seniors — Where Free and Discounted Entry at 65 Also Applies to Foreigners, How to Get Around With Less Walking, Where to Borrow a Wheelchair, and Which Numbers to Call When Ill (Checked December 2026)",
     "category": "H",
     "tags": [
       "foreigner",
@@ -6700,17 +6700,17 @@
       "korean-medicine",
       "meta-category"
     ],
-    "summary_kr": "65세 이상 시니어를 위한 서울 여행 12곳. 경복궁·창덕궁 후원, 국립중앙박물관, 한방, 한강 산책을 하루 한두 곳씩 느긋하게 도는 7일 일정과 일부 무료입장 정보를 담았다.",
-    "summary_en": "Twelve unhurried Seoul picks for travelers 65 and over: Gyeongbokgung, Changdeokgung's rear garden, the National Museum, hanbang care and Han River walks, in a seven-day plan with free-entry notes.",
+    "summary_kr": "서울 시니어 여행 가이드(2026-12-26 확인) — 궁궐과 종묘는 만 65세 이상 외국인도 무료(창덕궁 후원은 5,000원) · 국립중앙박물관(상설전)·국립민속박물관·서울역사박물관은 누구나 무료 · 지하철 무임과 열차 경로 할인은 여행자에게 된다는 안내를 찾지 못했다 · 남산은 순환버스와 케이블카로 · 박물관과 공원의 무료 휠체어 · 평탄한 산책길 3곳 · 119와 메디컬코리아 지원센터",
+    "summary_en": "Seoul guide for senior travelers (checked 2026-12-26) — Palaces and Jongmyo Shrine are free for foreigners aged 65 or older too (the Huwon at Changdeokgung is 5,000 won) · National Museum of Korea (permanent exhibitions), National Folk Museum of Korea and Seoul Museum of History are free for everyone · we found no guidance saying that free subway rides or the senior train discount apply to travelers · Namsan by shuttle bus and cable car · free wheelchairs at museums and parks · 3 level walking routes · 119 and the Medical Korea Support Center",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
     "jp_available": true,
     "date_published": "2026-05-25",
-    "title_ja": "ソウルシニア旅行ガイド (Seoul Senior Map) — 外国人観光客向けシニア・退職者・ゆったり旅行 12か所",
-    "title_zh": "首尔银发旅行指南 (Seoul Senior Map) — 外国游客银发族·退休人士·悠闲旅行 12处",
-    "summary_zh": "为65岁以上银发旅行者整理的首尔12处：景福宫、昌德宫后苑、国立中央博物馆、韩方与汉江漫步，每天只安排一两处，附7天行程和部分免费入场信息。",
-    "summary_ja": "65歳以上のシニア向けソウル旅行12か所。景福宮、昌徳宮後苑、国立中央博物館、韓方、漢江散策を1日1〜2か所でゆったり巡る7日間の行程と、一部の無料入場情報を掲載。"
+    "title_ja": "ソウルシニア旅行ガイド — 65歳の無料・割引が外国人にも適用される場所、歩く距離を減らす方法、車いすを借りる場所、体調が悪いときの電話番号 (2026年12月確認)",
+    "title_zh": "首尔银发旅行指南 — 65岁免费与优惠对外国人也适用的地方、少走路的办法、借轮椅的地方、生病时该打的电话 (2026年12月确认)",
+    "summary_zh": "首尔银发族旅行指南(2026-12-26确认) — 宫殿和宗庙对满65周岁及以上的外国人也免费 (昌德宫后苑为5,000韩元) · 国立中央博物馆 (National Museum of Korea / 국립중앙박물관) 常设展、国立民俗博物馆 (National Folk Museum of Korea / 국립민속박물관)、首尔历史博物馆 (Seoul Museum of History / 서울역사박물관) 任何人都免费 · 地铁免费乘车和火车敬老优惠,没有找到适用于游客的说明 · 南山可乘循环巴士和缆车 · 博物馆和公园的免费轮椅 · 3条平坦的散步道 · 119与Medical Korea支援中心",
+    "summary_ja": "ソウル・シニア旅行ガイド(2026-12-26確認) — 古宮と宗廟は満65歳以上の外国人も無料(昌徳宮の後苑は5,000ウォン) · 国立中央博物館(常設展)・国立民俗博物館・ソウル歴史博物館は誰でも無料 · 地下鉄の無賃乗車と列車の敬老割引が旅行者に適用されるという案内は見つからなかった · 南山は循環バスとケーブルカーで · 博物館と公園の無料車いす · 平坦な散歩道3か所 · 119とメディカルコリア支援センター"
   },
   {
     "id": "376",
