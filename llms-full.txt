@@ -1,6 +1,6 @@
-# KeyChinGu — Full Content Catalog (2026-12-25)
+# KeyChinGu — Full Content Catalog (2026-12-26)
 
-> Full content catalog of KeyChinGu Korea travel guides for foreign tourists. Curated by KeyChinGu (@keychingu.korea). Languages: KR (full) + EN/CN/JP (published). Coverage: 60+ cities across food, culture, K-content, shopping, seasons, transport, sports and practical essentials. Updated 2026-12-25.
+> Full content catalog of KeyChinGu Korea travel guides for foreign tourists. Curated by KeyChinGu (@keychingu.korea). Languages: KR (full) + EN/CN/JP (published). Coverage: 60+ cities across food, culture, K-content, shopping, seasons, transport, sports and practical essentials. Updated 2026-12-26.
 
 ---
 
@@ -40009,7 +40009,7 @@ T-money 한 장으로 7호선·환승(2·3·9·1호선)·버스까지. 동북~�
 - 🍜 먹기: 세계 음식(핏제리아오 경리단·꾸띠자르당·다국적 레스토랑) · 이태원 펍·바 · 할랄 식당(#192)
 - 👀 놀기: 이태원 거리(다국적 쇼핑·클럽) · 앤틱가구거리 · 이슬람 서울중앙성원 · FOTO(포토스팟)
 - 🔁 환승: 없음
-- cross-ref: #192 무슬림 할랄 · #454 클럽 야간
+- cross-ref: #192 무슬림 할랄 · #454 서울 클럽의 밤, 나가기 전부터 돌아올 때까지
 
 <!--WALK:1-->
 📍 역에서 바로 — 도보 동선
@@ -42013,7 +42013,7 @@ ISSUE 04 · #1240 · 2026-12-24
 >
 > 검증: 2026-07-14 WebSearch 1차 (waterbombfestival 공식·gofarther·realkoreainsider·haniseoul·jambase·travie)
 >
-> 시리즈 cross-ref: #911 EDM 페스티벌 · #404 2027 축제 달별 가이드 · #387 K-pop 기획사 · #454 클럽 야간 · #786 한강 야간 · #1236 여름 야장·와인바 · #905 여름 폭염 cool 동선
+> 시리즈 cross-ref: #911 EDM 페스티벌 · #404 2027 축제 달별 가이드 · #387 K-pop 기획사 · #454 서울 클럽의 밤, 나가기 전부터 돌아올 때까지 · #786 한강 야간 · #1236 여름 야장·와인바 · #905 여름 폭염 cool 동선
 
 ---
 
@@ -42184,7 +42184,7 @@ K-pop 팬은 워터밤, 하드코어 EDM은 S2O, PSY·싱어롱은 흠뻑쇼. �
 ## Cross-ref · 시리즈 link
 
 - #387 K-pop 기획사 — 라인업 아티스트 소속사 cross
-- #454 클럽 야간 — 페스티벌 후 애프터파티
+- #454 서울 클럽의 밤, 나가기 전부터 돌아올 때까지 — 페스티벌 후 애프터파티
 - #786 한강 야간 — 무료 여름 야외 대안
 - #1236 여름 야장·와인바 — 젖지 않는 여름밤 대안
 - #905 여름 폭염 cool 동선 — 여름 더위 회피 cross
@@ -42237,7 +42237,7 @@ K-pop 팬은 워터밤, 하드코어 EDM은 S2O, PSY·싱어롱은 흠뻑쇼. �
 >
 > 운영정보 검증: 2026-07-14 WebSearch 1차 (letseoul(visit.seoul)·therooftopguide·starwinelist·koreaafterdark·10mag·timeout). 바·레스토랑은 운영시간·가격·휴무 변동 잦음 — 방문 전 인스타/네이버 예약·영업시간 확인 필수.
 >
-> 시리즈 cross-ref: #454 클럽 야간 · #470 재즈 바 · #513 야간 라운지 바 · #786 한강 야간 · #574 한국 와인 · #203 한국 술 · #1234 나이트아웃 플래너 · #1235 조용한 서울(낮 대비)
+> 시리즈 cross-ref: #454 서울 클럽의 밤, 나가기 전부터 돌아올 때까지 · #470 재즈 바 · #786 한강 야간 · #574 한국 와인 · #203 한국 술 · #1234 나이트아웃 플래너 · #1235 조용한 서울(낮 대비)
 
 ---
 
@@ -42482,9 +42482,8 @@ Cucciolo·Bangbang 같은 인기 테라스는 여름 저녁 자리가 빨리 찬
 
 ## Cross-ref · 시리즈 link
 
-- #454 클럽 야간 — 강남·홍대 야간 라이프 cross
+- #454 서울 클럽의 밤, 나가기 전부터 돌아올 때까지 — 강남·홍대 야간 라이프 cross
 - #470 재즈 바 — 조용한 야간 한 잔 cross
-- #513 야간 라운지 바 — 라운지·칵테일 cross
 - #786 한강 야간 — 무료 야외 야경(루프탑 대비)
 - #574 한국 와인 · #203 한국 술 — 주류 deep dive cross
 - #1234 나이트아웃 플래너 — 상황별 저녁~새벽 코스 cross

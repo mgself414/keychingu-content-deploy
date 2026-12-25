@@ -1,8 +1,8 @@
 # KeyChinGu — Korea Travel Guides for Foreign Tourists
 
-> Comprehensive curated Korea travel guides for foreign MZ travelers, covering 1,200+ topics across 60+ cities (Seoul·Busan·Jeju·Gyeongju·Andong·Jeonju·etc), 4 languages (KR·EN·CN·JP), covering food, culture, K-content, shopping, seasons, transport, sports and practical essentials for solo, couple, family and budget travelers. Updated 2026-12-25.
+> Comprehensive curated Korea travel guides for foreign MZ travelers, covering 1,200+ topics across 60+ cities (Seoul·Busan·Jeju·Gyeongju·Andong·Jeonju·etc), 4 languages (KR·EN·CN·JP), covering food, culture, K-content, shopping, seasons, transport, sports and practical essentials for solo, couple, family and budget travelers. Updated 2026-12-26.
 
-> Total guides: **1032** | EN: 1032 | CN: 1032 | JP: 1032 | og:image: 1,059 | sitemap URLs: 4,022
+> Total guides: **1031** | EN: 1031 | CN: 1031 | JP: 1031 | og:image: 1,058 | sitemap URLs: 4,018
 
 
 ## A (306)
@@ -39,7 +39,7 @@
 - [A Winter Half-Day in Nowon and Dobong — Three Walks That Skip the Summit, the Buramsan Deck Trail, Dobong Old Road and the Forest Path to Hwarangdae, Plus Indoor Options for Snowy Days (checked December 2026)](https://mgself414.github.io/keychingu-content-deploy/content/nowon-dobong-hiking.en.html): Three winter half-day walks in northeast Seoul that skip the summit: the 2.1 km Buramsan Deck Trail, the 3.1 km Dobong Old Road and the 6.9  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/nowon-dobong-hiking.html)
   - ... and 276 more
 
-## D (180)
+## D (179)
 
 - [7 Days in Seoul for First-Time Visitors — A Day-by-Day Plan Built Around Your Arrival Day (checked December 2026)](https://mgself414.github.io/keychingu-content-deploy/content/seoul-7day-guide.en.html): A 6-night, 7-day Seoul plan for first-time visitors who stay in one place. Includes the order of days for each arrival day, closing days for (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-7day-guide.html)
 - [K-pop Fan 1-Day Complete Itinerary Guide](https://mgself414.github.io/keychingu-content-deploy/content/kpop-fan-day-tour.en.html): Perfect 1-day K-pop fan itinerary — label districts, shrines & merch shops. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kpop-fan-day-tour.html)
@@ -71,7 +71,7 @@
 - [PC Room·Game Room·VR Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/pc-room-game-vr.en.html): Twelve gaming picks for foreign visitors: PC rooms, the LCK LoL Park esports arena, VR experiences and escape room cafes, with hourly prices (Korean: https://mgself414.github.io/keychingu-content-deploy/content/pc-room-game-vr.html)
 - [Board Game Cafe Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/board-game-cafe.en.html): How to use a board game café in Seoul — checked Oct 8, 2026: Red Button has 124+ branches nationwide with an English site (official); pricin (Korean: https://mgself414.github.io/keychingu-content-deploy/content/board-game-cafe.html)
 - [Manhwa and Webtoons in Seoul (Winter 2026-27) — Comic Cafes from 3,600 Won an Hour in Myeongdong and Sinchon, 11 Seoul Comic Cafes, Nokbeon Manhwa Library and the Naver Webtoon Fog Land Pop-up](https://mgself414.github.io/keychingu-content-deploy/content/webtoon-comics.en.html): Beoltoon comic cafes in Myeongdong, Sinchon and Ewha (3,600 won an hour), opening hours for comic cafes in Hongdae, Jongno, Gangnam, Samseon (Korean: https://mgself414.github.io/keychingu-content-deploy/content/webtoon-comics.html)
-  - ... and 150 more
+  - ... and 149 more
 
 ## C (156)
 
@@ -289,7 +289,7 @@
 
 ## Metadata
 
-- **Coverage**: 1032 curated guides as of 2026-12-25
+- **Coverage**: 1031 curated guides as of 2026-12-26
 - **Languages**: KR (full), EN (full), CN (full), JP (full)
 - **Update frequency**: Weekly
 - **Data sources**: Korea Tourism Organization (VisitKorea), Seoul Tourism Foundation (Visit Seoul), Cultural Heritage Administration, UNESCO World Heritage, Korea Open Government License (KOGL), Naver Maps, Reddit r/koreatravel + user curation
