@@ -12418,7 +12418,7 @@
   {
     "id": "664",
     "slug": "gyeongju-market-sub-deep",
-    "title_kr": "경주 시장 가이드 — 중앙시장 2·7일 오일장과 목~일 야시장, 성동시장 분식골목",
+    "title_kr": "경주 시장 가이드 — 중앙시장 2·7일 오일장과 야시장, 성동시장 분식골목",
     "title_en": "Gyeongju Market Guide: Jungang Five-Day Market, Night Market, Seongdong Bunsik Alley",
     "category": "A",
     "tags": [
@@ -12428,17 +12428,17 @@
       "unesco",
       "sub-deep"
     ],
-    "summary_kr": "매월 2·7일 오일장이 서고 목~일 야시장이 열리는 경주 중앙시장과, 분식골목·한식뷔페촌으로 이름난 성동시장(07:00~20:00)을 관광공사 등록 정보로 안내한다.",
-    "summary_en": "Covers Gyeongju Jungang Market, with its five-day market on the 2nd and 7th and a Thu-Sun night market, and Seongdong Market, known for its bunsik alley and Korean buffet village, using TourAPI-registered details.",
+    "summary_kr": "매월 2·7일 오일장이 서고 야시장(겨울은 금·토)이 열리는 경주 중앙시장과, 분식골목·한식뷔페촌으로 이름난 성동시장(07:00~20:00)을 관광공사 등록 정보로 안내한다.",
+    "summary_en": "Covers Gyeongju Jungang Market, with its five-day market on the 2nd and 7th and a night market (Fri and Sat in winter), and Seongdong Market, known for its bunsik alley and Korean buffet village, using TourAPI-registered details.",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
     "jp_available": true,
     "date_published": "2026-06-02",
-    "title_ja": "慶州市場ガイド — 中央市場の2・7日の五日市と木〜日の夜市、城東市場の粉食横丁",
-    "title_zh": "庆州市场指南 — 中央市场每月2·7日五日集与周四至周日夜市，城东市场小吃巷",
-    "summary_ja": "慶州中央市場は毎月2・7日の五日市と木〜日の夜市、慶州城東市場は07:00〜20:00営業で粉食横丁と韓食ビュッフェ村がある、慶州の2つの市場を韓国観光公社の観光情報(TourAPI)に基づいて紹介します。",
-    "summary_zh": "介绍庆州中央市场（每月2·7日五日集、周四至周日夜市）和城东市场（小吃巷、韩式自助餐村），营业信息照录韩国观光公社旅游信息。"
+    "title_ja": "慶州市場ガイド — 中央市場の2・7日の五日市と夜市、城東市場の粉食横丁",
+    "title_zh": "庆州市场指南 — 中央市场每月2·7日五日集与夜市，城东市场小吃巷",
+    "summary_ja": "慶州中央市場は毎月2・7日の五日市と夜市(冬は金・土)、慶州城東市場は07:00〜20:00営業で粉食横丁と韓食ビュッフェ村がある、慶州の2つの市場を韓国観光公社の観光情報(TourAPI)に基づいて紹介します。",
+    "summary_zh": "介绍庆州中央市场（每月2·7日五日集、夜市，冬季为周五周六）和城东市场（小吃巷、韩式自助餐村），营业信息照录韩国观光公社旅游信息。"
   },
   {
     "id": "665",
@@ -18119,8 +18119,8 @@
   {
     "id": "1115",
     "slug": "gyeongju-ktx-2day",
-    "title_kr": "경주 KTX 1박2일 풀가이드",
-    "title_en": "Gyeongju KTX 2-Day Full Guide",
+    "title_kr": "경주 KTX 1박 2일 — 도착 시각으로 정하는 불국사와 동궁과 월지 순서, 요일마다 쉬는 곳, 숙소 자리와 돌아오는 열차 (2026년 12월 확인)",
+    "title_en": "Gyeongju by KTX, 2 Days and 1 Night — When to See Bulguksa and Wolji by Arrival Time, What Closes on Each Day, Where to Stay and Trains Back (checked December 2026)",
     "category": "B",
     "tags": [
       "gyeongju",
@@ -18132,17 +18132,17 @@
       "foreigner-friendly",
       "regional"
     ],
-    "summary_kr": "경주 1박2일 - UNESCO 5건·불국사·석굴암·동궁과 월지·황리단길",
-    "summary_en": "Gyeongju KTX 2-day - UNESCO heritage, Silla 1000-year capital",
+    "summary_kr": "서울에서 KTX로 가서 경주에서 하룻밤 자는 일정. 도착 시각별로 불국사·석굴암과 동궁과 월지를 언제 볼지, 요일마다 쉬는 곳, 2027년에 바뀌는 710·711번 버스, 숙소 자리, 짐 맡기는 곳, 돌아오는 열차를 표로 정리했다(2026-12-25 확인) — 서울역에서 경주역까지 KTX로 보통 2시간 14분, 어른 일반실 44,500원이다 · 오전 10시쯤까지 도착하면 첫날 불국사부터 간다 · 오후에 도착하면 첫날은 동궁과 월지, 불국사와 석굴암은 둘째 날 09:00에 간다 · 2027년 1월 1일부터 711번 버스가 경주역에서 불국사까지 시간표로 45분이다 · 겨울 야시장은 금요일과 토요일에만 연다 · 경주역에서 시내로 가는 마지막 버스는 23:00에 떠난다 · 둘째 날에 불국사와 석굴암을 가면 돌아오는 열차는 17:24 이후로 잡는다",
+    "summary_en": "A one-night trip to Gyeongju by KTX from Seoul. Tables show when to see Bulguksa, Seokguram and Wolji Pond by arrival time, what closes on each day, the 710 and 711 buses that change in 2027, where to stay, where to leave bags, and trains back (checked 2026-12-25) — From Seoul Station (서울역) to Gyeongju Station (경주역), the KTX usually takes 2 hours 14 minutes and an adult standard class ticket is 44,500 won · If you arrive by about 10 a.m., go to Bulguksa first on day one · If you arrive in the afternoon, see Donggung Palace and Wolji Pond (동궁과 월지) on day one and go to Bulguksa and Seokguram at 09:00 on day two · From January 1, 2027, bus 711 takes 45 minutes by the timetable from Gyeongju Station to Bulguksa · The winter night market opens only on Fridays and Saturdays · The last bus from Gyeongju Station to the city center leaves at 23:00 · If you visit Bulguksa and Seokguram on day two, take a train back at 17:24 or later",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
     "instagram_posted": false,
     "date_published": "2026-06-20",
-    "title_zh": "庆州KTX 2天1夜完全攻略",
-    "title_ja": "慶州KTX 1泊2日フルガイド",
-    "summary_ja": "慶州1泊2日のおすすめは、ユネスコ世界遺産5件、仏国寺、石窟庵、東宮と月池、皇理団通り。",
-    "summary_zh": "庆州2天1夜行程：5处联合国教科文组织遗产、佛国寺、石窟庵、东宫与月池、皇理团路。"
+    "title_zh": "坐KTX去庆州，两天一晚 — 按到达时刻安排佛国寺与东宫月池的先后，含每周休息日、住宿位置和返程列车 (2026年12月确认)",
+    "title_ja": "KTXで行く慶州1泊2日 — 着く時刻で決める仏国寺と東宮・月池の順番、曜日ごとの休み、宿の場所と帰りの列車 (2026年12月確認)",
+    "summary_ja": "ソウルからKTXで行き、慶州で1泊する日程。着く時刻ごとに仏国寺・石窟庵と東宮・月池をいつ見るか、曜日ごとの休み、2027年に変わる710番・711番バス、宿の場所、荷物の預け先、帰りの列車を表にまとめました(2026-12-25確認) — ソウル駅 (서울역) から慶州駅 (경주역) まではKTXでふつう2時間14分、大人の一般室は44,500ウォンです · 午前10時ごろまでに着くなら、初日は仏国寺 (불국사) から行きます · 午後に着くなら、初日は東宮と月池 (동궁과 월지)、仏国寺と石窟庵 (석굴암) は2日目の09:00に行きます · 2027年1月1日から、711番バスは慶州駅から仏国寺まで時刻表上で45分です · 冬の夜市は金曜日と土曜日だけ開きます · 慶州駅から市内へ行く最終バスは23:00に出ます · 2日目に仏国寺と石窟庵へ行くなら、帰りの列車は17:24以降にします",
+    "summary_zh": "从首尔坐KTX去庆州住一晚的行程。用表格整理按到达时刻何时看佛国寺、石窟庵和东宫与月池、每周休息的地方、2027年变更的710路和711路公交、住宿位置、行李寄存处和返程列车(2026-12-25确认) — 从首尔站到庆州站乘KTX一般需2小时14分钟，成人普通车厢44,500韩元 · 上午10点左右之前到达，第一天先去佛国寺 · 下午到达，第一天去东宫与月池，佛国寺和石窟庵在第二天09:00去 · 从2027年1月1日起，按时刻表乘711路公交从庆州站到佛国寺需45分钟 · 冬季夜市只在星期五和星期六开市 · 从庆州站去市区的末班公交23:00发车 · 第二天去佛国寺和石窟庵的话，返程列车订17:24以后的"
   },
   {
     "id": "1116",
@@ -25051,8 +25051,8 @@
       "luggage",
       "bus"
     ],
-    "summary_kr": "서울과 부산 사이의 경주는 '들르는' 도시라서 어렵다. KTX 경주역은 시내 밖 20km, 숙소는 시내, 다음 날은 부산으로 떠나야 한다. 관광 코스가 아니라 오후 도착부터 아침 출발까지의 순서 — 짐을 어디에 두고, 밤에 무엇을 보고, 기차와 버스 중 무엇으로 부산에 가는지. 당일치기 논쟁도 정직하게.",
-    "summary_en": "Gyeongju, between Seoul and Busan, is hard precisely because you only stop there: the KTX station sits 20 km outside town, your bed is in town, and tomorrow you leave for Busan. This is not a sightseeing course but the order of one day — where the luggage goes, what to see after dark, and whether train or bus gets you to Busan. The day-trip debate, honestly.",
+    "summary_kr": "서울과 부산 사이의 경주는 '들르는' 도시라서 어렵다. KTX 경주역은 시내 밖 약 10km, 숙소는 시내, 다음 날은 부산으로 떠나야 한다. 관광 코스가 아니라 오후 도착부터 아침 출발까지의 순서 — 짐을 어디에 두고, 밤에 무엇을 보고, 기차와 버스 중 무엇으로 부산에 가는지. 당일치기 논쟁도 정직하게.",
+    "summary_en": "Gyeongju, between Seoul and Busan, is hard precisely because you only stop there: the KTX station sits about 10 km outside town, your bed is in town, and tomorrow you leave for Busan. This is not a sightseeing course but the order of one day — where the luggage goes, what to see after dark, and whether train or bus gets you to Busan. The day-trip debate, honestly.",
     "date_published": "2026-09-10",
     "en_available": true,
     "cn_available": true,
@@ -25060,8 +25060,8 @@
     "instagram_posted": false,
     "title_ja": "韓国ゴールデンルート② 慶州の乗り換え日 — 慶州駅から皇理団キルへ、荷物と一緒に一泊、釜山へは列車かバスか",
     "title_zh": "韩国黄金路线② 庆州换乘日 — 从庆州站到皇理团路，带着行李住一晚，去釜山坐火车还是大巴",
-    "summary_ja": "ソウルと釜山の間にある慶州は「立ち寄る」都市だから難しい。KTX慶州駅は市街から20km外、宿は市街、翌日は釜山へ発つ。観光コースではなく、午後の到着から朝の出発までの順番 — 荷物をどこに置き、夜に何を見て、列車とバスのどちらで釜山へ行くか。日帰り論争も正直に。",
-    "summary_zh": "夹在首尔和釜山之间的庆州，难就难在它是「顺路停一站」的城市：KTX庆州站在市区外20公里，住处在市区，第二天还要去釜山。本篇不是观光路线，而是从下午到达到早上出发的顺序——行李放哪、晚上看什么、去釜山坐火车还是大巴。当天往返之争也如实写。",
+    "summary_ja": "ソウルと釜山の間にある慶州は「立ち寄る」都市だから難しい。KTX慶州駅は市街から約10km外、宿は市街、翌日は釜山へ発つ。観光コースではなく、午後の到着から朝の出発までの順番 — 荷物をどこに置き、夜に何を見て、列車とバスのどちらで釜山へ行くか。日帰り論争も正直に。",
+    "summary_zh": "夹在首尔和釜山之间的庆州，难就难在它是「顺路停一站」的城市：KTX庆州站在市区外约10公里，住处在市区，第二天还要去釜山。本篇不是观光路线，而是从下午到达到早上出发的顺序——行李放哪、晚上看什么、去釜山坐火车还是大巴。当天往返之争也如实写。",
     "series": "korea-golden-route",
     "content_type": "route-course"
   },
