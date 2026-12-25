@@ -17825,8 +17825,8 @@
       "regional",
       "meta-guide"
     ],
-    "summary_kr": "도깨비의 강릉 주문진, 기생충의 부산 등 서울 밖 K-드라마 촬영지 9곳을 부산·전주·강원 중심으로 모았다. 서울에서 KTX로 걸리는 시간과 1박 2일 동선도 안내한다.",
-    "summary_en": "Nine K-drama filming locations outside Seoul, centered on Busan, Jeonju and Gangwon, including Goblin's Jumunjin in Gangneung, with KTX travel times from Seoul and overnight trip routes.",
+    "summary_kr": "강릉 주문진, 부산, 전주 가운데 한 도시를 골라 하룻밤 다녀오는 드라마 촬영지 안내. 지금 볼 수 있는 장면과 근거, 닫는 날과 방문 시간, 버스 시각, 파도가 높을 때 피할 곳, 드라마로 알기 쉬운 다른 곳, 보여 줄 한국어를 적었다(2026-12-25 확인) — 강릉 주문진, 부산, 전주 가운데 한 도시를 골라 하룻밤 다녀온다 · 도모헌은 월요일과 공휴일에 쉰다(도모헌) · 감천문화마을의 주거밀집지역은 2027년 1월 1일부터 09:00~18:00에만 방문한다(감천문화마을) · 전주 경기전은 문을 열지만 정전 구역은 공사로 들어갈 수 없다(어진박물관) · 주문진 방사제는 파도가 높으면 출입이 막힐 수 있다(언론 보도)",
+    "summary_en": "A one-night trip to drama locations in one city: Jumunjin in Gangneung, Busan or Jeonju. What you can still see and where the information comes from, closing days and visiting hours, bus times, what to avoid when waves are high, places often mistaken for drama locations and Korean to show (checked 2026-12-25) — Pick one city out of Jumunjin in Gangneung (강릉 주문진), Busan (부산) and Jeonju (전주), and stay one night · Domoheon (도모헌) is closed on Mondays and public holidays (Domoheon) · From January 1, 2027, visit the dense residential area of Gamcheon Culture Village (감천문화마을) only between 09:00~18:00 (Gamcheon Culture Village) · Gyeonggijeon (경기전) in Jeonju is open, but the Jeongjeon (main hall) area is closed off for construction (Royal Portrait Museum) · Access to the Jumunjin sand groyne may be blocked when waves are high (news reports)",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
@@ -17836,8 +17836,8 @@
     "date_published": "2026-06-18",
     "title_zh": "K剧地方拍摄地深度探索",
     "title_ja": "Kドラマ地方撮影地 深掘りガイド",
-    "summary_ja": "釜山・全州・江原を中心に、ソウル以外のKドラマ撮影地9カ所を紹介。『トッケビ』の江陵・注文津も登場し、KTXでの所要時間と1泊2日の動線も案内します。",
-    "summary_zh": "汇集首尔以外的9处K剧拍摄地，以釜山、全州、江原为主，含《鬼怪》的江陵注文津，并附KTX车程与一晚两天路线。"
+    "summary_ja": "江陵の注文津、釜山、全州から1都市を選んで1泊で訪ねるドラマ撮影地の案内。今見られる場面とその根拠、休みの日と見学時間、バスの時刻、波が高いときに避ける場所、間違えやすい撮影地、見せる韓国語をまとめました(2026-12-25確認) — 江陵 (강릉) の注文津 (주문진)、釜山、全州の中から一都市を選び、一泊で行ってきます · トモホン (도모헌) は月曜日と祝日が休みです (トモホン) · 甘川文化村の住宅密集地域は、2027年1月1日から09:00~18:00の間だけ訪問します (甘川文化村) · 全州の慶基殿は開いていますが、正殿の区域は工事のため入れません (御真博物館) · 注文津の防砂堤は、波が高いと立ち入りが規制されることがあります (報道)",
+    "summary_zh": "从江陵注文津、釜山、全州中选一座城市住一晚的电视剧取景地指南。写明现在还能看到的场景和依据，休息日和参观时间，公交时刻，浪高时要避开的地方，容易被误认的取景地和可以出示的韩语 (2026-12-25 确认) — 在江陵注文津、釜山、全州中选一座城市，住一晚往返 · 陶慕轩周一和公休日休息 (陶慕轩) · 甘川文化村的居民密集区从2027年1月1日起只能在09:00~18:00访问 (甘川文化村) · 全州庆基殿开门，但正殿区域因施工不能进入 (御真博物馆) · 海浪高时，注文津防沙堤可能禁止进入 (媒体报道)"
   },
   {
     "id": "1103",
@@ -17870,25 +17870,25 @@
   {
     "id": "1104",
     "slug": "long-stay-7day-master-plan",
-    "title_kr": "장기여행자 7일+ 마스터 플랜",
-    "title_en": "Korea 7+ Day Long Stay Master Plan for Foreign Travelers",
+    "title_kr": "한국 7일 일정 — 서울과 기차로 가는 한 도시: 강릉·전주·경주·부산 고르기, 요일에 맞춘 6박 계획 (2026년 12월 확인)",
+    "title_en": "Korea 7-Day Itinerary: Seoul plus One City by Train (Gangneung, Jeonju, Gyeongju or Busan), a 6-Night Plan Built around Closing Days (Checked December 2026)",
     "category": "B",
     "tags": [
       "long-stay",
       "ktx",
       "foreigner-friendly"
     ],
-    "summary_kr": "서울 4일에 강릉·전주·군산 등 KTX 근교 3일을 더한 7일 이상 한국 여행 표준 일정. 10일·14일 확장 변형, KTX 동선 비교, 7일 예산과 사전 예약 항목까지 정리했다.",
-    "summary_en": "A 7+ day Korea itinerary for long-stay travelers: four days in Seoul plus three days by KTX in Gangneung, Jeonju or Gunsan, with 10- and 14-day variations, route comparisons and a 7-day budget.",
+    "summary_kr": "서울 4박, 다른 도시 1박, 서울 1박으로 짜는 6박 7일. 강릉·전주·경주·부산의 KTX 시간과 요금, 도착 요일별 순서표, 궁궐과 DMZ가 쉬는 날, KORAIL PASS 손익, 설 연휴 예매, 공항 가는 날의 시각 계산, 보여 줄 한국어를 적었다(2026-12-25 확인) — 7일이면 서울 밖 도시는 한 곳만 고르고, 마지막 밤은 서울에서 잔다(편집자 권장) · 서울 출발 KTX는 보통 강릉 2시간 3분, 전주 1시간 43분, 경주 2시간 14분, 부산 2시간 44분이 걸린다(한국철도공사 시각표로 계산) · 경복궁은 화요일, 창덕궁·리움미술관·파주 DMZ 평화관광은 월요일에 쉰다(궁능유적본부, 리움미술관, 파주시) · 한 도시를 왕복하면 KORAIL PASS 2일권보다 표를 따로 사는 편이 싸다(계산) · 2027년 2월 5~9일 열차는 1월에 따로 예매한다. 날짜는 아직 발표되지 않았다(한국철도공사)",
+    "summary_en": "Six nights and seven days: four nights in Seoul, one in another city, one back in Seoul. KTX times and fares for Gangneung, Jeonju, Gyeongju and Busan, an order for each arrival weekday, palace and DMZ closing days, whether a KORAIL PASS pays off, booking for the Seollal holiday, timing for the airport day and Korean to show (checked 2026-12-25) — With 7 days, choose just one city outside Seoul and spend the last night in Seoul (editor's recommendation) · KTX from Seoul typically takes 2 hr 3 min to Gangneung, 1 hr 43 min to Jeonju, 2 hr 14 min to Gyeongju and 2 hr 44 min to Busan (calculated from Korail timetables) · Gyeongbokgung is closed on Tuesdays; Changdeokgung, Leeum Museum of Art and the Paju DMZ Peace Tour on Mondays (Royal Palaces and Tombs Center, Leeum Museum of Art, Paju City) · For a round trip to one city, separate tickets are cheaper than the KORAIL PASS 2-day pass (calculated) · Trains for February 5–9, 2027 will be booked separately in January. The date has not been announced yet (Korail)",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
     "instagram_posted": false,
     "date_published": "2026-06-19",
-    "title_zh": "7日+长期旅行攻略",
-    "title_ja": "長期旅行者向け 7日+ マスタープラン",
-    "summary_ja": "7日以上滞在する旅行者向けの標準日程。ソウル4日に、KTXで行く江陵・全州・群山の3日を加え、10日・14日への拡張案、KTX経路の比較、7日間の予算もまとめました。",
-    "summary_zh": "为停留7天以上的旅行者设计的行程：首尔4天加乘KTX前往江陵、全州、群山3天，含10天、14天延长方案、KTX路线比较与7天预算。"
+    "title_zh": "韩国7天行程 — 首尔加一座乘火车去的城市：江陵、全州、庆州、釜山选其一，按休息日安排的6晚计划 (2026年12月确认)",
+    "title_ja": "韓国7日間の日程 — ソウルと列車で行く1都市：江陵・全州・慶州・釜山から選び、休みの曜日に合わせた6泊の計画 (2026年12月確認)",
+    "summary_ja": "ソウル4泊、別の都市1泊、ソウル1泊で組む6泊7日。江陵・全州・慶州・釜山のKTXの時間と運賃、到着する曜日別の順番表、宮殿とDMZの休み、KORAIL PASSの損得、旧正月の連休の予約、空港へ行く日の時刻計算、見せる韓国語をまとめました(2026-12-25確認) — 7日間なら、ソウル以外の都市は一つだけ選び、最後の夜はソウルに泊まります (編集者のおすすめ) · ソウル発のKTXの所要時間は、通常、江陵まで2時間3分、全州まで1時間43分、慶州まで2時間14分、釜山まで2時間44分です (韓国鉄道公社の時刻表から計算) · 景福宮は火曜日、昌徳宮・リウム美術館・坡州DMZ平和観光は月曜日が休みです (宮陵遺跡本部、リウム美術館、坡州市) · 一つの都市を往復するなら、KORAIL PASSの2日券より切符を別々に買うほうが安くなります (計算) · 2027年2月5~9日の列車は、1月に別途予約販売されます。日付はまだ発表されていません (韓国鉄道公社)",
+    "summary_zh": "首尔4晚、另一座城市1晚、再回首尔1晚的7天6晚行程。写明江陵、全州、庆州、釜山的KTX时间和票价，按到达星期排列的顺序表，宫殿和DMZ的休息日，KORAIL PASS是否划算，韩国春节连休的订票，去机场当天的时间计算和可以出示的韩语 (2026-12-25 确认) — 只有7天的话，首尔以外只选一座城市，最后一晚住回首尔 (编辑建议) · 从首尔出发的KTX通常到江陵需2小时3分钟、全州1小时43分钟、庆州2小时14分钟、釜山2小时44分钟 (按韩国铁道公社时刻表计算) · 景福宫周二休息，昌德宫、Leeum美术馆和坡州DMZ和平观光周一休息 (宫陵遗迹本部、Leeum美术馆、坡州市) · 只往返一座城市时，单独买车票比KORAIL PASS 2日券便宜 (计算) · 2027年2月5~9日的列车要在1月另行预售。预售日期尚未公布 (韩国铁道公社)"
   },
   {
     "id": "1105",
