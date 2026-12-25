@@ -2,7 +2,7 @@
 
 > Comprehensive curated Korea travel guides for foreign MZ travelers, covering 1,200+ topics across 60+ cities (Seoul·Busan·Jeju·Gyeongju·Andong·Jeonju·etc), 4 languages (KR·EN·CN·JP), covering food, culture, K-content, shopping, seasons, transport, sports and practical essentials for solo, couple, family and budget travelers. Updated 2026-12-25.
 
-> Total guides: **1036** | EN: 1036 | CN: 1036 | JP: 1036 | og:image: 1,063 | sitemap URLs: 4,038
+> Total guides: **1032** | EN: 1032 | CN: 1032 | JP: 1032 | og:image: 1,059 | sitemap URLs: 4,022
 
 
 ## A (306)
@@ -107,9 +107,8 @@
 - [Seoul Hongdae Brunch Guide](https://mgself414.github.io/keychingu-content-deploy/content/hongdae-brunch.en.html): Twelve brunch spots in Hongdae, Yeonnam, Hapjeong and Mangwon: Yeonnam, modern Hapjeong cafes, pancakes and bagels, Mangwon neighborhood pla (Korean: https://mgself414.github.io/keychingu-content-deploy/content/hongdae-brunch.html)
   - ... and 126 more
 
-## H (138)
+## H (135)
 
-- [Transport & Navigation Guide](https://mgself414.github.io/keychingu-content-deploy/content/transport.en.html): How to get around Korea: T-money vs Climate Card, metro and bus rides, taxis, navigation apps such as Naver Map and KakaoMap, Ttareungi bike (Korean: https://mgself414.github.io/keychingu-content-deploy/content/transport.html)
 - [9 Seoul Running Courses — Hangang Parks, City Streams and Forest Paths Chosen by Public Vote, with Distances and How to Get There](https://mgself414.github.io/keychingu-content-deploy/content/running-course.en.html): Nine Seoul running courses that placed in the top 33 of the Korea Tourism Organization's 100×100 public vote on running courses, grouped int (Korean: https://mgself414.github.io/keychingu-content-deploy/content/running-course.html)
 - [Seoul Night Running — Where You Can Run After Dark, Closing Times and What Stops in Winter](https://mgself414.github.io/keychingu-content-deploy/content/night-running.en.html): What to know before running in Seoul after dark: closing times, facilities that stop in winter, and where to shower and leave bags, across 7 (Korean: https://mgself414.github.io/keychingu-content-deploy/content/night-running.html)
 - [Seoul Hiking Guide: Choosing Among 9 Mountains by Distance, Time and Station. Bugaksan Is Open 24 Hours, Bukhansan and Dobongsan Stop Entry at 16:00 in Winter, Plus Trails Closed Now and Gear Rental (Checked December 2026)](https://mgself414.github.io/keychingu-content-deploy/content/hiking.en.html): Nine Seoul mountains: distances, times, stations and access hours (official pages checked 2026-12-24) — Bugaksan (북악산), Inwangsan (인왕산), Nak (Korean: https://mgself414.github.io/keychingu-content-deploy/content/hiking.html)
@@ -125,8 +124,6 @@
 - [Seoul Pet-Friendly Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/pet-friendly.en.html): Twelve pet-friendly places in Seoul: dog cafes, pet hotels, animal hospitals, pet shops, pet-friendly hotels, parks and Han River spots, in  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/pet-friendly.html)
 - [Korea First Visit 3-Day Short Itinerary](https://mgself414.github.io/keychingu-content-deploy/content/korea-3day.en.html): A 3-day first-visit plan: Myeongdong and N Seoul Tower on arrival, Gyeongbokgung, hanbok, Bukchon, Ikseon-dong and Hongdae on day two, then  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-3day.html)
 - [Korea First Visit 5-Day Itinerary](https://mgself414.github.io/keychingu-content-deploy/content/korea-5day.en.html): A 5-day first-visit plan with two options: three days in Seoul plus a two-day Busan trip by KTX, or five days in Seoul, with variants for fa (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-5day.html)
-- [Korea First Visit 10-Day Itinerary](https://mgself414.github.io/keychingu-content-deploy/content/korea-10day.en.html): A 10-day first-visit plan: seven days in Seoul, Busan by KTX, then one of Jeju, Gangneung, Jeonju or Gyeongju, with a daily schedule, budget (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-10day.html)
-- [Korea First Visit 2-Week Itinerary](https://mgself414.github.io/keychingu-content-deploy/content/korea-2week.en.html): A 13-night, 14-day Korea itinerary: seven days in Seoul, then Busan, Gyeongju, Jeonju and Gangneung by KTX, with day-by-day plans and three  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-2week.html)
 - [Seoul LGBTQ+ Friendly Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/lgbtq-friendly.en.html): Twelve LGBTQ+-friendly places in Seoul, centered on Itaewon and Hongdae, with the Seoul Queer Culture Festival in June at City Hall Plaza, s (Korean: https://mgself414.github.io/keychingu-content-deploy/content/lgbtq-friendly.html)
 - [Seoul Senior 60+ Friendly Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/senior-friendly.en.html): Seoul Senior 60+ 12-pick — Free NMK + Hangul Museum + 4 Joseon palaces (free hanbok) + Seoul Forest flat walking + Olympic Park + Yangjae +  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/senior-friendly.html)
 - [Seoul Honeymoon & Couples Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/honeymoon.en.html): Seoul Honeymoon 12-pick — Banpo Moonlight Rainbow Fountain (Korea's #1 night view) + N Seoul Tower + Namsan night walk + Eungbongsan + Rooft (Korean: https://mgself414.github.io/keychingu-content-deploy/content/honeymoon.html)
@@ -139,9 +136,12 @@
 - [Seoul Foreign Kids Learning & Play](https://mgself414.github.io/keychingu-content-deploy/content/kids-learning.en.html): Twelve family picks: the National Museum of Korea children's museum, Gwacheon science museum, Seoul Botanic Park, Lotte World, aquariums, En (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kids-learning.html)
 - [Seoul Barrier-Free Wheelchair Guide](https://mgself414.github.io/keychingu-content-deploy/content/barrier-free.en.html): Seoul Barrier-Free 12-pick — NMK wheelchair-accessible + NMK Children's Museum + Lotte World Adventure barrier-free + Incheon/Gimpo Airport  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/barrier-free.html)
 - [Gangnam Budget Tiers: A Day in Gangnam on 3 Budgets — 100,000, 300,000 or 1,000,000 Won Itineraries](https://mgself414.github.io/keychingu-content-deploy/content/gangnam-budget.en.html): Three one-day Gangnam plans for 100,000, 300,000 and 1,000,000 won, moving from Gangnam Station snacks and Garosu-gil cafes to Apgujeong Rod (Korean: https://mgself414.github.io/keychingu-content-deploy/content/gangnam-budget.html)
-  - ... and 108 more
+- [USA Canada Korea Persona](https://mgself414.github.io/keychingu-content-deploy/content/persona-anglo.en.html): For travelers from the USA, Canada and other English-speaking countries: English-friendly Itaewon, Gangnam and Hongdae, K-pop and K-food spo (Korean: https://mgself414.github.io/keychingu-content-deploy/content/persona-anglo.html)
+- [Southeast Asia Korea Persona](https://mgself414.github.io/keychingu-content-deploy/content/persona-sea.en.html): For travelers from the Philippines, Thailand, Malaysia, Indonesia, Vietnam and Singapore: K-pop, the Seoul Central Mosque and Itaewon halal  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/persona-sea.html)
+- [Europe Korea Persona](https://mgself414.github.io/keychingu-content-deploy/content/persona-europe.en.html): For travelers from the UK, Germany, France, Italy, Spain and Russia: Seorae Village with its French community, UNESCO World Heritage sites,  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/persona-europe.html)
+  - ... and 105 more
 
-## B (109)
+## B (108)
 
 - [Free Night View Spots TOP 10](https://mgself414.github.io/keychingu-content-deploy/content/night-views.en.html): Ten free night-view spots in Seoul, including Eungbongsan, with how to get there and photo tips, plus seasonal picks, night-hiking safety ad (Korean: https://mgself414.github.io/keychingu-content-deploy/content/night-views.html)
 - [Namsan Trail & Night View](https://mgself414.github.io/keychingu-content-deploy/content/namsan.en.html): Namsan Trail walking + N Seoul Tower night view — foreigner 1st-priority night course with Myeongdong/Itaewon access (Korean: https://mgself414.github.io/keychingu-content-deploy/content/namsan.html)
@@ -149,7 +149,6 @@
 - [12 Seoul Parks — Choose by Closing Time, Paid Facilities, and the Nearest Station](https://mgself414.github.io/keychingu-content-deploy/content/seoul-parks.en.html): Twelve Seoul parks sorted by closing time, paid facilities, and the nearest station and exit. It covers Seoul Children's Grand Park (05:00-2 (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-parks.html)
 - [Korea Night View Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/night-view-full.en.html): Twelve Seoul night-view spots by type, covering towers such as N Seoul Tower and Lotte World Tower, Han River fountains, hills and downtown  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/night-view-full.html)
 - [A Walking Guide to Gyeongui Line Forest Park — a 6.3 km Park on an Old Rail Line, Four Sections (Yeonnam-dong, Wau Bridge, Sinsu-Daeheung-Yeomni, Saechanggogae), Subway Stations, Restrooms and the Rules on Drinking and Smoking](https://mgself414.github.io/keychingu-content-deploy/content/gyeongui-line-forest.en.html): Gyeongui Line Forest Park, a 6.3 km park along the old Gyeongui railway, split into the four sections Seoul city describes (Yeonnam-dong, Wa (Korean: https://mgself414.github.io/keychingu-content-deploy/content/gyeongui-line-forest.html)
-- [Korea Autumn Foliage Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/autumn-foliage-full.en.html): Twelve autumn foliage spots: mountains like Bukhansan, city parks, Changdeokgung's rear garden, Jongmyo and hilltop viewpoints, plus Naejang (Korean: https://mgself414.github.io/keychingu-content-deploy/content/autumn-foliage-full.html)
 - [Korea Spring Cherry Blossom Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/spring-cherry-blossom.en.html): Twelve Seoul cherry blossom spots at Han River parks, university campuses, palaces and Namsan, plus four more such as Jinhae and Gyeongju, w (Korean: https://mgself414.github.io/keychingu-content-deploy/content/spring-cherry-blossom.html)
 - [Seoul Rooftop Bars Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/rooftop-bars.en.html): Seoul Rooftop Bars 12-pick — The Griffin Bar (Hannam, foreigner #1) + L7 Hotel Hannam + Ichawon Workshop + Banyan Tree Moon Bar (Namsan luxu (Korean: https://mgself414.github.io/keychingu-content-deploy/content/rooftop-bars.html)
 - [Korea Autumn Foliage: Weekly Autumn Foliage Guide — Top Spots from October Week 1 to November Week 4](https://mgself414.github.io/keychingu-content-deploy/content/autumn-foliage-matrix.en.html): Where to see autumn foliage in Korea, week by week from early October to late November — Gangwon mountains first, then Bukhansan, then Seoul (Korean: https://mgself414.github.io/keychingu-content-deploy/content/autumn-foliage-matrix.html)
@@ -173,7 +172,8 @@
 - [Seoul Night Guide: Jazz, Cocktail Bars, Lounges, Pocha and Clubs in Five Lanes, With Hours, Age Rules and Taxi Fares Checked](https://mgself414.github.io/keychingu-content-deploy/content/seoul-nightlife-map.en.html): All That Jazz 18:00~24:00 with KRW 5,000 drinks and no cover Mon-Thu, Charles H. No. 7 in Asia's 50 Best Bars 2022, Glam Lounge until 03:00, (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-nightlife-map.html)
 - [Korean Drama and Film Location Guide: Parasite, Itaewon Class, Squid Game, Goblin and Winter Sonata, Only Places With Confirmed Addresses](https://mgself414.github.io/keychingu-content-deploy/content/korea-kdrama-spots-map.en.html): Parasite's stairs and pizza shop, Itaewon Class's DanBam street, Squid Game's Ssangmun-dong market, Goblin's Jumunjin breakwater and Winter  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-kdrama-spots-map.html)
 - [Korea Vegetarian & Halal Guide — 12 Seoul Restaurants (Eid, Legume, Balwoo Gongyang, Osegyehyang) and Prayer Rooms](https://mgself414.github.io/keychingu-content-deploy/content/korea-vegan-halal-map.en.html): Official values checked Oct 21, 2026: Eid is one of the few restaurants recognized as halal by the Korea Muslim Federation (check certificat (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-vegan-halal-map.html)
-  - ... and 79 more
+- [Korea Workation Guide — Digital Nomad (F-1-D) Visa Requirements and 9 Workation Spaces (3 in Busan, Suncheon, Goseong, Buan, Yeosu, Jeju Sehwa, Ulsan)](https://mgself414.github.io/keychingu-content-deploy/content/korea-workation-map.en.html): As of November 2026: the Digital Nomad (Workation) visa in full operation from 2026-06-30, up to 3 years · income requirement based on 2025  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-workation-map.html)
+  - ... and 78 more
 
 ## F (72)
 
@@ -289,7 +289,7 @@
 
 ## Metadata
 
-- **Coverage**: 1036 curated guides as of 2026-12-25
+- **Coverage**: 1032 curated guides as of 2026-12-25
 - **Languages**: KR (full), EN (full), CN (full), JP (full)
 - **Update frequency**: Weekly
 - **Data sources**: Korea Tourism Organization (VisitKorea), Seoul Tourism Foundation (Visit Seoul), Cultural Heritage Administration, UNESCO World Heritage, Korea Open Government License (KOGL), Naver Maps, Reddit r/koreatravel + user curation
