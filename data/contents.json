@@ -3784,36 +3784,6 @@
     "summary_zh": "介绍12处韩国传统建筑：真觀寺、奉恩寺、吉祥寺等寺庙、市区寺庙、朝鲜四大宫殿、宗庙与成均馆，另有北村等4处韩屋文化遗产。"
   },
   {
-    "id": "208",
-    "slug": "korean-markets",
-    "title_kr": "한국 시장 풀가이드",
-    "title_en": "Korea Traditional Markets Full Guide",
-    "category": "F",
-    "tags": [
-      "foreigner",
-      "markets",
-      "gwangjang",
-      "dongdaemun",
-      "garak",
-      "tongin",
-      "mangwon",
-      "night-market",
-      "wholesale",
-      "hidden-gem"
-    ],
-    "summary_kr": "광장시장, 노량진수산시장, 동대문 종합시장, 평화시장, 마장축산물시장, 가락시장 등 서울 시장 12곳을 도매시장부터 야시장까지 성격별로 정리한다.",
-    "summary_en": "Twelve Seoul markets by character, including Gwangjang, Noryangjin Fisheries, Dongdaemun, Pyeonghwa, Majang Meat and Garak, from wholesale hubs to night markets.",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-19",
-    "title_ja": "韓国市場完全ガイド",
-    "title_zh": "韩国市场全攻略",
-    "summary_ja": "広蔵市場、鷺梁津水産市場、東大門総合市場、平和市場、馬場畜産物市場、可楽市場など、ソウルの市場12カ所を卸売市場から夜市まで特色別に紹介します。",
-    "summary_zh": "按特色整理首尔12家市场，包括广藏市场、鹭梁津水产市场、东大门综合市场、平和市场、马场畜产品市场和可乐市场，从批发市场到夜市。"
-  },
-  {
     "id": "212",
     "slug": "seoul-cafe-8",
     "title_kr": "서울 카페 8선",
@@ -18004,8 +17974,8 @@
   {
     "id": "1122",
     "slug": "korea-market-index",
-    "title_kr": "한국 시장 인덱스",
-    "title_en": "Korea Market Index",
+    "title_kr": "한국 시장 고르기, 오늘 여는지부터 — 일요일·화요일·명절에 쉬는 곳, 낮 시장과 야시장, 날짜로 열리는 5일장, 계산과 신고 (2026년 12월 확인)",
+    "title_en": "Choosing a Korean Market: First Check Whether It Is Open Today (한국 시장) — Places Closed on Sundays, Tuesdays and Holidays, Day Markets and Night Markets, Five-Day Markets Set by Date, Paying and Reporting Problems (checked December 2026)",
     "category": "B",
     "tags": [
       "market",
@@ -18016,17 +17986,17 @@
       "meta-guide",
       "foreigner-friendly"
     ],
-    "summary_kr": "서울 + 지방 도시 한국 시장 풀 인덱스 - 기존 publish 콘텐츠 통합 cross-link",
-    "summary_en": "Korea market index - Seoul + regional, integrated cross-link",
+    "summary_kr": "한국의 시장에 처음 가는 여행자를 위한 길잡이. 하고 싶은 것으로 시장을 고르고, 요일과 명절에 여는지, 낮 시장과 야시장, 날짜 끝자리로 열리는 5일장, 카드와 현금, 요금 문제 신고를 정리했다(2026-12-25 확인) — 일요일에는 남대문시장, 부산 국제시장, 광장시장의 일반 매장이 쉰다 · 부산 자갈치시장은 1·3·5번째 화요일에 쉰다 · 광장시장에서 23:00까지 하는 곳은 먹자골목이다 · 부산과 제주의 야시장은 매일, 대구는 3~12월 금·토·일, 전주와 겨울의 경주는 금·토에 연다 · 5일장은 요일이 아니라 날짜의 끝자리로 열린다 · 2027년 설 연휴는 2월 6~9일이고, 여는지 확인하지 못한 시장이 많다 · 요금 문제는 1330이나 120에 알린다",
+    "summary_en": "A starting point for travelers visiting a Korean market for the first time: choose a market by what you want to do, then check weekly and holiday closures, day markets and night markets, five-day markets set by the last digit of the date, cards and cash, and where to report price problems (checked 2026-12-25) — On Sundays, Namdaemun Market (남대문시장), Gukje Market (국제시장) in Busan and the general shops of Gwangjang Market (광장시장) are closed · Jagalchi Market (자갈치시장) in Busan is closed on the first, third and fifth Tuesdays · At Gwangjang Market, the part open until 23:00 is the food alley · The night markets in Busan and Jeju open daily, Daegu's on Friday, Saturday and Sunday from March to December, and Jeonju's, as well as Gyeongju's in winter, on Friday and Saturday · Five-day markets open according to the last digit of the date, not the day of the week · The 2027 Seollal holiday is February 6~9, and for many markets we could not confirm whether they open · Report price problems to 1330 or 120",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
     "instagram_posted": false,
     "date_published": "2026-06-20",
-    "title_zh": "韩国市场索引",
-    "title_ja": "韓国 市場インデックス",
-    "summary_ja": "ソウルと地方都市の韓国市場全インデックス。既存公開コンテンツを統合し、相互リンク。",
-    "summary_zh": "韩国市场完整索引，涵盖首尔及地方城市，整合现有发布内容并交叉链接。"
+    "title_zh": "挑选韩国市场 (한국 시장)，先看今天开不开 — 周日、周二和节日休息的地方，白天市场与夜市，按日期开的五日集，付款与投诉 (2026年12月确认)",
+    "title_ja": "韓国の市場の選び方 (한국 시장)、まず今日開いているか — 日曜・火曜・名節に休む所、昼の市場と夜市、日付で開く五日市、支払いと申告 (2026年12月確認)",
+    "summary_ja": "韓国の市場に初めて行く旅行者のための道しるべ。やりたいことで市場を選び、曜日や名節に開いているか、昼の市場と夜市、日付の末尾で開く五日市、カードと現金、料金トラブルの申告先をまとめました(2026-12-25確認) — 日曜は南大門市場、釜山の国際市場、広蔵市場の一般の店が休みです · 釜山のチャガルチ市場は第1・3・5火曜が休みです · 広蔵市場で23:00まで営業するのはモクチャ横丁です · 釜山と済州の夜市は毎日、大邱は3~12月の金・土・日、全州と冬の慶州は金・土に開きます · 五日市は曜日ではなく日付の末尾で開きます · 2027年の旧正月連休は2月6~9日で、開くかどうか確認できなかった市場が多くあります · 料金の問題は1330か120に知らせます",
+    "summary_zh": "写给第一次去韩国市场的旅行者：先按想做的事挑选市场，再看星期和节日开不开。整理了白天市场与夜市、按日期尾数开的五日集、刷卡与现金，以及价格问题的投诉方法(2026-12-25确认) — 周日，南大门市场、釜山国际市场、广藏市场的普通店铺休息 · 釜山札嘎其市场在第1、3、5个周二休息 · 广藏市场营业到23:00的是美食小巷 · 釜山和济州的夜市每天开，大邱3~12月周五、周六、周日开，全州和冬季的庆州周五、周六开 · 五日集不看星期，而看日期尾数 · 2027年春节连休为2月6~9日，很多市场是否营业未能确认 · 费用问题向1330或120反映"
   },
   {
     "id": "1123",
