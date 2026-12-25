@@ -799,25 +799,28 @@
   {
     "id": "28",
     "slug": "chicken-guide",
-    "title_kr": "한국식 치킨집 가이드",
-    "title_en": "Korean Fried Chicken Restaurant Guide",
+    "title_kr": "한국 치킨집에서 시키는 법 — 메뉴판의 말, 한 마리 크기, 반반·순살 고르기, 매운맛·알레르기 묻기, 맥주와 나이 확인 (2026년 12월 확인)",
+    "title_en": "How to Order at a Korean Chicken Shop: Menu Words, the Size of One Chicken, Half-and-Half and Boneless, Asking About Spice and Allergies, Beer and Age Checks (Checked December 2026)",
     "category": "F",
     "tags": [
       "foreigner",
       "seoul",
-      "quick-guide"
+      "quick-guide",
+      "chicken",
+      "chimaek",
+      "allergy"
     ],
-    "summary_kr": "후라이드·양념·간장 등 한국 치킨 8가지 종류와 BHC·교촌·굽네·네네 등 대표 체인 5곳을 비교하고, 매운맛 요청법과 배달비·치맥 즐기는 법을 안내한다.",
-    "summary_en": "Eight kinds of Korean fried chicken and a comparison of five major chains including BHC, Kyochon, Goobne and Nene, with how to ask for mild spice, what delivery costs and how to enjoy chimaek.",
+    "summary_kr": "한국 치킨집에서 처음 주문하는 외국인을 위한 실전 가이드. 메뉴판의 말(한마리·반반·순살·콤보), 조리 전 약 1kg인 한 마리 크기와 1~2명용 반 마리·작은 메뉴, 이름만으로는 알 수 없는 매운 메뉴, 체인 누리집의 알레르기 표, 맥주를 시킬 때 나이 확인, 보여 줄 한국어를 정리했다(2026-12-25 확인).",
+    "summary_en": "A practical guide for visitors ordering at a Korean fried chicken restaurant for the first time: menu words (whole, half-half, boneless, combo), a whole chicken of about 1 kg before cooking and half or small options for one or two people, spicy menus you can't spot by name alone, chain allergen tables, ID checks when ordering beer, and Korean phrases to show (checked 2026-12-25).",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
     "jp_available": true,
     "date_published": "2026-05-14",
-    "title_ja": "韓国チキン店ガイド",
-    "title_zh": "韩式炸鸡店攻略",
-    "summary_ja": "韓国チキン8種類と、BHC・教村・グネ・ネネなど主要チェーン5つを比較。辛さを控える頼み方、配達料、チキンとビールの楽しみ方も案内します。",
-    "summary_zh": "介绍8种韩式炸鸡，并对比BHC、教村、Goobne、NeNe等5大连锁品牌，附不辣点单说法、外卖配送费和炸鸡配啤酒的享用方式。"
+    "title_ja": "韓国のチキン店での注文方法 — メニュー表の言葉、1羽の大きさ、ハーフ&ハーフと骨なしの選び方、辛さ・アレルギーの尋ね方、ビールと年齢確認 (2026年12月確認)",
+    "title_zh": "韩国炸鸡店点餐方法 — 菜单用语、整只鸡的分量、半半与无骨的选法、询问辣度和过敏原、啤酒与年龄确认 (2026年12月确认)",
+    "summary_ja": "韓国のチキン店で初めて注文する旅行者向けの実用ガイド。メニューの言葉（一羽・ハーフ&ハーフ・骨なし・コンボ）、調理前で約1kgの一羽と1〜2人向けの半羽・小さいメニュー、名前だけでは分からない辛いメニュー、チェーン公式サイトのアレルギー表、ビールを頼むときの年齢確認、見せる韓国語をまとめた（2026年12月25日確認）。",
+    "summary_zh": "写给第一次在韩国炸鸡店点餐的外国游客的实用指南：菜单用语（整只、半半、无骨、组合）、生重约1公斤的一整只与适合一两人的半只和小份、只看名字分辨不出的辣味菜单、连锁店官网的过敏原表、点啤酒时的年龄确认，以及可以出示的韩语句子（2026年12月25日确认）。"
   },
   {
     "id": "29",
@@ -1539,25 +1542,29 @@
   {
     "id": "65",
     "slug": "korea-chicken-chains",
-    "title_kr": "한국 치킨 체인 풀가이드",
-    "title_en": "Complete Guide to Korean Fried Chicken Chains",
+    "title_kr": "한국 치킨 체인 10곳 비교 — 본사 권장가, 한 마리 크기, 매운 메뉴, 알레르기 표를 찾는 곳 (2026년 12월 확인)",
+    "title_en": "Comparing 10 Korean Fried Chicken Chains: Head-Office Suggested Prices, Size of One Chicken, Spicy Items and Where to Find Allergen Charts (Checked December 2026)",
     "category": "F",
     "tags": [
       "foreigner",
-      "seoul"
+      "seoul",
+      "chicken",
+      "chain",
+      "price",
+      "allergy"
     ],
-    "summary_kr": "한국 치킨 체인 8곳을 소개하고 BHC·교촌·BBQ 3대 브랜드를 맛·매운 정도·가격으로 비교한다. 오븐구이, 저가형, 시장 옛날통닭과 외국인이 알아둘 주문 주의사항도 짚는다.",
-    "summary_en": "Eight Korean fried chicken options, with BHC, Kyochon and BBQ compared on flavor, spice and price, plus oven-baked, budget and old-style market chicken and ordering advice for visitors.",
+    "summary_kr": "한국 치킨 체인 10곳(BHC·교촌·BBQ·굽네·네네·푸라닭·노랑통닭·처갓집·60계·자담)을 본사 권장가로 비교했다. 후라이드 한 마리 17,900~23,000원, 반반 가격, 조리 전 무게, 매운 메뉴, 메뉴별 알레르기 표를 찾는 곳, 배달앱 가격이 매장보다 비쌀 수 있다는 점을 정리했다(2026-12-25 확인).",
+    "summary_en": "Ten Korean fried chicken chains (BHC, Kyochon, BBQ, Goobne, Nene, Puradak, Norang Tongdak, Cheogajip, 60 Chicken, Jadam) compared by official suggested price: a whole fried chicken at 17,900 to 23,000 won, half-half prices, raw weights, spicy menus, where to find allergen tables, and why delivery app prices can be higher than in store (checked 2026-12-25).",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
     "jp_available": true,
     "image": "assets/og/korea-chicken-chains.jpg",
     "date_published": "2026-05-14",
-    "title_ja": "韓国チキンチェーン完全ガイド",
-    "title_zh": "韩国炸鸡连锁店完全指南",
-    "summary_ja": "韓国のチキンチェーン8種を紹介し、BHC・教村（キョチョン）・BBQの3大ブランドを味・辛さ・価格で比較。オーブン焼き、格安系、市場の昔ながらチキン、外国人向けの注文の注意点も紹介。",
-    "summary_zh": "介绍韩国8个炸鸡连锁品牌，对比BHC、教村、BBQ三大品牌的口味、辣度与价格，另含烤鸡、平价炸鸡和市场老式炸鸡，并说明外国游客点单时的注意事项。"
+    "title_ja": "韓国のチキンチェーン10社を比較 — 本部推奨価格、1羽の大きさ、辛いメニュー、アレルギー表の探し方 (2026年12月確認)",
+    "title_zh": "韩国10家炸鸡连锁比较 — 总部建议价、整只鸡分量、辣味菜单、过敏原表在哪里查 (2026年12月确认)",
+    "summary_ja": "韓国のチキンチェーン10社（BHC・キョチョン・BBQ・クッネ・ネネ・プラダック・ノラントンダク・チョガッチプ・60チキン・チャダム）を本部推奨価格で比べた。フライド一羽17,900〜23,000ウォン、ハーフ&ハーフの価格、調理前の重さ、辛いメニュー、メニュー別アレルギー表の場所、配達アプリの価格が店より高いことがある点をまとめた（2026年12月25日確認）。",
+    "summary_zh": "按总部建议价比较韩国10家炸鸡连锁店（BHC、桥村、BBQ、Goobne、NeNe、Puradak、Norang Tongdak、Cheogajip、60Chicken、Jadam）：一整只原味炸鸡17,900~23,000韩元、半半价格、生重、辣味菜单、各菜单过敏原表的位置，以及外卖App价格可能比店内贵（2026年12月25日确认）。"
   },
   {
     "id": "66",
