@@ -2,7 +2,7 @@
 
 > Comprehensive curated Korea travel guides for foreign MZ travelers, covering 1,200+ topics across 60+ cities (Seoul·Busan·Jeju·Gyeongju·Andong·Jeonju·etc), 4 languages (KR·EN·CN·JP), covering food, culture, K-content, shopping, seasons, transport, sports and practical essentials for solo, couple, family and budget travelers. Updated 2026-12-25.
 
-> Total guides: **1039** | EN: 1039 | CN: 1039 | JP: 1039 | og:image: 1,066 | sitemap URLs: 4,050
+> Total guides: **1038** | EN: 1038 | CN: 1038 | JP: 1038 | og:image: 1,065 | sitemap URLs: 4,046
 
 
 ## A (307)
@@ -107,7 +107,7 @@
 - [Seoul Hongdae Brunch Guide](https://mgself414.github.io/keychingu-content-deploy/content/hongdae-brunch.en.html): Twelve brunch spots in Hongdae, Yeonnam, Hapjeong and Mangwon: Yeonnam, modern Hapjeong cafes, pancakes and bagels, Mangwon neighborhood pla (Korean: https://mgself414.github.io/keychingu-content-deploy/content/hongdae-brunch.html)
   - ... and 126 more
 
-## H (140)
+## H (139)
 
 - [Transport & Navigation Guide](https://mgself414.github.io/keychingu-content-deploy/content/transport.en.html): How to get around Korea: T-money vs Climate Card, metro and bus rides, taxis, navigation apps such as Naver Map and KakaoMap, Ttareungi bike (Korean: https://mgself414.github.io/keychingu-content-deploy/content/transport.html)
 - [9 Seoul Running Courses — Hangang Parks, City Streams and Forest Paths Chosen by Public Vote, with Distances and How to Get There](https://mgself414.github.io/keychingu-content-deploy/content/running-course.en.html): Nine Seoul running courses that placed in the top 33 of the Korea Tourism Organization's 100×100 public vote on running courses, grouped int (Korean: https://mgself414.github.io/keychingu-content-deploy/content/running-course.html)
@@ -116,7 +116,6 @@
 - [Seoul Cycling Guide](https://mgself414.github.io/keychingu-content-deploy/content/cycling.en.html): Eight Seoul cycling routes built around 78 km of Hangang Park bike paths and Ttareungi bike share: beginner rides, night views, long loops a (Korean: https://mgself414.github.io/keychingu-content-deploy/content/cycling.html)
 - [Han River Camping & BBQ Guide](https://mgself414.github.io/keychingu-content-deploy/content/camping-bbq.en.html): Eight camping and BBQ options: Nanji Han River Campground, Noeul and Ui-dong sites, glamping, a barbecue zone and riverside picnics, with fi (Korean: https://mgself414.github.io/keychingu-content-deploy/content/camping-bbq.html)
 - [Hangang Summer Master Guide](https://mgself414.github.io/keychingu-content-deploy/content/hangang-summer-master.en.html): May-Sep season — 11 parks + picnic, chimaek, cycling, camping, water sports (Korean: https://mgself414.github.io/keychingu-content-deploy/content/hangang-summer-master.html)
-- [Korea First Visit 7-Day Itinerary](https://mgself414.github.io/keychingu-content-deploy/content/first-visit-7day.en.html): A seven-day first-visit itinerary from arrival at Incheon to departure: Myeongdong, palaces and hanbok, Hongdae, Gangnam and K-pop, Jamsil,  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/first-visit-7day.html)
 - [Seoul with Kids Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/family-kids-full.en.html): Twelve Seoul spots for families, including Lotte World, Children's Grand Park, Seoul Forest, Seoul Botanic Park, N Seoul Tower and a childre (Korean: https://mgself414.github.io/keychingu-content-deploy/content/family-kids-full.html)
 - [Korea T-money Guide — One Card, Start to Finish: Where to Buy and What It Costs (Travel Card 4,000 won), Top-Up (Cash, 1,000~90,000 won per Top-Up, Max Balance 500,000 won), Tap Rules (Tap Off, 30-Minute Transfer, 4 Transfers), Where to Use It, Refunds (500 won Fee, Convenience Store Limits), Lost Cards](https://mgself414.github.io/keychingu-content-deploy/content/tmoney-payment.en.html): One T-money card from start to finish — buying (Travel Card 4,000 won, WOWPASS combo card 6,000 won, card price not refunded), topping up (c (Korean: https://mgself414.github.io/keychingu-content-deploy/content/tmoney-payment.html)
 - [Korea Visa & K-ETA Guide — Which Side Is My Passport On: 22 Countries with a Temporary K-ETA Exemption (Through 2027-12-31) · Visa-Free Days by Country · Countries That Need a Visa](https://mgself414.github.io/keychingu-content-deploy/content/foreigner-visa.en.html): A one-page decision table for entering Korea as a tourist: whether your passport is K-ETA-exempt (22 countries on the Ministry of Justice li (Korean: https://mgself414.github.io/keychingu-content-deploy/content/foreigner-visa.html)
@@ -139,7 +138,8 @@
 - [Late-Night Seoul Guide: Getting Back After the Last Train (Owl Bus, Taxi Surcharge, Airport Night Buses), Places Open at Night, Late-Night Pharmacies and Helplines, and Rules That Apply at Night (Checked December 2026)](https://mgself414.github.io/keychingu-content-deploy/content/late-night.en.html): Seoul Late-Night Guide (official pages checked 2026-12-24) — The Owl Bus (올빼미버스) has 14 routes, runs 23:00–06:00 and costs 2,500 won by card (Korean: https://mgself414.github.io/keychingu-content-deploy/content/late-night.html)
 - [Seoul Free Entry Spots Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/free-entry.en.html): Seoul Free Entry 12-pick — National Museum of Korea (Asia's #1 free) + National Hangul Museum + National Folk Museum + War Memorial of Korea (Korean: https://mgself414.github.io/keychingu-content-deploy/content/free-entry.html)
 - [Seoul Foreign Kids Learning & Play](https://mgself414.github.io/keychingu-content-deploy/content/kids-learning.en.html): Twelve family picks: the National Museum of Korea children's museum, Gwacheon science museum, Seoul Botanic Park, Lotte World, aquariums, En (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kids-learning.html)
-  - ... and 110 more
+- [Seoul Barrier-Free Wheelchair Guide](https://mgself414.github.io/keychingu-content-deploy/content/barrier-free.en.html): Seoul Barrier-Free 12-pick — NMK wheelchair-accessible + NMK Children's Museum + Lotte World Adventure barrier-free + Incheon/Gimpo Airport  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/barrier-free.html)
+  - ... and 109 more
 
 ## B (109)
 
@@ -289,7 +289,7 @@
 
 ## Metadata
 
-- **Coverage**: 1039 curated guides as of 2026-12-25
+- **Coverage**: 1038 curated guides as of 2026-12-25
 - **Languages**: KR (full), EN (full), CN (full), JP (full)
 - **Update frequency**: Weekly
 - **Data sources**: Korea Tourism Organization (VisitKorea), Seoul Tourism Foundation (Visit Seoul), Cultural Heritage Administration, UNESCO World Heritage, Korea Open Government License (KOGL), Naver Maps, Reddit r/koreatravel + user curation
