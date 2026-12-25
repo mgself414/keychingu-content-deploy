@@ -1880,8 +1880,8 @@
       "gwangjang",
       "kfood"
     ],
-    "summary_kr": "서울 분식 — 2026-10-08 공식값: 분식 거리 5(신당동 떡볶이 타운·광장시장 먹자골목 09~23·신림동 순대타운 신림역 3·1번·명동·통인시장) + 추천 6(마복림 1953년~ 평일 09~23·둘째·넷째 월 휴무 / 광장시장 마약김밥·빈대떡 / 신림 순대타운 1만원대 / 명동교자 빕구르망 10:30~21 / 만두집 압구정 월~토 12~20 / 신사시장 떡볶이 3,000원(2차)).",
-    "summary_en": "Seoul bunsik on official values checked Oct 8, 2026: five snack streets (Sindang-dong Tteokbokki Town, Gwangjang Food Alley 09–23, Sillim Sundae Town at Sillim Exits 3/1, Myeongdong, Tongin Market) plus six picks — Maboklim since 1953 (weekdays 09–23, closed 2nd/4th Mondays), Gwangjang mayak gimbap and bindaetteok, Sillim sundae (around 10,000 won posted), Myeongdong Kyoja (Bib Gourmand, 10:30–21), Mandujip in Apgujeong (Mon–Sat 12–20), Sinsa Market tteokbokki 3,000 won (secondary).",
+    "summary_kr": "서울 분식 — 2026-10-08 공식값: 분식 거리 5(신당동 떡볶이 타운·광장시장 먹자골목 09~23·신림동 순대타운 신림역 3·1번·명동·통인시장) + 추천 6(마복림 1953년~ 09:00~22:50·둘째·넷째 월 휴무 / 광장시장 마약김밥·빈대떡 / 신림 순대타운 1만원대 / 명동교자 빕구르망 10:30~21 / 만두집 압구정 월~토 12~20 / 신사시장 떡볶이 3,000원(2차)).",
+    "summary_en": "Seoul bunsik on official values checked Oct 8, 2026: five snack streets (Sindang-dong Tteokbokki Town, Gwangjang Food Alley 09–23, Sillim Sundae Town at Sillim Exits 3/1, Myeongdong, Tongin Market) plus six picks — Maboklim since 1953 (09:00–22:50, closed 2nd/4th Mondays), Gwangjang mayak gimbap and bindaetteok, Sillim sundae (around 10,000 won posted), Myeongdong Kyoja (Bib Gourmand, 10:30–21), Mandujip in Apgujeong (Mon–Sat 12–20), Sinsa Market tteokbokki 3,000 won (secondary).",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
@@ -1889,8 +1889,8 @@
     "date_published": "2026-05-08",
     "title_ja": "ソウルブンシクガイド",
     "title_zh": "首尔小吃指南",
-    "summary_ja": "ソウルの粉食 — 2026-10-08公式値：粉食の通り5（新堂洞トッポッキタウン・広蔵市場 食べ物横丁09〜23・新林洞スンデタウン 新林駅3・1番・明洞・通仁市場）＋おすすめ6（マボクリム1953年〜 平日09〜23・第2・4月曜休／広蔵市場の麻薬キンパ・ピンデトク／新林スンデタウン1万ウォン台／明洞餃子 ビブグルマン10:30〜21／マンドゥチプ 狎鴎亭 月〜土12〜20／新沙市場トッポッキ3,000ウォン（二次））。",
-    "summary_zh": "首尔粉食 — 2026-10-08官方值：粉食街5处（新堂洞炒年糕城·广藏市场小吃街09~23·新林洞血肠城 新林站3·1号口·明洞·通仁市场）+ 推荐6家（马福林1953年起 工作日09~23·第2·4周一休／广藏市场麻药紫菜包饭·绿豆煎饼／新林血肠城1万韩元左右／明洞饺子 必比登10:30~21／饺子家 狎鸥亭 周一至六12~20／新沙市场炒年糕3,000韩元（二手））。"
+    "summary_ja": "ソウルの粉食 — 2026-10-08公式値：粉食の通り5（新堂洞トッポッキタウン・広蔵市場 食べ物横丁09〜23・新林洞スンデタウン 新林駅3・1番・明洞・通仁市場）＋おすすめ6（マボクリム1953年〜 09:00〜22:50・第2・4月曜休／広蔵市場の麻薬キンパ・ピンデトク／新林スンデタウン1万ウォン台／明洞餃子 ビブグルマン10:30〜21／マンドゥチプ 狎鴎亭 月〜土12〜20／新沙市場トッポッキ3,000ウォン（二次））。",
+    "summary_zh": "首尔粉食 — 2026-10-08官方值：粉食街5处（新堂洞炒年糕城·广藏市场小吃街09~23·新林洞血肠城 新林站3·1号口·明洞·通仁市场）+ 推荐6家（马福林1953年起 09:00~22:50·第2·4周一休／广藏市场麻药紫菜包饭·绿豆煎饼／新林血肠城1万韩元左右／明洞饺子 必比登10:30~21／饺子家 狎鸥亭 周一至六12~20／新沙市场炒年糕3,000韩元（二手））。"
   },
   {
     "id": "133",
@@ -23200,8 +23200,8 @@
   {
     "id": "1311",
     "slug": "sindang-guide",
-    "title_kr": "신당동 — \"다음 성수\"로 불리기 시작한 동네, 시장·힙 바·떡볶이의 3층 구조",
-    "title_en": "Sindang-dong: The Neighborhood Being Called the Next Seongsu — Market, Hip Bars and Original Tteokbokki in Three Layers",
+    "title_kr": "신당동 가이드 — 낮에는 신중앙시장, 저녁에는 즉석떡볶이, 밤에는 술집: 여는 시각과 쉬는 요일로 고르기 (2026년 12월 확인)",
+    "title_en": "Sindang-dong Guide: Shin Jungang Market by Day, Tteokbokki in the Evening, Bars at Night, Chosen by Opening Hours and Closing Days (Checked December 2026)",
     "category": "A",
     "tags": [
       "foreign-tourist",
@@ -23211,17 +23211,17 @@
       "cocktail",
       "local"
     ],
-    "summary_kr": "시장·바 골목·떡볶이 타운의 3층 구조로 걷는 신당동. 1911년 시작된 서울중앙시장의 낮, 싸전거리 바의 저녁, 원조 즉석 떡볶이 타운을 잇는 동선 2가지와 실전 팁을 정리했다.",
-    "summary_en": "Sindang-dong, the next Seongsu, in three layers: Seoul Central Market (1911) by day, Ssajeon Street bars at night, and the original tteokbokki town, with two routes and tips.",
+    "summary_kr": "신당역 한 역에서 신중앙시장, 떡볶이타운, 싸전거리 술집을 여는 시각과 쉬는 요일로 고르는 법. 시장 지붕 공사, 구역별 출구, 즉석떡볶이 열 곳의 시간·휴무·값, 계란·밀·생선·돼지고기를 못 먹을 때 볼 점, 결제, 설 연휴, 보여 줄 한국어를 적었다(2026-12-25 확인) — 신중앙시장은 2026년 9월 22일에 지붕 교체 공사 기공식을 했다. 지금 어느 구간을 공사하는지는 확인하지 못했다 · 시장은 신당역 1·2번 출구, 떡볶이타운은 8번 출구, 싸전거리 골목은 12번 출구에서 가깝다 · 떡볶이집은 쉬는 요일이 집마다 다르다. 열 곳 모두 기본 2인 메뉴가 17,000원으로 등록돼 있다(카카오맵) · 칵테일바 주신당은 18:00에 연다(서울관광재단) · 설 연휴는 2027년 2월 6~9일이다. 마복림할머니집은 2월 6~8일에 사흘 이어서 쉬는 것으로 계산된다",
+    "summary_en": "How to choose between Shin Jungang Market, Tteokbokki Town and the Ssajeon-geori bars around Sindang Station by opening hours and closing days. The market roof work, which exit to use, hours, closing days and prices for ten tteokbokki restaurants, what to check if you cannot eat egg, wheat, fish or pork, payment, the Seollal holiday and Korean to show (checked 2026-12-25) — Shin Jungang Market held a groundbreaking ceremony for roof replacement work on September 22, 2026. We could not confirm which section is under construction now · The market is close to Exits 1 and 2 of Sindang Station, Tteokbokki Town to Exit 8, and the Ssajeon-geori alleys to Exit 12 · Closing days differ from one tteokbokki restaurant to another. All ten have a basic menu for two listed at 17,000 won (KakaoMap) · The cocktail bar Joosindang opens at 18:00 (Seoul Tourism Organization) · The Seollal holiday is February 6~9, 2027. By our calculation, Mabongnim Halmeoni-jip is closed three days in a row, February 6~8",
     "date_published": "2026-08-20",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
     "instagram_posted": false,
-    "title_ja": "新堂洞(シンダンドン、신당동) — 「次のソンス」と呼ばれ始めた街、市場・ホットなバー・トッポッキの3層構造",
-    "title_zh": "新堂洞 (Sindang-dong / 신당동) — 开始被称为\"下一个圣水洞\"的社区，市场·潮流酒吧·辣炒年糕三层结构",
-    "summary_ja": "「次のソンス」と呼ばれる新堂洞を3層で歩く。1911年に始まったソウル中央市場の昼、米屋通りのバーの夜、元祖トッポッキタウンをつなぐ2つの動線と、実用的なコツを紹介します。",
-    "summary_zh": "被称为「下一个圣水洞」的新堂洞，按三层结构游览：白天的首尔中央市场（始于1911年）、夜晚的米铺街酒吧、辣炒年糕原祖街，附2条步行路线和实用提示。"
+    "title_ja": "新堂洞ガイド — 昼は新中央市場、夕方は即席トッポッキ、夜は酒場：開く時刻と休みの曜日で選ぶ (2026年12月確認)",
+    "title_zh": "新堂洞指南 — 白天逛新中央市场，傍晚吃即煮炒年糕，夜里去酒馆：按开门时间和休息日选择 (2026年12月确认)",
+    "summary_ja": "新堂駅の周りで、新中央市場、トッポッキタウン、サジョン通りの酒場を、開く時刻と休みの曜日で選ぶ方法。市場の屋根工事、区域ごとの出口、即席トッポッキ10店の時間・休み・値段、卵・小麦・魚・豚肉が食べられないときに見る点、支払い、旧正月の連休、見せる韓国語をまとめました(2026-12-25確認) — 新中央市場は2026年9月22日に屋根の取り替え工事の着工式を行いました。今どの区間を工事しているかは確認できませんでした · 市場は新堂駅の1·2番出口、トッポッキタウンは8番出口、サジョン通りの路地は12番出口から近いです · トッポッキ店の休みの曜日は店ごとに違います。10軒とも基本の2人メニューが17,000ウォンで登録されています (カカオマップ) · カクテルバーのジュシンダンは18:00に開きます (ソウル観光財団) · 旧正月の連休は2027年2月6~9日です。マボンニムハルモニの店は2月6~8日に3日続けて休む計算になります",
+    "summary_zh": "在新堂站一站之内，按开门时间和休息日挑选新中央市场、炒年糕小镇和米廛街酒馆的方法。写明市场屋顶工程、各区域的出口、十家即煮炒年糕店的时间、休息日和价格，不能吃鸡蛋、小麦、鱼、猪肉时要看的事项，付款、韩国春节连休和可以出示的韩语 (2026-12-25 确认) — 新中央市场已在2026年9月22日举行屋顶更换工程开工仪式。现在在哪个区段施工，没有确认到 · 市场离新堂站1、2号出口近，炒年糕小镇离8号出口近，米廛街小巷离12号出口近 · 炒年糕店的休息日各店不同。10家店的基本款2人套餐都登记为17,000韩元 (Kakao地图) · 鸡尾酒吧酒神堂18:00开门 (首尔观光财团) · 韩国春节连休是2027年2月6~9日。按推算，马福林奶奶店会在2月6~8日连休三天"
   },
   {
     "id": "1312",
