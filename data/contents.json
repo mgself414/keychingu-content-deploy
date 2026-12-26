@@ -10245,35 +10245,6 @@
     "summary_ja": "韓国語能力試験(TOPIK)と社会統合プログラム(KIIP)を準備する外国人向けのガイド。2027年のTOPIK全15回(PBT・IBT・スピーキング)の受付期間・試験日・成績発表日、韓国国内の受験料と級ごとの点数、認められる身分証と持ち込み禁止物、KIIPの0~5段階の教育時間と事前評価で開始段階を決める方法、ビザ申請でTOPIKの級とKIIPの段階がどう使われるかを公式公告に基づいてまとめました。"
   },
   {
-    "id": "562",
-    "slug": "esports-lck-deep",
-    "title_kr": "한국 게임·e스포츠·LCK 심층 가이드",
-    "title_en": "Korea Game·Esports·LCK Deep Dive",
-    "category": "G",
-    "tags": [
-      "foreigner",
-      "esports",
-      "lck",
-      "lol-park",
-      "t1",
-      "gen-g",
-      "g-star",
-      "klook",
-      "gaming"
-    ],
-    "summary_kr": "종로의 LCK 경기장과 팀, 게임 박람회, PC방과 VR 체험, 게임 회사와 스트리밍, 호텔·통역 팁까지 한국 게임·e스포츠 현장 12곳을 담았다.",
-    "summary_en": "Korea's gaming and esports scene in twelve parts: LCK venues and teams, game expos, PC cafes and VR, game companies and streaming, hotels and interpretation tips.",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-30",
-    "title_zh": "韩国游戏·电竞·LCK深度探索",
-    "title_ja": "韓国ゲーム・eスポーツ・LCK 深掘りガイド",
-    "summary_zh": "分12项介绍韩国游戏与电竞现场：LCK赛场与战队、游戏展会、网吧与VR体验、游戏公司与直播，以及酒店和翻译提示。",
-    "summary_ja": "LCKの会場とチーム、ゲーム博覧会、PC房とVR体験、ゲーム会社と配信、ホテル・通訳のヒントまで、韓国のゲーム・eスポーツ現場12件を紹介します。"
-  },
-  {
     "id": "565",
     "slug": "kpop-mv-locations",
     "title_kr": "K-pop 뮤직비디오 촬영지 7곳 — 언론이 확인한 MV 장면, 지금 가는 법",
@@ -10302,32 +10273,6 @@
     "title_ja": "K-popミュージックビデオ撮影地7選 — 報道で確認されたMVの場面、今の行き方",
     "summary_ja": "BTS「Spring Day」の楊州イリョン駅、「Young Forever」の堤川飛行場、「Not Today」の清州文化製造廠、「Save ME」のセマングム、SUGA「Daechwita」のテジャングムパーク、「Gangnam Style」のソウル子ども大公園、NewJeans「Bubble Gum」のファンウチ海岸。報道で確認でき、一般の訪問が可能なMV撮影地7か所の時間・料金・行き方。",
     "summary_zh": "BTS《Spring Day》的杨州Ilyeong站、《Young Forever》的堤川飞行场、《Not Today》的清州文化制造厂、《Save ME》的新万金、SUGA《Daechwita》的大长今公园、《Gangnam Style》的首尔儿童大公园、NewJeans《Bubble Gum》的Hwangwoochi海滩。经媒体确认且普通游客可参观的7处MV拍摄地的时间·费用·路线。"
-  },
-  {
-    "id": "566",
-    "slug": "luxury-watch-deep",
-    "title_kr": "한국 명품 시계 심층 가이드",
-    "title_en": "Korea Luxury Watch Deep Dive",
-    "category": "F",
-    "tags": [
-      "foreigner",
-      "gangnam",
-      "cheongdam",
-      "duty-free",
-      "klook",
-      "luxury"
-    ],
-    "summary_kr": "롤렉스 등 럭셔리 브랜드 부티크, 프리미엄 브랜드, 면세점·백화점, 빈티지와 컬래보 모델까지 한국에서 명품 시계를 보고 사는 방법 12가지를 정리했다.",
-    "summary_en": "Twelve ways to look at and buy luxury watches in Korea: brand boutiques such as Rolex, premium labels, duty-free shops, department stores, vintage pieces and collaborations.",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-30",
-    "title_zh": "韩国奢华腕表深度探索",
-    "title_ja": "韓国高級時計 深掘りガイド",
-    "summary_ja": "ロレックスなどの高級ブランドのブティック、プレミアムブランド、免税店・百貨店、ヴィンテージとコラボモデルまで、韓国で高級時計を見て買う方法12件です。",
-    "summary_zh": "整理12种在韩国看表、买表的方式：劳力士等奢侈品牌精品店、高端品牌、免税店、百货商店、古董表和联名款。"
   },
   {
     "id": "568",
@@ -10434,30 +10379,6 @@
     "title_zh": "韩国白手起家达人深度探索",
     "summary_ja": "サムスン・CJ・ロッテなどの財閥総帥、カカオ・ネイバー・ネクソンなどIT・ゲームの創業者、HYBEのパン・シヒョクらK-POP・スタートアップの創業者、12人の物語です。",
     "summary_zh": "讲述12位韩国白手起家人物的故事：三星、CJ、乐天等财阀掌门人，Kakao、Naver、Nexon等IT与游戏创办人，以及HYBE方时赫等K-pop与初创企业创办人。"
-  },
-  {
-    "id": "576",
-    "slug": "luxury-car-deep",
-    "title_kr": "한국 명품 자동차 심층 가이드",
-    "title_en": "Korea Luxury Car Deep Dive",
-    "category": "F",
-    "tags": [
-      "foreigner",
-      "gangnam",
-      "klook",
-      "luxury"
-    ],
-    "summary_kr": "페라리·람보르기니 같은 슈퍼카와 럭셔리 브랜드, 프리미엄·국산 차, 전기차와 부티크·빈티지, 시승 정보까지 한국의 고급 자동차 12가지를 안내한다.",
-    "summary_en": "A twelve-part guide to luxury cars in Korea: supercars and luxury brands like Ferrari and Lamborghini, premium and domestic models, electric cars, boutiques, vintage and test drives.",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-30",
-    "title_ja": "韓国高級車 深掘りガイド",
-    "title_zh": "韩国豪车深度探索",
-    "summary_ja": "フェラーリ・ランボルギーニなどのスーパーカーと高級ブランド、プレミアム・国産車、電気自動車、ブティック、ヴィンテージ、試乗情報まで、韓国の高級車12件を案内します。",
-    "summary_zh": "分12项介绍韩国豪车：法拉利、兰博基尼等超跑与奢华品牌、高端与国产车型、电动车、精品店、古董车和试驾信息。"
   },
   {
     "id": "913",

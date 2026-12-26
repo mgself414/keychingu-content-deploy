@@ -2,7 +2,7 @@
 
 > Comprehensive curated Korea travel guides for foreign MZ travelers, covering 1,200+ topics across 60+ cities (Seoul·Busan·Jeju·Gyeongju·Andong·Jeonju·etc), 4 languages (KR·EN·CN·JP), covering food, culture, K-content, shopping, seasons, transport, sports and practical essentials for solo, couple, family and budget travelers. Updated 2026-12-26.
 
-> Total guides: **1027** | EN: 1027 | CN: 1027 | JP: 1027 | og:image: 1,054 | sitemap URLs: 4,002
+> Total guides: **1024** | EN: 1024 | CN: 1024 | JP: 1024 | og:image: 1,051 | sitemap URLs: 3,990
 
 
 ## A (306)
@@ -175,7 +175,7 @@
 - [Korea Workation Guide — Digital Nomad (F-1-D) Visa Requirements and 9 Workation Spaces (3 in Busan, Suncheon, Goseong, Buan, Yeosu, Jeju Sehwa, Ulsan)](https://mgself414.github.io/keychingu-content-deploy/content/korea-workation-map.en.html): As of November 2026: the Digital Nomad (Workation) visa in full operation from 2026-06-30, up to 3 years · income requirement based on 2025  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-workation-map.html)
   - ... and 78 more
 
-## F (71)
+## F (69)
 
 - [Seoul Shopping Day Itinerary](https://mgself414.github.io/keychingu-content-deploy/content/shopping-day.en.html): Seoul shopping 1-day itinerary — Myeongdong, Gangnam, Hongdae, Dongdaemun 4-area route + duty-free & tax refund guide (Korean: https://mgself414.github.io/keychingu-content-deploy/content/shopping-day.html)
 - [Gangnam Fine Dining: 8 Michelin-Starred Picks (2026)](https://mgself414.github.io/keychingu-content-deploy/content/gangnam-finedine.en.html): Seven of Seoul's ten Michelin 2-star restaurants are in Gangnam. Eight picks you can actually book: 3-star Mingles; 2-star Jungsik, Kwonsook (Korean: https://mgself414.github.io/keychingu-content-deploy/content/gangnam-finedine.html)
@@ -207,9 +207,9 @@
 - [Where to Buy Korean Souvenirs](https://mgself414.github.io/keychingu-content-deploy/content/souvenir-destinations.en.html): Eight souvenir spots compared, from Olive Young and Daiso to Insadong, Namdaemun, duty-free and The Hyundai Seoul, with picks by category. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/souvenir-destinations.html)
 - [Seoul Stationery Destinations](https://mgself414.github.io/keychingu-content-deploy/content/stationery-destinations.en.html): Eight Seoul stationery destinations for diaries and pens, from Kyobo, Youngpoong and 10x10 to Morris, Homi Hwabang and MUJI, compared, with  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/stationery-destinations.html)
 - [Gwangjang Market (광장시장) Full Guide for Foreigners](https://mgself414.github.io/keychingu-content-deploy/content/gwangjang-food.en.html): Eight Gwangjang Market food stops compared, from three mung bean pancake stalls to mayak gimbap, beef tartare, hotteok and night stalls, plu (Korean: https://mgself414.github.io/keychingu-content-deploy/content/gwangjang-food.html)
-  - ... and 41 more
+  - ... and 39 more
 
-## G (36)
+## G (35)
 
 - [K-Drama Filming Spots Tour](https://mgself414.github.io/keychingu-content-deploy/content/kdrama.en.html): Filming locations by drama, with addresses, directions and photo tips for recreating scenes, plus visiting etiquette and where to buy drama  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kdrama.html)
 - [K-POP Fan Ultimate Guide](https://mgself414.github.io/keychingu-content-deploy/content/kpop-fan.en.html): A K-POP fan guide: the big four agency buildings including HYBE, official and fan shop merchandise, fan signings and music shows, K-POP cafe (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kpop-fan.html)
@@ -230,7 +230,6 @@
 - [How Korean Brand Collabs Come Together — Convenience Store × Idols and Music, Beauty × K-pop and Characters: 4 Types, Plus Past Cases from Official Press Releases](https://mgself414.github.io/keychingu-content-deploy/content/brand-collab-deep.en.html): How Korean brand collabs are built: convenience store × idols, convenience store × music, beauty × K-pop, characters × beauty and snacks, wi (Korean: https://mgself414.github.io/keychingu-content-deploy/content/brand-collab-deep.html)
 - [How to Find Korean Collab Products — Permanent Stores (KWANGYA@SEOUL, K-Pop Square Hongdae, Ktown4u COEX, Olive Young Myeongdong) and How to Read Pop-Ups and Official Channels](https://mgself414.github.io/keychingu-content-deploy/content/korea-collab-cluster.en.html): Official values checked Oct 21, 2026: KWANGYA@SEOUL daily 10:30–20:00, free admission (VisitSeoul) · K-Pop Square Hongdae daily 11:00–22:00  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-collab-cluster.html)
 - [Korea EDM Festival Guide — EDC Korea, S2O Korea, and Waterbomb Happening Now, Plus the Recent Track Record of Ultra Korea and World DJ Festival (Summer and Autumn Seasons)](https://mgself414.github.io/keychingu-content-deploy/content/korea-edm-festivals.en.html): Official values checked Oct 21, 2026: EDC Korea 2026 was held October 3–4 at Inspire Resort in Incheon · S2O Korea 2026 was July 11–12 at Se (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-edm-festivals.html)
-- [Korea Game·Esports·LCK Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/esports-lck-deep.en.html): Korea's gaming and esports scene in twelve parts: LCK venues and teams, game expos, PC cafes and VR, game companies and streaming, hotels an (Korean: https://mgself414.github.io/keychingu-content-deploy/content/esports-lck-deep.html)
 - [7 K-pop Music Video Filming Locations — MV Scenes Confirmed by the Press, and How to Get There Now](https://mgself414.github.io/keychingu-content-deploy/content/kpop-mv-locations.en.html): Ilyeong Station in Yangju for BTS "Spring Day", Jecheon Airfield for "Young Forever", Cheongju's Munhwa Jejochang for "Not Today", Saemangeu (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kpop-mv-locations.html)
 - [Korea Sports Tourism Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/sports-tourism-deep.en.html): Twelve ways to watch sports in Korea: KBO baseball, K League football, KBL basketball, V-League volleyball and esports, with guides, hotels  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/sports-tourism-deep.html)
 - [Korea Jazz and Blues Festival Guide: Gwacheon Jazz Picnic, Gunsan Craft Beer & Blues Festival, Yuseong Jazz & Beer Festa, Suwon Jazz Festival, and Gapyeong Jara Island](https://mgself414.github.io/keychingu-content-deploy/content/jazz-blues-sub-deep.en.html): Dates, hours, fees and lineups of 4 outdoor jazz and blues festivals held in 2026, plus Jara Island, home of a jazz festival, from Korea Tou (Korean: https://mgself414.github.io/keychingu-content-deploy/content/jazz-blues-sub-deep.html)
@@ -241,7 +240,8 @@
 - [9 Pubs and Bars in Gangnam and Itaewon — Two Walkable Routes Linking the Cheongdam Cocktail Alley and the Haebangchon Hill](https://mgself414.github.io/keychingu-content-deploy/content/k-pub-crawl-gangnam.en.html): 2 craft beer pubs at Gangnam Station, 3 cocktail bars on Dosan-daero 55-gil in Cheongdam, 3 places in Noksapyeong and Haebangchon, and 1 bre (Korean: https://mgself414.github.io/keychingu-content-deploy/content/k-pub-crawl-gangnam.html)
 - [9 Seoul Late-Night Eats — Tteokbokki, Nogari, Dakhanmari, Gamjatang, and Samgyeopsal Open Until Half Past 10 at Night](https://mgself414.github.io/keychingu-content-deploy/content/k-late-night-eats-cluster.en.html): 9 Seoul late-night eats whose Kakao Map owner-registered closing time is 22:30 or later. Hours, prices, and dietary cues for two nogari hofs (Korean: https://mgself414.github.io/keychingu-content-deploy/content/k-late-night-eats-cluster.html)
 - [4 English-Friendly Escape Rooms in Seoul — Hongdae and Sinchon, with English Hints, Prices, Group Sizes, Scare Levels and How to Book (REC, DeepThinker, No Escape, Room Excape Black)](https://mgself414.github.io/keychingu-content-deploy/content/seoul-k-escape-room-7.en.html): Four Seoul escape rooms listed as playable in English (REC Hongdae, DeepThinker, No Escape, Room Excape Black Sinchon), compared by theme, g (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-k-escape-room-7.html)
-  - ... and 6 more
+- [14 Seoul K-Drama Filming Locations — A One-Day Route Downtown and Places to Visit Separately, Shows and Scenes, Closing Days and the 17:00 Limit in Bukchon (checked December 2026)](https://mgself414.github.io/keychingu-content-deploy/content/seoul-kdrama-filming-locations-2026.en.html): Fourteen K-drama filming locations in Seoul, chosen mainly from places where the city names the show. Tables cover a one-day route from Hyoj (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-kdrama-filming-locations-2026.html)
+  - ... and 5 more
 
 ## E (26)
 
@@ -288,7 +288,7 @@
 
 ## Metadata
 
-- **Coverage**: 1027 curated guides as of 2026-12-26
+- **Coverage**: 1024 curated guides as of 2026-12-26
 - **Languages**: KR (full), EN (full), CN (full), JP (full)
 - **Update frequency**: Weekly
 - **Data sources**: Korea Tourism Organization (VisitKorea), Seoul Tourism Foundation (Visit Seoul), Cultural Heritage Administration, UNESCO World Heritage, Korea Open Government License (KOGL), Naver Maps, Reddit r/koreatravel + user curation
