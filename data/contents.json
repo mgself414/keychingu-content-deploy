@@ -2595,31 +2595,6 @@
     "summary_zh": "收录弘大、延南、合井、望远的60家餐厅和酒馆，包括日式烤鸡肉串、拉面、乌冬等日系小店，并说明吧台座位、预约、支付及错峰时段。"
   },
   {
-    "id": "160",
-    "slug": "hongdae-cafe-dessert",
-    "title_kr": "홍대 카페·디저트 89곳 가이드",
-    "title_en": "Hongdae Cafe Dessert 89",
-    "category": "A",
-    "tags": [
-      "area",
-      "hongdae",
-      "foreigner",
-      "user-curated",
-      "dessert"
-    ],
-    "summary_kr": "크레페와 케이크, 향이 강한 커피까지 '디저트가 메인'인 홍대 카페 89곳을 모았다. 연남·합정·망원을 한 동선으로 묶는 법과 줄이 짧은 평일 오후 시간대를 알려준다.",
-    "summary_en": "Eighty-nine Hongdae-area cafes where dessert is the main event, from crepes and cakes to strongly aromatic coffee, plus how to link Yeonnam, Hapjeong and Mangwon and when queues are shortest.",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-15",
-    "title_ja": "弘大カフェ・デザート89ヶ所ガイド",
-    "title_zh": "弘大咖啡·甜点89处攻略",
-    "summary_ja": "クレープや看板ケーキ、香り豊かなコーヒーまで、デザートが主役の弘大エリアのカフェ89軒。延南・合井・望遠を組み合わせる動線と、行列が短い時間帯も紹介します。",
-    "summary_zh": "收录89家以甜点为主角的弘大咖啡馆，从可丽饼、招牌蛋糕到香气浓郁的咖啡，并介绍串联延南、合井、望远的动线及排队较短的时段。"
-  },
-  {
     "id": "161",
     "slug": "hongdae-culture",
     "title_kr": "홍대 문화·체험 60곳 가이드",
@@ -14373,30 +14348,6 @@
     "title_zh": "韩剧2026-27年新作11部——平台与上线日期",
     "summary_ja": "2026年に配信されたか、2027年の配信が発表された韓国ドラマ11本。レディ・ドゥア・青い道・ゆっくり強烈に (Netflix)、再婚皇后・コリアンズ (Disney+)、代理受験 (TVING)、フルカウント・悪夢 (SBS)、偉大なパン・オクスク (tvN) まで、プラットフォーム・配信日・出演者を公式発表と記事で確認しました。",
     "summary_zh": "2026年已上线或已公布2027年上线的韩国电视剧11部。杜娅女士·蓝色之路·缓慢而强烈 (Netflix)、再婚皇后·韩国人们 (Disney+)、代考修能 (TVING)、满球数·噩梦 (SBS)、伟大的方玉淑 (tvN),平台、上线日期和演员均已通过官方公告和报道确认。"
-  },
-  {
-    "id": "797",
-    "slug": "korea-bts-newjeans-mv-locations-2026",
-    "title_kr": "한국 BTS 뉴진스 MV 촬영지 2026 12선",
-    "title_en": "Korea BTS NewJeans MV Locations 2026 Top 12",
-    "category": "I",
-    "tags": [
-      "foreign-tourist",
-      "deep-dive",
-      "sub-deep"
-    ],
-    "summary_kr": "BTS Spring Day의 정동진역, 경복궁, 홍대 골목, 인천공항 등 BTS·NewJeans 뮤직비디오 촬영지 12곳의 접근법과 관람 요령, 흔한 실수를 소개한다.",
-    "summary_en": "Twelve BTS and NewJeans music video locations, including Jeongdongjin Station, Gyeongbokgung, Hongdae alleys and Incheon Airport, with access, etiquette and common mistakes.",
-    "en_available": true,
-    "cn_available": true,
-    "jp_available": true,
-    "instagram_posted": false,
-    "image": "assets/og/korea-bts-newjeans-mv-locations-2026.jpg",
-    "date_published": "2026-06-07",
-    "title_ja": "韓国BTS・NewJeans MV撮影地2026ベスト12",
-    "title_zh": "韩国BTS、NewJeans MV拍摄地2026 12大精选",
-    "summary_ja": "BTSの『Spring Day』で知られる正東津駅、景福宮、弘大の路地、仁川空港など、BTSとNewJeansのMV撮影地12カ所を紹介。行き方、見学のマナー、よくある失敗も載せています。",
-    "summary_zh": "介绍BTS与NewJeans MV拍摄地12处,含《Spring Day》的正东津站、景福宫、弘大小巷、仁川机场,附交通方式、参观礼仪与常见误区。"
   },
   {
     "id": "799",

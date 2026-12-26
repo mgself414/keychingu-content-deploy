@@ -2,10 +2,10 @@
 
 > Comprehensive curated Korea travel guides for foreign MZ travelers, covering 1,200+ topics across 60+ cities (Seoul·Busan·Jeju·Gyeongju·Andong·Jeonju·etc), 4 languages (KR·EN·CN·JP), covering food, culture, K-content, shopping, seasons, transport, sports and practical essentials for solo, couple, family and budget travelers. Updated 2026-12-26.
 
-> Total guides: **1017** | EN: 1017 | CN: 1017 | JP: 1017 | og:image: 1,044 | sitemap URLs: 3,962
+> Total guides: **1015** | EN: 1015 | CN: 1015 | JP: 1015 | og:image: 1,042 | sitemap URLs: 3,954
 
 
-## A (304)
+## A (303)
 
 - [Gangnam Cafe Phase 2 Guide](https://mgself414.github.io/keychingu-content-deploy/content/gangnam-cafe-phase2.en.html): Gangnam Phase 2 cafes — specialty coffee, desserts & atmosphere. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/gangnam-cafe-phase2.html)
 - [Seongsu Pop-Up Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/seongsu.en.html): How to find pop-ups in Seongsu, a district of converted factories, using Instagram, with five-plus-one must-visit spots, a three-hour route, (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seongsu.html)
@@ -23,7 +23,6 @@
 - [14 Jongno Cafes for a Rest After Gyeongbokgung and Changdeokgung: Opening Hours and Closed Days (Checked December 2026)](https://mgself414.github.io/keychingu-content-deploy/content/jongno-cafe.en.html): 14 Jongno cafes where you can sit down after seeing Gyeongbokgung and Changdeokgung. Choose by the day each palace is closed and the time it (Korean: https://mgself414.github.io/keychingu-content-deploy/content/jongno-cafe.html)
 - [Hongdae 269 Complete Guide](https://mgself414.github.io/keychingu-content-deploy/content/hongdae-269.en.html): Hongdae in 269 places: 60 restaurants and bars, 89 cafes and desserts, 60 culture spots and 60 shopping and photo stops, with tips on linkin (Korean: https://mgself414.github.io/keychingu-content-deploy/content/hongdae-269.html)
 - [Hongdae Restaurants Bars 60](https://mgself414.github.io/keychingu-content-deploy/content/hongdae-restaurants.en.html): Sixty restaurants and bars in Hongdae, Yeonnam, Hapjeong and Mangwon, including Japanese-style yakitori and ramen spots, with advice on coun (Korean: https://mgself414.github.io/keychingu-content-deploy/content/hongdae-restaurants.html)
-- [Hongdae Cafe Dessert 89](https://mgself414.github.io/keychingu-content-deploy/content/hongdae-cafe-dessert.en.html): Eighty-nine Hongdae-area cafes where dessert is the main event, from crepes and cakes to strongly aromatic coffee, plus how to link Yeonnam, (Korean: https://mgself414.github.io/keychingu-content-deploy/content/hongdae-cafe-dessert.html)
 - [Hongdae Culture Experience 60](https://mgself414.github.io/keychingu-content-deploy/content/hongdae-culture.en.html): Sixty Hongdae culture and activity spots, from large galleries to small local exhibition spaces: curated shows, an optical-illusion museum a (Korean: https://mgself414.github.io/keychingu-content-deploy/content/hongdae-culture.html)
 - [Hongdae Shopping Photo 60](https://mgself414.github.io/keychingu-content-deploy/content/hongdae-shopping.en.html): Sixty Hongdae shopping and photo spots, with a focus on self-photo studios for friends and couples, plus quieter hours for photos and how to (Korean: https://mgself414.github.io/keychingu-content-deploy/content/hongdae-shopping.html)
 - [Seoul Jongno Bar Guide](https://mgself414.github.io/keychingu-content-deploy/content/jongno-bar.en.html): Twelve Jongno bars across Korean-style taverns, Ikseon-dong wine bars, pocha and beer spots, and izakaya, with a comparison of makgeolli, ya (Korean: https://mgself414.github.io/keychingu-content-deploy/content/jongno-bar.html)
@@ -37,7 +36,8 @@
 - [Magok Gimpo Airport Guide](https://mgself414.github.io/keychingu-content-deploy/content/magok-gimpo.en.html): Twelve stops from Gimpo Airport transit and duty-free to Seoul Botanic Park, LG Arts Center and Magok's cafes and restaurants. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/magok-gimpo.html)
 - [Walkable Seoul — Walking Guide](https://mgself414.github.io/keychingu-content-deploy/content/walkable-seoul.en.html): Why Seoul is a world-class walkable city — Public Transit (Climate Card) + 24/7 Safety + Urban Nature (Bukhansan·Inwangsan) + Yajang nightli (Korean: https://mgself414.github.io/keychingu-content-deploy/content/walkable-seoul.html)
 - [A Winter Half-Day in Nowon and Dobong — Three Walks That Skip the Summit, the Buramsan Deck Trail, Dobong Old Road and the Forest Path to Hwarangdae, Plus Indoor Options for Snowy Days (checked December 2026)](https://mgself414.github.io/keychingu-content-deploy/content/nowon-dobong-hiking.en.html): Three winter half-day walks in northeast Seoul that skip the summit: the 2.1 km Buramsan Deck Trail, the 3.1 km Dobong Old Road and the 6.9  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/nowon-dobong-hiking.html)
-  - ... and 274 more
+- [Gwangjin Konkuk Ttukseom Guide](https://mgself414.github.io/keychingu-content-deploy/content/gwangjin-konkuk.en.html): Gwangjin, Konkuk and Ttukseom on official values checked Oct 8, 2026: Seoul Forest open 24 hours and free (ecological forest 05:30–21:30, in (Korean: https://mgself414.github.io/keychingu-content-deploy/content/gwangjin-konkuk.html)
+  - ... and 273 more
 
 ## D (176)
 
@@ -272,12 +272,11 @@
 - [Buying Korean Cosmetics and Taking Them Home — Five Places to Read on the Label, Item Limits and Duty-Free Amounts by Country, and Splitting Carry-On From Checked Bags (Checked December 2026)](https://mgself414.github.io/keychingu-content-deploy/content/kbeauty-ingredient-rules.en.html): How to read five spots on a Korean cosmetics label, quantity limits by country (Japan 24, Thailand 15, Indonesia 20) and duty-free amounts,  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kbeauty-ingredient-rules.html)
 - [Seoul Men's Beauty and Grooming Guide: the Men's Brow Bar at Olive Young N Seongsu, Skin Diagnosis at Central Gangnam Town and Beauty Play, Sulwhasoo Beauty Counseling and a Barbershop You Can Book in English, 10 Places in Seoul](https://mgself414.github.io/keychingu-content-deploy/content/seoul-mens-grooming-guide.en.html): Nine Seoul spots from the 'Glow Up, Men's Beauty' theme of Korea Tourism Organization's 100x100 public vote, plus one barbershop you can boo (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-mens-grooming-guide.html)
 
-## I (10)
+## I (9)
 
 - [Jongno 3-ga Pocha and Open-Air Dining Guide — How to Walk the Time Out 2026 'Coolest Neighbourhood in the World' No. 1: Pocha Street, Ikseon-dong, Songhae-gil, Jongmyo](https://mgself414.github.io/keychingu-content-deploy/content/jongno3ga-pocha-deep.en.html): Jongno 3-ga pocha night street on official values checked Oct 8, 2026: Time Out's coolest neighbourhood in the world for 2026 (article of Se (Korean: https://mgself414.github.io/keychingu-content-deploy/content/jongno3ga-pocha-deep.html)
 - [Seoul Dawn Wholesale Market Guide: Noryangjin Fisheries Wholesale Market Auction and Noryangjin Cup-bap Street, Gangseo Agricultural Wholesale Market and Suhyup Gangseo Fish Market](https://mgself414.github.io/keychingu-content-deploy/content/dawn-market-deep.en.html): A Seoul dawn wholesale market guide that lists the dawn auction and sales hours of Noryangjin Fisheries Wholesale Market, Noryangjin Cup-bap (Korean: https://mgself414.github.io/keychingu-content-deploy/content/dawn-market-deep.html)
 - [K-Drama 2026-27 New Releases: 11 Titles — Platforms and Release Dates](https://mgself414.github.io/keychingu-content-deploy/content/korea-kdrama-2026-2027.en.html): 11 Korean dramas that came out in 2026 or have a 2027 release announced. We confirmed platform, release date and cast from official announce (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-kdrama-2026-2027.html)
-- [Korea BTS NewJeans MV Locations 2026 Top 12](https://mgself414.github.io/keychingu-content-deploy/content/korea-bts-newjeans-mv-locations-2026.en.html): Twelve BTS and NewJeans music video locations, including Jeongdongjin Station, Gyeongbokgung, Hongdae alleys and Incheon Airport, with acces (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-bts-newjeans-mv-locations-2026.html)
 - [A Seoul Wine Bar Guide for Visitors — MOWa in Myeongdong and VIEW in Jongno That Open at Lunchtime, the Hanok Wine Bars Roy Garden and gaga That Open in the Afternoon, Mamma KiKi in Seorae Village, the Legal Drinking Age, and Korea's Duty-Free Wine Allowance](https://mgself414.github.io/keychingu-content-deploy/content/seoul-day-wine-bar-9.en.html): Five Seoul wine bars listed on VisitSeoul, grouped by opening time: MOWa in Myeongdong (weekdays from 11:30) and VIEW on Seosulla-gil (daily (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-day-wine-bar-9.html)
 - [A Seoul Boutique Hotel Guide for Visitors — L'Escape in Myeongdong, RYSE in Hongdae, Imperial Palace in Itaewon, Hotel Naru in Mapo, Hotel Soseol in Seocho, Check-in Times and the VAT Refund on Hotel Stays](https://mgself414.github.io/keychingu-content-deploy/content/seoul-boutique-hotel-7.en.html): Five Seoul hotels that call themselves boutique or design hotels on their official sites or on VisitSeoul and the Korea Tourism Organization (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-boutique-hotel-7.html)
 - [Seoul Craft Cocktail Bar Guide — Asia 50 Best-Level Mixology Bars](https://mgself414.github.io/keychingu-content-deploy/content/seoul-cocktail-bars-guide.en.html): Seoul craft cocktail bars from the official Asia's 50 Best Bars 2026 list (checked Oct 8, 2026): eight Seoul bars — Zest No. 2, Alice 13, Ba (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-cocktail-bars-guide.html)
@@ -288,7 +287,7 @@
 
 ## Metadata
 
-- **Coverage**: 1017 curated guides as of 2026-12-26
+- **Coverage**: 1015 curated guides as of 2026-12-26
 - **Languages**: KR (full), EN (full), CN (full), JP (full)
 - **Update frequency**: Weekly
 - **Data sources**: Korea Tourism Organization (VisitKorea), Seoul Tourism Foundation (Visit Seoul), Cultural Heritage Administration, UNESCO World Heritage, Korea Open Government License (KOGL), Naver Maps, Reddit r/koreatravel + user curation
