@@ -2531,30 +2531,33 @@
   {
     "id": "157",
     "slug": "jongno-cafe",
-    "title_kr": "종로 카페 가이드",
-    "title_en": "Seoul Jongno Cafe Guide",
+    "title_kr": "경복궁·창덕궁 보고 쉬어 갈 종로 카페 14곳: 여는 시간과 쉬는 날 (2026년 12월 확인)",
+    "title_en": "14 Jongno Cafes for a Rest After Gyeongbokgung and Changdeokgung: Opening Hours and Closed Days (Checked December 2026)",
     "category": "A",
     "tags": [
-      "area",
       "foreigner",
+      "seoul",
       "jongno",
       "anguk",
       "bukchon",
       "ikseondong",
+      "seochon",
       "cafe",
-      "hanok-cafe"
+      "hanok-cafe",
+      "winter",
+      "seollal"
     ],
-    "summary_kr": "종로·안국·북촌·익선동의 카페 12곳을 한옥·골목, 갤러리·아트, 모던, 베이커리·디저트로 나눠 소개하고, 궁궐 관광 전후 쉬어 가기 좋은 시간대와 주말 대기 팁을 담았다.",
-    "summary_en": "Twelve cafes around Jongno, Anguk, Bukchon and Ikseon-dong: hanok alley cafes, gallery and art cafes, modern spots and bakery cafes, with the best hours to rest between palace visits.",
+    "summary_kr": "경복궁과 창덕궁을 보고 앉아서 쉴 종로 카페 14곳의 안내다. 궁이 쉬는 요일과 닫는 시각에 맞춰 카페를 고른다. 요일별 여는 시간, 마지막 주문, 쉬는 날, 궁이 보이는 자리, 바닥에 앉는 자리, 2027년 설 연휴, 못 먹는 재료를 묻는 한국어 문장을 정리했다(2026-12-26 확인) — 경복궁은 화요일, 창덕궁은 월요일에 쉰다 · 화요일에는 찻집 세 곳도 함께 쉰다 · 평일 07:00에 여는 곳은 어니언 안국이다 · 경복궁은 1~2월에 17:00에 닫는다 · 밤 23:00까지 여는 곳은 텅 비어있는 삶이다 · 창덕궁이 보인다고 확인한 카페는 두 곳이다 · 설날(2월 7일)에는 차마시는뜰이 쉬고 서울커피 익선점은 늦은 오후에 연다",
+    "summary_en": "14 Jongno cafes where you can sit down after seeing Gyeongbokgung and Changdeokgung. Choose by the day each palace is closed and the time it shuts. Opening hours by day, last orders, closed days, seats with a palace view, floor seating, the 2027 Seollal holiday and Korean sentences for asking about ingredients (checked 2026-12-26) — Gyeongbokgung is closed on Tuesdays and Changdeokgung on Mondays · On Tuesdays three tea houses are closed too · Cafe Onion Anguk (어니언 안국) is the one that opens at 07:00 on weekdays · Gyeongbokgung closes at 17:00 in January~February · Tung Empty Life (텅 비어있는 삶) is the one open until 23:00 at night · We confirmed two cafes where you can see Changdeokgung · On Seollal Day (February 7) Chamasineun Tteul (차마시는뜰) is closed and Seoul Coffee Ikseon (서울커피 익선점) opens in the late afternoon",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
     "jp_available": true,
     "date_published": "2026-05-14",
-    "title_ja": "鍾路カフェガイド",
-    "title_zh": "钟路咖啡馆攻略",
-    "summary_ja": "鍾路・安国・北村・益善洞のカフェ12軒を、韓屋・路地、ギャラリー・アート、モダン、ベーカリー・デザートに分けて紹介。宮殿観光の合間に休むのに向く時間帯も案内します。",
-    "summary_zh": "介绍钟路、安国、北村、益善洞一带的12家咖啡馆：韩屋巷弄、画廊艺术、现代风格与面包甜点咖啡馆，并给出游览宫阙间歇脚的最佳时段。"
+    "title_ja": "景福宮・昌徳宮を見た後に休む鍾路のカフェ14軒: 営業時間と休みの日 (2026年12月確認)",
+    "title_zh": "看完景福宫、昌德宫后歇脚的钟路咖啡馆14家：营业时间和休息日 (2026年12月确认)",
+    "summary_ja": "景福宮と昌徳宮を見た後に座って休める鍾路のカフェ14軒の案内です。宮殿が休む曜日と閉まる時刻に合わせて選びます。曜日ごとの営業時間、ラストオーダー、休みの日、宮殿が見える席、床に座る席、2027年の旧正月の連休、食べられない材料を聞く韓国語の文をまとめました(2026-12-26確認) — 景福宮は火曜日、昌徳宮は月曜日が休みです · 火曜日は茶屋3軒も一緒に休みます · 平日07:00に開くのはCafe Onion Anguk (어니언 안국)です · 景福宮は1~2月は17:00に閉まります · 夜23:00まで開いているのはTung Empty Life (텅 비어있는 삶)です · 昌徳宮が見えると確認できたカフェは2軒です · 旧正月当日(2月7日)はChamasineun Tteul (차마시는뜰)が休み、Seoul Coffee Ikseon (서울커피 익선점)は午後の遅い時間に開きます",
+    "summary_zh": "看完景福宫和昌德宫后可以坐下休息的14家钟路咖啡馆。按宫殿的休息日和关门时间来选。整理了各天的营业时间、最后点单、休息日、能看到宫殿的座位、席地而坐的座位、2027年春节假期、询问食材的韩语句子(2026-12-26确认) — 景福宫周二休息，昌德宫周一休息 · 周二有三家茶馆也一起休息 · 平日07:00开门的是Cafe Onion安国店 (어니언 안국) · 景福宫1~2月17:00关门 · 开到晚上23:00的是Tung Empty Life咖啡馆 (텅 비어있는 삶) · 确认到能看见昌德宫的咖啡馆有两家 · 春节当天(2月7日)Chamasineun Tteul茶馆 (차마시는뜰)休息，Seoul Coffee益善店 (서울커피 익선점)在下午较晚时开门"
   },
   {
     "id": "158",
