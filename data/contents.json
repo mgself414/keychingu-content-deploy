@@ -6690,8 +6690,8 @@
   {
     "id": "376",
     "slug": "seoul-pet-map",
-    "title_kr": "서울 반려동물 동반 가이드 (Seoul Pet Map) — 외국인 반려동물 동반·펫프렌들리 12곳",
-    "title_en": "Seoul Pet Map: Seoul Pet-Friendly Guide for Foreign Visitors — 12 Picks",
+    "title_kr": "서울 반려동물 동반 가이드 — 데려올 때 검역 서류, 지하철·택시는 이동장, 목줄 2m와 과태료, 식당은 표지 붙은 곳만 (2026년 12월 확인)",
+    "title_en": "Seoul With Pets Guide — Quarantine Papers for Entry, Carriers on the Subway and in Taxis, the 2m Leash Rule and Fines, Restaurants Only Where a Sign Is Posted (Checked December 2026)",
     "category": "H",
     "tags": [
       "foreigner",
@@ -6702,17 +6702,17 @@
       "han-river",
       "meta-category"
     ],
-    "summary_kr": "반려동물과 함께하는 서울 여행 12곳. 펫프렌들리 카페, 동반 가능 호텔, 한강·서울숲 산책, 펫 미용, 24시간 동물병원, 용품 쇼핑을 7일 일정으로 정리했다.",
-    "summary_en": "Twelve pet-friendly picks in Seoul: pet cafes, hotels that accept pets, Han River and Seoul Forest walks, grooming, 24-hour animal hospitals and pet supply shopping, in a seven-day plan.",
+    "summary_kr": "서울 반려동물 동반 가이드(2026-12-26 확인) — 개·고양이는 마이크로칩과 검역증명서, 생후 90일 이상이면 광견병 항체가 0.5IU/ml 이상 · 요건이 맞으면 도착 당일 통과 · 9호선·공항철도·코레일 열차·택시·버스는 이동장에 넣어야(1~8호선 현행 약관은 보지 못했다) · 길에서는 목줄 2m 이하, 배설물은 바로 수거 · 청계천은 동물 동반 금지 · 식당과 카페는 반려동물 동반 영업장 표지가 있는 곳만",
+    "summary_en": "Seoul guide for travelers with pets (checked 2026-12-26) — Dogs and cats need a microchip and a quarantine certificate, plus a rabies antibody titer of 0.5IU/ml or more if 90 days old or older · If the requirements are met, they clear on the day of arrival · On Line 9, AREX, KORAIL trains, taxis and buses they must be in a carrier (we did not see the current terms for Lines 1–8) · On the street, a leash of 2m or less and immediate removal of droppings · No animals at Cheonggyecheon Stream (청계천) · Restaurants and cafés only where a pets-allowed establishment sign is posted",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
     "jp_available": true,
     "date_published": "2026-05-25",
-    "title_ja": "ソウルペット同伴ガイド (Seoul Pet Map) — 外国人観光客向けペット同伴・ペットフレンドリー 12か所",
-    "title_zh": "首尔宠物同行指南 (Seoul Pet Map) — 外国游客携宠物·宠物友好 12处",
-    "summary_zh": "首尔携宠物出行12处：宠物友好咖啡馆、可携宠入住的酒店、汉江与首尔林散步、宠物美容、24小时动物医院和用品选购，附7天行程。",
-    "summary_ja": "ペットと巡るソウル12か所。ペットフレンドリーなカフェや同伴可のホテル、漢江・ソウルの森の散歩、トリミング、24時間動物病院、用品ショッピングを7日間の行程で紹介します。"
+    "title_ja": "ソウルのペット同伴ガイド — 連れて来るときの検疫書類、地下鉄・タクシーはキャリー、リードは2mと過料、飲食店は表示のある店だけ (2026年12月確認)",
+    "title_zh": "首尔携宠指南——入境检疫文件，地铁和出租车须装笼，牵引绳2m与行政罚款，餐厅只限贴有标识的店（2026年12月确认）",
+    "summary_zh": "首尔携宠物出行指南(2026-12-26确认) — 犬猫须有芯片和检疫证明书，出生满90天以上还须狂犬病抗体0.5IU/ml以上 · 符合条件可在抵达当天通关 · 9号线、机场铁路、KORAIL列车、出租车、巴士须装入宠物箱（1~8号线现行条款未能看到） · 在街上牵引绳须2m以下，排泄物立即清理 · 清溪川 (Cheonggyecheon / 청계천) 禁止携带动物 · 餐厅和咖啡馆只限贴有宠物同伴营业场所标识的店",
+    "summary_ja": "ソウル・ペット同伴ガイド(2026-12-26確認) — 犬・猫はマイクロチップと検疫証明書、生後90日以上なら狂犬病抗体が0.5IU/ml以上 · 要件を満たせば到着当日に通過 · 9号線・空港鉄道・KORAIL列車・タクシー・バスはキャリーに入れること(1~8号線の現行約款は確認していない) · 路上ではリード2m以下、ふんはすぐに回収 · 清渓川は動物同伴禁止 · 飲食店とカフェはペット同伴営業の表示がある店だけ"
   },
   {
     "id": "377",
