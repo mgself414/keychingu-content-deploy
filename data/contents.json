@@ -1520,24 +1520,29 @@
   {
     "id": "63",
     "slug": "myeongdong",
-    "title_kr": "명동 가이드",
-    "title_en": "Myeongdong Guide",
+    "title_kr": "명동에서 낮 반나절 — 나갈 출구, 점심 고르기, 큰 가게와 지하상가 세 곳, 세금 환급 데스크, 짐과 화장실, 명동대성당, 1월 1일과 설에 쉬는 곳 (2026년 12월 확인)",
+    "title_en": "A Daytime Half-Day in Myeongdong (명동) — Which Exit to Use, Choosing Lunch, Big Shops and Three Underground Arcades, the Tax Refund Desk, Luggage and Restrooms, Myeongdong Cathedral, What Closes on January 1 and Seollal (checked December 2026)",
     "category": "F",
     "tags": [
       "foreigner",
-      "seoul"
+      "seoul",
+      "myeongdong",
+      "shopping",
+      "food",
+      "tax-refund",
+      "seollal"
     ],
-    "summary_kr": "길거리 음식(저녁 노점)·K뷰티 3대장(올리브영/이니스프리/에뛰드)·명동교자·환전·세금환급 — 명동 종합 가이드",
-    "summary_en": "Street food night stalls · K-Beauty Big 3 (Olive Young/Innisfree/ETUDE) · Myeongdong Gyoja · money exchange · tax refund — comprehensive Myeongdong guide",
+    "summary_kr": "한국어를 못 읽는 여행자가 명동에서 낮 반나절을 보내는 안내. 갈 곳마다 나갈 출구, 재료를 보고 고르는 점심, 큰 가게와 지하상가 세 곳, 세금 환급 데스크, 짐과 화장실, 명동대성당 관람 시간, 1월 1일과 설에 쉬는 곳을 정리했다(2026-12-26 확인) — 명동교자 본점과 올리브영 큰 매장은 명동역 8번 출구로 나간다 · 하동관은 16:00에 닫고 일요일에 쉰다 · 명동대성당 관람은 평일 07:00~20:00, 일요일 13:00~15:00이고 미사 중에는 볼 수 없다 · 1월 1일(금)에는 신세계백화점 본점이 쉰다 · 설 당일 2월 7일(일)에는 하동관, 롯데백화점 본점, 다이소가 쉰다 · 노점은 낮에 거의 없을 수 있다",
+    "summary_en": "For travelers who do not read Korean: a daytime half-day in Myeongdong. Which exit to use, lunch chosen by ingredients, the big shops and three underground arcades, the tax refund desk, luggage and restrooms, visiting hours at Myeongdong Cathedral, and what closes on January 1 and Seollal (checked 2026-12-26) — For Myeongdong Kyoja Main Branch (명동교자 본점) and the big Olive Young store, use Exit 8 of Myeongdong Station (명동역) · Hadongkwan (하동관) closes at 16:00 and is closed on Sundays · Visiting hours at Myeongdong Cathedral (명동대성당) are 07:00~20:00 on weekdays and 13:00~15:00 on Sundays, and you cannot visit during Mass · On January 1 (Fri), Shinsegae Department Store Main Branch (신세계백화점 본점) is closed · On the day of Seollal (설), February 7 (Sun), Hadongkwan, Lotte Department Store Main Branch (롯데백화점 본점) and Daiso are closed · There may be almost no street stalls in the daytime",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
     "jp_available": true,
     "date_published": "2026-05-14",
-    "title_ja": "明洞ガイド",
-    "title_zh": "明洞指南",
-    "summary_ja": "屋台料理（夜の露店）、Kビューティー御三家（オリーブヤング/イニスフリー/エチュード）、明洞餃子、両替、税金還付 — 明洞総合ガイド。",
-    "summary_zh": "街头小吃（夜市摊位）、K-Beauty 三巨头（Olive Young/悦诗风吟/爱丽小屋）、明洞饺子、换钱、退税 — 明洞综合指南。"
+    "title_ja": "明洞で昼の半日 (명동) — 使う出口、昼食の選び方、大きな店と三つの地下商店街、免税還付のデスク、荷物とトイレ、明洞聖堂、1月1日と旧正月に休む所 (2026年12月確認)",
+    "title_zh": "明洞白天半日 (명동) — 该走哪个出口、怎样选午餐、大型店铺和三处地下商街、退税柜台、行李和洗手间、明洞圣堂、1月1日和春节休息的地方 (2026年12月确认)",
+    "summary_ja": "韓国語が読めない旅行者が明洞で昼の半日を過ごすための案内。行き先ごとの出口、食材で選ぶ昼食、大きな店と三つの地下商店街、免税還付のデスク、荷物とトイレ、明洞聖堂の見学時間、1月1日と旧正月に休む所をまとめました(2026-12-26確認) — 明洞餃子 本店 (명동교자 본점) とオリーブヤングの大型店は明洞駅 (명동역) の8番出口から出ます · 河東館 (하동관) は16:00に閉まり、日曜日が休みです · 明洞聖堂 (명동대성당) の見学は平日07:00~20:00、日曜日13:00~15:00で、ミサ中は見られません · 1月1日(金)は新世界百貨店 本店 (신세계백화점 본점) が休みます · 旧正月当日の2月7日(日)は河東館、ロッテ百貨店 本店 (롯데백화점 본점)、ダイソーが休みます · 屋台は昼にはほとんどないかもしれません",
+    "summary_zh": "写给不懂韩语的旅行者的明洞白天半日指南。整理了去各处该走哪个出口、按食材挑选的午餐、大型店铺和三处地下商街、退税柜台、行李和洗手间、明洞圣堂参观时间，以及1月1日和春节休息的地方(2026-12-26确认) — 去明洞饺子总店和OLIVE YOUNG大型门店，走明洞站8号出口 · 河东馆16:00关门，周日休息 · 明洞圣堂参观时间为平日07:00~20:00、周日13:00~15:00，弥撒期间不能参观 · 1月1日(周五)新世界百货总店休息 · 春节当天2月7日(周日)河东馆、乐天百货总店和大创休息 · 白天可能几乎没有路边摊"
   },
   {
     "id": "65",
