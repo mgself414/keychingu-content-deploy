@@ -14850,20 +14850,23 @@
   {
     "id": "833",
     "slug": "korea-kimchi-ramen-pairing-deep",
-    "title_kr": "한국 김치+라면 페어링 (Kimchi Ramen Pairing) — 라면 5종 × 김치 6종 매칭",
-    "title_en": "Kimchi Ramen Pairing: Kimchi and Ramyeon Pairing — Matching 5 Ramyeon with 6 Kimchi",
+    "title_kr": "한국 라면 고르고, 끓여 먹고, 집에 가져가기 — 포장지에서 볼 세 곳, 제품별 고기·알레르기 표시와 맵기, 물의 양과 시간, 값, 나라별 반입 (2026년 12월 확인)",
+    "title_en": "Korean Ramyeon: Choosing It, Cooking It and Taking It Home — Three Things to Check on the Package, Meat and Allergen Labels and Spiciness by Product, Water and Time, Prices, Entry Rules by Country (Checked December 2026)",
     "category": "C",
     "tags": [
-      "foreign-tourist",
+      "foreigner",
       "food",
-      "kimchi",
-      "ramen",
-      "pairing",
-      "matrix",
-      "meta-guide"
+      "korean-food",
+      "ramyeon",
+      "convenience-store",
+      "allergy",
+      "vegan",
+      "halal",
+      "souvenir",
+      "customs"
     ],
-    "summary_kr": "신라면, 진라면, 삼양라면 등 라면 5종에 배추김치·깍두기·묵은지 같은 김치 6종을 맞춰 보고, 편의점·숙소·식당별 조합과 한국식 끓이는 법을 담았다.",
-    "summary_en": "Matches five ramyeon brands, including Shin Ramyun, Jin Ramyun and Samyang, with six kimchis such as kkakdugi and aged kimchi, plus convenience-store and room combos and Korean-style cooking.",
+    "summary_kr": "한국 라면을 고르고 끓이고 가져가는 안내. 포장지에서 볼 세 곳, 제품별 고기·알레르기 표시와 맵기, 고기 없는 라면, 물의 양과 시간, 전기 주전자, 편의점과 온라인 값, 일본·미국·중국·대만 등 나라별 반입 기준, 보여 줄 한국어 문장을 정리했다(2026-12-26 확인) — 「순한맛」은 고기가 없다는 뜻이 아니다 · 같은 이름의 봉지와 컵도 재료가 다르다 · 고기 없는 라면으로 확인한 것은 순라면과 로스팅 정면이고, 로스팅 정면에는 땅콩이 들어 있다 · 신라면 봉지는 물 550ml에 4분 30초 · 숙소의 전기 주전자에는 물만 넣는다 · 편의점 CU의 신라면 봉지는 1,000원(2026-12-24) · 일본은 물만 붓는 라면과 냄비로 끓이는 라면의 기준이 다르다",
+    "summary_en": "How to choose, cook and take home Korean ramyeon: three things to check on the package, meat and allergen labels and spiciness by product, ramyeon without meat, water amounts and times, hotel kettles, convenience store and online prices, entry rules for Japan, the United States, China, Taiwan and more, and Korean sentences to show (checked 2026-12-26) — \"Mild\" (순한맛) does not mean there is no meat · Even the packet and the cup with the same name have different ingredients · The meat-free ramyeon we confirmed are Soon Veggie Ramyun (순라면) and Roasting Jeongmyeon (로스팅 정면), and Roasting Jeongmyeon contains peanuts · The Shin Ramyun (신라면) packet takes 550ml of water and 4 minutes 30 seconds · Put only water in the electric kettle at your lodging · A Shin Ramyun packet at the CU convenience store is 1,000 won (2026-12-24) · Japan has different rules for ramyeon that only needs water poured on it and ramyeon boiled in a pot",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
@@ -14871,10 +14874,10 @@
     "image": "assets/og/korea-kimchi-ramen-pairing-deep.jpg",
     "image_credit": "Korea Tourism Organization (공공누리 1유형)",
     "date_published": "2026-06-08",
-    "title_zh": "韩国泡菜+拉面搭配 (Kimchi Ramen Pairing) — 5种拉面×6种泡菜匹配",
-    "title_ja": "韓国キムチ＋ラーメンのペアリング (Kimchi Ramen Pairing) — ラーメン5種×キムチ6種のマッチング",
-    "summary_ja": "辛ラーメン、チンラーメン、三養ラーメンなど5種に、白菜キムチ、カクテキ、熟成キムチなど6種を合わせるガイド。コンビニ・宿・食堂での組み合わせと韓国式の作り方も紹介します。",
-    "summary_zh": "将辛拉面、真拉面、三养等5种拉面与白菜泡菜、萝卜块泡菜、老泡菜等6种泡菜逐一搭配，并介绍便利店、住处、餐厅的组合及韩式煮法。"
+    "title_zh": "韩国拉面怎么选、怎么煮、怎么带回家 — 包装上要看的三处，各产品的肉类·过敏原标示和辣度，水量和时间，价格，各国入境标准 (2026年12月确认)",
+    "title_ja": "韓国ラーメンの選び方、作り方、持ち帰り方 — 包装で見る3か所、製品ごとの肉・アレルギー表示と辛さ、水の量と時間、値段、国ごとの持ち込み (2026年12月確認)",
+    "summary_ja": "韓国ラーメンの選び方、作り方、持ち帰り方の案内。包装で見る3か所、製品ごとの肉・アレルギー表示と辛さ、肉の入っていないラーメン、水の量と時間、電気ケトル、コンビニとオンラインの値段、日本・アメリカ・中国・台湾などの持ち込み基準、見せる韓国語の文をまとめました(2026-12-26確認) — 「マイルド味」は肉が入っていないという意味ではありません · 同じ名前の袋とカップでも材料が違います · 肉の入っていないラーメンとして確認できたのはスンラーメン (순라면)とロースティング ジョンミョン (로스팅 정면)で、ロースティング ジョンミョンにはピーナッツが入っています · 辛ラーメン (신라면)の袋は水550mlで4分30秒です · 宿の電気ケトルには水だけを入れます · コンビニCUの辛ラーメンの袋は1,000ウォンです(2026-12-24) · 日本は、お湯を注ぐだけのラーメンと鍋で煮るラーメンで基準が違います",
+    "summary_zh": "韩国拉面怎么选、怎么煮、怎么带回家：包装上要看的三处，各产品的肉类和过敏原标示与辣度，不含肉的拉面，水量和时间，电热水壶，便利店和网上的价格，日本、美国、中国、台湾等地的入境标准，给店员看的韩语句子(2026-12-26确认) — 「温和味 (순한맛)」并不表示没有肉 · 同一名称的袋装和杯装，配料也不同 · 确认到的无肉拉面是Soon素拉面 (순라면)和Roasting净面 (로스팅 정면)，而Roasting净面里含有花生 · 辛拉面 (신라면)袋装用水550ml煮4分30秒 · 住处的电热水壶里只放水 · 便利店CU的辛拉面袋装为1,000韩元(2026-12-24) · 在日本，只需倒水的拉面和用锅煮的拉面适用的标准不同"
   },
   {
     "id": "834",
