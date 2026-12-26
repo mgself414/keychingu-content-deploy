@@ -2,10 +2,10 @@
 
 > Comprehensive curated Korea travel guides for foreign MZ travelers, covering 1,200+ topics across 60+ cities (Seoul·Busan·Jeju·Gyeongju·Andong·Jeonju·etc), 4 languages (KR·EN·CN·JP), covering food, culture, K-content, shopping, seasons, transport, sports and practical essentials for solo, couple, family and budget travelers. Updated 2026-12-26.
 
-> Total guides: **1024** | EN: 1024 | CN: 1024 | JP: 1024 | og:image: 1,051 | sitemap URLs: 3,990
+> Total guides: **1017** | EN: 1017 | CN: 1017 | JP: 1017 | og:image: 1,044 | sitemap URLs: 3,962
 
 
-## A (306)
+## A (304)
 
 - [Gangnam Cafe Phase 2 Guide](https://mgself414.github.io/keychingu-content-deploy/content/gangnam-cafe-phase2.en.html): Gangnam Phase 2 cafes — specialty coffee, desserts & atmosphere. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/gangnam-cafe-phase2.html)
 - [Seongsu Pop-Up Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/seongsu.en.html): How to find pop-ups in Seongsu, a district of converted factories, using Instagram, with five-plus-one must-visit spots, a three-hour route, (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seongsu.html)
@@ -37,9 +37,9 @@
 - [Magok Gimpo Airport Guide](https://mgself414.github.io/keychingu-content-deploy/content/magok-gimpo.en.html): Twelve stops from Gimpo Airport transit and duty-free to Seoul Botanic Park, LG Arts Center and Magok's cafes and restaurants. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/magok-gimpo.html)
 - [Walkable Seoul — Walking Guide](https://mgself414.github.io/keychingu-content-deploy/content/walkable-seoul.en.html): Why Seoul is a world-class walkable city — Public Transit (Climate Card) + 24/7 Safety + Urban Nature (Bukhansan·Inwangsan) + Yajang nightli (Korean: https://mgself414.github.io/keychingu-content-deploy/content/walkable-seoul.html)
 - [A Winter Half-Day in Nowon and Dobong — Three Walks That Skip the Summit, the Buramsan Deck Trail, Dobong Old Road and the Forest Path to Hwarangdae, Plus Indoor Options for Snowy Days (checked December 2026)](https://mgself414.github.io/keychingu-content-deploy/content/nowon-dobong-hiking.en.html): Three winter half-day walks in northeast Seoul that skip the summit: the 2.1 km Buramsan Deck Trail, the 3.1 km Dobong Old Road and the 6.9  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/nowon-dobong-hiking.html)
-  - ... and 276 more
+  - ... and 274 more
 
-## D (179)
+## D (176)
 
 - [7 Days in Seoul for First-Time Visitors — A Day-by-Day Plan Built Around Your Arrival Day (checked December 2026)](https://mgself414.github.io/keychingu-content-deploy/content/seoul-7day-guide.en.html): A 6-night, 7-day Seoul plan for first-time visitors who stay in one place. Includes the order of days for each arrival day, closing days for (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-7day-guide.html)
 - [K-pop Fan 1-Day Complete Itinerary Guide](https://mgself414.github.io/keychingu-content-deploy/content/kpop-fan-day-tour.en.html): Perfect 1-day K-pop fan itinerary — label districts, shrines & merch shops. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kpop-fan-day-tour.html)
@@ -52,7 +52,6 @@
 - [12 Seoul University Campus Walks — Campuses Chosen by Public Vote, and Where You Can and Cannot Go In](https://mgself414.github.io/keychingu-content-deploy/content/university-campus.en.html): Twelve Seoul campuses that placed in the top 38 of the Korea Tourism Organization's 100×100 public vote on campus tours, grouped into four w (Korean: https://mgself414.github.io/keychingu-content-deploy/content/university-campus.html)
 - [Korea Temples & Heritage Architecture](https://mgself414.github.io/keychingu-content-deploy/content/temple-heritage.en.html): Twelve Korean heritage sites: temples such as Jingwansa, Bongeunsa and Gilsangsa, city temples, the four Joseon palaces, Jongmyo and Sungkyu (Korean: https://mgself414.github.io/keychingu-content-deploy/content/temple-heritage.html)
 - [Korea Hanok Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/hanok-deep-dive.en.html): Twelve hanok sites in Seoul, from villages like Bukchon, Eunpyeong, Ikseon-dong and Seochon to palaces, experiences and cafes, plus four han (Korean: https://mgself414.github.io/keychingu-content-deploy/content/hanok-deep-dive.html)
-- [Korea Bookstores Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/bookstores-full.en.html): Korea bookstores 12-pick — major (Kyobo Gwanghwamun 1981·Yeongpoong·YES24 Hongdae·Aladin used books) + independent (Your Mind Yeonhui Korea' (Korean: https://mgself414.github.io/keychingu-content-deploy/content/bookstores-full.html)
 - [Seoul Hidden Galleries & Art](https://mgself414.github.io/keychingu-content-deploy/content/hidden-galleries.en.html): Twelve commercial galleries in Seoul — official sites checked Oct 8, 2026: Samcheong (Kukje Mon–Sat 10–18, Sun to 17; PKM Tue–Sun; Arario Tu (Korean: https://mgself414.github.io/keychingu-content-deploy/content/hidden-galleries.html)
 - [Seoul Hidden Hanok Pavilions Seowons](https://mgself414.github.io/keychingu-content-deploy/content/hidden-hanok.en.html): Seoul Hidden Hanok 12-pick — Buam-dong + Pyeongchang-dong + Jeongneung + Naksungdae outskirts hanok + Changdeokgung Secret Garden (UNESCO Pa (Korean: https://mgself414.github.io/keychingu-content-deploy/content/hidden-hanok.html)
 - [A Night in a Hanok: What It Costs (한옥 숙박) — 8 Hanok Stays with Confirmed Official Rates, How to Choose a Room, Booking and Cancelling (checked December 2026)](https://mgself414.github.io/keychingu-content-deploy/content/hanokstay-tiers.en.html): What a night in a hanok costs: official rates for public hanok in Gongju, Gangneung and Hadong and for Rakkojae, Gurume and Bukchondaek, whi (Korean: https://mgself414.github.io/keychingu-content-deploy/content/hanokstay-tiers.html)
@@ -71,9 +70,10 @@
 - [Going to a PC Bang in Korea (PC방) — Getting a Seat, Logging In to Your Game, Ordering Food, Logging Out, and VR You Book Ahead (checked December 2026)](https://mgself414.github.io/keychingu-content-deploy/content/pc-room-game-vr.en.html): A guide for first-time visitors to a Korean PC bang: getting a seat as a non-member, what works and what does not with a foreign LoL, VALORA (Korean: https://mgself414.github.io/keychingu-content-deploy/content/pc-room-game-vr.html)
 - [Board Game Cafe Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/board-game-cafe.en.html): How to use a board game café in Seoul — checked Oct 8, 2026: Red Button has 124+ branches nationwide with an English site (official); pricin (Korean: https://mgself414.github.io/keychingu-content-deploy/content/board-game-cafe.html)
 - [Manhwa and Webtoons in Seoul (Winter 2026-27) — Comic Cafes from 3,600 Won an Hour in Myeongdong and Sinchon, 11 Seoul Comic Cafes, Nokbeon Manhwa Library and the Naver Webtoon Fog Land Pop-up](https://mgself414.github.io/keychingu-content-deploy/content/webtoon-comics.en.html): Beoltoon comic cafes in Myeongdong, Sinchon and Ewha (3,600 won an hour), opening hours for comic cafes in Hongdae, Jongno, Gangnam, Samseon (Korean: https://mgself414.github.io/keychingu-content-deploy/content/webtoon-comics.html)
-  - ... and 149 more
+- [A Night at Seoul Clubs, From Heading Out to Getting Home — Birth Year and Passport, Being Turned Away at the Door, Your Glass, Filming and Drug Law, Last Trains That Differ on Friday and Saturday, and December 31 (checked December 2026)](https://mgself414.github.io/keychingu-content-deploy/content/club-nightlife.en.html): The order and rules of one night for travelers going to a Seoul club for the first time: birth year and passport, what to do if you are turn (Korean: https://mgself414.github.io/keychingu-content-deploy/content/club-nightlife.html)
+  - ... and 146 more
 
-## C (156)
+## C (155)
 
 - [Seoul Hongdae Select Shop Guide](https://mgself414.github.io/keychingu-content-deploy/content/hongdae-select-shops.en.html): Eight select shops in Hongdae, Seogyo and Yeonnam: lifestyle brands, vintage lanes, an Olive Young megastore, a K-pop collaboration store an (Korean: https://mgself414.github.io/keychingu-content-deploy/content/hongdae-select-shops.html)
 - [Korean Desserts: Korean Dessert Guide — Bingsu, Tteok, Cakes, Macarons, Traditional Sweets](https://mgself414.github.io/keychingu-content-deploy/content/korea-dessert-meta.en.html): All Korean dessert categories — bingsu, tteok, cakes & traditional sweets. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-dessert-meta.html)
@@ -105,7 +105,7 @@
 - [Gangnam Bar Guide](https://mgself414.github.io/keychingu-content-deploy/content/gangnam-bar.en.html): Gangnam bars on official values checked Oct 8, 2026: the old eight venues had no own pages (one may not exist) and are dropped; four picks i (Korean: https://mgself414.github.io/keychingu-content-deploy/content/gangnam-bar.html)
 - [Seoul Jongno Brunch Guide](https://mgself414.github.io/keychingu-content-deploy/content/jongno-brunch.en.html): Eight Jongno brunch places grouped as hanok brunch, modern brunch, bagel and American-style, and photo spots, with weekend wait times, cash  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/jongno-brunch.html)
 - [Seoul Hongdae Brunch Guide](https://mgself414.github.io/keychingu-content-deploy/content/hongdae-brunch.en.html): Twelve brunch spots in Hongdae, Yeonnam, Hapjeong and Mangwon: Yeonnam, modern Hapjeong cafes, pancakes and bagels, Mangwon neighborhood pla (Korean: https://mgself414.github.io/keychingu-content-deploy/content/hongdae-brunch.html)
-  - ... and 126 more
+  - ... and 125 more
 
 ## H (135)
 
@@ -175,7 +175,7 @@
 - [Korea Workation Guide — Digital Nomad (F-1-D) Visa Requirements and 9 Workation Spaces (3 in Busan, Suncheon, Goseong, Buan, Yeosu, Jeju Sehwa, Ulsan)](https://mgself414.github.io/keychingu-content-deploy/content/korea-workation-map.en.html): As of November 2026: the Digital Nomad (Workation) visa in full operation from 2026-06-30, up to 3 years · income requirement based on 2025  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-workation-map.html)
   - ... and 78 more
 
-## F (69)
+## F (68)
 
 - [A Shopping Day in Seoul: Decide What to Buy First, Then Visit Just Two Areas — 4 Routes Built Around Opening Hours and the Subway (Checked December 2026)](https://mgself414.github.io/keychingu-content-deploy/content/shopping-day.en.html): Decide what to buy, pick two areas and plan the day. Store hours and station exits in Myeongdong, Hongdae, Seongsu, COEX, Express Bus Termin (Korean: https://mgself414.github.io/keychingu-content-deploy/content/shopping-day.html)
 - [Gangnam Fine Dining: 8 Michelin-Starred Picks (2026)](https://mgself414.github.io/keychingu-content-deploy/content/gangnam-finedine.en.html): Seven of Seoul's ten Michelin 2-star restaurants are in Gangnam. Eight picks you can actually book: 3-star Mingles; 2-star Jungsik, Kwonsook (Korean: https://mgself414.github.io/keychingu-content-deploy/content/gangnam-finedine.html)
@@ -207,7 +207,7 @@
 - [Where to Buy Korean Souvenirs](https://mgself414.github.io/keychingu-content-deploy/content/souvenir-destinations.en.html): Eight souvenir spots compared, from Olive Young and Daiso to Insadong, Namdaemun, duty-free and The Hyundai Seoul, with picks by category. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/souvenir-destinations.html)
 - [Seoul Stationery Destinations](https://mgself414.github.io/keychingu-content-deploy/content/stationery-destinations.en.html): Eight Seoul stationery destinations for diaries and pens, from Kyobo, Youngpoong and 10x10 to Morris, Homi Hwabang and MUJI, compared, with  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/stationery-destinations.html)
 - [Gwangjang Market (광장시장) Full Guide for Foreigners](https://mgself414.github.io/keychingu-content-deploy/content/gwangjang-food.en.html): Eight Gwangjang Market food stops compared, from three mung bean pancake stalls to mayak gimbap, beef tartare, hotteok and night stalls, plu (Korean: https://mgself414.github.io/keychingu-content-deploy/content/gwangjang-food.html)
-  - ... and 39 more
+  - ... and 38 more
 
 ## G (35)
 
@@ -288,7 +288,7 @@
 
 ## Metadata
 
-- **Coverage**: 1024 curated guides as of 2026-12-26
+- **Coverage**: 1017 curated guides as of 2026-12-26
 - **Languages**: KR (full), EN (full), CN (full), JP (full)
 - **Update frequency**: Weekly
 - **Data sources**: Korea Tourism Organization (VisitKorea), Seoul Tourism Foundation (Visit Seoul), Cultural Heritage Administration, UNESCO World Heritage, Korea Open Government License (KOGL), Naver Maps, Reddit r/koreatravel + user curation
