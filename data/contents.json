@@ -634,29 +634,32 @@
   {
     "id": "019",
     "slug": "shopping-day",
-    "title_kr": "서울 쇼핑 1일 공략",
-    "title_en": "Seoul Shopping Day Itinerary",
+    "title_kr": "서울 쇼핑 하루: 살 물건부터 정하고 두 동네만 간다 — 여는 시간과 지하철에 맞춘 코스 4개 (2026년 12월 확인)",
+    "title_en": "A Shopping Day in Seoul: Decide What to Buy First, Then Visit Just Two Areas — 4 Routes Built Around Opening Hours and the Subway (Checked December 2026)",
     "category": "F",
     "tags": [
       "foreigner",
+      "seoul",
       "shopping",
       "myeongdong",
-      "gangnam",
       "hongdae",
+      "seongsu",
       "dongdaemun",
-      "tax-refund"
+      "coex",
+      "tax-refund",
+      "seollal"
     ],
-    "summary_kr": "서울 쇼핑 1일 코스 — 명동·강남·홍대·동대문 4 area + 면세·텍스리펀 가이드",
-    "summary_en": "Seoul shopping 1-day itinerary — Myeongdong, Gangnam, Hongdae, Dongdaemun 4-area route + duty-free & tax refund guide",
+    "summary_kr": "살 물건을 먼저 정하고 두 동네만 골라 하루를 짠다. 명동·홍대·성수·코엑스·고속터미널·동대문의 가게 시간과 역 출구, 동네 사이 지하철 시간, 하루 코스 4개, 일요일·1월 1일·설날에 쉬는 곳, 짐 보관, 세금 환급을 정리했다. 보여 줄 한국어 문장도 있다(2026-12-26 확인) — 하루에 두 동네를 간다. 많아도 세 곳이다 · 명동에서 홍대나 성수로 갈 때는 명동역이 아니라 을지로입구역에서 2호선을 탄다 · 백화점은 20:00~20:30에 닫고 두타몰은 24:00에 닫는다 · 남대문시장은 일요일에 쉰다 · 1월 1일과 설날(2월 7일)에는 이 글의 코스를 그대로 쓰지 않는다 · 돌려받는 세금은 산 값의 약 5~8%다",
+    "summary_en": "Decide what to buy, pick two areas and plan the day. Store hours and station exits in Myeongdong, Hongdae, Seongsu, COEX, Express Bus Terminal and Dongdaemun, subway times between them, 4 day routes, what closes on Sundays, January 1 and Seollal, luggage storage and tax refunds. Includes Korean sentences to show (checked 2026-12-26) — Go to two areas in a day. Three at the most · When you go from Myeongdong (명동) to Hongdae (홍대) or Seongsu (성수), take Line 2 at Euljiro 1(il)-ga Station (을지로입구역), not at Myeong-dong Station (명동역) · Department stores close at 20:00~20:30 and Doota Mall (두타몰) closes at 24:00 · Namdaemun Market (남대문시장) is closed on Sundays · Do not use this article's routes as they are on January 1 and Seollal Day (February 7) · The tax you get back is about 5~8% of what you paid",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
     "jp_available": true,
     "date_published": "2026-04-28",
-    "title_ja": "ソウルショッピング1日攻略",
-    "title_zh": "首尔购物1日攻略",
-    "summary_ja": "ソウルショッピング1日コース — 明洞・江南・弘大・東大門の4エリア＋免税・タックスリファンドガイド",
-    "summary_zh": "首尔购物一日路线 — 明洞·江南·弘大·东大门四大区域 + 免税·退税指南"
+    "title_ja": "ソウルのショッピング1日: 買う物を先に決めて、行くエリアは2つだけ — 営業時間と地下鉄に合わせた4コース (2026年12月確認)",
+    "title_zh": "首尔购物的一天：先定买什么，只去两个地区——按营业时间和地铁安排的4条路线 (2026年12月确认)",
+    "summary_ja": "買う物を先に決め、エリアを2つだけ選んで1日を組み立てます。明洞・弘大・聖水・COEX・高速ターミナル・東大門の店の営業時間と駅の出口、エリア間の地下鉄の時間、1日コース4つ、日曜日・1月1日・旧正月当日に休む所、荷物預かり、タックスリファンドをまとめました。見せる韓国語の文もあります(2026-12-26確認) — 1日に二つのエリアを回ります。多くても三か所です · 明洞から弘大や聖水へ行くときは、明洞駅 (명동역)ではなく乙支路入口駅 (을지로입구역)で2号線に乗ります · デパートは20:00~20:30に閉まり、Doota Mall (두타몰)は24:00に閉まります · 南大門市場 (남대문시장)は日曜日が休みです · 1月1日と旧正月当日(2月7日)は、この記事のコースをそのまま使わないでください · 戻ってくる税金は買った値段の約5~8%です",
+    "summary_zh": "先定买什么，再选两个地区安排一天。整理了明洞、弘大、圣水、COEX、高速巴士客运站、东大门的店铺营业时间和地铁出口、地区之间的地铁时间、4条一日路线、周日·1月1日·春节当天休息的地方、行李寄存和退税。还有给店员看的韩语句子(2026-12-26确认) — 一天去两个地区。最多三处 · 从明洞去弘大或圣水时，不在明洞站，而是在乙支路入口站 (을지로입구역)乘2号线 · 百货商店20:00~20:30关门，Doota Mall 24:00关门 · 南大门市场周日休息 · 1月1日和春节当天(2月7日)不能照搬本文的路线 · 退回的税款约为消费金额的5~8%"
   },
   {
     "id": "22",
