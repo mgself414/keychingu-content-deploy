@@ -14578,19 +14578,23 @@
   {
     "id": "804",
     "slug": "korea-bbq-cuts-grade-matrix",
-    "title_kr": "한국 BBQ 부위·등급 12부위 (Korean BBQ Cuts) — 어떤 고기를 시킬까? 돼지·소·닭·한우 등급",
-    "title_en": "Korean BBQ Cuts: Korean BBQ Cuts and Grades, 12 Cuts — What Should You Order? Pork, Beef, Chicken, Hanwoo Grades",
+    "title_kr": "한국 고깃집 주문법 — 메뉴판에서 고기 이름, g, 원산지, 등급을 읽고 몇 인분을 어떤 순서로 시킬지 정하기, 서울 가게 4곳의 값으로 계산한 합계, 혼자 먹기, 굽기, 쌈과 후식, 못 먹는 재료, 설 연휴 (2026년 12월 확인)",
+    "title_en": "How to Order at a Korean BBQ Restaurant — Reading Cut Names, Grams, Origin and Grade on the Menu, How Many Portions to Order and in What Order, Totals from the Prices of 4 Seoul Restaurants, Eating Alone, Grilling, Ssam and What Comes After, Ingredients You Cannot Eat, the Seollal Holiday (Checked December 2026)",
     "category": "A",
     "tags": [
-      "foreign-tourist",
+      "foreigner",
+      "seoul",
       "food",
+      "korean-food",
       "bbq",
-      "meta-guide",
       "meat",
-      "matrix"
+      "solo-dining",
+      "seollal",
+      "allergy",
+      "halal"
     ],
-    "summary_kr": "삼겹살·목살·항정살 등 돼지, 소, 닭의 부위와 한우 1++·1+ 등급, 수입 와규와의 차이를 정리하고, 처음 가는 사람에게 권하는 주문 우선순위를 안내한다.",
-    "summary_en": "Korean BBQ cuts of pork, beef and chicken, such as samgyeopsal and moksal, plus Hanwoo grades from 1++ and how they differ from imported wagyu, with a first-timer ordering order.",
+    "summary_kr": "한국 고깃집에서 메뉴판을 읽고 주문하는 법. 돼지고기와 소고기 이름, 1인분 무게와 100g 값, 원산지와 한우 등급, 몇 인분을 시킬지, 혼자 먹기, 굽기와 쌈, 후식, 못 먹는 재료와 할랄, 설 연휴, 보여 줄 한국어 문장을 정리했다(2026-12-26 확인) — 1인분은 가게와 메뉴마다 무게가 다르다 · 값은 100g 값으로 비교한다 · 「국내산」 소고기가 모두 한우는 아니다 · 「2인분 이상」은 메뉴마다 다르다 · 돼지고기도 소고기도 속까지 익힌다 · 밥과 국수는 고기 뒤에 시킨다",
+    "summary_en": "How to read the menu and order at a Korean BBQ restaurant: pork and beef cut names, portion weights and prices per 100 g, origin and Hanwoo grades, how many portions to order, eating alone, grilling and ssam, what to order after the meat, food restrictions and halal, the Seollal holiday, and Korean sentences to show (checked 2026-12-26) — The weight of 1 portion differs by restaurant and menu item · Compare prices per 100g · Not all \"domestic\" (국내산, meaning Korean-raised) beef is Hanwoo · \"From 2 portions\" differs by menu item · Cook both pork and beef all the way through · Order rice and noodles after the meat",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
@@ -14598,10 +14602,10 @@
     "image": "assets/og/korea-bbq-cuts-grade-matrix.jpg",
     "image_credit": "Korea Tourism Organization (공공누리 1유형)",
     "date_published": "2026-06-07",
-    "title_zh": "韩国烤肉部位·等级12部位 (Korean BBQ Cuts) — 点什么肉？猪·牛·鸡·韩牛等级",
-    "title_ja": "韓国BBQの部位・等級12部位 (Korean BBQ Cuts) — どの肉を頼む？豚・牛・鶏・韓牛の等級",
-    "summary_ja": "サムギョプサル、モクサル、ハンジョンサルなど豚・牛・鶏の部位と、韓牛1++などの等級、輸入和牛との違いを整理。初めての人向けに注文の優先順位も案内します。",
-    "summary_zh": "整理韩国烤肉的猪、牛、鸡部位,如五花肉、梅花肉、颈肉,以及韩牛1++等级与进口和牛的差别,并给出初次点餐的优先顺序。"
+    "title_zh": "韩国烤肉店点餐指南 — 看懂菜单上的部位、克数、产地和等级，点几人份、按什么顺序点，用首尔4家店的价格算总价，一个人吃，烤肉，包菜和饭后点单，不能吃的食材，春节假期 (2026年12月确认)",
+    "title_ja": "韓国の焼肉店での注文のしかた — メニューの部位名、g、原産地、等級を読む、何人前をどの順で頼むか、ソウルの4店の値段で計算した合計、一人で食べる、焼き方、サムと締め、食べられない材料、旧正月の連休 (2026年12月確認)",
+    "summary_ja": "韓国の焼肉店でメニューを読んで注文する方法。豚肉と牛肉の部位名、1人前の重さと100gの値段、原産地と韓牛の等級、何人前頼むか、一人で食べる場合、焼き方とサム、締めの料理、食べられない材料とハラール、旧正月の連休、見せる韓国語の文をまとめました(2026-12-26確認) — 1人前の重さは店とメニューによって違います · 値段は100gあたりで比べます · 「国内産 (국내산)」の牛肉がすべて韓牛とは限りません · 「2人前以上」かどうかはメニューごとに違います · 豚肉も牛肉も中まで火を通します · ご飯と麺は肉のあとに頼みます",
+    "summary_zh": "在韩国烤肉店怎么看菜单、怎么点：猪肉和牛肉的部位名称、1人份重量和每100克价格、产地和韩牛等级、点几人份、一个人吃、烤肉和包菜、饭后点什么、不能吃的食材和清真、春节假期、给店员看的韩语句子(2026-12-26确认) — 1人份的重量因店、因菜而不同 · 价格要按每100g来比较 · 标「韩国产」的牛肉并不都是韩牛 · 「2人份起」因菜品而异 · 猪肉和牛肉都要熟到中心 · 米饭和面条在吃完肉后再点"
   },
   {
     "id": "807",
