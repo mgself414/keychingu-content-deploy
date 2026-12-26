@@ -5666,26 +5666,31 @@
   {
     "id": "311",
     "slug": "hanokstay-tiers",
-    "title_kr": "한옥스테이 가격 3단계 (Hanok Stay Price Tiers) — 게스트하우스·표준·프리미엄",
-    "title_en": "Hanok Stay Price Tiers: 3 Price Levels for Hanok Stays — Guesthouse, Standard, Premium",
+    "title_kr": "한옥에서 하룻밤, 얼마인가 — 공식 요금을 확인한 한옥 숙소 8곳, 방 고르는 법, 예약과 취소 (2026년 12월 확인)",
+    "title_en": "A Night in a Hanok: What It Costs (한옥 숙박) — 8 Hanok Stays with Confirmed Official Rates, How to Choose a Room, Booking and Cancelling (checked December 2026)",
     "category": "D",
     "tags": [
       "foreigner",
+      "hanok",
+      "hanok-stay",
+      "accommodation",
       "budget",
-      "luxury",
-      "andong"
+      "bukchon",
+      "andong",
+      "gongju",
+      "gangneung"
     ],
-    "summary_kr": "한옥 숙박을 게스트하우스, 표준, 프리미엄 세 가격대로 나눴다. 북촌·익선동·전주·경주 양동의 한옥과 신라호텔 영빈관을 가격대별로 견줘 본다.",
-    "summary_en": "Hanok stays in three price levels, guesthouse, standard and premium, comparing Bukchon, Ikseon-dong, Jeonju and Gyeongju Yangdong with the Shilla Hotel guesthouse.",
+    "summary_kr": "한옥에서 하룻밤 자고 싶은 여행자를 위한 요금 안내. 공주·강릉·하동의 공공 한옥과 락고재·구름에·북촌댁의 공식 요금, 욕실 위치와 침대방, 예약이 열리는 날, 취소하면 돌려받는 비율, 겨울과 설 연휴에 알아 둘 것을 정리했다(2026-12-26 확인) — 두 사람 방은 주중 50,000원짜리도 있고 550,000원짜리도 있다 · 싼 방은 공주와 하동의 공공 한옥에 있다 · 강릉은 매달 1일, 하동은 전달 첫째 수요일 09:00에 예약을 연다 · 락고재 서울 본관은 2027-01-04~03-19에 잘 수 없다 · 침대방이 있는 한옥도 있다 · 욕실이 방 밖에 있는 방도 있다 · 취소 규정은 숙소마다 다르다",
+    "summary_en": "What a night in a hanok costs: official rates for public hanok in Gongju, Gangneung and Hadong and for Rakkojae, Gurume and Bukchondaek, which rooms have their own bathroom or a bed, when bookings open, how much you get back if you cancel, and what to know for winter and the Seollal holiday (checked 2026-12-26) — A room for two can be 50,000 won or 550,000 won on a weekday · The cheap rooms are in the public hanok of Gongju and Hadong · Gangneung opens bookings on the 1st of each month and Hadong on the first Wednesday of the preceding month, at 09:00 · You cannot sleep at the Rakkojae Seoul main house from 2027-01-04 to 03-19 · Some hanok have rooms with beds · Some rooms have the bathroom outside the room · Cancellation rules differ from stay to stay",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
     "jp_available": true,
     "date_published": "2026-05-20",
-    "title_ja": "韓屋ステイ3段階価格 (Hanok Stay Price Tiers) — ゲストハウス・標準・プレミアム",
-    "title_zh": "韩屋住宿价格3档 (Hanok Stay Price Tiers) — 民宿·标准·高端",
-    "summary_ja": "韓屋の宿泊をゲストハウス、標準、プレミアムの3段階に分けて比較。北村・益善洞・全州・慶州良洞と新羅ホテル迎賓館を取り上げます。",
-    "summary_zh": "韩屋住宿分为民宿、标准和高端三档，对比北村、益善洞、全州、庆州良洞以及新罗酒店迎宾馆。"
+    "title_ja": "韓屋に一泊、いくらかかるか (한옥 숙박) — 公式料金を確認した韓屋の宿8軒、部屋の選び方、予約とキャンセル (2026年12月確認)",
+    "title_zh": "在韩屋住一晚要多少钱 (한옥 숙박) — 已确认官方价格的8家韩屋住宿、房间怎么选、预订与取消 (2026年12月确认)",
+    "summary_ja": "韓屋に一泊したい旅行者向けの料金案内。公州・江陵・河東の公共韓屋と楽古斎・クルメ・北村宅の公式料金、浴室の位置とベッドのある部屋、予約が始まる日、キャンセルしたときに戻る割合、冬と旧正月の連休に知っておきたいことをまとめました(2026-12-26確認) — 二人部屋は平日50,000ウォンのものもあれば、550,000ウォンのものもあります · 安い部屋は公州と河東の公共の韓屋にあります · 江陵は毎月1日、河東は前月の最初の水曜日の09:00に予約を受け付け始めます · 楽古斎ソウル本館は2027-01-04~03-19は泊まれません · ベッドの部屋がある韓屋もあります · 浴室が部屋の外にある部屋もあります · キャンセル規定は宿ごとに違います",
+    "summary_zh": "写给想在韩屋住一晚的旅行者的价格指南。整理了公州·江陵·河东公共韩屋和乐古斋·Gurume·北村宅的官方价格、卫生间位置和有床的房间、开放预订的日期、取消后能退多少，以及冬天和韩国春节连休要注意的事(2026-12-26确认) — 两人房有平日50,000韩元的，也有550,000韩元的 · 便宜的房间在公州和河东的公共韩屋 · 江陵在每月1日、河东在上一个月的第一个周三09:00开放预订 · 乐古斋首尔本馆在2027-01-04~03-19不能住宿 · 也有带床房的韩屋 · 也有卫生间在房外的房间 · 取消规定各家住宿不同"
   },
   {
     "id": "312",
