@@ -7,7 +7,7 @@
     "hero": "한국 MZ·인디 1번지 + 청춘 거리·라이브 클럽·연남 카페·합정 모던 다이닝·망원시장",
     "signature": ["라이브 클럽 거리", "홍대 거리공연", "연남동 책 거리", "망원시장", "경의선숲길"],
     "content_tags": ["hongdae", "yeonnam", "hapjeong", "mangwon"],
-    "content_slugs": ["seongsu", "hongdae", "hongdae-cafe", "hongdae-bar", "hongdae-269", "hongdae-restaurants", "hongdae-cafe-dessert", "hongdae-culture", "hongdae-shopping", "hongdae-italian", "hongdae-western", "hongdae-western-phase2", "hongdae-brunch", "yeonhui"],
+    "content_slugs": ["seongsu", "hongdae", "hongdae-cafe", "hongdae-bar", "hongdae-269", "hongdae-restaurants", "hongdae-culture", "hongdae-shopping", "hongdae-italian", "hongdae-western", "hongdae-western-phase2", "hongdae-brunch", "yeonhui"],
     "subway": "2호선 홍대입구·합정역 / 6호선 망원역 / 경의중앙선 가좌역"
   },
   {

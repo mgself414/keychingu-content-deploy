@@ -13271,30 +13271,30 @@
   {
     "id": "739",
     "slug": "outskirts-day-trip-fall",
-    "title_kr": "가평·양평 자연 여행 가이드 — 자라섬·가평 레일바이크·청평호반·국립유명산자연휴양림, 양평 중미산 천문대",
-    "title_en": "Gapyeong and Yangpyeong Nature Trip Guide: Jara Island, Gapyeong Rail Bike, Cheongpyeong Lakeside, Yumyeongsan National Recreation Forest, Jungmisan Observatory in Yangpyeong",
+    "title_kr": "겨울에 기차로 가는 가평·양평, 하루에 한 노선: 남이섬과 레일바이크, 아침고요수목원의 밤 조명, 세미원과 두물머리, 용문 장날까지 쉬는 날과 막차로 고르기 (2026년 12월 확인)",
+    "title_en": "Gapyeong and Yangpyeong by Train in Winter, One Line a Day: Nami Island and Rail Bikes, Night Lights at The Garden of Morning Calm, Semiwon and Dumulmeori, and Yongmun Market Day, Chosen by Closed Days and Last Rides (Checked December 2026)",
     "category": "A",
     "tags": [
       "foreigner",
-      "day-trip",
       "gapyeong",
       "yangpyeong",
-      "jaraseom",
+      "day-trip",
+      "nami-island",
       "rail-bike",
-      "stargazing",
-      "sub-deep"
+      "winter",
+      "seollal"
     ],
-    "summary_kr": "가평 자라섬·가평 레일바이크·청평호반·국립유명산자연휴양림, 양평 중미산 천문대의 여는 시간·쉬는 날·출발 시각을 한국관광공사 관광정보(TourAPI) 기준으로 정리한 가평·양평 자연 여행 가이드다.",
-    "summary_en": "Nature places in Gapyeong and Yangpyeong: Jara Island, Gapyeong Rail Bike, Cheongpyeong Lakeside, Yumyeongsan National Recreation Forest and the Jungmisan Observatory, with the hours, departure times and closed days registered in Korea Tourism Organization data, plus the ended 2026 Jara Island Flower Festa.",
+    "summary_kr": "서울에서 전철과 기차로 가평이나 양평에 하루 다녀오는 겨울 안내다. 노선 고르기, 요일별 휴무, 남이섬 배와 레일바이크, 아침고요수목원의 불 켜지는 시각과 막차 버스, 세미원과 두물머리, 용문 장날, 막차를 놓쳤을 때, 2027년 설 연휴, 못 먹는 재료를 묻는 한국어 문장이 있다(2026-12-26 확인) — 가평은 경춘선, 양평은 경의중앙선이다. 하루에 하나만 간다 · 수요일에는 가평 순환버스가 쉬고, 월요일에는 세미원이 쉰다 · 남이섬은 매일 열고 19,000원(배 포함), 나오는 마지막 배는 21:05 · 레일바이크는 하루 6회, 2인승 36,000원 · 아침고요수목원의 불은 17:00에 켜지고 청평역으로 가는 막차 버스는 20:00 · 용문에서 청량리로 가는 마지막 일반열차는 22:11 · 경의중앙선 전철의 막차는 확인하지 못했다",
+    "summary_en": "A winter day trip by train from Seoul to Gapyeong or Yangpyeong: choosing one line, closed days by weekday, the Nami Island ferry and rail bikes, when the lights come on at The Garden of Morning Calm and the last bus back, Semiwon and Dumulmeori, Yongmun market day, what to do if you miss the last train, the 2027 Seollal holiday, and Korean sentences for asking about ingredients (checked 2026-12-26) — Gapyeong (가평) is on the Gyeongchun Line and Yangpyeong (양평) is on the Gyeongui-Jungang Line. Go to only one a day · The Gapyeong loop bus does not run on Wednesdays, and Semiwon (세미원) is closed on Mondays · Nami Island (남이섬) is open daily, 19,000 won (ferry included), and the last ferry out is at 21:05 · The rail bike runs 6 times a day, 36,000 won for a two-seater · The lights at The Garden of Morning Calm (아침고요수목원) come on at 17:00 and the last bus to Cheongpyeong Station is at 20:00 · The last regular train from Yongmun to Cheongnyangni is at 22:11 · We could not confirm the last commuter train on the Gyeongui-Jungang Line",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
     "jp_available": true,
     "date_published": "2026-06-04",
-    "title_ja": "加平・楊平 自然旅ガイド — チャラ島・加平レールバイク・清平湖畔・国立有明山自然休養林、楊平のジュンミ山天文台",
-    "title_zh": "加平·杨平自然旅行指南 — Jara岛·加平铁路自行车·清平湖畔·国立有明山自然休养林，杨平Jungmisan天文台",
-    "summary_ja": "加平・楊平で自然を楽しめる場所として、チャラ島、加平レールバイク、清平湖畔、国立有明山自然休養林、楊平のジュンミ山天文台を、韓国観光公社の観光情報(TourAPI)に登録された開く時間・出発時刻・休みとあわせてまとめ、終了した2026 チャラ島 花フェスタも載せたガイドです。",
-    "summary_zh": "汇集加平、杨平可以亲近自然的地方: Jara岛、加平铁路自行车、清平湖畔、国立有明山自然休养林和杨平Jungmisan天文台。已对照韩国观光公社旅游信息，整理开放时间、发车时间与休息日，并收录已结束的2026 Jara岛花卉节。"
+    "title_ja": "冬に列車で行く加平・楊平、1日に1路線だけ: 南怡島とレールバイク、アチムゴヨ樹木園の夜のライトアップ、洗美苑とドゥムルモリ、龍門の市の日まで、休みの日と終電・終バスで選ぶ (2026年12月確認)",
+    "title_zh": "冬天坐火车去加平·杨平，一天只走一条线：南怡岛和铁路自行车、Achimgoyo树木园夜间灯光、洗美苑和两水头、龙门赶集日，按休息日和末班车来选 (2026年12月确认)",
+    "summary_ja": "ソウルから電鉄や列車で加平か楊平へ日帰りする冬の案内です。路線の選び方、曜日ごとの休み、南怡島の船とレールバイク、アチムゴヨ樹木園の点灯時刻と終バス、洗美苑とドゥムルモリ、龍門の市の日、終電を逃したとき、2027年の旧正月の連休、食べられない材料を聞く韓国語の文があります(2026-12-26確認) — 加平 (가평)は京春線、楊平 (양평)は京義・中央線です。1日にどちらか一つだけ行ってください · 水曜日は加平循環バス (가평 순환버스)が休み、月曜日は洗美苑 (세미원)が休みです · 南怡島 (남이섬)は毎日開いていて19,000ウォン(船代込み)、出る最後の船は21:05です · レールバイクは一日6回、2人乗り36,000ウォンです · アチムゴヨ樹木園 (아침고요수목원)の明かりは17:00に点灯し、清平駅 (청평역)へ行く最終バスは20:00です · 龍門 (용문)から清凉里 (청량리)へ行く最後の一般列車は22:11です · 京義・中央線の電鉄の終電は確認できませんでした",
+    "summary_zh": "从首尔坐电铁或火车去加平或杨平的冬季一日指南。有怎么选线路、各星期的休息日、南怡岛渡船和铁路自行车、Achimgoyo树木园亮灯时间和末班公交、洗美苑和两水头、龙门赶集日、错过末班车怎么办、2027年春节假期、询问食材的韩语句子(2026-12-26确认) — 加平走京春线，杨平走京义·中央线。一天只去一边 · 周三加平循环巴士停运，周一洗美苑休息 · 南怡岛每天开放，19,000韩元(含船票)，出岛的末班船是21:05 · 铁路自行车每天6班，双人座36,000韩元 · Achimgoyo树木园17:00亮灯，开往清平站的末班公交是20:00 · 从龙门去清凉里的最后一班普通列车是22:11 · 京义·中央线电铁的末班车没有确认到"
   },
   {
     "id": "740",
