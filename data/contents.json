@@ -6255,8 +6255,8 @@
       "michelin",
       "cooking-class"
     ],
-    "summary_kr": "마늘·파·부추·달래·흥거를 쓰지 않는 사찰음식 전문점을 소개한다. 일반 비건과 무엇이 다른지, 발우공양·산촌·마지·아승지 같은 식당과 예약이 필요한 곳을 알려 준다.",
-    "summary_en": "Seoul temple food restaurants that cook without garlic, onion-family alliums or animal products, how this differs from ordinary vegan food, and which places such as Sanchon need reservations.",
+    "summary_kr": "고기를 쓰지 않는 사찰음식 전문점을 소개한다. 발우공양은 마늘·파·부추·달래·흥거를 쓰지 않고, 산촌은 보통 파와 마늘을 쓴다. 일반 비건과 무엇이 다른지, 발우공양·산촌·마지·아승지 같은 식당과 예약이 필요한 곳을 알려 준다.",
+    "summary_en": "Seoul temple food restaurants that cook without meat (Balwoo Gongyang also leaves out garlic and onion-family alliums; Sanchon usually uses green onion and garlic), how this differs from ordinary vegan food, and which places, such as Balwoo Gongyang, need reservations.",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
@@ -6264,8 +6264,8 @@
     "date_published": "2026-05-24",
     "title_ja": "ソウル精進料理店ガイド",
     "title_zh": "首尔寺院美食专门店完整指南",
-    "summary_ja": "ニンニクやネギ類を使わない精進料理の専門店を紹介。一般的なヴィーガンとの違い、発優供養・山村・マジ・阿僧祇などの店、予約が必要な店がわかります。",
-    "summary_zh": "介绍不使用大蒜、葱、韭菜等五辛的首尔寺院美食专门店，说明与一般纯素的区别，并列出钵盂供养、山村、Maji、阿僧祇等餐厅及需预约的店家。"
+    "summary_ja": "肉を使わない精進料理の専門店を紹介。パルオゴンヤンはニンニクやネギ類も使わず、サンチョンはふだんネギとニンニクを使います。一般的なヴィーガンとの違い、パルオゴンヤン・サンチョン・マジ・アスンジなどの店、予約が必要な店がわかります。",
+    "summary_zh": "介绍不用肉的首尔寺院美食专门店(钵盂供养也不用大蒜、葱、韭菜等五辛，山村通常会用葱和蒜)，说明与一般纯素的区别，并列出钵盂供养、山村、Maji、阿僧祇等餐厅及需预约的店家。"
   },
   {
     "id": "358",
@@ -8178,8 +8178,8 @@
       "prayer-room",
       "meta-category"
     ],
-    "summary_kr": "2026-10-21 공식값: 이드는 KMF가 할랄로 인정한 몇 안 되는 식당(인증은 방문 전 확인) · 레귬 미쉐린 1스타 비건 · 발우공양 11:30~21:00, 일요일 휴무 · 서울중앙성원 1976년 개원 · 인천공항 기도실 4곳 24시간",
-    "summary_en": "Official values checked Oct 21, 2026: Eid is one of the few restaurants recognized as halal by the Korea Muslim Federation (check certification before you go) · Legume, a one-Michelin-star vegan restaurant · Balwoo Gongyang 11:30–21:00, closed Sundays · Seoul Central Mosque opened in 1976 · 4 prayer rooms at Incheon Airport, open 24 hours",
+    "summary_kr": "2026-10-21 공식값: 이드는 KMF가 할랄로 인정한 몇 안 되는 식당(인증은 방문 전 확인) · 레귬 미쉐린 1스타 비건 · 발우공양 점심 11:30~14:50, 저녁 18:00~20:20, 일요일 휴무(2026-12-28 확인) · 서울중앙성원 1976년 개원 · 인천공항 기도실 4곳 24시간",
+    "summary_en": "Official values checked Oct 21, 2026: Eid is one of the few restaurants recognized as halal by the Korea Muslim Federation (check certification before you go) · Legume, a one-Michelin-star vegan restaurant · Balwoo Gongyang lunch 11:30–14:50, dinner 18:00–20:20, closed Sundays (checked Dec 28, 2026) · Seoul Central Mosque opened in 1976 · 4 prayer rooms at Incheon Airport, open 24 hours",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
@@ -8188,8 +8188,8 @@
     "date_published": "2026-05-26",
     "title_ja": "韓国ベジタリアン・ハラルガイド — ソウルの飲食店12軒(イード・レギュム・鉢盂供養・五世界香・コサリ・エクスプレス)と礼拝室",
     "title_zh": "韩国素食·清真指南——首尔12家餐厅(Eid、Legume、钵盂供养、五世界香、蕨菜快餐)与祈祷室",
-    "summary_zh": "2026-10-21官方值：Eid 是韩国伊斯兰教中央会(KMF)认定为清真的少数餐厅之一 · Legume 是米其林1星纯素餐厅 · 钵盂供养 营业时间11:30~21:00,周日休息 · 首尔中央清真寺 于1976年5月启用 · 仁川机场祈祷室4处全天24小时开放",
-    "summary_ja": "2026-10-21公式値：イード は韓国イスラム教中央会(KMF)がハラルと認めた数少ない店 · レギュム はミシュラン1つ星のヴィーガン · 鉢盂供養 は11:30~21:00、日曜休み · ソウル中央聖院 は1976年5月に開院 · 仁川空港の礼拝室4か所は24時間"
+    "summary_zh": "2026-10-21官方值：Eid 是韩国伊斯兰教中央会(KMF)认定为清真的少数餐厅之一 · Legume 是米其林1星纯素餐厅 · 钵盂供养 午餐11:30~14:50,晚餐18:00~20:20,周日休息(2026-12-28确认) · 首尔中央清真寺 于1976年5月启用 · 仁川机场祈祷室4处全天24小时开放",
+    "summary_ja": "2026-10-21公式値：イード は韓国イスラム教中央会(KMF)がハラルと認めた数少ない店 · レギュム はミシュラン1つ星のヴィーガン · 鉢盂供養 はランチ11:30~14:50、ディナー18:00~20:20、日曜休み(2026-12-28確認) · ソウル中央聖院 は1976年5月に開院 · 仁川空港の礼拝室4か所は24時間"
   },
   {
     "id": "454",
@@ -17692,27 +17692,27 @@
   {
     "id": "1120",
     "slug": "jongno-korean-food-deep-dive",
-    "title_kr": "종로 한식 심층 가이드",
-    "title_en": "Jongno Korean Food Deep Dive",
+    "title_kr": "경복궁·창덕궁·인사동을 본 날, 종로에서 한식 한 끼 고르기: 12곳의 쉬는 요일, 시간, 못 먹는 재료 (2026년 12월 확인)",
+    "title_en": "After Gyeongbokgung, Changdeokgung or Insadong, Pick One Korean Meal in Jongno: Closing Days, Hours and Foods You Can't Eat at 12 Restaurants (Checked December 2026)",
     "category": "A",
     "tags": [
       "jongno",
       "korean-food",
-      "hanjeongsik",
-      "royal-cuisine",
+      "temple-food",
+      "vegetarian",
       "foreigner-friendly"
     ],
-    "summary_kr": "인사동 한정식과 궁중 한식, 광장시장 서민 한식, 을지로 노포, 종로 도심 삼계탕까지 4개 권역 한식 15곳을 고르는 법과 식사 예절, 1일 동선을 안내한다.",
-    "summary_en": "Fifteen Korean restaurants in four Jongno areas: Insadong set meals and royal cuisine, Gwangjang Market, Euljiro old-timers and downtown samgyetang, with etiquette and one-day routes.",
+    "summary_kr": "경복궁, 창덕궁, 인사동을 본 날 걸어서 이어 갈 종로 한식집 12곳을 본 궁궐과 동네, 요일과 시각, 못 먹는 재료의 순서로 좁힌다(2026-12-28 확인) — 일요일에는 발우공양과 종로삼계탕, 월·화요일에는 유진식당이 쉰다 · 평일 15:00~16:00에 갈 수 있는 곳은 다섯 곳이다 · 청진옥은 06:00에 연다 · 고기를 안 먹으면 발우공양, 산촌, 비건인사를 먼저 본다 · 메뉴마다 재료를 표로 적었다. 알레르기 재료가 없다고 확인된 집은 없다 · 2027년 설날(2월 7일)의 영업 공지는 확인하지 못했다 — 본 궁궐과 동네 → 요일과 시각 → 못 먹는 재료 순서로 좁힌다 · 일요일에는 발우공양과 종로삼계탕, 월·화요일에는 유진식당이 쉰다 · 15:00~16:00에 주문을 받지 않는 집이 많다 · 청진옥(※)은 06:00에 연다 · 고기를 안 먹으면 발우공양, 산촌(※), 비건인사를 먼저 본다 · 토속촌삼계탕의 재료에는 호두와 잣이 있다 · 설날은 2027년 2월 7일이다 · ※는 안내마다 시간이나 쉬는 날이 다르다는 표시다",
+    "summary_en": "Narrow down 12 Korean restaurants in Jongno on a day at Gyeongbokgung, Changdeokgung or Insadong: by palace and area, then day and time, then foods you can't eat (checked 2026-12-28) — Balwoo Gongyang and Jongno Samgyetang close on Sundays, Yujin Sikdang on Mondays and Tuesdays · Five places are options at 15:00~16:00 on weekdays · Cheongjinok opens at 06:00 · If you don't eat meat, look first at Balwoo Gongyang, Sanchon and Vegan Insa · Ingredient tables for each dish; no restaurant is confirmed free of any allergen · We found no opening notices for Seollal 2027 (February 7) — Narrow it down by the palace and area you saw → the day and time → foods you can't eat · Balwoo Gongyang and Jongno Samgyetang are closed on Sundays, and Yujin Sikdang on Mondays and Tuesdays · Many places do not take orders between 15:00 and 16:00 · Cheongjinok (※) opens at 06:00 · If you do not eat meat, look at Balwoo Gongyang, Sanchon (※) and Vegan Insa first · The ingredients of Tosokchon Samgyetang include walnuts and pine nuts · Seollal Day is February 7, 2027 · ※ means that listings give different hours or closed days",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
     "instagram_posted": false,
     "date_published": "2026-06-20",
-    "title_zh": "钟路韩餐深度探索",
-    "title_ja": "鍾路 韓国料理 深掘りガイド",
-    "summary_ja": "鍾路の4エリアから韓国料理15軒を紹介。仁寺洞の韓定食と宮廷料理、広蔵市場の庶民料理、乙支路の老舗、都心のサムゲタンに加え、食事マナーと1日コースも案内します。",
-    "summary_zh": "介绍钟路4个区域的15家韩餐：仁寺洞韩定食与宫廷料理、广藏市场平民美食、乙支路老店、市中心参鸡汤，并附用餐礼仪与一日路线。"
+    "title_zh": "看完景福宫、昌德宫或仁寺洞，在钟路选一顿韩餐：12家的休息日、营业时间和不能吃的食材 (2026年12月确认)",
+    "title_ja": "景福宮・昌徳宮・仁寺洞を見た日に、鍾路で韓国料理の一食を選ぶ: 12軒の休みの曜日、営業時間、食べられない食材 (2026年12月確認)",
+    "summary_ja": "景福宮、昌徳宮、仁寺洞を見た日に歩いて行ける鍾路の韓国料理店12軒を、見た宮殿と町、曜日と時刻、食べられない食材の順に絞ります(2026-12-28確認) — 日曜日は鉢盂供養 (발우공양) と鍾路サムゲタン (종로삼계탕)、月・火曜日はユジン食堂 (유진식당) が休みです · 平日の15:00~16:00に行けるのは5軒です · 清進屋 (청진옥) は06:00に開きます · 肉を食べない人は鉢盂供養、サンチョン (산촌)、ビーガンインサ (비건인사) を先に見ます · 料理ごとの食材を表にしました。アレルギー食材がないと確認できた店はありません · 2027年の旧正月(2月7日)の営業のお知らせは確認できませんでした — 見た王宮とエリア → 曜日と時刻 → 食べられない食材の順に絞ります · 日曜日は鉢盂供養とJongno Samgyetang、月・火曜日はYujin Sikdangが休みです · 15:00~16:00は注文を受けない店が多いです · 清進屋(※)は06:00に開きます · 肉を食べない方は鉢盂供養、Sanchon(※)、Vegan Insaをまず見てください · 土俗村参鶏湯の食材にはクルミと松の実があります · 旧正月当日は2027年2月7日です · ※は案内によって時間や休みの日が異なるという印です",
+    "summary_zh": "看完景福宫、昌德宫或仁寺洞的那天，从钟路12家韩餐馆中选一家：先看宫殿和街区，再看星期和时间，最后看不能吃的食材(2026-12-28确认) — 钵盂供养 (발우공양) 和钟路参鸡汤 (종로삼계탕) 星期日休息，Yujin Sikdang (유진식당) 星期一和星期二休息 · 工作日15:00~16:00可以去的有5家 · 清进屋 (청진옥) 06:00开门 · 不吃肉的人先看钵盂供养、山村 (산촌)、Vegan Insa (비건인사) · 每道菜的食材列成了表。没有一家确认不含过敏食材 · 没有找到2027年韩国春节(2月7日)的营业通知 — 按看过的宫殿和街区 → 星期和时刻 → 不能吃的食材这个顺序缩小范围 · 星期日钵盂供养和Jongno Samgyetang参鸡汤店休息，周一、周二Yujin Sikdang餐厅休息 · 很多店在15:00~16:00不接受点单 · 清进屋(※)06:00开门 · 不吃肉就先看钵盂供养、Sanchon餐厅(※)、Vegan Insa餐厅 · 土俗村参鸡汤的食材里有核桃和松子 · 韩国春节是2027年2月7日 · ※表示各介绍写的时间或休息日不一样"
   },
   {
     "id": "1121",
