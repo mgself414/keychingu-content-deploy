@@ -2987,27 +2987,29 @@
   {
     "id": "176",
     "slug": "walkable-seoul",
-    "title_kr": "Walkable Seoul — 외국인 워킹 가이드",
-    "title_en": "Walkable Seoul — Walking Guide",
+    "title_kr": "오늘 서울에서 어디를 걸을까: 시간·체력·날씨로 고르는 길 12곳, 시작하는 역과 그만두는 역 (2026년 12월 확인)",
+    "title_en": "Where Should You Walk in Seoul Today? 12 Walks to Choose by Time, Energy and Weather, with the Station to Start From and the Station Where You Can Stop (checked December 2026)",
     "category": "A",
     "tags": [
       "foreigner",
-      "yajang",
-      "dulegil",
-      "climate-card",
-      "meta-guide"
+      "seoul",
+      "walking",
+      "safety",
+      "winter",
+      "park",
+      "cheonggyecheon"
     ],
-    "summary_kr": "서울이 왜 걷기 좋은 도시인가 — 대중교통(Climate Card)+24시간 안전+도심 속 자연(북한산·인왕산)+야장 문화+서울둘레길 156km — 5 reasons + 4 테마 코스(History·Nature·Nightlife·Trendy) 16개 랜드마크 워킹 가이드. 키친구 첫 city-wide 메타 가이드.",
-    "summary_en": "Why Seoul is a world-class walkable city — Public Transit (Climate Card) + 24/7 Safety + Urban Nature (Bukhansan·Inwangsan) + Yajang nightlife + Seoul Trail (Dulegil 156km) — 5 reasons + 4 themed courses (History·Nature·Nightlife·Trendy) covering 16 landmarks. KeyChinGu's first city-wide meta-guide.",
+    "summary_kr": "서울에서 걸을 길 12곳을 시간, 체력, 날씨로 고르게 돕는 안내다. 길마다 시작하는 역, 거리와 시간, 화장실, 그만두는 곳, 돌아오는 역을 적고 확인하지 못한 것도 밝힌다. 눈과 얼음, 비, 해 지는 시각으로 계산한 출발 시각, 휠체어와 유모차, 1월 1일과 2027년 설 연휴, 북촌 방문 시간, 길에서 쓸 한국어 문장이 있다(2026-12-27 확인) — 눈이 왔거나 길이 얼었으면 산자락과 하천길은 가지 않는다 · 1월 1일은 17:24, 설날인 2월 7일은 18:02에 해가 진다 · 1시간이면 경의선숲길 연남동이나 낙산 성곽 · 2시간이면 정동, 성북천, 율곡로, 잠실 · 반나절이면 안양천이나 안산자락길 · 비가 오면 청계천은 닫힐 수 있다 · 북촌로11길 일대는 17:00부터 다음 날 10:00까지 관광객이 들어갈 수 없다",
+    "summary_en": "A guide to choosing among 12 walks in Seoul by time, energy and weather. For each walk it gives the station to start from, distance and time, toilets, where to stop early and the station to return from, and says what we could not confirm. It also covers snow, ice and rain, latest start times worked out from sunset, wheelchairs and strollers, January 1 and the 2027 Seollal holiday, Bukchon visiting hours, and Korean sentences to use on the way (checked 2026-12-27) — If it has snowed or the path is icy, do not go to hillsides or stream paths · The sun sets at 17:24 on January 1 and at 18:02 on February 7, Seollal Day (설날) · With 1 hour, the Gyeongui Line Forest Park in Yeonnam-dong (연남동) or the Naksan (낙산) city wall · With 2 hours, Jeong-dong (정동), Seongbukcheon (성북천), Yulgok-ro (율곡로) or Jamsil (잠실) · With half a day, Anyangcheon (안양천) or Ansan Jarak-gil (안산자락길) · Cheonggyecheon (청계천) may be closed when it rains · Tourists may not enter the Bukchon-ro 11-gil (북촌로11길) area from 17:00 until 10:00 the next day",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
     "jp_available": true,
     "date_published": "2026-05-18",
-    "title_ja": "ウォーカブルソウル 外国人ウォーキングガイド",
-    "title_zh": "漫步首尔 外国人徒步指南",
-    "summary_ja": "ソウルが歩きやすい都市である5つの理由（公共交通機関、24時間安全、都心の自然、屋台文化、ソウル・トレイル156km）と、4つのテーマコース（歴史・自然・ナイトライフ・トレンド）で16のランドマークを巡るウォーキングガイド。KeyChinGu初のソウル全域メタガイドです。",
-    "summary_zh": "首尔因其便捷的公共交通（气候卡）、24小时安全、市中心自然风光（北汉山、仁王山）、路边摊文化和156公里首尔环城路，成为适合步行的城市。本指南提供五大理由，以及历史、自然、夜生活、潮流四大主题的16个地标步行路线。这是KeyChinGu首个全市元指南。"
+    "title_ja": "今日はソウルのどこを歩くか: 時間・体力・天気で選ぶ12の道、出発する駅とやめる駅 (2026年12月確認)",
+    "title_zh": "今天在首尔走哪条路: 按时间、体力和天气选择的12条路，从哪一站出发，在哪一站可以中途结束 (2026年12月确认)",
+    "summary_ja": "ソウルの散歩道12か所から、時間・体力・天気で選ぶための案内です。道ごとに出発する駅、距離と時間、トイレ、途中でやめる場所、帰りの駅を書き、確認できなかったことも示します。雪と凍結、雨、日没から計算した出発時刻、車いすとベビーカー、1月1日と2027年の旧正月の連休、北村の訪問時間、道で使う韓国語の文があります(2026-12-27確認) — 雪が降ったあとや道が凍っていれば、山すそと川沿いの道には行かないでください · 1月1日は17:24、旧正月当日 (설날)の2月7日は18:02に日が沈みます · 1時間なら京義線スッキル(森の道)延南洞 (경의선숲길 연남동)か駱山の城壁 (낙산 성곽) · 2時間なら貞洞 (정동)、城北川 (성북천)、栗谷路 (율곡로)、蚕室 (잠실) · 半日なら安養川 (안양천)か鞍山チャラッキル (안산자락길) · 雨なら清渓川 (청계천)は閉鎖されることがあります · 北村路11キル一帯 (북촌로11길 일대)は17:00から翌日10:00まで観光客は立ち入れません",
+    "summary_zh": "帮你按时间、体力和天气从首尔12条步行路线中选一条。每条路线写明出发的车站、距离和时间、洗手间、可以中途结束的地方、返回的车站，没有确认到的也会说明。还有雪、结冰和下雨时怎么办，按日落时间推算的最晚出发时间，轮椅和婴儿车，1月1日和2027年韩国春节假期，北村参观时间，以及路上用的韩语句子(2026-12-27确认) — 下过雪或路面结冰时，不要去山脚步道和河边步道 · 1月1日17:24日落，韩国春节当天(2月7日)18:02日落 · 有1小时就走京义线林荫道延南洞路段 (경의선숲길 연남동)或骆山城墙 (낙산 성곽) · 有2小时就走贞洞 (정동)、城北川 (성북천)、栗谷路 (율곡로)、蚕室 (잠실) · 有半天就走安养川 (안양천)或鞍山山脚步道 (안산자락길) · 下雨时清溪川可能关闭 · 北村路11街一带 (북촌로11길 일대)从17:00到次日10:00游客不得进入"
   },
   {
     "id": "177",
@@ -12446,8 +12448,8 @@
       "cheonggyecheon",
       "sub-deep"
     ],
-    "summary_kr": "청계천은 11km·다리 22개·24시간 개방(비 오면 통제)이고 시청역 4번 출구에서 시작한다 · 서울빛초롱축제 2026-27은 12/11~2027/1/31, 18:00~23:00, 무료(청계광장~삼일교) · 청계천박물관은 화~일 09:00~18:00, 월요일 휴관, 무료(용두역 5번 출구) · 서울도보해설관광 청계천 코스는 무료, 3일 전 예약 · 광장시장 먹자골목과 성북천까지.",
-    "summary_en": "Cheonggyecheon runs 11 km with 22 bridges, is open 24 hours (closed off in rain) and starts at City Hall Station Exit 4 · Seoul Lantern Festival 2026-27 runs 12/11~2027/1/31, 18:00~23:00, free (Cheonggye Plaza to Samilgyo) · Cheonggyecheon Museum opens Tue~Sun 09:00~18:00, closed Mondays, free (Yongdu Station Exit 5) · the Seoul Guided Walking Tour on the stream is free, booked 3 days ahead · plus Gwangjang Market food alley and Seongbukcheon.",
+    "summary_kr": "청계천은 총 8.12km(복원 구간 5.84km)·다리 22개·24시간 개방(비 오면 통제)이고 시청역 4번 출구에서 시작한다 · 서울빛초롱축제 2026-27은 12/11~2027/1/31, 18:00~23:00, 무료(청계광장~삼일교) · 청계천박물관은 화~일 09:00~18:00, 월요일 휴관, 무료(용두역 5번 출구) · 서울도보해설관광 청계천 코스는 무료, 3일 전 예약 · 광장시장 먹자골목과 성북천까지.",
+    "summary_en": "Cheonggyecheon runs 8.12 km in total (restored section 5.84 km) with 22 bridges, is open 24 hours (closed off in rain) and starts at City Hall Station Exit 4 · Seoul Lantern Festival 2026-27 runs 12/11~2027/1/31, 18:00~23:00, free (Cheonggye Plaza to Samilgyo) · Cheonggyecheon Museum opens Tue~Sun 09:00~18:00, closed Mondays, free (Yongdu Station Exit 5) · the Seoul Guided Walking Tour on the stream is free, booked 3 days ahead · plus Gwangjang Market food alley and Seongbukcheon.",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
@@ -12455,8 +12457,8 @@
     "date_published": "2026-06-02",
     "title_ja": "清渓川・城北川ガイド — ソウル都心の川を歩く方法:24時間の散策路・ランタン祭り・清渓川博物館・無料徒歩解説",
     "title_zh": "清溪川·城北川指南——漫步首尔市中心河川：24小时步道·灯笼节·清溪川博物馆·免费徒步导览",
-    "summary_ja": "清渓川は11km・橋22か所・24時間開放(雨天時は規制)で、市庁駅4番出口から始まる · ソウル光のランタン祭り2026-27は12/11~2027/1/31、18:00~23:00、無料(清渓広場~三一橋) · 清渓川博物館は火~日09:00~18:00、月曜休館、無料(龍頭駅5番出口) · ソウル徒歩解説観光の清渓川コースは無料、3日前までに予約 · 広蔵市場のグルメ通りと城北川まで。",
-    "summary_zh": "清溪川全长11公里·22座桥·24小时开放(雨天管制)，从市厅站4号出口出发 · 首尔灯笼节2026-27为12/11~2027/1/31、18:00~23:00、免费(清溪广场~三一桥) · 清溪川博物馆周二至周日09:00~18:00、周一休馆、免费(龙头站5号出口) · 首尔徒步讲解旅游清溪川路线免费、提前3天预约 · 还有广藏市场小吃巷和城北川。"
+    "summary_ja": "清渓川は全長8.12km(復元区間5.84km)・橋22か所・24時間開放(雨天時は規制)で、市庁駅4番出口から始まる · ソウル光のランタン祭り2026-27は12/11~2027/1/31、18:00~23:00、無料(清渓広場~三一橋) · 清渓川博物館は火~日09:00~18:00、月曜休館、無料(龍頭駅5番出口) · ソウル徒歩解説観光の清渓川コースは無料、3日前までに予約 · 広蔵市場のグルメ通りと城北川まで。",
+    "summary_zh": "清溪川总长8.12公里(复原路段5.84公里)·22座桥·24小时开放(雨天管制)，从市厅站4号出口出发 · 首尔灯笼节2026-27为12/11~2027/1/31、18:00~23:00、免费(清溪广场~三一桥) · 清溪川博物馆周二至周日09:00~18:00、周一休馆、免费(龙头站5号出口) · 首尔徒步讲解旅游清溪川路线免费、提前3天预约 · 还有广藏市场小吃巷和城北川。"
   },
   {
     "id": "697",
