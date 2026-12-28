@@ -3520,24 +3520,29 @@
   {
     "id": "198",
     "slug": "challenge-food",
-    "title_kr": "도전 음식 TOP 10",
-    "title_en": "Korean Challenge Food TOP 10",
+    "title_kr": "산낙지부터 홍어까지, 낯선 한국 음식 먹어 볼지 정하기: 날것·냄새·내장과 피·맵기로 나눈 12가지, 먼저 건너뛸 사람, 서울에서 적게 시켜 볼 가게 (2026년 12월 확인)",
+    "title_en": "From Sannakji to Hongeo, Deciding Whether to Try Unfamiliar Korean Food: 12 Foods Sorted by Raw, Smell, Organs and Blood, and Spiciness, Who Should Skip Them First, and Seoul Places to Order a Small Amount (Checked December 2026)",
     "category": "C",
     "tags": [
       "foreigner",
+      "seoul",
+      "food",
+      "korean-food",
+      "allergy",
+      "safety",
       "gopchang"
     ],
-    "summary_kr": "산낙지·번데기·홍어·곱창·닭발·골뱅이무침·해장국·돼지국밥 등 외국인이 부담스러워하는 한국 도전 음식 10가지를 난이도별로 소개하고 먹는 법을 알려 준다.",
-    "summary_en": "Ten Korean challenge foods, from live octopus and silkworm pupae to fermented skate, offal, chicken feet and pork soup with rice, ranked by difficulty, with how to eat each one.",
+    "summary_kr": "낯선 한국 음식 12가지를 날것, 냄새, 내장과 피, 맵기로 나누고 누가 먼저 건너뛰어야 하는지 정하게 돕는 안내다. 서울에서 적게 시켜 볼 가게의 시간과 값, 재료 표, 1월 1일과 2027년 설 연휴, 목이 막혔을 때의 순서, 재료를 묻는 한국어 문장이 있다(2026-12-27 확인) — 산낙지·육회·간장게장·과메기·홍어회는 날것이다 · 임신부, 어린이, 고령자, 간 질환이 있거나 면역이 약한 사람은 날것을 건너뛴다 · 산낙지는 목을 막을 수 있다 · 홍어전과 홍어튀김은 홍어회보다 냄새가 더 진할 수 있다 · 청국장은 와파린을 먹는 사람이 피한다 · 처음이면 한 그릇 음식이나 작은 통조림으로 시작한다",
+    "summary_en": "A guide to 12 unfamiliar Korean foods, sorted by raw, smell, organs and blood, and spiciness, to help you decide whether to try them and who should skip them first. It has hours and prices of Seoul places where you can order a small amount, an ingredient table, January 1 and the 2027 Seollal holiday, what to do when someone is choking, and Korean sentences for asking about ingredients (checked 2026-12-27) — Sannakji (산낙지), yukhoe (육회), ganjang gejang (간장게장), gwamegi (과메기) and fermented raw skate (홍어회) are raw · Pregnant women, children, older adults, and people with liver disease or a weak immune system should skip raw food · Sannakji can block your airway · Skate pancake and fried skate can smell stronger than raw skate · People taking warfarin should avoid cheonggukjang (청국장) · For a first try, start with a one-bowl dish or a small can",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
     "jp_available": true,
     "date_published": "2026-05-19",
-    "title_ja": "チャレンジフードTOP10",
-    "title_zh": "挑战美食TOP 10",
-    "summary_ja": "活きタコ、蚕のさなぎ、ホンオ、ホルモン、鶏足、テジクッパなど、韓国のチャレンジフード10種を難易度別に紹介し、それぞれの食べ方も案内します。",
-    "summary_zh": "按难度介绍10种韩国挑战美食，从活章鱼、蚕蛹、发酵鳐鱼到内脏、鸡爪和猪肉汤饭，并说明各自的吃法。"
+    "title_ja": "サンナクチからホンオまで、なじみのない韓国料理を食べてみるか決める: 生もの・におい・内臓と血・辛さで分けた12種類、先に避けたほうがよい人、ソウルで少なめに頼める店 (2026年12月確認)",
+    "title_zh": "从活章鱼到洪鱼，决定要不要吃陌生的韩国食物：按生食、气味、内脏和血、辣度来看的12种，哪些人先不要吃，在首尔可以少点一些的店 (2026年12月确认)",
+    "summary_ja": "なじみのない韓国料理12種類を、生もの、におい、内臓と血、辛さで分け、食べてみるか、だれが先に避けたほうがよいかを決めるための案内です。ソウルで少なめに頼める店の営業時間と値段、材料の表、1月1日と2027年の旧正月の連休、のどに詰まったときの順番、材料を聞く韓国語の文があります(2026-12-27確認) — サンナクチ (산낙지)・ユッケ (육회)・カンジャンケジャン (간장게장)・クァメギ (과메기)・ホンオフェ (홍어회)は生ものです · 妊娠中の人、子ども、高齢者、肝臓の病気がある人や免疫が弱い人は生ものを避けてください · サンナクチはのどをふさぐことがあります · ホンオのチヂミと天ぷらはホンオフェよりにおいが強いことがあります · チョングクチャン (청국장)はワルファリンを飲んでいる人は避けます · 初めてなら一杯ものの料理や小さな缶詰から始めます",
+    "summary_zh": "把12种陌生的韩国食物按生食、气味、内脏和血、辣度来分，帮你决定要不要吃，以及哪些人先不要吃。有首尔可以少点一些的店的营业时间和价格、食材表、1月1日和2027年韩国春节假期、噎住时的处理顺序，以及询问食材的韩语句子(2026-12-27确认) — 活章鱼、生拌牛肉、酱油蟹、半干青鱼、发酵洪鱼片都是生的 · 孕妇、儿童、老年人、有肝病或免疫力弱的人不要吃生食 · 活章鱼可能堵住喉咙 · 洪鱼煎饼和炸洪鱼的气味可能比发酵洪鱼片更重 · 服用华法林的人要避开清曲酱 · 第一次尝试，从一碗饭式的食物或小罐头开始"
   },
   {
     "id": "199",
