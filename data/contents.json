@@ -2849,25 +2849,34 @@
   {
     "id": "170",
     "slug": "daehakro-hyehwa",
-    "title_kr": "대학로 혜화 가이드",
-    "title_en": "Daehakro Hyehwa Guide",
+    "title_kr": "대학로에서 공연 한 편: 성균관이나 낙산을 1시간 걷고, 시작 1시간 전에 표 받기, 자막 공연과 막차 (2026년 12월 확인)",
+    "title_en": "Seeing a Show in Daehakro: A 1-Hour Walk at Seonggyungwan or Naksan, Ticket Pickup 1 Hour Before, Subtitled Shows, and Last Trains (Checked December 2026)",
     "category": "A",
     "tags": [
       "foreigner",
+      "seoul",
+      "jongno",
+      "theater",
+      "musical",
+      "performance",
       "sungkyunkwan",
+      "naksan",
+      "walking",
+      "winter",
+      "seollal",
       "korean-culture"
     ],
-    "summary_kr": "1956년 문을 연 한국 최초의 카페 학림, 대학로 공연장 거리, 이화 벽화마을, 마로니에 공원을 중심으로 대학로·혜화 12곳을 소개한다. 성균관과 낙산공원, 아르코예술극장 체험도 더했다.",
-    "summary_en": "Daehakro and Hyehwa in 12 picks: Hakrim, a cafe open since 1956, the theater district, Ihwa Mural Village and Marronnier Park, plus Sungkyunkwan, Naksan Park and Arko Arts Theater.",
+    "summary_kr": "한국 밖에서 발급한 카드로 NOL World에서 표를 사고, 공연 날 시작 1시간 전부터 신분증과 예매번호로 받는 순서를 적었다. 외국어 자막 안내가 있는 「김종욱 찾기」(Pelago에서 팔며 NOL World에서는 찾지 못했다)와 「뷰티풀 라이프」(자막은 한국관광공사 안내이고 NOL World 화면에서는 안내를 찾지 못해 사기 전에 확인한다)는 2027년 1월 31일까지로 올라 있고(「뷰티풀 라이프」는 NOL World 기준), 2~3월에 자막이 확실한 대학로 공연은 찾지 못해 날짜를 넣어 확인하는 방법을 적었다. 공연 전에는 성균관(1~2월 17:00까지, 3월 18:00까지)이나 낙산공원(길이 말라 있을 때만)을 1시간 걷는다. 월요일과 설 연휴에 쉬는 곳, 식당의 준비시간, 휠체어석, 혜화역의 행선별 막차, 보여 줄 한국어 문장도 있다. — 표는 집에서 사고, 공연 날 시작 1시간 전부터 신분증과 예매번호로 받습니다 · 외국어 자막이 있는 공연은 끝나는 날을 먼저 봅니다 · 성균관은 1~2월에 17:00까지, 3월에 18:00까지입니다 · 낙산은 길이 말라 있을 때만 걷습니다 · 토요일과 공휴일의 막차는 평일보다 이릅니다 · 설날은 2027년 2월 7일입니다",
+    "summary_en": "How to buy a ticket on NOL World with a card issued outside Korea, then pick it up with your ID and booking number from 1 hour before the show. Two shows listed with foreign-language subtitles, Finding Mr. Destiny (김종욱 찾기; sold on Pelago, not found on NOL World) and Beautiful Life (뷰티풀 라이프; subtitles are listed by the Korea Tourism Organization, but we did not find them on its NOL World page, so check before buying), are listed until January 31, 2027 (for Beautiful Life, per NOL World). We found no Daehakro show with confirmed subtitles for February or March, so the guide explains how to check your date. Before the show, walk for 1 hour at Seonggyungwan (성균관, open until 17:00 in January and February, 18:00 in March) or Naksan Park (낙산공원, only when the paths are dry). Also included: what closes on Mondays and over Seollal, restaurant break times, wheelchair seats, last trains from Hyehwa Station by destination, and Korean sentences to show staff. — Buy your ticket at home and pick it up from 1 hour before the start on the day of the show, with your ID and booking number · For shows with foreign-language subtitles, check the closing date first · Seonggyungwan is open until 17:00 in January~February and until 18:00 in March · Walk Naksan only when the paths are dry · Last trains on Saturdays and public holidays are earlier than on weekdays · Seollal Day is February 7, 2027",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
     "jp_available": true,
     "date_published": "2026-05-17",
-    "title_ja": "大学路・恵化ガイド",
-    "title_zh": "大学路·惠化攻略",
-    "summary_ja": "大学路・恵化の12ヶ所を紹介。1956年創業のカフェ学林、劇場街、梨花壁画村、マロニエ公園に加え、成均館、駱山公園、アルコ芸術劇場の体験も取り上げます。",
-    "summary_zh": "介绍大学路·惠化的12个去处：1956年开业的学林咖啡馆、剧场街、梨花壁画村和马罗尼埃公园，另含成均馆、骆山公园与ARKO艺术剧场体验。"
+    "title_ja": "大学路で公演を1本: 成均館か駱山を1時間歩き、開演1時間前にチケットを受け取る、字幕付き公演と終電 (2026年12月確認)",
+    "title_zh": "在大学路看一场演出：先在成均馆或骆山走1小时，开演前1小时取票，字幕演出与末班车 (2026年12月确认)",
+    "summary_ja": "韓国の外で発行されたカードを使ってNOL Worldでチケットを買い、公演当日の開演1時間前から身分証と予約番号で受け取る順番をまとめました。外国語字幕の案内がある「キム・ジョンウク探し」(김종욱 찾기、Pelagoで販売。NOL Worldでは見つかりませんでした) と「Beautiful Life」(뷰티풀 라이프、字幕は韓国観光公社の案内です。NOL Worldの商品ページには記載が見つからなかったため、購入前に確認してください) は、2027年1月31日までと掲載されています。「Beautiful Life」の日付はNOL Worldの表示によります。2〜3月に字幕が確実な大学路の公演は見つからなかったため、日付を入れて確認する方法を書きました。公演の前は、成均館 (성균관、1〜2月は17:00まで、3月は18:00まで) か駱山公園 (낙산공원、道が乾いているときだけ) を1時間歩きます。月曜日と旧正月の連休に休む所、食堂の準備時間、車椅子席、恵化駅の行き先別の終電、スタッフに見せる韓国語の文も載せています。 — チケットは家で買い、公演当日の開演1時間前から身分証と予約番号で受け取ります · 外国語字幕のある公演は終了日を先に確認します · 成均館は1~2月は17:00まで、3月は18:00までです · 駱山は道が乾いているときだけ歩きます · 土曜日と祝日の終電は平日より早いです · 旧正月当日は2027年2月7日です",
+    "summary_zh": "本文介绍如何用韩国境外发行的卡在NOL World购票，并在演出当天开演前1小时起凭身份证件和预订号码取票。有外语字幕信息的《寻找金钟旭》(김종욱 찾기，在Pelago有售，NOL World上未找到) 和《美丽人生》(뷰티풀 라이프，字幕信息来自韩国观光公社，NOL World商品页未见说明，购票前请确认) 目前显示演到2027年1月31日(《美丽人生》以NOL World的显示为准)。2月至3月没有找到能确定有字幕的大学路演出，因此写了按日期查询的方法。演出前可在成均馆 (성균관，1月至2月到17:00，3月到18:00) 或骆山公园 (낙산공원，仅限路面干燥时) 走1小时。另有周一和韩国春节休息的地方、餐厅的午后休息时间、轮椅席、惠化站各方向的末班车，以及给工作人员看的韩语句子。 — 票在家里买好，演出当天从开演前1小时起凭身份证件和预订号码领取 · 有外语字幕的演出先看哪天结束 · 成均馆1~2月开到17:00，3月开到18:00 · 骆山只在路面干燥时去走 · 周六和公休日的末班车比平日早 · 韩国春节是2027年2月7日"
   },
   {
     "id": "171",
@@ -3992,8 +4001,8 @@
       "biff",
       "jiff"
     ],
-    "summary_kr": "한국 종합 공연장·대학로 인디·CGV/메가박스 IMAX·BIFF·BFFC·JIFF 영화제 12선 + 예술의전당·LG 아트센터·세종문화회관·아르코·동숭·학전블루·CGV 용산 IMAX 통합",
-    "summary_en": "Korea arts·performance·cinema fan 12-pick — Seoul Arts Center (Hangaram Art Museum complex) + LG Arts Center Magok 2022 + Sejong Center + Daehakro indie theaters (ARKO·Dongsoong·Hakchun) + CGV Yongsan IMAX + Megabox COEX + Lotte World Tower super-plex + BIFF Busan + BFFC Bucheon + JIFF Jeonju international film festivals",
+    "summary_kr": "한국 종합 공연장·대학로 공연장·CGV/메가박스 IMAX·BIFF·BFFC·JIFF 영화제 12선 + 예술의전당·LG 아트센터·세종문화회관·아르코예술극장·쿼드·아르코꿈밭극장·CGV 용산 IMAX 통합",
+    "summary_en": "Korea arts·performance·cinema fan 12-pick — Seoul Arts Center (Hangaram Art Museum complex) + LG Arts Center Magok 2022 + Sejong Center + Daehakro theaters (ARKO Arts Theater·QUAD·Arko Kkumbat Theater) + CGV Yongsan IMAX + Megabox COEX + Lotte World Tower super-plex + BIFF Busan + BFFC Bucheon + JIFF Jeonju international film festivals",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
@@ -4001,8 +4010,8 @@
     "date_published": "2026-05-19",
     "title_zh": "韩国艺术演出指南",
     "title_ja": "韓国映画ミュージカル公演ファンガイド",
-    "summary_ja": "韓国の総合公演場、大学路のインディーズ劇場、CGV/メガボックスIMAX、BIFF・BFFC・JIFF映画祭12選と、芸術の殿堂、LGアートセンター、世宗文化会館、アルコ、東崇、学田ブルー、CGV龍山IMAXを網羅。",
-    "summary_zh": "12个韩国艺术·演出·电影场所精选，整合了艺术殿堂、LG艺术中心、世宗文化会馆、大学路独立剧场（ARKO、东崇、学田Blue）、CGV龙山IMAX，以及BIFF、BFFC、JIFF电影节等。"
+    "summary_ja": "韓国の総合公演場、大学路の劇場、CGV/メガボックスIMAX、BIFF・BFFC・JIFF映画祭12選と、芸術の殿堂、LGアートセンター、世宗文化会館、アルコ芸術劇場、QUAD (쿼드)、アルコ・クムバッ劇場 (아르코꿈밭극장)、CGV龍山IMAXを網羅。",
+    "summary_zh": "12个韩国艺术·演出·电影场所精选，整合了艺术殿堂、LG艺术中心、世宗文化会馆、大学路剧场（ARKO艺术剧场、QUAD (쿼드)、ARKO Kkumbat剧场 (아르코꿈밭극장)）、CGV龙山IMAX，以及BIFF、BFFC、JIFF电影节等。"
   },
   {
     "id": "489",
@@ -5172,7 +5181,7 @@
       "sungkyunkwan"
     ],
     "summary_kr": "서울 hidden 한옥 12선 — 부암동·평창동·정릉·낙성대 외곽 한옥 + 창덕궁 후원·창경궁·덕수궁 정관헌·중명전·성균관 명륜당·도산서원·소수서원(UNESCO 2019)·창의문·백사실 계곡",
-    "summary_en": "Seoul Hidden Hanok 12-pick — Buam-dong + Pyeongchang-dong + Jeongneung + Naksungdae outskirts hanok + Changdeokgung Secret Garden (UNESCO Pavilions) + Changgyeonggung + Deoksugung Jeonggwanheon/Jungmyeongjeon (Western-Korean fusion) + Sungkyunkwan Myeongnyundang (Joseon's #1 academy since 1398) + Dosan Seowon Andong + Sosu Seowon Yeongju (UNESCO 2019) + Changuimun + Baeksasil Valley hanok",
+    "summary_en": "Seoul Hidden Hanok 12-pick — Buam-dong + Pyeongchang-dong + Jeongneung + Naksungdae outskirts hanok + Changdeokgung Secret Garden (UNESCO Pavilions) + Changgyeonggung + Deoksugung Jeonggwanheon/Jungmyeongjeon (Western-Korean fusion) + Sungkyunkwan Myeongnyundang (Joseon's highest national school, founded in 1398) + Dosan Seowon Andong + Sosu Seowon Yeongju (UNESCO 2019) + Changuimun + Baeksasil Valley hanok",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
