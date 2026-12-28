@@ -9724,29 +9724,34 @@
   {
     "id": "540",
     "slug": "religion-temple-deep",
-    "title_kr": "한국 종교·사찰 팬 심층 가이드",
-    "title_en": "Korea Religion·Temple Deep Dive",
+    "title_kr": "한국에서 외국어 미사·예배·법회 가기: 요일로 고르기, 참석하는 시간과 구경하는 시간, 안에서 지킬 것 (2026년 12월 확인)",
+    "title_en": "Catholic Mass, Church Services, and Buddhist Dharma Talks in English and Other Languages in Korea: Choosing by Day, When to Attend and When to Look Around, and What to Do Inside (Checked December 2026)",
     "category": "D",
     "tags": [
       "foreigner",
+      "seoul",
       "religion",
-      "buddhism",
       "catholic",
-      "jogyesa",
+      "church",
+      "mosque",
+      "buddhism",
+      "temple",
       "templestay",
-      "unesco"
+      "myeongdong",
+      "etiquette",
+      "seollal"
     ],
-    "summary_kr": "조계사 같은 불교 사찰, 명동성당 등 천주교, 기독교·이슬람·유교 시설과 영어로 참여할 수 있는 미사·예배를 종교별로 12곳 정리했다.",
-    "summary_en": "Twelve religious sites sorted by faith: Buddhist temples such as Jogyesa, Catholic churches like Myeongdong Cathedral, Christian, Islamic and Confucian places, and English-language services.",
+    "summary_kr": "영어 미사는 명동대성당에서 일요일 09:00이다. 영어 예배는 여의도순복음·영락·사랑의·온누리·정동제일교회에서 일요일에 있고, 여의도순복음교회에는 금요일 20:30에도 있다. 정동제일교회는 가기 전에 전화로 확인한다. 일본어·중국어 예배의 시각과 장소도 적었다. 명동대성당은 미사 중에 구경할 수 없고, 일요일 구경은 13:00~15:00이며 행사 때는 닫는다. 서울중앙성원은 10:30~17:00에 마당을 보되 금요일 12:00~15:00를 피하고, 무슬림이 아니면 예배실에 들어가지 않는다. 화계사 국제선원에는 일요일 15:00 영어 법문이 있다. 절 체험의 값과 끝나는 날, 일요일인 2027년 설날에 물을 것, 전화번호와 한국어 문장도 있다. — 영어 미사는 명동대성당에서 일요일 09:00이다 · 영어 예배는 일요일과 금요일 저녁에 있다 · 일본어와 중국어는 개신교 교회의 예배에서 찾았다 · 명동대성당은 미사 중에 구경할 수 없다. 일요일 구경은 13:00~15:00이다 · 서울중앙성원은 마당을 보고, 무슬림이 아니면 예배실에 들어가지 않는다 · 절 프로그램은 값과 끝나는 날을 함께 본다 · 설날은 2027년 2월 7일 일요일이다",
+    "summary_en": "Myeongdong Cathedral (명동대성당) has an English Mass on Sundays at 09:00. Yoido Full Gospel, Youngnak, SaRang, Onnuri, and Chungdong First Methodist churches hold English services on Sundays, and Yoido Full Gospel Church also has one on Fridays at 20:30. Call Chungdong First Methodist Church to confirm before you go. Times and rooms for Japanese and Chinese services are included. You cannot look around Myeongdong Cathedral during Mass; Sunday visiting hours are 13:00~15:00, and it closes during events. At Seoul Central Mosque (서울중앙성원), see the grounds between 10:30 and 17:00 but avoid Fridays 12:00~15:00, and do not enter the prayer halls if you are not Muslim. The Hwagyesa International Zen Center (화계사 국제선원) has a Dharma talk in English on Sundays at 15:00. Also covers temple program prices and end dates, what to ask about Seollal 2027, which falls on a Sunday, phone numbers, and Korean sentences to show. — English Mass at Myeongdong Cathedral is on Sunday at 09:00 · English worship services are on Sundays and on Friday evenings · We found Japanese and Chinese in the worship services of Protestant churches · You cannot look around Myeongdong Cathedral during Mass. Sunday visiting hours are 13:00~15:00 · At Seoul Central Mosque, see the courtyard, and if you are not Muslim, do not enter the prayer hall · For temple programs, check both the price and the end date · Seollal Day is Sunday, February 7, 2027",
     "en_available": true,
     "instagram_posted": false,
     "cn_available": true,
     "jp_available": true,
     "date_published": "2026-05-28",
-    "title_zh": "韩国宗教·寺庙深度探索",
-    "title_ja": "韓国宗教・寺院ファン 深掘りガイド",
-    "summary_ja": "曹渓寺などの仏教寺院、明洞聖堂などのカトリック教会、キリスト教・イスラム教・儒教の施設、英語で参加できるミサ・礼拝を宗教別に12件紹介します。",
-    "summary_zh": "按宗教整理12处宗教场所：曹溪寺等佛教寺庙、明洞圣堂等天主教堂，以及基督教、伊斯兰教、儒教设施和英语弥撒礼拜。"
+    "title_zh": "在韩国参加外语弥撒、礼拜和法会：按星期选择、参加时间与参观时间、入内要遵守的事 (2026年12月确认)",
+    "title_ja": "韓国で外国語のミサ・礼拝・法会に行く: 曜日で選ぶ、参加する時間と見学する時間、中で守ること (2026年12月確認)",
+    "summary_ja": "英語のミサは明洞聖堂 (명동대성당) で日曜09:00です。英語の礼拝は汝矣島純福音教会、永楽教会、サランの教会、オンヌリ教会、貞洞第一教会で日曜にあり、汝矣島純福音教会では金曜20:30にもあります。貞洞第一教会は行く前に電話で確認してください。日本語と中国語の礼拝の時刻と場所も載せました。明洞聖堂はミサの間は見学できず、日曜の見学は13:00~15:00で、行事のときは閉まります。ソウル中央聖院 (서울중앙성원) は10:30~17:00に庭を見て、金曜12:00~15:00は避けます。ムスリムでない人は礼拝室に入らないでください。華溪寺国際禅院 (화계사 국제선원) では日曜15:00に英語の法話があります。寺の体験の値段と終了日、日曜と重なる2027年の旧正月当日に聞くこと、電話番号、見せる韓国語の文もあります。 — 英語のミサは明洞聖堂 (명동대성당)で日曜日の09:00にあります · 英語の礼拝は日曜日と金曜日の夕方にあります · 日本語と中国語はプロテスタント教会の礼拝で見つかりました · 明洞聖堂はミサ中の見学ができません。日曜日の見学は13:00~15:00です · ソウル中央聖院 (서울중앙성원)は庭を見学し、ムスリムでなければ礼拝室に入りません · お寺のプログラムは料金と終了日を一緒に確認してください · 旧正月当日は2027年2月7日の日曜日です",
+    "summary_zh": "明洞圣堂 (명동대성당) 的英语弥撒在星期日09:00。汝矣岛纯福音教会、永乐教会、SaRang教会、Onnuri教会和贞洞第一教会星期日有英语礼拜，汝矣岛纯福音教会星期五20:30也有。去贞洞第一教会之前请打电话确认。另写明日语和中文礼拜的时间与地点。明洞圣堂弥撒期间不能参观，星期日参观时间是13:00~15:00，有活动时关闭。首尔中央清真寺 (서울중앙성원) 可在10:30~17:00看院子，但要避开星期五12:00~15:00，非穆斯林不要进入礼拜室。华溪寺国际禅院 (화계사 국제선원) 星期日15:00有英语法话。还有寺庙体验的价格与结束日期、2027年韩国春节当天(2月7日，星期日)要询问的事、电话号码和韩语句子。 — 英语弥撒周日09:00在明洞圣堂 · 英语礼拜在周日和周五晚上有 · 日语和中文在新教教会的礼拜中找到了 · 明洞圣堂在弥撒进行时不能参观。周日参观时间是13:00~15:00 · 首尔中央清真寺可以看院子，非穆斯林不进入礼拜室 · 寺庙项目要连价格和结束日期一起看 · 韩国春节当天是2027年2月7日周日"
   },
   {
     "id": "543",
@@ -13799,8 +13804,8 @@
       "wellness",
       "meditation"
     ],
-    "summary_kr": "국제선센터 토요 영어 위빠사나 명상(무료), 별도 사이트로 받는 화계사 국제선원 일요 참선, 보화선원 무료 모임, 조계사 다도·길상사 명상 당일 프로그램과 원데이로 들어가는 도심 명상센터 3곳. 1회 참가비·영어 여부·열린 날짜·예약법을 출처와 함께 정리했다.",
-    "summary_en": "A free Saturday English vipassana meditation at the Lotus Lantern International Meditation Center, a Sunday Seon sitting at Hwagyesa's international Zen center that takes sign-ups on its own site, free gatherings at Bohwa Seonwon, day programs at Jogyesa (tea) and Gilsangsa (meditation), and three city meditation centers with one-day classes. Single-visit fees, English availability, open dates, and how to book are laid out with sources.",
+    "summary_kr": "국제선센터 토요 영어 위빠사나 명상(무료, 2027년 날짜는 예약 달력 확인), 별도 사이트로 받는 화계사 국제선원 일요 참선, 보화선원 무료 모임, 조계사 다도·길상사 명상 당일 프로그램과 원데이로 들어가는 도심 명상센터 3곳. 1회 참가비·영어 여부·열린 날짜·예약법을 출처와 함께 정리했다.",
+    "summary_en": "A free Saturday English vipassana meditation at the International Seon Center (check the booking calendar for 2027 dates), a Sunday Seon sitting at Hwagyesa's international Zen center that takes sign-ups on its own site, free gatherings at Bohwa Seonwon, day programs at Jogyesa (tea) and Gilsangsa (meditation), and three city meditation centers with one-day classes. Single-visit fees, English availability, open dates, and how to book are laid out with sources.",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
@@ -13808,8 +13813,8 @@
     "date_published": "2026-06-06",
     "title_ja": "ソウルの瞑想8か所 — お寺の参禅から都心の瞑想センターのワンデーまで、英語での進行・1回の料金・予約のしかた",
     "title_zh": "首尔冥想8处 — 从寺庙参禅到市区冥想中心一日体验，英语授课·单次价格·预约方法",
-    "summary_ja": "国際禅センターの土曜の英語ヴィパッサナー瞑想(無料)、別のサイトで申し込みを受ける華溪寺国際禅院の日曜の参禅、ボファソンウォンの無料の集まり、曹溪寺の茶道・吉祥寺の瞑想の日帰りプログラム、ワンデーで入れる都心の瞑想センター3か所。1回の参加費・英語の有無・開いている日・予約のしかたを、出典とともにまとめた。",
-    "summary_zh": "国际禅中心周六英语内观冥想(免费)、通过独立网站报名的华溪寺国际禅院周日参禅、Bohwa禅院的免费聚会、曹溪寺茶道·吉祥寺冥想的当天项目，以及可一日体验的市区冥想中心3家。单次参加费·是否有英语·开放日期·预约方法连同出处一起整理。"
+    "summary_ja": "国際禅センターの土曜の英語ヴィパッサナー瞑想(無料、2027年の日付は予約カレンダーで確認)、別のサイトで申し込みを受ける華溪寺国際禅院の日曜の参禅、ボファソンウォンの無料の集まり、曹溪寺の茶道・吉祥寺の瞑想の日帰りプログラム、ワンデーで入れる都心の瞑想センター3か所。1回の参加費・英語の有無・開いている日・予約のしかたを、出典とともにまとめた。",
+    "summary_zh": "国际禅中心周六英语内观冥想(免费，2027年的日期请看预约日历)、通过独立网站报名的华溪寺国际禅院周日参禅、Bohwa禅院的免费聚会、曹溪寺茶道·吉祥寺冥想的当天项目，以及可一日体验的市区冥想中心3家。单次参加费·是否有英语·开放日期·预约方法连同出处一起整理。"
   },
   {
     "id": "769",
