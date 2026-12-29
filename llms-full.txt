@@ -23645,7 +23645,7 @@ KTX가 서는 부산역에는 도시철도 1호선 부산역이 있다. 행선�
 - 표의 「양산」 방향은 12월 31일부터 「양산중앙」 방향이다
 - 갈아타는 막차는 더 이르다. 부산역에서 23:49 막차를 타면 서면역에 자정 무렵 닿는다. 2호선 장산행 막차는 00:00이다. 놓칠 수 있으니 23:30까지 탄다(편집자 권장)
 - 해운대에서 밤에 나올 때: 서면까지 가는 마지막 열차는 23:29의 호포행이다. 부산역까지 가려면 서면에서 1호선으로 한 번 더 갈아타야 하니 더 일찍 나온다(편집자 권장)
-- 12월 31일 밤: 2025년에는 1호선 막차를 늦춘 적이 있다(부산시). 올해의 시각은 역과 부산교통공사의 공지에서 확인한다. 막차가 늦어진다고 미리 생각하지 않는다
+- 12월 31일 밤: 1~4호선이 최대 104분 늦게까지 다닌다. 남포역 막차는 다대포해수욕장행 01:43, 노포행 01:13이고, 광안역 막차는 장산행 01:47, 양산중앙행 01:10이다(부산교통공사 2026-12-28). 다른 역의 시각은 역의 안내문에서 본다
 
 ## 막차를 놓쳤을 때
 
@@ -23723,7 +23723,7 @@ KTX가 서는 부산역에는 도시철도 1호선 부산역이 있다. 행선�
 
 - 부산시 — 현금 없는 버스(2026-12-22): https://www.busan.go.kr/nbtnewsBU/1768473 · 2000번 제외(KNN 보도, 2026년 12월): https://news.knn.co.kr/news/article/196124
 - 부산시 — 버스 제로페이 QR / 버스·택시 요금, 등대콜 / 어린이 무료: https://www.busan.go.kr/eng/bsnews01/1758410 · https://www.busan.go.kr/eng/public-transportation · https://www.busan.go.kr/eng/free-public-transportation-for-children
-- 부산교통공사 — 양산선 개통과 2호선 연장(2026-12-24): https://www.humetro.busan.kr/homepage/default/board/view.do?confno=108&menuno=1001060501&boardno=2612V9GK50
+- 부산교통공사 — 양산선 개통과 2호선 연장(2026-12-24) / 12월 31일 밤 연장 운행(2026-12-28): https://www.humetro.busan.kr/homepage/default/board/view.do?confno=108&menuno=1001060501&boardno=2612V9GK50 · https://www.humetro.busan.kr/homepage/default/board/view.do?boardno=2612718IJV&confno=108&menuno=1001060501
 - 부산교통공사 — 운임과 1일권 / 환승 / 승차권과 교통카드 / 충전 / 휴대품: https://www.humetro.busan.kr/homepage/default/page/subLocation.do?menuno=1001010501 · https://www.humetro.busan.kr/homepage/default/page/subLocation.do?menuno=100101050301 · https://www.humetro.busan.kr/homepage/default/page/subLocation.do?menuno=100101060101 · https://www.humetro.busan.kr/homepage/default/page/subLocation.do?menuno=100101060102 · https://www.humetro.busan.kr/homepage/default/page/subLocation.do?menuno=1001010504
 - 부산교통공사 — 역별 시각표 / 물품보관함: https://www.humetro.busan.kr/homepage/default/stationtime/page/view.do · https://work.humetro.busan.kr/homepage/default/facilities/list02.do?gubun=4&menuno=1001010804
 - 1회권 카드 결제(부산시, 부산교통공사 2026-10-21) / 알리페이 플러스·유니온페이·KKday(2026-09-16) / 라인페이 대만(2026-12-03): https://www.busan.go.kr/eng/bsnews01/1764153 · https://www.humetro.busan.kr/homepage/default/board/view.do?confno=108&menuno=1001060501&boardno=26106F72YF · https://www.humetro.busan.kr/homepage/default/board/view.do?confno=108&menuno=1001060501&boardno=2609SMAP6L · https://www.humetro.busan.kr/homepage/default/board/view.do?confno=108&menuno=1001060501&boardno=2612E6PBA0
@@ -23734,7 +23734,7 @@ KTX가 서는 부산역에는 도시철도 1호선 부산역이 있다. 행선�
 - 감천문화마을 — 가는 법 / 태그리스 시범 / 2025년 12월 31일 막차 연장(부산시): https://www.gamcheon.or.kr/gamcheon/page/user/intro4 · https://www.busan.go.kr/eng/ai-translated-press-releases/1725565 · https://www.busan.go.kr/eng/bsnews01/1712416
 - 비짓부산패스 / 부산시티투어 / 해운대블루라인파크 / 짐캐리: https://www.visitbusanpass.com · https://www.citytourbusan.com/ko/03vr/01.php · https://www.bluelinepark.com/fare.do · https://zimcarry.net/reserve/item.php?itid=1606882887
 - 여성배려칸(서울신문, 2016-06-16): https://m.go.seoul.co.kr/news/2016/06/16/20160616500231
-- 열람일: 2026-12-25 (물품보관함과 짐캐리는 2026-12-24)
+- 열람일**: 2026-12-25 (물품보관함과 짐캐리는 2026-12-24)
 
 ---
 
