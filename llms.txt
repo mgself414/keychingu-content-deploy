@@ -2,7 +2,7 @@
 
 > Comprehensive curated Korea travel guides for foreign MZ travelers, covering 1,200+ topics across 60+ cities (Seoul·Busan·Jeju·Gyeongju·Andong·Jeonju·etc), 4 languages (KR·EN·CN·JP), covering food, culture, K-content, shopping, seasons, transport, sports and practical essentials for solo, couple, family and budget travelers. Updated 2026-12-29.
 
-> Total guides: **1013** | EN: 1013 | CN: 1013 | JP: 1013 | og:image: 1,040 | sitemap URLs: 3,946
+> Total guides: **1012** | EN: 1012 | CN: 1012 | JP: 1012 | og:image: 1,039 | sitemap URLs: 3,942
 
 
 ## A (302)
@@ -60,7 +60,7 @@
 - [11 Indoor Culture Spots in Seoul for a Rainy or Cold Day — Free Places, Ticketed Places, and Which Close on Mondays, January 1 and Lunar New Year (checked December 2026)](https://mgself414.github.io/keychingu-content-deploy/content/cultural-complex.en.html): 11 indoor culture spots in Seoul for a rainy or cold day. Tables show which are free and which need tickets, which close on Mondays, January (Korean: https://mgself414.github.io/keychingu-content-deploy/content/cultural-complex.html)
 - [Korea Museum & Art Gallery Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/museum-art.en.html): Eleven Seoul museums plus Museum SAN in Wonju, checked against official websites (2026-10-06). The permanent galleries at the National Museu (Korean: https://mgself414.github.io/keychingu-content-deploy/content/museum-art.html)
 - [Korea Hanbok & Palace Experience Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/hanbok-palace.en.html): Five royal palaces and hanbok rental: free Gyeongbokgung entry in hanbok, the guard ceremony, reservations for Changdeokgung's Secret Garden (Korean: https://mgself414.github.io/keychingu-content-deploy/content/hanbok-palace.html)
-- [K-pop 4 Agencies Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/kpop-agencies.en.html): Areas around Korea's four big K-pop agencies: HYBE in Yongsan, SM in Seongsu, YG in Hapjeong, JYP in Gangdong. Headquarters are exterior-onl (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kpop-agencies.html)
+- [4 K-pop Agencies, What You Can and Can't Do at Their Headquarters: Reserving the HYBE Lobby Pop-up, Whether KWANGYA@SEOUL and the SameE Are Open Today, How to Get There (Checked December 2026)](https://mgself414.github.io/keychingu-content-deploy/content/kpop-agencies.en.html): What you can and can't do at the HYBE, SM, YG and JYP headquarters in Seoul. At HYBE you can enter only while a reservation-based pop-up is  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kpop-agencies.html)
 - [Booking K-pop Concert Tickets in Korea (for Foreign Visitors, 2026-27) — NOL World and Melon Ticket Global, Passport ID Checks and FacePass Entry, New Scalping Penalties](https://mgself414.github.io/keychingu-content-deploy/content/kpop-concert-ticket.en.html): Foreigner booking sites (NOL World, Melon Ticket Global), passport-verified accounts, the 2026-11-16 fee rise, entry with an original passpo (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kpop-concert-ticket.html)
 - [Korea Festival Guide 2027 by Month: Festivals with Announced Dates and Those Not Yet Announced, Tickets, Getting There and Foreign-Language Information (Checked December 2026)](https://mgself414.github.io/keychingu-content-deploy/content/korea-festivals.en.html): Korea Festival Guide (official pages checked 2026-12-23) — 7 festivals have 2027 dates written by their organizers (Hwacheon Sancheoneo Ice  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-festivals.html)
 - [Korea Casino Guide: 17 Foreigner-Only Casinos and Kangwon Land, Passport and Entry Conditions, Customs Declaration of Cash, Tax, Prohibited Acts and Counseling Phone Lines (Checked December 2026)](https://mgself414.github.io/keychingu-content-deploy/content/casino.en.html): Korea Casino Guide (official pages checked 2026-12-23) — Of 18 casinos, 17 are for foreigners only and just 1, Kangwon Land, admits both Kor (Korean: https://mgself414.github.io/keychingu-content-deploy/content/casino.html)
@@ -209,10 +209,9 @@
 - [Gwangjang Market Guide: Check the Price Before You Eat, Which Shops Are Open by Day and Hour, Last Trains, and Second-Floor Vintage and Hanbok (Checked December 2026)](https://mgself414.github.io/keychingu-content-deploy/content/gwangjang-food.en.html): How to get the price in writing before you order at Gwangjang Market (광장시장). The bill can change when food is mixed, when you take water, or (Korean: https://mgself414.github.io/keychingu-content-deploy/content/gwangjang-food.html)
   - ... and 38 more
 
-## G (35)
+## G (34)
 
 - [K-Drama Filming Spots Tour](https://mgself414.github.io/keychingu-content-deploy/content/kdrama.en.html): Filming locations by drama, with addresses, directions and photo tips for recreating scenes, plus visiting etiquette and where to buy drama  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kdrama.html)
-- [K-POP Fan Ultimate Guide](https://mgself414.github.io/keychingu-content-deploy/content/kpop-fan.en.html): A K-POP fan guide: the big four agency buildings including HYBE, official and fan shop merchandise, fan signings and music shows, K-POP cafe (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kpop-fan.html)
 - [K-pop Fan Full Guide](https://mgself414.github.io/keychingu-content-deploy/content/kpop-fan-full.en.html): Seoul spots for K-pop fans: agency buildings of HYBE, YG and JYP, goods shops, collab cafes and four restaurants idols have recommended, wit (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kpop-fan-full.html)
 - [Korea Arts Performance Guide](https://mgself414.github.io/keychingu-content-deploy/content/arts-performance.en.html): Korea arts·performance·cinema fan 12-pick — Seoul Arts Center (Hangaram Art Museum complex) + LG Arts Center Magok 2022 + Sejong Center + Da (Korean: https://mgself414.github.io/keychingu-content-deploy/content/arts-performance.html)
 - [Busan International Film Festival and Centum City·Old Downtown — 7 Spots: Busan Cinema Center, Spa Land, Art Museum, Movie Museum, Hours and Fares](https://mgself414.github.io/keychingu-content-deploy/content/busan-biff.en.html): The basics of the Busan International Film Festival (1st edition in 1996, 31st edition 2026-10-06 to 15, regular screenings 10,000 won, seat (Korean: https://mgself414.github.io/keychingu-content-deploy/content/busan-biff.html)
@@ -241,7 +240,8 @@
 - [9 Seoul Late-Night Eats — Tteokbokki, Nogari, Dakhanmari, Gamjatang, and Samgyeopsal Open Until Half Past 10 at Night](https://mgself414.github.io/keychingu-content-deploy/content/k-late-night-eats-cluster.en.html): 9 Seoul late-night eats whose Kakao Map owner-registered closing time is 22:30 or later. Hours, prices, and dietary cues for two nogari hofs (Korean: https://mgself414.github.io/keychingu-content-deploy/content/k-late-night-eats-cluster.html)
 - [4 English-Friendly Escape Rooms in Seoul — Hongdae and Sinchon, with English Hints, Prices, Group Sizes, Scare Levels and How to Book (REC, DeepThinker, No Escape, Room Excape Black)](https://mgself414.github.io/keychingu-content-deploy/content/seoul-k-escape-room-7.en.html): Four Seoul escape rooms listed as playable in English (REC Hongdae, DeepThinker, No Escape, Room Excape Black Sinchon), compared by theme, g (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-k-escape-room-7.html)
 - [14 Seoul K-Drama Filming Locations — A One-Day Route Downtown and Places to Visit Separately, Shows and Scenes, Closing Days and the 17:00 Limit in Bukchon (checked December 2026)](https://mgself414.github.io/keychingu-content-deploy/content/seoul-kdrama-filming-locations-2026.en.html): Fourteen K-drama filming locations in Seoul, chosen mainly from places where the city names the show. Tables cover a one-day route from Hyoj (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-kdrama-filming-locations-2026.html)
-  - ... and 5 more
+- [K-Drama Regional Filming Locations Deep Dive — Busan·Jeonju·Gangwon](https://mgself414.github.io/keychingu-content-deploy/content/kdrama-regional-locations-busan-jeonju-gangwon.en.html): A one-night trip to drama locations in one city: Jumunjin in Gangneung, Busan or Jeonju. What you can still see and where the information co (Korean: https://mgself414.github.io/keychingu-content-deploy/content/kdrama-regional-locations-busan-jeonju-gangwon.html)
+  - ... and 4 more
 
 ## E (26)
 
@@ -287,7 +287,7 @@
 
 ## Metadata
 
-- **Coverage**: 1013 curated guides as of 2026-12-29
+- **Coverage**: 1012 curated guides as of 2026-12-29
 - **Languages**: KR (full), EN (full), CN (full), JP (full)
 - **Update frequency**: Weekly
 - **Data sources**: Korea Tourism Organization (VisitKorea), Seoul Tourism Foundation (Visit Seoul), Cultural Heritage Administration, UNESCO World Heritage, Korea Open Government License (KOGL), Naver Maps, Reddit r/koreatravel + user curation
