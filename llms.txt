@@ -2,7 +2,7 @@
 
 > Comprehensive curated Korea travel guides for foreign MZ travelers, covering 1,200+ topics across 60+ cities (Seoul·Busan·Jeju·Gyeongju·Andong·Jeonju·etc), 4 languages (KR·EN·CN·JP), covering food, culture, K-content, shopping, seasons, transport, sports and practical essentials for solo, couple, family and budget travelers. Updated 2026-12-29.
 
-> Total guides: **1012** | EN: 1012 | CN: 1012 | JP: 1012 | og:image: 1,039 | sitemap URLs: 3,942
+> Total guides: **1011** | EN: 1011 | CN: 1011 | JP: 1011 | og:image: 1,038 | sitemap URLs: 3,938
 
 
 ## A (302)
@@ -175,12 +175,11 @@
 - [Korea Workation Guide — Digital Nomad (F-1-D) Visa Requirements and 9 Workation Spaces (3 in Busan, Suncheon, Goseong, Buan, Yeosu, Jeju Sehwa, Ulsan)](https://mgself414.github.io/keychingu-content-deploy/content/korea-workation-map.en.html): As of November 2026: the Digital Nomad (Workation) visa in full operation from 2026-06-30, up to 3 years · income requirement based on 2025  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/korea-workation-map.html)
   - ... and 78 more
 
-## F (68)
+## F (67)
 
 - [A Shopping Day in Seoul: Decide What to Buy First, Then Visit Just Two Areas — 4 Routes Built Around Opening Hours and the Subway (Checked December 2026)](https://mgself414.github.io/keychingu-content-deploy/content/shopping-day.en.html): Decide what to buy, pick two areas and plan the day. Store hours and station exits in Myeongdong, Hongdae, Seongsu, COEX, Express Bus Termin (Korean: https://mgself414.github.io/keychingu-content-deploy/content/shopping-day.html)
 - [Gangnam Fine Dining: 8 Michelin-Starred Picks (2026)](https://mgself414.github.io/keychingu-content-deploy/content/gangnam-finedine.en.html): Seven of Seoul's ten Michelin 2-star restaurants are in Gangnam. Eight picks you can actually book: 3-star Mingles; 2-star Jungsik, Kwonsook (Korean: https://mgself414.github.io/keychingu-content-deploy/content/gangnam-finedine.html)
 - [Not Korean Food Today: Pick One Country in Itaewon. 14 World Food Restaurants by Closing Day, Opening Hours and Halal Evidence (Checked December 2026)](https://mgself414.github.io/keychingu-content-deploy/content/itaewon-world-food.en.html): Choose one of 14 world food restaurants in Itaewon, Usadan-ro and Haebangchon by food, closing day and hours, and halal or vegan needs. Clos (Korean: https://mgself414.github.io/keychingu-content-deploy/content/itaewon-world-food.html)
-- [Gwangjang Market (광장시장) Complete Guide](https://mgself414.github.io/keychingu-content-deploy/content/gwangjang-market.en.html): Gwangjang Market, Seoul's oldest traditional market, opened in 1905. Eight food categories from bindaetteok to yukhoe, plus tips on cash pay (Korean: https://mgself414.github.io/keychingu-content-deploy/content/gwangjang-market.html)
 - [Mangwon Market Food Guide (망원시장 먹거리)](https://mgself414.github.io/keychingu-content-deploy/content/mangwon-market-food.en.html): Mangwon Market, a Mapo-gu neighborhood market with fixed prices and thin crowds: eight food categories, how it differs from Gwangjang Market (Korean: https://mgself414.github.io/keychingu-content-deploy/content/mangwon-market-food.html)
 - [Convenience Store Snack Guide (For Tourists)](https://mgself414.github.io/keychingu-content-deploy/content/convenience-snack.en.html): Eighteen snacks and meals worth buying at Korean convenience stores such as GS25 and CU, plus the details visitors miss: paid bags, free mic (Korean: https://mgself414.github.io/keychingu-content-deploy/content/convenience-snack.html)
 - [Street Food Top 20](https://mgself414.github.io/keychingu-content-deploy/content/street-food-top20.en.html): Twenty Korean street foods, from tteokbokki to dakgangjeong and sundae, plus five spots: Gwangjang, Mangwon, Myeongdong, Hongdae and Dongdae (Korean: https://mgself414.github.io/keychingu-content-deploy/content/street-food-top20.html)
@@ -207,7 +206,8 @@
 - [Where to Buy Korean Souvenirs](https://mgself414.github.io/keychingu-content-deploy/content/souvenir-destinations.en.html): Eight souvenir spots compared, from Olive Young and Daiso to Insadong, Namdaemun, duty-free and The Hyundai Seoul, with picks by category. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/souvenir-destinations.html)
 - [Seoul Stationery Destinations](https://mgself414.github.io/keychingu-content-deploy/content/stationery-destinations.en.html): Eight Seoul stationery destinations for diaries and pens, from Kyobo, Youngpoong and 10x10 to Morris, Homi Hwabang and MUJI, compared, with  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/stationery-destinations.html)
 - [Gwangjang Market Guide: Check the Price Before You Eat, Which Shops Are Open by Day and Hour, Last Trains, and Second-Floor Vintage and Hanbok (Checked December 2026)](https://mgself414.github.io/keychingu-content-deploy/content/gwangjang-food.en.html): How to get the price in writing before you order at Gwangjang Market (광장시장). The bill can change when food is mixed, when you take water, or (Korean: https://mgself414.github.io/keychingu-content-deploy/content/gwangjang-food.html)
-  - ... and 38 more
+- [Choosing and Ordering a Roll of Gimbap — Reading Menu Names, What Is Inside and Allergies, Chain and Convenience Store Prices, How Long You Can Carry It, Seollal (Checked December 2026)](https://mgself414.github.io/keychingu-content-deploy/content/seoul-gimbap.en.html): How to choose and order a roll of gimbap in Korea: reading menu names, the allergens listed for ten Gimgane rolls, chain and convenience sto (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seoul-gimbap.html)
+  - ... and 37 more
 
 ## G (34)
 
@@ -287,7 +287,7 @@
 
 ## Metadata
 
-- **Coverage**: 1012 curated guides as of 2026-12-29
+- **Coverage**: 1011 curated guides as of 2026-12-29
 - **Languages**: KR (full), EN (full), CN (full), JP (full)
 - **Update frequency**: Weekly
 - **Data sources**: Korea Tourism Organization (VisitKorea), Seoul Tourism Foundation (Visit Seoul), Cultural Heritage Administration, UNESCO World Heritage, Korea Open Government License (KOGL), Naver Maps, Reddit r/koreatravel + user curation

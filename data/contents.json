@@ -708,29 +708,6 @@
     "summary_zh": "从梨泰院、Usadan-ro和解放村的14家世界美食餐厅中，按菜式、休息日和时间、清真或纯素条件选一家。周一休息：ADMS MANDI、MOROCOCO CAFE、ZilHalBros。周二休息：MOROCOCO CAFE、Bakso Rindu Kampung。周三休息：Petra Palace。还介绍怎样看清真认证书、询问食材的韩语句子、末班车和2027年韩国春节假期。 — 有严重过敏的人，点餐前请先看第10节 · 周一ADMS MANDI餐厅 (아담스만디)、MOROCOCO CAFE餐厅 (모로코코 카페)、ZilHalBros餐厅 (질할브로스)休息 · 周二MOROCOCO CAFE餐厅 (모로코코 카페)和Bakso Rindu Kampung餐厅 (박소 린두 깜풍)休息 · 周三Petra Palace餐厅 (페트라 팰리스)休息 · “使用清真食材”和“获得清真认证的餐厅”是两回事 · 周六、周日和公休日，梨泰院站 (이태원역)开往鹰岩的末班车是23:37 · 韩国春节当天是2027年2月7日"
   },
   {
-    "id": "24",
-    "slug": "gwangjang-market",
-    "title_kr": "광장시장 완전 공략",
-    "title_en": "Gwangjang Market (광장시장) Complete Guide",
-    "category": "F",
-    "tags": [
-      "foreigner",
-      "seoul",
-      "quick-guide"
-    ],
-    "summary_kr": "1905년 문을 연 서울 최고(最古) 전통시장 광장시장을 8개 먹거리 카테고리로 나눠 소개하고, 현금 결제와 육회 위생, 붐비는 시간을 피하는 요령을 알려준다.",
-    "summary_en": "Gwangjang Market, Seoul's oldest traditional market, opened in 1905. Eight food categories from bindaetteok to yukhoe, plus tips on cash payment, raw beef hygiene and avoiding peak hours.",
-    "en_available": true,
-    "instagram_posted": false,
-    "cn_available": true,
-    "jp_available": true,
-    "date_published": "2026-05-14",
-    "title_ja": "広蔵市場徹底攻略",
-    "title_zh": "广藏市场完整攻略",
-    "summary_ja": "1905年開業、ソウル最古の伝統市場・広蔵市場を8つのグルメ分類で紹介。ビンデトックやユッケなどの味に加え、現金払い、生肉の衛生、混雑を避ける時間帯のコツも解説します。",
-    "summary_zh": "始于1905年的首尔最古老传统市场广藏市场，按8个美食类别介绍绿豆煎饼、牛肉生拌等，并提示现金支付、生牛肉卫生和错峰时间。"
-  },
-  {
     "id": "25",
     "slug": "mangwon-market-food",
     "title_kr": "망원시장 먹거리",
