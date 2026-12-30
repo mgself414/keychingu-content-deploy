@@ -22117,7 +22117,7 @@
       "restaurant",
       "food"
     ],
-    "summary_kr": "수저는 테이블 서랍(최대 미스터리) · 직원 호출 3수단(벨/저기요/테이블오더) · 반찬 무한리필 문화와 요청법 · 물 셀프 정수기 · 기다리지 않는 문화",
+    "summary_kr": "수저는 테이블 서랍(최대 미스터리) · 직원 호출 3수단(벨/저기요/테이블오더) · 반찬 리필이 무료인 이유와 요청법 · 물 셀프 정수기 · 기다리지 않는 문화",
     "summary_en": "The utensil drawer (Korea's biggest table mystery), three ways to call staff, the free banchan refill culture and how to ask, the self-serve water station, and why you never wait to be noticed.",
     "en_available": true,
     "cn_available": true,
@@ -23445,27 +23445,29 @@
   {
     "id": "1339",
     "slug": "korea-ordering-etiquette",
-    "title_kr": "말이 안 통할 때의 매너 — 번역앱·키오스크 시대의 주문 에티켓",
-    "title_en": "Manners When Words Fail — Ordering Etiquette in the Age of Translation Apps and Kiosks",
+    "title_kr": "한국 식당에서 말이 안 통할 때 주문하는 법 — 문 앞에서 계산대까지 보여 줄 한국어 문장, 물과 반찬 더 받기, 예약을 취소할 때 돌려받는 예약금 (2026년 12월 확인)",
+    "title_en": "How to Order at a Korean Restaurant When You Don't Share a Language — Korean Sentences to Show from the Door to the Counter, Getting More Water and Side Dishes, and How Much of a Deposit You Get Back When You Cancel (Checked December 2026)",
     "category": "B",
     "tags": [
       "foreign-tourist",
       "etiquette",
       "ordering",
-      "cafe",
-      "communication"
+      "restaurant",
+      "communication",
+      "reservation",
+      "solo-dining"
     ],
-    "summary_kr": "1,185개 댓글 논쟁의 결론은 '주문 전 번역앱 준비가 기본 에티켓'이었다. 주문 전 30초 준비, 키오스크 활용, 테이크아웃 식기 규칙 등 카페 매너 3종, 벨과 '저기요'의 부르기 문화, 말이 막혔을 때의 순서까지.",
-    "summary_en": "A 1,185-comment debate ended on one line: having a translation app ready before ordering is basic etiquette. The 30-second pre-order prep, kiosk routes, three cafe manners including the takeout-cup rule, Korea's call-the-staff culture, and what to do when words truly fail.",
+    "summary_kr": "말이 안 통할 때 주문하는 네 단계(가리키기 → 숫자 → 번역 화면 → 1330)와 문 앞에서 계산대까지 보여 줄 한국어 문장(2026-12-30 법령·기관 안내 확인) — 혼자면 앉기 전에 1인분이 되는지 묻는다 · 직원은 벨이나 「여기요!」로 부른다 · 팁은 필요 없고, 물이나 반찬을 더 달라고 해도 돈을 더 받지 않는다(한국관광공사). 횟수를 정한 가게도 있다 · 술집의 안주, 앞접시, 남은 음식 포장을 묻는 말 · 가격표의 값이 실제로 내는 값이다(식품위생법 시행규칙) · 예약을 취소하는 때에 따라 돌려받는 예약금 표(소비자분쟁해결기준, 따로 정한 것이 없을 때 쓰는 합의·권고 기준) — 가리키고, 숫자를 보여 주고, 번역 화면을 보여 주고, 그래도 막히면 1330에 전화한다 · 팁은 필요 없고, 물이나 반찬을 더 달라고 해도 돈을 더 받지 않는다고 한국관광공사가 안내한다. 횟수를 정한 가게도 있다 · 2인분부터 파는 메뉴가 있으니 혼자면 앉기 전에 묻는다 · 가격표의 값이 실제로 내는 값이다(식품위생법 시행규칙) · 가게가 위약금 조건을 미리 알린 일반음식점의 예약금은 예약 시각 1시간 전까지 취소하면 전액, 1시간이 남지 않았으면 25%를 돌려받고, 오지 않으면 돌려받지 못하는 것이 기준이다. 따로 정한 것이 없을 때 쓰는 합의·권고 기준이다(소비자분쟁해결기준, 2025-12-18 시행)",
+    "summary_en": "Four steps for ordering when you don't share a language (point, show the number, show a translation screen, call 1330) and Korean sentences to show from the door to the counter (laws and official guidance checked 2026-12-30) — If you are alone, ask before you sit down whether one serving is possible · call staff with the bell or \"Yeogiyo!\" · no tip is needed, and asking for more water or side dishes does not cost extra (Korea Tourism Organization), though some restaurants limit refills · what to say about drinking snacks (anju) at bars, a small plate for sharing, and packing leftovers · the price on the price list is the price you pay (Enforcement Rule of the Food Sanitation Act) · a table of how much deposit you get back depending on when you cancel (Consumer Dispute Resolution Standards, a standard for settlement and recommendation used when nothing else was agreed) — Point, show the numbers, show a translation screen, and if you are still stuck, call 1330 · No tip is needed, and the Korea Tourism Organization (한국관광공사) says asking for more water or side dishes costs nothing extra. Some restaurants limit how many times · Some dishes are sold only from two servings, so if you are alone, ask before you sit down · The price on the price list is the price you actually pay (Enforcement Rules of the Food Sanitation Act (식품위생법 시행규칙)) · For the deposit at a general restaurant (일반음식점) that told you the cancellation penalty terms in advance, the standard is that you get back the full amount if you cancel up to 1 hour before the reservation time, 25% if less than 1 hour is left, and nothing if you do not show up. It is a standard for settlement and recommendation, used when nothing else has been agreed (Consumer Dispute Resolution Standards (소비자분쟁해결기준), in force 2025-12-18)",
     "date_published": "2026-09-01",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
     "instagram_posted": false,
-    "title_ja": "言葉が通じない時のマナー — 翻訳アプリ・キオスク時代の注文エチケット",
-    "title_zh": "语言不通时的礼仪 — 翻译App与自助点餐机时代的点餐礼仪",
-    "summary_ja": "外国人旅行者向け・韓国注文シーン コミュニケーションマニュアル — 注文前30秒の準備 + キオスク活用 + カフェマナー3種 + 呼び方文化 + 言葉に詰まった時の手順",
-    "summary_zh": "外国游客韩国点餐沟通手册 — 点餐前30秒准备 + 自助点餐机使用 + 咖啡厅礼仪3种 + 呼叫服务员文化 + 语言不通时的应对顺序"
+    "title_ja": "韓国の食堂で言葉が通じないときの注文方法 — 入口からレジまで見せる韓国語の文、水とおかずのおかわり、予約をキャンセルしたときに戻る予約金 (2026年12月確認)",
+    "title_zh": "在韩国餐厅语言不通时怎么点餐 — 从门口到收银台可出示的韩语句子、续加水和小菜，以及取消预约时能退回的预约金 (2026年12月确认)",
+    "summary_ja": "言葉が通じないときに注文する4つの手順(指でさす → 数字を見せる → 翻訳画面を見せる → 1330に電話する)と、入口からレジまで見せる韓国語の文(2026-12-30 法令と公的機関の案内を確認) — 1人なら座る前に1人前を頼めるか尋ねます · スタッフはベルか「ヨギヨ(여기요)!」で呼びます · チップは不要で、水やおかずのおかわりを頼んでも追加料金はかかりません(韓国観光公社)。回数を決めている店もあります · 飲み屋のおつまみ(アンジュ)、取り皿、残った料理の持ち帰りを尋ねる言葉 · 価格表の金額が実際に払う金額です(食品衛生法施行規則) · キャンセルする時点ごとに戻る予約金の表(消費者紛争解決基準。別の取り決めがないときに使う合意・勧告の基準) — 指をさし、数字を見せ、翻訳画面を見せ、それでも通じなければ1330に電話します · チップは要りません。水やおかずのおかわりを頼んでも追加料金はかからないと韓国観光公社 (한국관광공사)は案内しています。回数を決めている店もあります · 2人前から注文を受けるメニューがあるので、1人なら座る前に尋ねます · 価格表の金額が実際に払う金額です(食品衛生法施行規則 (식품위생법 시행규칙)) · 違約金の条件を店が事前に知らせた一般飲食店の予約金は、予約時刻の1時間前までにキャンセルすれば全額、残り1時間を切っていれば25%が戻り、来店しなければ戻らないというのが基準です。特に定めたものがないときに使う合意・勧告の基準です(消費者紛争解決基準 (소비자분쟁해결기준)、2025-12-18施行)",
+    "summary_zh": "语言不通时点餐的四个步骤(用手指 → 出示数字 → 出示翻译画面 → 拨打1330)，以及从门口到收银台可出示的韩语句子(2026-12-30 法令与官方信息确认) — 一个人时，入座前先问能否点1人份 · 用呼叫铃或「여기요!」(yeogiyo)叫店员 · 不需要小费，再要水或小菜也不另外收费(韩国观光公社)，但也有店家限制次数 · 询问酒馆下酒菜(anju)、分餐小碟、打包剩菜的说法 · 价目表上的价格就是实际支付的价格(食品卫生法施行规则) · 按取消时间列出能退回多少预约金的表格(消费者纠纷解决标准，双方没有另行约定时使用的协商·劝告标准) — 用手指、给对方看数字、给对方看翻译画面，还是行不通就打1330 · 不需要小费，韩国观光公社 (Hanguk Gwangwang Gongsa / 한국관광공사)介绍说，要求续加水或小菜也不另收钱。也有限定次数的店 · 有些菜2人份起卖，独自一人的话坐下前先问 · 价目表上的价格就是实际支付的价格(《食品卫生法施行规则 (Sikpum Wisaengbeop Sihaeng Gyuchik / 식품위생법 시행규칙)》) · 店家事先告知过违约金条件的一般餐饮店，预约金的标准是：最迟在预约时间1小时前取消可全额退还，距预约时间不足1小时则退还25%，爽约则不退。这是双方没有另行约定时使用的协商·劝告标准(消费者纠纷解决标准 (Sobija Bunjaeng Haegyeol Gijun / 소비자분쟁해결기준)，2025-12-18施行)"
   },
   {
     "id": "1340",
@@ -24513,7 +24515,7 @@
     "id": "1374",
     "slug": "golden-route-three-tickets",
     "title_kr": "한국 골든 루트 ③ 표 3장 (Korea Golden Route) — 서울→경주→부산→서울, KTX·시외버스 시간표, 코레일패스 3일권 손익, 명절 예매",
-    "title_en": "Korea Golden Route: Golden Route ③, 3 Tables — Seoul → Gyeongju → Busan → Seoul, KTX and Bus Timetables, 3-Day KORAIL Pass Break-Even, Holiday Booking",
+    "title_en": "Korea Golden Route: Golden Route ③, 3 Tickets — Seoul → Gyeongju → Busan → Seoul, KTX and Bus Timetables, 3-Day KORAIL Pass Break-Even, Holiday Booking",
     "category": "B",
     "tags": [
       "foreign-tourist",
@@ -24538,8 +24540,8 @@
     "cn_available": true,
     "jp_available": true,
     "instagram_posted": false,
-    "title_ja": "韓国ゴールデンルート③ 表3枚 (Korea Golden Route) — ソウル→慶州→釜山→ソウル、KTX・市外バス時刻表、KORAILパス3日券の損得、連休の予約",
-    "title_zh": "韩国黄金路线③ 3张表 (Korea Golden Route) — 首尔→庆州→釜山→首尔，KTX·长途巴士时刻表，韩铁通票3日券盈亏，节假日订票",
+    "title_ja": "韓国ゴールデンルート③ 切符3枚 (Korea Golden Route) — ソウル→慶州→釜山→ソウル、KTX・市外バス時刻表、KORAILパス3日券の損得、連休の予約",
+    "title_zh": "韩国黄金路线③ 3张票 (Korea Golden Route) — 首尔→庆州→釜山→首尔，KTX·长途巴士时刻表，韩铁通票3日券盈亏，节假日订票",
     "summary_ja": "2026年9月1日、韓国の高速鉄道2社が一つになった。SRTの名前は消え、水西発の列車もKTXになり、アプリはKorail Plus一つ、運賃は平均10%下がった。ゴールデンルートに必要な切符3枚(ソウル→慶州、慶州→釜山、釜山→ソウル)の所要・運賃・市外バスの代替、KORAILパスが元を取れるかの計算、連休で切符がないときの順番。統合後最初の秋の基準。",
     "summary_zh": "2026年9月1日，韩国两家高铁公司合二为一：SRT这个名字消失，水西出发的列车也成了KTX，应用只剩Korail Plus一个，票价平均下调10%。黄金路线需要三张票(首尔→庆州、庆州→釜山、釜山→首尔)：本篇给出所需时间、票价、市外大巴替代方案，算清KORAIL PASS划不划算，以及节假日买不到票时的处理顺序。以合并后第一个秋天为准。",
     "series": "korea-golden-route",
