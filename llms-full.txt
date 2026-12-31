@@ -11812,7 +11812,7 @@ Q. 짐이 있는데 들고 가도 되나요?
 - 신다신(아바이마을길 22) — 단천식당에서 도보 1분, 같은 길이다.
 - 아바이회국수(청호로 115-12) — 회국수는 새콤하게 무친 회를 국수에 얹은 것이다.
 
-오징어순대는 설명이 필요하다. 돼지 창자가 아니라 오징어 몸통에 소를 채워 쪄서 썰어 낸다. 동해에서 오징어가 흔했던 지역이라 순대의 껍질이 바뀐 것이다.
+오징어순대는 설명이 필요하다. 돼지 창자가 아니라 오징어 몸통에 소를 채워 쪄서 썰어 낸다. 속에는 소고기나 달걀이 들어갈 수 있다. 동해에서 오징어가 흔했던 지역이라 순대의 껍질이 바뀐 것이다.
 
 ---
 
@@ -11878,7 +11878,7 @@ Q. 짐이 있는데 들고 가도 되나요?
 고기를 피할 수 있나 — 축이 셋으로 갈린다.
 
 - 돼지 — 아바이순대·아바이순대국밥(단천식당). 이 편의 대표 음식이 하필 돼지다.
-- 해산물 — 물회·생선구이·오징어순대·머구리집. 돼지를 피하면 여기가 가장 넓다.
+- 해산물 — 물회·생선구이·오징어순대·머구리집. 돼지를 피하면 여기가 가장 넓다. 다만 오징어순대 속에는 소고기나 달걀이 들어갈 수 있고 돼지고기가 들어가는지는 확인하지 못했으니 먼저 묻는다.
 - 콩·메밀·감자 — 순두부(김영애할머니순두부, 국산 콩과 바닷물), 막국수(백촌·남경), 감자옹심이(감나무집). 채식에 가장 가까운 축이다.
 
 다만 순두부와 막국수도 육수·양념에 고기나 해물이 들어갈 수 있다. 표의 어느 곳도 채식 전용이나 할랄 인증 매장이 아니다 — 엄격히 지킨다면 주문 전에 육수를 물어보는 것을 전제로 삼는다.
@@ -11914,7 +11914,7 @@ Q. 짐이 있는데 들고 가도 되나요?
 ## ⚙ FAQ 3
 
 Q. 아바이순대와 오징어순대는 어떻게 다른가요?
-아바이순대는 함경도식 순대로, 돼지 대창에 소를 채워 굵게 만든다. 오징어순대는 껍질이 다르다 — 돼지 창자가 아니라 오징어 몸통에 소를 채워 쪄서 썰어 낸다. 동해에서 오징어가 흔했던 지역이라 재료가 바뀐 것이다. 단천식당에서 둘 다 취급한다.
+아바이순대는 함경도식 순대로, 돼지 대창에 소를 채워 굵게 만든다. 속에 돼지 피나 내장이 들어갈 수 있다. 오징어순대는 껍질이 다르다 — 돼지 창자가 아니라 오징어 몸통에 소를 채워 쪄서 썰어 낸다. 동해에서 오징어가 흔했던 지역이라 재료가 바뀐 것이다. 단천식당에서 둘 다 취급한다.
 
 Q. 함흥냉면은 매운가요?
 비빔 방식이라 양념이 들어간다 — 평양냉면의 맑은 육수를 기대하면 다르다. 다만 한국 음식 기준으로 극단적으로 매운 편은 아니고, 육수를 따로 주니 섞어 조절할 수 있다. 명태회냉면은 여기에 삭힌 명태회가 올라가 새콤한 맛이 더해진다.
@@ -13048,7 +13048,7 @@ TripAdvisor 부산 포럼에는 "10월에 부산→후쿠오카 페리 타려는
 
 - 한국에는 노키즈존(아동 출입 제한 매장)이 있다. 정부가 파악한 노키즈존 사업장 중 카페·베이커리가 76%, 음식점은 18%다. 2025년 10월 조사에서 성인 66%가 찬성 — 논쟁 중이지만 사라지지 않는다.
 - 실전 해법: 고깃집·백반집·국밥집·쇼핑몰 푸드코트는 아이 동반이 기본값이고 아기 의자도 흔하다. 카페는 입구의 "No Kids Zone" 표시를 먼저 본다.
-- 표현: "아기 의자 있나요?"(a-gi ui-ja it-na-yo) / "유모차 들어가도 돼요?"(yu-mo-cha deu-reo-ga-do dwae-yo). 매운 게 걱정이면 #1398 안 매운 한식 지도.
+- 표현: "아기 의자 있나요?"(a-gi ui-ja in-na-yo) / "유모차 들어가도 돼요?"(yu-mo-cha deu-reo-ga-do dwae-yo). 매운 게 걱정이면 #1398 안 매운 한식 고르는 법.
 
 ---
 
@@ -13079,7 +13079,7 @@ TripAdvisor 부산 포럼에는 "10월에 부산→후쿠오카 페리 타려는
 
 ## 🔗 Related
 
-- #232 서울 가족 자녀 풀가이드 · #1240 비 오는 날 실내 가족 명소 · #533 가족·아동 여행 · #1271 시내버스 타는 법 · #1281 지하철 첫 탑승 · #1273 카카오택시 · #1277 공중화장실 · #1232 짐보관·짐배송 · #1398 안 매운 한식 지도
+- #232 서울 가족 자녀 풀가이드 · #1240 비 오는 날 실내 가족 명소 · #533 가족·아동 여행 · #1271 시내버스 타는 법 · #1281 지하철 첫 탑승 · #1273 카카오택시 · #1277 공중화장실 · #1232 짐보관·짐배송 · #1398 안 매운 한식 고르는 법
 
 ---
 
@@ -13208,106 +13208,290 @@ TripAdvisor 부산 포럼에는 "10월에 부산→후쿠오카 페리 타려는
 
 ---
 
-## [1398] Scared of Spicy? A Map of Non-Spicy Korean Food — 20 Dishes and the Phrases That Work for Kids, Seniors, and Beginners
+## [1398] How to Choose Non-Spicy Korean Food — Reading Spicy Signals in Dish Names, Starting with Dishes Whose Recipes Have No Chili, Asking About the Rest, and Korean for Ordering It Less Spicy (Checked December 2026)
 
-- KR: 매운 게 겁나면 — 안 매운 한식 지도: 아이·어르신·매운맛 초보를 위한 메뉴 20과 주문 표현
+- KR: 안 매운 한식 고르는 법 — 메뉴 이름에서 매운 신호를 읽고, 조리법에 고추가 없는 메뉴를 먼저 고르고, 나머지는 재료를 묻고, 덜 맵게 해 달라고 말하는 한국어 (2026년 12월 확인)
 - URL (KR): https://mgself414.github.io/keychingu-content-deploy/content/non-spicy-korean-food.html
 - URL (EN): https://mgself414.github.io/keychingu-content-deploy/content/non-spicy-korean-food.en.html
 - Slug: non-spicy-korean-food
 
-# 매운 게 겁나면 — 안 매운 한식 지도: 아이·어르신·매운맛 초보를 위한 메뉴 20과 주문 표현
+# 안 매운 한식 고르는 법 — 메뉴 이름에서 매운 신호를 읽고, 조리법에 고추가 없는 메뉴를 먼저 고르고, 나머지는 재료를 묻고, 덜 맵게 해 달라고 말하는 한국어 (2026년 12월 확인)
 
-> 부제: 한식 = 전부 맵다는 오해를 깨는 실전판 — 국물·밥·고기·반찬별 "처음부터 안 매운" 메뉴 20 · 색깔로 속는 함정 3 · 식당에서 통하는 주문 표현 5 · 어린이 메뉴가 드문 한국에서 아이 먹일 것
+> 부제: 이름에 「얼큰」, 「매운」, 「매콤」, 「불」, 「비빔」, 「김치」, 「땡초」, 「고추」가 있으면 매운지 묻는다. 「불고기」의 「불」은 매운맛이 아니라 불에 굽는다는 뜻이다 · 먼저 볼 메뉴(찾아본 조리법에 고추가 없다. 가게가 안 넣는다는 뜻은 아니다): 삼계탕, 설렁탕, 곰탕, 떡국, 수제비, 들깨칼국수, 콩국수, 미역국, 김밥, 잡채, 짜장면, 전복죽, 잣죽, 호박죽, 불고기, 떡갈비, 보쌈과 수육의 고기, 삼겹살, 계란찜, 파전, 동태전, 시금치나물, 콩나물무침, 김구이 · 재료를 묻고 시킬 메뉴: 만둣국, 떡만둣국, 칼국수, 갈비탕, 북엇국, 된장찌개, 물냉면, 비빔밥, 생선구이, 갈비찜, 감자전, 빈대떡, 멸치볶음, 백김치 · 매운 것을 못 먹으면 고르지 않을 메뉴: 순두부찌개, 제육볶음, 낙지볶음, 고추장 떡볶이, 안동찜닭, 양념치킨, 황태구이, 비빔냉면, 함흥냉면, 회냉면, 비빔국수, 쫄면, 육개장, 매운탕, 닭볶음탕, 닭갈비, 동인동 찜갈비 · 국물이 맑아도 청양고추 때문에 매울 수 있다 · 「순한맛」은 맵지 않다는 뜻이 아니다 · 맵지 않은 메뉴에도 알레르기 재료가 들어갈 수 있다. 알레르기가 있으면 묻고, 답이 분명하지 않으면 먹지 않는다 · 만 1세 미만에게는 꿀을 먹이지 않는다(질병관리청)
 
----
-
-## 🎯 왜 "안 매운 한식 지도"인가
-
-일본 여행 커뮤니티에서 "매운 걸 못 먹는데 한국에서 뭘 먹죠"는 아이 동반 가족 스레드 하나가 3천 회 가까이 읽히고 답이 11개 달릴 만큼 반복되는 질문이다. 서구권 가족·어르신 동반 여행자도 사정은 같다. 그런데 답은 늘 "삼계탕·김밥 정도"에서 끝난다 — 실제로는 한식의 절반은 처음부터 맵지 않다. 이 가이드는 그 절반을 카테고리별로 펼치고, 매운 걸 피하려다 오히려 걸리는 함정과, 식당에서 실제로 통하는 한마디를 정리한다. 매운맛에 도전하고 싶은 날은 반대편 가이드(#201)로. 이 글은 맵기만 본다. 아래 표는 알레르기 표가 아니다. 칼국수에는 밀과 멸치, 떡국에는 쇠고기와 달걀이 들어가는 조리법이 있다. 알레르기가 있으면 식이 요청 가이드(#1300)의 카드로 재료를 먼저 묻는다.
+ISSUE 04 · #1398 · 2026-12-30
 
 ---
 
-## ★ 한눈에 — 처음부터 안 매운 메뉴 20
+## 먼저 볼 것 — 30초 요약
+매운 것을 못 먹어도 고를 수 있는 한식이 있다. 이름을 읽고, 재료를 묻고, 한마디를 한다. 이 순서로 고른다.
 
-| 분류 | 메뉴 | 왜 맵지 않은가 | 주의 |
-|---|---|---|---|
-| 국물 | 삼계탕 | 닭 속에 찹쌀·인삼·대추를 넣고 끓인 맑은 보양탕 | 반 마리 반계탕을 파는 집도 있다 |
-| | 설렁탕·곰탕 | 소의 뼈와 고기를 오래 끓인 국물, 간은 소금·후추로 직접 | 소의 내장이 들어갈 수 있고 설렁탕에는 국수가 들어갈 수 있다. 「돼지곰탕」은 돼지고기다. 곁들이 깍두기·김치는 맵다(#1291 국밥 문법) |
-| | 갈비탕 | 소갈비 맑은 국물 | "매운 갈비탕"은 별도 메뉴명 |
-| | 칼국수·수제비·만둣국·떡국 | 멸치·사골 육수 | 메뉴에 "얼큰"이 붙으면 매운 버전 |
-| | 콩국수·들깨칼국수 | 콩·들깨의 고소한 국물 | 콩국수는 여름 한정인 집이 많다 |
-| 밥·면 | 김밥 | 참기름 밥에 계란·햄·단무지·시금치 | 김치김밥·매운 어묵 김밥은 피할 것 |
-| | 비빔밥 | 나물+계란 — 고추장은 따로 달라고 하면 된다 | 돌솥은 고추장을 미리 얹어 내는 집이 있다 |
-| | 잡채 | 간장·참기름 당면 볶음 | — |
-| | 물냉면 | 차가운 맑은 육수, 겨자·식초는 별첨 | 비빔냉면은 맵다 |
-| | 죽 (전복죽·호박죽·잣죽) | 곡물·해산물 죽 | 아침·어르신 1순위 |
-| 고기 | 불고기·떡갈비 | 간장 베이스 단짠 양념 | — |
-| | 갈비찜 | 간장 조림 | "매운갈비찜"은 이름부터 다르다 |
-| | 보쌈·수육 | 삶은 돼지고기 — 고기 자체는 안 맵다 | 같이 나오는 무말랭이·김치가 맵다 → 고기·쌈·새우젓만 |
-| | 삼겹살·소고기 구이 | 소금·기름장에 찍는 구이 | 고추장 쌈장 대신 소금·기름장 |
-| 반찬·기타 | 계란찜·계란말이 | — | 가끔 청양고추를 넣는 집이 있다 |
-| | 전 (파전·감자전·해물파전) | 밀가루 반죽 부침 | 김치전은 맵다 |
-| | 하얀 순두부·두부 | 맑은 순두부 — "하얀/맑은 순두부" 옵션이 있는 집 | 기본 순두부찌개는 빨갛고 맵다 |
-| | 된장찌개 | 대개 구수한 정도 | 청양고추로 칼칼하게 내는 집도 있어 "안 맵게" 한마디 |
-| | 김·콩나물·시금치·멸치볶음 | 기본 반찬 중 안 매운 축 | 멸치볶음은 고추 조각이 섞이기도 |
-| | 떡·한과·호떡·붕어빵 | 간식은 거의 전부 단맛 | — |
+1. 이름을 읽는다. 「얼큰」, 「매운」, 「매콤」, 「불」, 「비빔」, 「김치」, 「땡초」, 「고추」가 있으면 매운지 묻는다. 「불고기」의 「불」은 불에 굽는다는 뜻이라 예외다
+2. 조리법에 고추가 없는 메뉴를 먼저 본다. 삼계탕, 설렁탕, 곰탕, 떡국, 수제비, 들깨칼국수, 콩국수, 미역국, 김밥, 잡채, 짜장면, 전복죽, 잣죽, 호박죽, 불고기, 떡갈비, 보쌈과 수육의 고기, 삼겹살, 계란찜, 파전, 동태전, 시금치나물, 콩나물무침, 김구이. 찾아본 조리법의 이야기이고, 그 가게가 고추를 안 넣는다는 뜻은 아니다
+3. 재료를 묻고 시킨다. 만둣국, 떡만둣국, 칼국수, 갈비탕, 북엇국, 된장찌개, 물냉면, 비빔밥, 생선구이, 갈비찜, 감자전, 빈대떡, 멸치볶음, 백김치. 고추를 넣는 조리법이 있거나, 속에 김치가 들 수 있다
+4. 매운 것을 못 먹으면 고르지 않는다. 순두부찌개, 제육볶음, 낙지볶음, 고추장 떡볶이, 안동찜닭, 양념치킨, 황태구이, 비빔냉면, 함흥냉면, 회냉면, 비빔국수, 쫄면, 육개장, 매운탕, 닭볶음탕, 닭갈비, 동인동 찜갈비
+5. 색으로 판단하지 않는다. 맑은 국물도 청양고추 때문에 매울 수 있다
+6. 「안 맵게 해 주세요」라고 말한다. 「순한맛」은 맵지 않다는 뜻이 아니다
+7. 알레르기는 따로 묻는다. 맵지 않은 메뉴에도 밀, 달걀, 새우젓, 잣이 들어갈 수 있다. 답이 분명하지 않으면 먹지 않는다
 
----
+### 이 글의 근거
+- 재료는 농촌진흥청 농사로, 한식진흥원, 백과사전의 글에서 옮겼다. 조리법의 예이고, 모든 식당이 그렇게 만든다는 뜻이 아니다
+- 이 글의 표는 맵기만 보고 나눈 표다. 알레르기 표가 아니고, 돼지고기나 내장을 피하는 사람을 위한 표도 아니다. 「재료 예」는 그 조리법에 적힌 것 가운데 주된 것이고 전체 목록이 아니다
+- 한국어 문장 카드는 편집자가 만들었다. 공식 번역문이 아니다
 
-## ⚠ 색깔로 속는 함정 3
+## 이름에서 읽는 매운 신호
 
-1. 빨갛다고 다 맵진 않다 — 떡갈비·간장 갈비찜처럼 갈색·검붉은 양념은 단짠이고, 고추장 양념도 양념치킨 정도는 아이도 먹는 단맛인 집이 많다. 반대로 겁이 나면 그냥 물어보면 된다: "이거 매워요?"
-2. 하얗다고 다 안 맵진 않다 — 하얀 계란찜·된장찌개에 청양고추가 들어가는 집이 있다. 국물 메뉴는 주문할 때 "안 맵게"를 붙이는 게 안전하다.
-3. "안 맵게"는 조리하는 음식에만 통한다 — 김치·깍두기·무말랭이처럼 이미 만들어진 밑반찬은 바꿀 수 없다. 먹지 않을 반찬은 받을 때 바로 돌려주면 무난하다(편집자 권장, #1339).
-
----
-
-## 🗣 식당에서 통하는 주문 표현 5
-
-| 상황 | 한국어 | 발음 |
+| 이름에 있는 말 | 뜻 | 예 |
 |---|---|---|
-| 처음부터 안 맵게 | 맵지 않게 해주세요 | maep-ji an-ke hae-ju-se-yo |
-| 조금만 덜 맵게 | 덜 맵게 해주세요 | deol maep-ke hae-ju-se-yo |
-| 고추장·양념 빼기 | 고추장(양념) 빼주세요 | go-chu-jang ppae-ju-se-yo |
-| 못 먹는다고 알리기 | 매운 거 못 먹어요 | mae-un geo mot meo-geo-yo |
-| 확인 | 이거 매워요? | i-geo mae-wo-yo? |
+| 얼큰 (eolkeun) | 입안이 얼얼할 정도로 조금 맵다. 찌개나 국 이름에 붙는다(한국민속대백과사전) | 얼큰 짬뽕죽 |
+| 매운, 매콤 (maeun, maekom) | 맵다 | 매운탕 |
+| 불 (bul) | 불처럼 맵다는 뜻으로 쓴다(편집자 풀이). 불고기는 예외다. 불에 구운 고기라는 이름이다 | 불족발 |
+| 비빔 (bibim) | 비벼 먹는다. 양념에 고추장이나 고춧가루를 쓰는 조리법이 있다 | 비빔냉면, 비빔국수, 비빔밥 |
+| 김치 (gimchi) | 김치가 들어간다. 매운지 묻는다 | 김치김밥, 김치만두, 김치볶음밥 |
+| 땡초 (ttaengcho) | 매운 고추를 부르는 말이다(편집자 풀이) | 땡초김밥 |
+| 고추, 고추장, 장칼국수의 「장」 (gochu, gochujang, jang) | 고추나 고추장을 쓴다. 충북 영동의 장칼국수는 고추장으로 끓인다 | 고추짜장, 고추장찜닭, 장칼국수 |
+| 양념 (yangnyeom) | 조리할 때 넣는 소스다. 이 말만으로는 매운지 알 수 없다(편집자 풀이) | 양념치킨의 양념은 고추장 소스다. 「양념」이 간장 양념인 메뉴도 있다 |
 
-- 한 문장이면 된다 — 한국 식당은 "안 맵게" 요청에 익숙하다(특히 국물·볶음). 아이가 있으면 "아이가 먹을 거예요"(a-i-ga meo-geul geo-ye-yo) 한마디가 가장 잘 통한다.
-- 체인점(치킨·떡볶이)은 맵기 이름이 메뉴판에 적힌 곳이 있다 — 「순한맛」이 있으면 고른다. 순한맛이 없는 메뉴도 있으니 주문 전에 묻는다(#65·#66).
+이름에 신호가 없어도 매울 수 있다. 멸치김밥은 매콤한 멸치볶음을 넣은 것이라는 설명이 있다(한국민속대백과사전). 부추전에는 풋고추를, 동래파전 반죽에는 고춧가루를 넣는 조리법이 있다(농사로). 짜장면, 우동, 국수, 맑은국에 고춧가루를 뿌려 먹기도 한다(한국민속대백과사전).
+
+### 영어 이름만 보면 놓치는 메뉴
+문화체육관광부가 2013년에 낸 음식 이름 표기 시안이다. 지금 쓰는 표준인지는 확인하지 못했고, 가게의 메뉴판은 다를 수 있다. 아래 다섯은 영어 이름에 Spicy가 없다. 중국어 이름은 넷에 「辣」가 있고, 순두부찌개에는 없다.
+
+| 한국어 | 읽는 법 | 영어 | 중국어 |
+|---|---|---|---|
+| 낙지볶음 | nakji-bokkeum | Stir-fried Octopus | 辣炒章鱼 |
+| 순두부찌개 | sundubu-jjigae | Soft Tofu Stew | 嫩豆腐锅 |
+| 제육볶음 | jeyuk-bokkeum | Stir-Fried Pork | 辣炒猪肉 |
+| 떡볶이 | tteokbokki | Stir-fried Rice Cake | 辣炒年糕 |
+| 회냉면 | hoe-naengmyeon | Cold Buckwheat Noodles with Raw Fish | 辣拌斑鳐冷面 |
+
+육개장(Spicy Beef Soup), 비빔냉면(Spicy Buckwheat Noodles), 매운탕(Spicy Fish Stew), 닭볶음탕(Braised Spicy Chicken), 닭갈비(Spicy Stir-fried Chicken)는 영어 이름에 Spicy가 있다. 닭갈비의 중국어 이름 「铁板鸡」에는 「辣」가 없다.
+
+### 맑아도 매울 수 있다
+- 맑은 색이어도 청양고추를 넣어 붉은 음식보다 더 매운 음식이 있다(한국민속대백과사전). 청양고추(cheongyang-gochu)는 매운 고추의 대명사다(농사로)
+- 안동찜닭은 간장으로 조리지만 마른고추가 들어간다
+- 동치미(dongchimi)는 국물이 하얀 물김치인데 고추를 넣어 담그는 조리법이 있다
+- 갈비탕에도 다진 고추로 양념한 우거지(배춧잎)를 넣는 전남식이 있다
+
+그래서 색을 보지 않고 「고추 들어가요?」라고 묻는다(편집자 권장).
+
+## 안 매운 메뉴 고르기 — 표 셋
+「조리법에 고추가 없다」는 「그 가게가 고추를 안 넣는다」는 뜻이 아니다. 첫 번째 표의 메뉴도 시키기 전에 「이거 매워요?」라고 묻는다(편집자 권장).
+
+### 1. 조리법에 고추가 적혀 있지 않은 메뉴 — 먼저 본다
+
+| 메뉴 | 재료 예 | 매워지는 이름, 함께 볼 것 |
+|---|---|---|
+| 삼계탕 (samgyetang) | 닭, 찹쌀, 인삼, 대추 | 곁들인 김치 |
+| 설렁탕 (seolleongtang) | 소고기, 소뼈, 소 내장. 국수가 들어갈 수 있다 | 고춧가루는 먹는 사람이 넣기도 한다 |
+| 곰탕 (gomtang) | 소고기, 소 내장. 달걀지단이 올라갈 수 있다. 「돼지곰탕」이라는 메뉴도 있다 | 나주곰탕은 고춧가루를 얹는 조리법이 있으니 묻는다 |
+| 떡국 (tteokguk) | 소고기, 떡, 달걀, 국간장 | 만두가 든 떡만둣국은 아래 표를 본다 |
+| 수제비 (sujebi) | 밀, 멸치, 달걀. 조개 국물도 쓴다 | 「얼큰」이 붙은 것 |
+| 들깨칼국수 (deulkkae-kalguksu) | 들깨, 칼국수 면 | 「얼큰」이 붙은 것 |
+| 콩국수 (kongguksu) | 콩, 국수, 깨 | 곁들인 열무김치 |
+| 미역국 (miyeokguk) | 소고기, 참기름, 국간장. 홍합이나 바지락을 넣기도 한다 | 곁들인 김치 |
+| 김밥 (gimbap) | 김, 밥, 달걀, 햄, 소고기, 참치 | 김치김밥, 땡초김밥, 멸치김밥. 충무김밥은 꼴뚜기 무침과 무김치를 따로 담아 준 데서 나온 김밥이니, 곁들임이 매운지 묻는다(편집자 권장) |
+| 잡채 (japchae) | 당면, 소고기, 간장, 참기름, 달걀, 잣 | 이름에 「고추」가 있는 것 |
+| 짜장면 (jjajangmyeon) | 면, 돼지고기, 양파 | 고추짜장 |
+| 전복죽, 잣죽, 호박죽 (jeonbokjuk, jatjuk, hobakjuk) | 전복과 참기름 / 잣 / 호박, 찹쌀, 팥. 호박죽에 땅콩이나 콩을 넣기도 한다 | 죽에도 「얼큰」이나 「김치」가 붙은 것이 있다 |
+| 불고기 (bulgogi) | 양념한 고기. 주로 소고기 | 쌈에 넣는 양념에 고추장이 있다. 「돼지불고기」와 「고추장불고기」는 매운지 묻는다(편집자 권장) |
+| 떡갈비 (tteokgalbi) | 다진 갈빗살, 국간장, 참기름. 돼지고기를 섞는 곳도 있다 | 이름에 「매운」이 붙은 것 |
+| 보쌈과 수육의 고기 (bossam, suyuk) | 삶은 돼지고기, 새우젓. 수육은 소고기일 수도 있다 | 함께 나오는 김치와 김칫소 |
+| 삼겹살 (samgyeopsal) | 돼지고기, 소금, 참기름 | 쌈장에 고추장이 있다 |
+| 계란찜 (gyeranjjim) | 달걀, 새우젓, 파 | 청양고추를 넣는지 묻는다 |
+| 파전 (pajeon) | 밀, 조갯살, 달걀, 쪽파 | 찍는 양념장의 고춧가루, 동래파전, 김치전 |
+| 동태전 (dongtaejeon) | 생선, 밀, 달걀 | 찍는 양념장 |
+| 시금치나물, 콩나물무침, 김구이 (sigeumchi-namul, kongnamul-muchim, gimgui) | 시금치 / 콩나물, 참기름, 깨 / 김, 들기름이나 참기름 | 붉게 무친 것은 묻는다(편집자 권장) |
+
+### 2. 재료를 묻고 시킬 메뉴
+
+| 메뉴 | 고추가 들어가는 경우 | 재료 예 | 이렇게 묻는다 |
+|---|---|---|---|
+| 만둣국 (mandutguk) | 만두 속에 배추김치, 위에 실고추 | 밀, 소고기, 두부, 달걀. 만두에 돼지고기가 들어가는지도 묻는다 | 만두에 김치가 들어가요? |
+| 떡만둣국 (tteok-mandutguk) | 만두 속에 김치가 들 수 있다(편집자 판단) | 돼지고기, 두부, 멸치, 떡 | 만두에 김치가 들어가요? |
+| 칼국수 (kalguksu) | 장칼국수, 매운 칼국수 | 밀, 멸치, 달걀. 소고기나 바지락 국물도 쓴다 | 이거 매워요? |
+| 갈비탕 (galbitang) | 전남식의 다진 고추, 매콤한 우거지갈비탕 | 소고기, 간장, 달걀 | 고추 들어가요? |
+| 북엇국 (bugeotguk) | 고춧가루를 넣어 끓이기도 한다 | 말린 생선, 두부, 달걀, 참기름, 국간장 | 고추 들어가요? |
+| 된장찌개 (doenjang-jjigae) | 고추장, 풋고추, 고춧가루 | 된장(콩), 멸치, 소고기, 두부 | 안 맵게 해 주세요. |
+| 물냉면 (mul-naengmyeon) | 실고추. 겨자도 톡 쏜다 | 메밀, 소고기, 달걀. 돼지고기나 잣이 들기도 한다 | 고추 들어가요? |
+| 비빔밥 (bibimbap) | 고추장을 곁들인다. 전주비빔밥은 얹어서 내는 조리법이 있다 | 소고기, 달걀, 콩나물, 잣. 전주비빔밥에는 육회(날소고기)와 날달걀이 들 수 있다 | 고추장은 따로 주세요. |
+| 생선구이 (saengseon-gui) | 고추장 양념 | 생선. 간장 양념도 있다 | 소금구이예요, 양념구이예요? |
+| 갈비찜 (galbijjim) | 이름에 「매운」이 붙은 것, 대구의 동인동 찜갈비 | 소나 돼지 갈비, 간장, 참기름, 은행, 달걀 | 이거 매워요? |
+| 감자전 (gamjajeon) | 붉은 고추를 얹는다 | 감자. 밀가루를 섞는지 묻는다 | 고추 들어가요? |
+| 빈대떡 (bindaetteok) | 김치를 섞고 붉은 고추를 올린다 | 녹두, 돼지고기 | 고추 들어가요? |
+| 멸치볶음 (myeolchi-bokkeum) | 고추를 더해 매콤하게도 만든다 | 멸치, 간장, 깨. 견과류가 들기도 한다 | 이거 매워요? |
+| 백김치 (baek-gimchi) | 실고추(가늘게 썬 고추)를 넣는 조리법이 있다. 같은 글에서 한식진흥원은 전혀 맵지 않다고 적었다 | 배추, 새우젓, 잣. 굴을 넣기도 한다 | 고추 들어가요? |
+
+- 백김치는 맵지 않다고 소개되지만 실고추를 넣는 조리법이 있다. 고추를 조금도 먹지 않으려면 묻는다(편집자 권장)
+- 비빔밥은 고추장을 따로 받으면 고추장의 양을 스스로 조절할 수 있다. 볶은 고추장을 딴 그릇에 담아 매운맛을 조절하게 하는 방식이 있다(한식진흥원). 붉게 무친 나물이 들어 있는지도 묻는다(편집자 권장)
+- 이름만으로 모르는 것이 더 있다: 콩나물국, 두부조림, 잔치국수, 막국수, 돼지갈비, 꼬치어묵, 족발, 하얀 순두부에도 고추나 매운 양념, 김치가 들어가거나 매운 종류가 있을 수 있다. 똑같이 묻는다
+
+### 3. 기본이 맵거나 고추가 들어가는 메뉴 — 매운 것을 못 먹으면 고르지 않는다
+
+| 메뉴 | 왜 매운가 | 재료 예 |
+|---|---|---|
+| 순두부찌개 (sundubu-jjigae) | 고춧가루로 맵게 간한 것이 주류다 | 순두부(콩), 돼지고기, 김치, 조개 |
+| 제육볶음 (jeyuk-bokkeum) | 고추장과 고춧가루 양념 | 돼지고기, 간장 |
+| 낙지볶음 (nakji-bokkeum) | 고추장과 고춧가루 | 낙지, 간장, 깨 |
+| 고추장 떡볶이 (gochujang tteokbokki) | 고추장 | 떡. 양념의 재료는 한국 분식 메뉴판 읽는 법에 있다 |
+| 안동찜닭 (andong-jjimdak) | 마른고추 | 닭, 간장, 밀, 깨 |
+| 양념치킨 (yangnyeom-chikin) | 고추장 소스. 매콤하다고 적혀 있다 | 닭, 간장 |
+| 황태구이 (hwangtae-gui) | 고추장 양념을 바른다 | 말린 생선 |
+| 비빔냉면 (bibim-naengmyeon) | 고춧가루 양념장 | 소고기나 돼지고기, 달걀, 참기름. 면의 재료는 묻는다 |
+| 함흥냉면, 회냉면 (hamheung-naengmyeon, hoe-naengmyeon) | 고추장으로 양념한 회 | 날생선. 면의 재료는 묻는다 |
+| 비빔국수 (bibim-guksu) | 요즘은 고추장으로 맵게 하는 것이 일반이다 | 국수 |
+| 쫄면 (jjolmyeon) | 고추장으로 비빈다 | 밀, 달걀 |
+| 육개장, 매운탕 (yukgaejang, maeuntang) | 영어 이름에 Spicy가 있다 | 소고기(제주 육개장은 주로 돼지고기) / 생선 |
+| 닭볶음탕, 닭갈비 (dakbokkeumtang, dakgalbi) | 영어 이름에 Spicy가 있다 | 닭 |
+| 동인동 찜갈비 (dongin-dong jjimgalbi) | 고춧가루와 마늘 | 갈비. 어떤 고기인지 묻는다 |
+
+- 「냉면」만 적힌 집에서는 물냉면인지 비빔냉면인지 묻는다(편집자 권장)
+- 맵기를 고를 수 있는 곳도 있다. 한식진흥원은 동인동 찜갈비를 매운맛, 중간 맛, 안 매운 맛으로 조절할 수 있다고 소개했다. 다른 메뉴도 그렇다는 뜻은 아니다
+- 국밥은 한국 국밥 고르는 법, 떡볶이와 다른 분식은 한국 분식 메뉴판 읽는 법, 떡볶이 체인의 맵기 이름은 떡볶이 체인에서 처음 주문하기, 치킨은 한국 치킨 체인 10곳 비교에 있다
+
+### 간식도 이름을 본다
+호떡, 붕어빵, 떡, 한과의 찾아본 조리법에는 고추가 없다. 그래도 붕어빵에는 피자나 명란마요를 넣은 것이 있으니 맛 이름을 보고 묻는다. 재료는 저마다 다르다. 호떡에는 밀과 땅콩, 견과류가, 씨앗호떡에는 땅콩이, 인절미에는 콩가루나 깨가 들어갈 수 있다. 호떡, 약과, 유과, 다식, 약식에는 꿀이 들어갈 수 있다.
+
+## 곁들임에 든 고추
+음식이 맵지 않아도 함께 나오는 것이 매울 수 있다.
+
+- 김치와 깍두기: 배추김치와 깍두기(무 김치)는 맵다고 보고 피한다(편집자 권장). 동치미와 나박김치도 고추나 고춧가루를 쓰는 조리법이 있으니 묻는다. 백김치가 있는지 물어본다. 백김치에도 실고추를 넣는 조리법이 있으니 고추를 조금도 먹지 않으려면 「고추 들어가요?」라고도 묻는다(편집자 권장)
+- 쌈장 (ssamjang): 고기를 싸 먹을 때 찍는 장이다. 된장과 고추장을 6:3으로 섞고 고추를 더하는 조리법이 있다. 대신 소금과 참기름을 달라고 한다
+- 전을 찍는 양념장: 간장에 고춧가루를 넣는 조리법이 있다. 「간장만 주세요」라고 말한다(편집자 권장)
+- 반찬: 이미 만들어 둔 것이라 덜 맵게 바꾸기 어려울 수 있다. 먹지 않을 반찬은 받을 때 바로 「이 반찬은 안 먹을게요」라고 말하고 돌려주면 무난하다(편집자 권장)
+
+## 덜 맵게 말하는 법 — 주문 표현
+1. 시키기 전에 묻는다. 「이거 매워요?」
+2. 못 먹는다고 말한다. 「매운 것을 못 먹어요.」
+3. 부탁한다. 「안 맵게 해 주세요.」 조금은 괜찮으면 「덜 맵게 해 주세요.」 가게가 들어준다는 보장은 없다(편집자 의견)
+4. 양념이 이미 된 음식은 바꾸기 어려울 수 있다. 그때는 다른 메뉴를 고른다(편집자 권장)
+5. 「안 매워요」라는 답을 들어도 조금 먼저 맛본다(편집자 권장). 매운 정도는 사람마다 다르게 느낀다. 이 방법은 맵기에만 쓴다. 알레르기가 있으면 맛보지 않는다
+
+### 「순한맛」은 맵지 않다는 뜻이 아니다
+- 식당 음식에 함께 쓰는 맵기 등급은 찾지 못했다. 식당의 「순한맛」이 어느 정도인지는 그 식당에 묻는다
+- 라면: 국가표준(KS H 2508:2021)은 캡사이신류의 양으로 네 단계를 나눈다. 1단계 「순한맛」은 1kg에 80mg 미만이라는 구간이고, 고추 성분이 없다는 뜻이 아니다. 제품에 적힌 단계는 브랜드마다 다르다(정책브리핑, 2026-11-10)
+- 고추장: 순한맛부터 매우매운맛까지의 5단계는 KS 인증을 받은 고추장 제품의 표시다(한식진흥원, 2021년 글)
+- 둘 다 제품의 표시이고 식당 음식의 등급이 아니다
+
+## 직원에게 보여 줄 한국어
+편집자가 만든 문장이다. 소리 내어 읽지 않고 화면을 보여 줘도 된다.
+
+| 상황 | 보여 줄 문장 | 읽는 법 |
+|---|---|---|
+| 매운지 묻는다 | 이거 매워요? | Igeo maewoyo? |
+| 매운 것을 못 먹는다고 알린다 | 매운 것을 못 먹어요. | Maeun geoseul mon meogeoyo. |
+| 맵지 않게 해 달라고 한다 | 안 맵게 해 주세요. | An maepge hae juseyo. |
+| 덜 맵게 해 달라고 한다 | 덜 맵게 해 주세요. | Deol maepge hae juseyo. |
+| 고춧가루와 고추장을 뺄 수 있는지 묻는다 | 고춧가루와 고추장을 빼 줄 수 있어요? | Gochutgaruwa gochujangeul ppae jul su isseoyo? |
+| 맵지 않은 메뉴를 가리켜 달라고 한다 | 안 매운 메뉴를 손으로 가리켜 주세요. | An maeun menyureul soneuro garikyeo juseyo. |
+| 고추가 들어가는지 묻는다 | 고추 들어가요? | Gochu deureogayo? |
+| 고추장을 따로 달라고 한다 | 고추장은 따로 주세요. | Gochujangeun ttaro juseyo. |
+| 만두 속의 김치를 묻는다 | 만두에 김치가 들어가요? | Mandue gimchiga deureogayo? |
+| 생선구이의 양념을 묻는다 | 소금구이예요, 양념구이예요? | Sogeumguiyeyo, yangnyeomguiyeyo? |
+| 냉면의 종류를 묻는다 | 물냉면이에요, 비빔냉면이에요? | Mullaengmyeonieyo, bibimnaengmyeonieyo? |
+| 쌈장 대신 소금과 참기름을 달라고 한다 | 쌈장 말고 소금과 참기름을 주세요. | Ssamjang malgo sogeumgwa chamgireumeul juseyo. |
+| 양념장 대신 간장을 달라고 한다 | 간장만 주세요. | Ganjangman juseyo. |
+| 백김치가 있는지 묻는다 | 백김치 있어요? | Baekgimchi isseoyo? |
+| 반찬을 돌려준다 | 이 반찬은 안 먹을게요. | I banchaneun an meogeulgeyo. |
+| 아이가 먹는다고 말한다 | 아이가 먹을 거예요. | Aiga meogeul geoyeyo. |
+| 꿀이 들어가는지 묻는다 | 꿀이 들어가요? | Kkuri deureogayo? |
+| 땅콩과 견과류를 묻는다 | 땅콩이나 견과류가 들어가요? | Ttangkongina gyeongwaryuga deureogayo? |
+| 데어서 흐르는 찬물이 필요하다고 말한다 | 뜨거운 국물에 데었어요. 흐르는 찬물로 식혀야 해요. 세면대가 어디예요? | Tteugeoun gungmure deeosseoyo. Heureuneun chanmullo sikyeoya haeyo. Semyeondaega eodiyeyo? |
+| 119에 전화해 달라고 한다 | 119에 전화해 주세요. | Irilgue jeonhwahae juseyo. |
+
+한 번에 보여 줄 카드
+
+> 매운 것을 못 먹어요. 고추, 고춧가루, 고추장이 안 들어간 메뉴를 손으로 가리켜 주세요.
+> Maeun geoseul mon meogeoyo. Gochu, gochutgaru, gochujangi an deureogan menyureul soneuro garikyeo juseyo.
+
+직원의 답은 이렇게 듣는다. 「매워요」(maewoyo)는 맵다, 「조금 매워요」(jogeum maewoyo)는 조금 맵다, 「안 매워요」(an maewoyo)는 맵지 않다, 「못 빼요」(mot ppaeyo)는 뺄 수 없다, 「잘 모르겠어요」(jal moreugesseoyo)는 확실히 모른다는 뜻이다. 직원을 부르고 주문하는 말은 말이 안 통할 때 주문하는 법에 있다.
+
+## 아이와 먹을 때
+맵지 않다고 아이가 먹어도 된다는 뜻은 아니다. 네 가지를 따로 본다.
+
+1. 꿀: 만 1세 미만에게는 꿀을 먹이지 않는다. 열을 가해도 균이 줄지 않는다(질병관리청). 약과, 유과, 다식, 약식, 호떡에 꿀이 들어갈 수 있다. 불고기와 떡갈비의 양념, 쌈장에 꿀을 넣는 조리법이 있고, 잣죽은 꿀로 달게 먹기도 한다. 다른 음식에도 들어갈 수 있으니 「꿀이 들어가요?」라고 묻고, 답이 분명하지 않으면 먹이지 않는다(편집자 권장)
+2. 견과류: 땅콩 같은 견과류는 기관지에 들어가기 쉬워 3세까지 먹이지 않는다(정책브리핑에 실린 옛 식품의약품안전청 안내). 잣죽, 잡채, 호박죽, 갈비찜, 멸치볶음, 비빔밥, 물냉면, 호떡, 씨앗호떡, 약과, 약식, 백김치에 땅콩이나 잣, 은행 같은 것이 들어갈 수 있다. 식혜(sikhye, 쌀 음료)에도 잣을 띄우기도 한다. 알레르기가 있으면 나이와 상관없이 먹이지 않는다(편집자 권장)
+3. 목에 걸리는 음식: 질기고 큰 음식은 기도가 막힐 위험을 키운다(소방청 자료). 떡국의 떡도 마찬가지로 보고 잘게 자르고, 급하게 먹이지 않는다(편집자 권장). 포도와 방울토마토는 먹기 쉬운 크기로 자른다(정책브리핑, 2015년 글). 떡을 몇 살부터 먹여도 된다는 공식 문구는 찾지 못했다. 음식이 걸려 숨을 쉬지 못하면 119 신고를 다른 사람에게 부탁하고 바로 응급처치를 한다(정책브리핑, 2015년 글)
+4. 뜨거운 국물: 아래 절을 본다
+
+서울키즈 오케이존은 아이 의자와 식사 도움용품을 갖춘 음식점과 카페다(서울시). 아이가 먹을 수 있는 메뉴가 참여 조건에 있다고 소개됐다(서울시 시민기자 글, 2023년 2월). 네이버지도나 카카오맵에서 「서울키즈오케이존」을 검색한다(서울시, 2025-11-04). 2024년 7월 글에는 600곳을 넘었다고 적혀 있고, 지금 수는 확인하지 못했다. 그 메뉴가 맵지 않다는 뜻은 아니니 똑같이 묻는다.
+
+## 뜨거운 음식 — 데지 않게, 데었을 때
+- 탕, 찌개, 죽, 계란찜은 뜨겁게 나올 수 있다. 덜어서 식힌 뒤 먹는다(편집자 권장)
+- 아이를 안고 뜨거운 음식을 먹지 않는다(질병관리청). 아이는 라면 국물 같은 뜨거운 액체에 데는 일이 많다
+
+응급이면 119에 전화한다. 데었으면 이렇게 한다(질병관리청).
+
+1. 덴 곳을 흐르는 찬물로 20분 이상 식힌다
+2. 시계, 반지 같은 장신구는 피부가 부어오르기 전에 빨리 뺀다
+3. 물집을 터뜨리지 않는다
+4. 2도 이상의 화상이면 가까운 병의원에 간다. 물집이 생겼거나 정도를 모르겠으면 병의원에서 확인한다(편집자 권장)
+
+## 알레르기가 있으면
+맵지 않은 메뉴가 알레르기에도 괜찮은 메뉴는 아니다. 표의 메뉴에는 밀, 달걀, 콩, 메밀, 잣, 땅콩, 새우젓, 조개, 생선, 소고기, 돼지고기, 닭고기, 참깨, 들깨가 들어갈 수 있고, 여기에 쓰지 않은 재료가 더 들어갈 수도 있다. 김치에도 새우젓이나 멸치액젓을 넣는 조리법이 있다.
+
+- 주문하기 전에 재료를 묻고, 답이 분명하지 않으면 먹지 않는다(편집자 권장). 맛보지 않는다. 「조금 먼저 맛본다」는 맵기에만 쓰는 방법이다
+- 급한 반응이면 119에 전화한다. 재료를 넣어 보여 줄 카드와 반응이 왔을 때 할 일은 식이 요청 가이드에 있다
+
+## 값 — 부산과 인천의 조사값
+
+| 메뉴 | 부산(2026-12-08 조사) | 부산 평균 | 인천(2026-12-07~12-11 조사, 군·구 11곳) |
+|---|---|---|---|
+| 삼계탕 | 14,000~19,000원 | 16,826원 | 15,000~19,000원 |
+| 곰탕 | 9,000~15,000원 | 11,810원 | 싣지 않음 |
+| 김밥 | 3,000~4,500원 | 3,676원 | 1줄 3,000~5,000원 |
+| 삼겹살 | 200g 10,000~20,000원 | 16,379원 | 싣지 않음 |
+| 짜장면 | 싣지 않음 | 싣지 않음 | 4,500~8,000원 |
+| 갈비탕 | 9,000~20,000원 | 14,325원 | 8,000~18,000원 |
+| 칼국수 | 5,000~9,000원 | 7,022원 | 6,000~11,000원 |
+| 비빔밥 | 6,000~10,000원 | 7,870원 | 싣지 않음 |
+| 물냉면 | 8,000~15,000원 | 11,100원 | 냉면 7,000~13,000원(물냉면과 비빔냉면을 나누지 않은 값) |
+
+각 시가 조사한 그 도시 가게의 값이다. 다른 도시의 값으로 쓰지 않는다. 「싣지 않음」은 이 글에 값을 옮기지 않았다는 뜻이다. 시키기 전에 메뉴판의 값을 본다.
+
+## FAQ 5
+1. 매운 것을 전혀 못 먹는다. 무엇부터 보나? — 찾아본 조리법에 고추가 없는 메뉴부터 본다. 삼계탕, 설렁탕, 곰탕, 떡국, 수제비, 들깨칼국수, 콩국수, 미역국, 김밥, 잡채, 짜장면, 전복죽, 잣죽, 호박죽, 불고기, 떡갈비, 보쌈과 수육의 고기, 삼겹살, 계란찜, 파전, 동태전, 시금치나물, 콩나물무침, 김구이. 그래도 시키기 전에 「이거 매워요?」라고 묻는다
+2. 된장찌개나 만둣국은 맵지 않은가? — 이름만으로는 알 수 없다. 만둣국, 떡만둣국, 칼국수, 갈비탕, 북엇국, 된장찌개, 물냉면, 비빔밥, 생선구이, 갈비찜, 감자전, 빈대떡, 멸치볶음, 백김치는 재료를 묻고 시킨다
+3. 어떤 메뉴를 피하나? — 순두부찌개, 제육볶음, 낙지볶음, 고추장 떡볶이, 안동찜닭, 양념치킨, 황태구이, 비빔냉면, 함흥냉면, 회냉면, 비빔국수, 쫄면, 육개장, 매운탕, 닭볶음탕, 닭갈비, 동인동 찜갈비다. 이름에 「얼큰」, 「매운」, 「매콤」, 「불」, 「비빔」, 「김치」, 「땡초」, 「고추」가 있는 다른 메뉴도 매운지 묻는다. 불고기는 예외다
+4. 「순한맛」을 고르면 되나? — 맵지 않다는 뜻이 아니다. 그 가게의 순한맛이 어느 정도인지 묻고, 조금도 못 먹으면 다른 메뉴를 고른다(편집자 권장)
+5. 맵지 않은 메뉴면 알레르기가 있어도 되나? — 아니다. 맵기와 알레르기는 따로 묻는다. 답이 분명하지 않으면 먹지 않는다
+
+## 확인하지 못한 것
+- 비율: 한식 가운데 맵지 않은 메뉴가 얼마나 되는지
+- 등급: 식당 음식에 함께 쓰는 맵기 등급
+- 조리법: 계란찜에 청양고추를 넣는 집이 있는지, 돌솥비빔밥이 고추장을 미리 얹는지, 하얀 순두부를 고를 수 있는 식당이 얼마나 있는지
+- 편의점 음식: 삼각김밥과 컵 음식의 맵기와 재료. 포장의 표시를 본다
+- 이름: 「땡초」의 뜻을 푼 공식 원문, 2013년 표기 시안이 지금의 표준인지
+- 아이: 떡을 먹여도 되는 나이, 서울키즈 오케이존의 지금 수
+- 값: 서울의 값. 설렁탕, 떡국, 불고기, 떡갈비, 갈비찜, 보쌈, 죽, 잡채의 조사값
 
 ---
 
-## 👶 어린이 메뉴가 드문 나라에서 아이 먹이기
-
-한국 식당엔 "키즈 메뉴"가 거의 없다. 대신 아래가 사실상의 어린이 메뉴다: 김밥·주먹밥·계란찜·우동·돈까스(경양식)·소고기뭇국·떡국·불고기. 고깃집은 아이 동반이 아주 흔한 곳이라 된장찌개(안 맵게)+공깃밥+계란찜 조합으로 한 끼가 된다. 편의점의 참치마요·햄 삼각김밥, 우동 컵도 맵지 않은 선택이다.
-
----
-
-## ⚙ FAQ 3
-
-1. 한식은 정말 대부분 매운가? — 아니다. 매운 건 고추장·고춧가루 양념 계열(찌개·볶음·무침 일부)이고, 탕·국·구이·전·죽·나물의 대부분은 처음부터 맵지 않다. 위 표가 그 절반이다.
-2. "안 맵게"가 안 통하는 곳은? — 이미 양념해 둔 것(양념갈비·제육 등 사전 재움)과 밑반찬. 이런 메뉴는 "덜 맵게"보다 다른 메뉴로 바꾸는 게 빠르다.
-3. 매운 걸 조금씩 시도하고 싶다면? — 순서는 간장 베이스(불고기) → 약한 고추장(양념치킨 단맛) → 떡볶이 순한맛 → 찌개. 그다음은 #201 매운 챌린지로.
-
----
-
-## 🌐 External SOURCES
-
-- 트립닷컴 JP 2026 辛くない韓国料理 특집: https://jp.trip.com/blog/korea-seoul-gurume2/
-- travel.co.jp 辛くない韓国料理10選(子ども向け): https://www.travel.co.jp/guide/matome/7615/
-- 서울나비 辛くない韓国グルメ 특집: https://www.seoulnavi.com/special/5044483
+## 🌐 외부 SOURCES
+- 농촌진흥청 농사로 농업용어사전 — 조리법에 고추가 적혀 있지 않은 메뉴: https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EC%82%BC%EA%B3%84%ED%83%95&sWordNm=%EC%82%BC%EA%B3%84%ED%83%95 · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EC%84%A4%EB%A0%81%ED%83%95&sWordNm=%EC%84%A4%EB%A0%81%ED%83%95 · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EB%96%A1%EA%B5%AD&sWordNm=%EB%96%A1%EA%B5%AD · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EC%88%98%EC%A0%9C%EB%B9%84&sWordNm=%EC%88%98%EC%A0%9C%EB%B9%84 · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EB%93%A4%EA%B9%A8%EC%B9%BC%EA%B5%AD%EC%88%98&sWordNm=%EB%93%A4%EA%B9%A8%EC%B9%BC%EA%B5%AD%EC%88%98 · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EC%BD%A9%EA%B5%AD%EC%88%98&sWordNm=%EC%BD%A9%EA%B5%AD%EC%88%98 · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EB%AF%B8%EC%97%AD%EA%B5%AD&sWordNm=%EB%AF%B8%EC%97%AD%EA%B5%AD · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EC%9E%A1%EC%B1%84&sWordNm=%EC%9E%A1%EC%B1%84 · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EC%A0%84%EB%B3%B5%EC%A3%BD&sWordNm=%EC%A0%84%EB%B3%B5%EC%A3%BD · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EC%9E%A3%EC%A3%BD&sWordNm=%EC%9E%A3%EC%A3%BD · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%ED%98%B8%EB%B0%95%EC%A3%BD&sWordNm=%ED%98%B8%EB%B0%95%EC%A3%BD · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EB%B6%88%EA%B3%A0%EA%B8%B0&sWordNm=%EB%B6%88%EA%B3%A0%EA%B8%B0 · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EB%96%A1%EA%B0%88%EB%B9%84&sWordNm=%EB%96%A1%EA%B0%88%EB%B9%84 · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EC%82%BC%EA%B2%B9%EC%82%B4&sWordNm=%EC%82%BC%EA%B2%B9%EC%82%B4 · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EB%8B%AC%EA%B1%80%EC%B0%9C&sWordNm=%EB%8B%AC%EA%B1%80%EC%B0%9C · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%ED%8C%8C%EC%A0%84&sWordNm=%ED%8C%8C%EC%A0%84 · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EB%8F%99%ED%83%9C%EC%A0%84&sWordNm=%EB%8F%99%ED%83%9C%EC%A0%84 · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EC%8B%9C%EA%B8%88%EC%B9%98%EB%82%98%EB%AC%BC&sWordNm=%EC%8B%9C%EA%B8%88%EC%B9%98%EB%82%98%EB%AC%BC · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EC%BD%A9%EB%82%98%EB%AC%BC%EB%AC%B4%EC%B9%A8&sWordNm=%EC%BD%A9%EB%82%98%EB%AC%BC%EB%AC%B4%EC%B9%A8 · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EA%B9%80%EA%B5%AC%EC%9D%B4&sWordNm=%EA%B9%80%EA%B5%AC%EC%9D%B4
+- 농사로 — 물어볼 메뉴: https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EB%B0%B1%EA%B9%80%EC%B9%98&sWordNm=%EB%B0%B1%EA%B9%80%EC%B9%98 · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EB%A7%8C%EB%91%A3%EA%B5%AD&sWordNm=%EB%A7%8C%EB%91%A3%EA%B5%AD · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EB%96%A1%EB%A7%8C%EB%91%A3%EA%B5%AD&sWordNm=%EB%96%A1%EB%A7%8C%EB%91%A3%EA%B5%AD · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EC%B9%BC%EA%B5%AD%EC%88%98&sWordNm=%EC%B9%BC%EA%B5%AD%EC%88%98 · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EA%B0%88%EB%B9%84%ED%83%95&sWordNm=%EA%B0%88%EB%B9%84%ED%83%95 · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EB%B6%81%EC%97%87%EA%B5%AD&sWordNm=%EB%B6%81%EC%97%87%EA%B5%AD · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EB%90%9C%EC%9E%A5%EC%B0%8C%EA%B0%9C&sWordNm=%EB%90%9C%EC%9E%A5%EC%B0%8C%EA%B0%9C · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EB%AC%BC%EB%83%89%EB%A9%B4&sWordNm=%EB%AC%BC%EB%83%89%EB%A9%B4 · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EB%B9%84%EB%B9%94%EB%B0%A5&sWordNm=%EB%B9%84%EB%B9%94%EB%B0%A5 · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EC%A0%84%EC%A3%BC%EB%B9%84%EB%B9%94%EB%B0%A5&sWordNm=%EC%A0%84%EC%A3%BC%EB%B9%84%EB%B9%94%EB%B0%A5 · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EA%B0%88%EB%B9%84%EC%B0%9C&sWordNm=%EA%B0%88%EB%B9%84%EC%B0%9C · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EA%B0%90%EC%9E%90%EC%A0%84&sWordNm=%EA%B0%90%EC%9E%90%EC%A0%84 · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EB%B9%88%EB%8C%80%EB%96%A1&sWordNm=%EB%B9%88%EB%8C%80%EB%96%A1 · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EB%A9%B8%EC%B9%98%EB%B3%B6%EC%9D%8C&sWordNm=%EB%A9%B8%EC%B9%98%EB%B3%B6%EC%9D%8C · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EB%82%98%EC%A3%BC%EA%B3%B0%ED%83%95&sWordNm=%EB%82%98%EC%A3%BC%EA%B3%B0%ED%83%95 · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EC%BD%A9%EB%82%98%EB%AC%BC&sWordNm=%EC%BD%A9%EB%82%98%EB%AC%BC · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EB%91%90%EB%B6%80%EC%A1%B0%EB%A6%BC&sWordNm=%EB%91%90%EB%B6%80%EC%A1%B0%EB%A6%BC · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EB%A7%89%EA%B5%AD%EC%88%98&sWordNm=%EB%A7%89%EA%B5%AD%EC%88%98 · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EB%8F%BC%EC%A7%80%EA%B0%88%EB%B9%84&sWordNm=%EB%8F%BC%EC%A7%80%EA%B0%88%EB%B9%84 · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EB%B6%80%EC%B6%94%EC%A0%84&sWordNm=%EB%B6%80%EC%B6%94%EC%A0%84 · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EB%8F%99%EB%9E%98%ED%8C%8C%EC%A0%84&sWordNm=%EB%8F%99%EB%9E%98%ED%8C%8C%EC%A0%84
+- 농사로 — 매운 메뉴, 곁들임, 간식, 청양고추: https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EC%88%9C%EB%91%90%EB%B6%80%EC%B0%8C%EA%B0%9C&sWordNm=%EC%88%9C%EB%91%90%EB%B6%80%EC%B0%8C%EA%B0%9C · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EB%82%99%EC%A7%80%EB%B3%B6%EC%9D%8C&sWordNm=%EB%82%99%EC%A7%80%EB%B3%B6%EC%9D%8C · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EC%95%88%EB%8F%99%EC%B0%9C%EB%8B%AD&sWordNm=%EC%95%88%EB%8F%99%EC%B0%9C%EB%8B%AD · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EB%B9%84%EB%B9%94%EB%83%89%EB%A9%B4&sWordNm=%EB%B9%84%EB%B9%94%EB%83%89%EB%A9%B4 · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EC%8C%88%EC%9E%A5&sWordNm=%EC%8C%88%EC%9E%A5 · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EB%8F%99%EC%B9%98%EB%AF%B8&sWordNm=%EB%8F%99%EC%B9%98%EB%AF%B8 · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EB%82%98%EB%B0%95%EA%B9%80%EC%B9%98&sWordNm=%EB%82%98%EB%B0%95%EA%B9%80%EC%B9%98 · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EA%B9%8D%EB%91%90%EA%B8%B0&sWordNm=%EA%B9%8D%EB%91%90%EA%B8%B0 · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EC%9D%B8%EC%A0%88%EB%AF%B8&sWordNm=%EC%9D%B8%EC%A0%88%EB%AF%B8 · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EC%95%BD%EA%B3%BC&sWordNm=%EC%95%BD%EA%B3%BC · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EC%9C%A0%EA%B3%BC&sWordNm=%EC%9C%A0%EA%B3%BC · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EC%95%BD%EC%8B%9D&sWordNm=%EC%95%BD%EC%8B%9D · https://www.nongsaro.go.kr/portal/ps/psq/psqb/farmTermSimpleDicLst.ps?menuId=PS00064&searchTagWord=%EC%8B%9D%ED%98%9C&sWordNm=%EC%8B%9D%ED%98%9C · https://www.nongsaro.go.kr/portal/ps/psr/psrb/monthFdDtl.ps?cntntsNo=97434 · https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?menuId=PS03796&sSeCode=374004&cntntsNo=101969&totalSearchYn=Y
+- 한식진흥원 — 설렁탕, 갈비탕, 북엇국, 다식, 파전 양념장, 감자전, 보쌈, 동인동 찜갈비, 백김치, 냉면, 칼국수, 잔치국수, 순두부, 된장찌개, 비빔밥, 생선구이, 황태구이, 충무김밥, 제육볶음, 떡갈비, 불고기, 잣죽: https://www.hansik.or.kr/story/storyView.do?searchId=52 · https://www.hansik.or.kr/story/storyView.do?searchId=54 · https://www.hansik.or.kr/story/storyView.do?searchId=57 · https://www.hansik.or.kr/story/storyView.do?searchId=60 · https://www.hansik.or.kr/story/storyView.do?searchId=69 · https://www.hansik.or.kr/story/storyView.do?searchId=72 · https://www.hansik.or.kr/story/storyView.do?searchId=73 · https://www.hansik.or.kr/story/storyView.do?searchId=75 · https://www.hansik.or.kr/story/storyView.do?searchId=98 · https://www.hansik.or.kr/story/storyView.do?searchId=103 · https://www.hansik.or.kr/story/storyView.do?searchId=104 · https://www.hansik.or.kr/story/storyView.do?searchId=105 · https://www.hansik.or.kr/story/storyView.do?searchId=116 · https://www.hansik.or.kr/story/storyView.do?searchId=118 · https://www.hansik.or.kr/story/storyView.do?searchId=8 · https://www.hansik.or.kr/story/storyView.do?searchId=34 · https://www.hansik.or.kr/story/storyView.do?searchId=40 · https://www.hansik.or.kr/story/storyView.do?searchId=1 · https://www.hansik.or.kr/story/storyView.do?searchId=14 · https://www.hansik.or.kr/story/storyView.do?searchId=32 · https://www.hansik.or.kr/story/storyView.do?searchId=37 · https://www.hansik.or.kr/story/storyView.do?searchId=91 · 고추장 5단계: https://hansik.or.kr/magazines/list/magazineDetail/29/2961?menuSn=
+- 한국민속대백과사전 — 매운맛, 얼큰하다, 칼국수, 죽, 김밥, 짜장면, 고춧가루: https://folkency.nfm.go.kr/topic/detail/11952 · https://folkency.nfm.go.kr/topic/detail/12078 · https://folkency.nfm.go.kr/topic/detail/12196 · https://folkency.nfm.go.kr/topic/detail/12158 · https://folkency.nfm.go.kr/topic/detail/11867 · https://folkency.nfm.go.kr/topic/detail/12165 · https://folkency.nfm.go.kr/topic/detail/11838 · 국밥, 곰탕, 순두부찌개, 비빔국수, 쫄면, 꼬치, 멸치볶음: https://folkency.nfm.go.kr/topic/detail/11852 · https://folkency.nfm.go.kr/topic/detail/11840 · https://folkency.nfm.go.kr/topic/detail/12046 · https://folkency.nfm.go.kr/topic/detail/12004 · https://folkency.nfm.go.kr/topic/detail/12168 · https://folkency.nfm.go.kr/topic/detail/11878 · https://folkency.nfm.go.kr/topic/detail/11943 · 찜닭, 양념 통닭, 족발, 보쌈, 잔치국수, 붕어빵: https://folkency.nfm.go.kr/topic/detail/12172 · https://folkency.nfm.go.kr/topic/detail/11904 · https://folkency.nfm.go.kr/topic/detail/12151 · https://folkency.nfm.go.kr/topic/detail/11983 · https://folkency.nfm.go.kr/topic/detail/12130 · https://folkency.nfm.go.kr/topic/detail/12001
+- 한국민족문화대백과사전 — 설렁탕, 육개장, 김밥, 냉면, 비빔밥, 치킨, 호떡, 씨앗호떡: https://encykorea.aks.ac.kr/Article/E0029016 · https://encykorea.aks.ac.kr/Article/E0042061 · https://encykorea.aks.ac.kr/Article/E0009172 · https://encykorea.aks.ac.kr/Article/E0012595 · https://encykorea.aks.ac.kr/Article/E0025157 · https://encykorea.aks.ac.kr/Article/E0079963 · https://encykorea.aks.ac.kr/Article/E0080068 · https://encykorea.aks.ac.kr/Article/E0079938
+- 문화체육관광부 — 음식메뉴 외국어 표기 시안(2013): https://www.mcst.go.kr/site/snotice/press/pressView.jsp?pSeq=13030 · 정책브리핑 — 라면의 매운맛 단계(2026-11-10): https://www.korea.kr/briefing/pressReleaseView.do?newsId=156788558
+- 질병관리청 — 영유아와 꿀, 아이의 화상 예방, 화상: https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntntssn=5212 · https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntntssn=5481 · https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntntssn=6584 · 정책브리핑 — 견과류와 질식, 설 떡 안내: https://www.korea.kr/news/policyNewsView.do?newsId=148653111 · https://www.korea.kr/news/healthView.do?newsId=148790642 · https://www.korea.kr/news/policyNewsView.do?newsId=148959253
+- 서울특별시 — 서울키즈 오케이존: https://umppa.seoul.go.kr/hmpg/kiok/list/kiokListPage.do · https://umppa.seoul.go.kr/hmpg/chpo/popt/bordContDetail.do?mode=W&bbsno=7&pstno=42BF7B23679F5ABFE063A6022162019B · https://mediahub.seoul.go.kr/archives/2006966 · https://mediahub.seoul.go.kr/archives/2011832
+- 부산광역시, 인천광역시 — 개인서비스 요금 조사(2026년 12월): https://www.busan.go.kr/depart/abpersonal01?isMart=&kind=418&schDate=2026-12-08 · https://www.incheon.go.kr/eco/ECO020501/3098625
+- 열람일: 2026-12-30 (따로 적은 것은 그 날짜)
 
 ---
 
-## 🔗 Related
+## 🏷 태그
+#안매운한식 #매운것못먹어요 #안맵게해주세요 #삼계탕 #설렁탕 #떡국 #김밥 #불고기 #백김치 #아이와한국여행 #NonSpicyKoreanFood #KoreaFirstTimer #키친구
 
-- #201 한식 매운 음식 챌린지(반대편) · #1291 국밥 문법 · #62 한국 닭 요리 · #232 서울 가족 자녀 가이드 · #502 한국 밥상 문화 · #1339 주문 소통 에티켓 · #348 Solo Diner Map · #65 치킨 체인 · #66 떡볶이 체인
-
----
-
-## 🏷 Tags
-
-#안매운한식 #한식초보 #아이와한국여행 #어르신한국여행 #삼계탕 #설렁탕 #김밥 #키친구
+## 🔗 관련 콘텐츠
+- 식이 요청 가이드
+- 말이 안 통할 때 주문하는 법
+- 한국 국밥 고르는 법
+- 한국 분식 메뉴판 읽는 법
+- 떡볶이 체인에서 처음 주문하기
+- 한국 치킨 체인 10곳 비교
 
 ---
 
@@ -14881,7 +15065,7 @@ ISSUE 06 · #1389 · 2026-09-18 · 현지인 맛집 ⑧
 - 정림식당 (Jeongnim Sikdang) · 용산구 백범로87길 48-9 · 음식점 · 한식 · 남영역(1호선) 도보권, 숙대입구역과도 같은 상권
 - 민속숯불갈비 (Minsok Sutbul Galbi) · 은평구 연서로 303-12 · 한식 · 육류·고기요리 · 불광·연신내 일대 — 두 역 중 어느 쪽이 가까운지 확인 안 됨
 - 할머니떡볶이 (Halmeoni Tteokbokki) · 은평구 통일로87길 8-1 · 분식 · 떡볶이 · 갈현동, 연신내역(3·6호선) 권역
-  이름이 흔하다 — 신당동의 유명한 즉석떡볶이 원조집(#810)과는 다른 집이다.
+  이름이 흔하다 — 신당동의 유명한 즉석떡볶이 원조집(#1311)과는 다른 집이다.
 
 외국인 팁 — 국밥·설렁탕·칼국수는 1인 주문이 되고, 갈비·고기구이는 2인분부터가 기본이다. 설렁탕집 테이블의 소금·후추·파는 손님이 직접 넣으라고 놓인 것이다.
 
@@ -14931,7 +15115,7 @@ ISSUE 06 · #1389 · 2026-09-18 · 현지인 맛집 ⑧
 관악·영등포. 서울에서 외국인 유동이 가장 적은 축에 속하고, 그만큼 정리본의 성격이 잘 드러나는 묶음이다.
 
 - 기절초풍 왕순대 (Gijeolchopung Wang Sundae) · 관악구 봉천로62길 2 · 한식 · 순대·순댓국 · 낙성대역(2호선) 도보권
-  순대는 돼지 창자에 당면·채소를 채워 찐 음식이다. 낙성대는 고려 장군 강감찬이 태어난 곳이라는 이름이 붙은 동네다.
+  순대는 돼지 창자에 당면·채소와 흔히 돼지 피를 채워 찐 음식이다. 낙성대는 고려 장군 강감찬이 태어난 곳이라는 이름이 붙은 동네다.
 - 미림분식 (Mirim Bunsik) · 관악구 호암로 553 · 분식 · 떡볶이 · 호암로, 서울대벤처타운역(신림선) 권역
   신림선은 2022년 개통한 경전철이다. 서울대 쪽으로 가는 짧은 노선.
 - 미안 (Mian) · 관악구 난곡로65길 6 1층 · 음식점 · 베트남음식 · 난곡로 — 최근접역 확인 안 됨(버스 이용이 현실적). 도보 분은 적지 않는다
@@ -14958,7 +15142,7 @@ ISSUE 06 · #1389 · 2026-09-18 · 현지인 맛집 ⑧
 
 ## ⚠ 흔한 실수 3
 
-1. 이름만 보고 같은 집으로 착각 — 은평 할머니떡볶이는 신당동 원조집(#810)과 다르고, 송파 고인돌도 동명 업소가 여럿이다. 주소로 확인하자.
+1. 이름만 보고 같은 집으로 착각 — 은평 할머니떡볶이는 신당동 원조집(#1311)과 다르고, 송파 고인돌도 동명 업소가 여럿이다. 주소로 확인하자.
 2. 주거지 식당에 영어 메뉴를 기대하기 — ②·④묶음은 대부분 동네 식당이다. 번역 앱과 손가락이 가장 빠르다.
 3. "도보 O분"을 이 편에서 찾기 — 확인된 다섯 곳 말고는 도보권까지만 적었다. 정확한 분은 네이버지도에서 그 자리에 보는 게 맞다.
 
@@ -14985,7 +15169,7 @@ ISSUE 06 · #1389 · 2026-09-18 · 현지인 맛집 ⑧
 ## 🔗 Related
 
 - 서울 동네: #01 성수동 딥다이브 · #179 노원 기차 카페와 무료 전시 · #1191 종로·광화문 현지인 맛집 · #500 구로·가산 로컬 큐레이션
-- 역별: #1243 4호선 역별 맛집 · #1245 6호선 역별 맛집 · #234 한국 한정식 풀가이드 · #810 한국 분식 8종 매트릭스
+- 역별: #1243 4호선 역별 맛집 · #1245 6호선 역별 맛집 · #234 한국 한정식 풀가이드 · #810 한국 분식 메뉴판 읽는 법
 - 코너: #1382 부산·울산·경남 · #1383 대구·경북 · #1384 강원 · #1385 전북 · #1386 대전·세종·충남 · #1387 충북 · #1388 전남·광주·제주 · #1390 인천·경기 서북 · #1391 경기 남동
 - 절차: #1301 현금이 필요한 곳
 
@@ -14995,7 +15179,7 @@ ISSUE 06 · #1389 · 2026-09-18 · 현지인 맛집 ⑧
 
 - 선정 데이터: 전국맛집지역별정리.xlsx(유튜브 베스트 댓글 정리본 217곳) → buildyoutubematjipcandidates.py 네이버 지역검색 검증(2026-09-17) → 서울 30곳 중 검증 30 / 보류 0(명륜칼국수 혜화동은 2026-09-20 수기 확인으로 '명륜손칼국수'와 동일 확정, 2026-11-23 본문 반영 — 영업시간·가격은 네이버 플레이스 등록값). 30개 이름 중 유담들밥·다온재가 동일 업소라 실제 29집.
 - 기존 편과 같은 집 2건(각도 분리 명시): 매운족발 = #1243·#1245의 4·6호선 역별 목록 / 유담들밥 다온재 = #234 한정식 풀가이드 잠실 항목. 두 편 모두 목록 성격이 달라(역별 거리표·메뉴 풀가이드) 본 편의 출처 축과 중복되지 않는다.
-- 이름만 같은 다른 집 1건: 은평 할머니떡볶이 ≠ #810 신당동 마복림 할머니떡볶이.
+- 이름만 같은 다른 집 1건: 은평 할머니떡볶이 ≠ #1311 신당동 마복림 할머니떡볶이.
 - 확인됨(접근, research-worker 2026-09-18, 2소스 이상): 창동역·충무로역·역삼역 도보 8분·언주역·낙성대역·공덕역·신촌역 도보 6분·남영역·송파역 도보 4~5분·삼전역·동대문역 도보 2분·종로3가역·불암산역·방배역·월곡역 · 서울 25개 구 유지 · 신림선 2022 개통. 단일 소스: 연신내역(갈현)·서울대벤처타운역·가락로 94·용마산역·성수역·여의나루역·영등포역·선유도역.
 - 미확인(헤지 표기): 불광동 연서로 303-12(불광역/연신내역 미정), 난곡로65길 6, 마포 삼개로5길 8, 반포대로3길 20(서초역·교대역 병기), 도림로 276(대림역/신길역 상충). [단일] 8곳은 분 단위 미기재 — "도보권"까지만. 영업시간·가격·휴무는 명륜손칼국수 외 29곳 미수집.
 - 미기재 결정: GTX-B 2026 운행 현황 미확인이라 언급 0. 동북선·서부선·위례선은 2026-09 현재 미개통이라 접근 설명에 쓰지 않음.
@@ -21833,7 +22017,7 @@ ISSUE 04 · #1339 · 2026-12-30
 - 팁·계산 매뉴얼
 - 웨이팅·예약 매뉴얼
 - 서울 혼밥 가이드
-- 안 매운 한식 지도
+- 안 매운 한식 고르는 법
 
 ---
 
@@ -25354,7 +25538,7 @@ ISSUE 04 · #1320 · 2026-12-25
 | 따로국밥 / 밥따로국밥 | ttaro-gukbap / bapttaro-gukbap | 밥이 따로 나오는 국밥 |
 | 밥말아국밥 | bammara-gukbap | 밥을 국물에 넣어 내는 국밥 |
 | 내장 | naejang | 돼지의 내장. 「내장만」은 고기 대신 내장만 넣는다 |
-| 순대 | sundae | 돼지 창자에 속을 채운 음식. 「순대만」은 순대만 넣는다 |
+| 순대 | sundae | 돼지 창자에 속을 채운 음식. 속에 돼지 피가 흔히 들어간다. 「순대만」은 순대만 넣는다 |
 | 섞어 | seokkeo | 고기와 내장, 또는 고기와 순대를 섞는다 |
 | 모둠 | modum | 고기, 내장, 순대를 모두 넣는다 |
 | 수육백반 | suyuk-baekban | 삶은 고기, 건더기 없는 국물, 밥이 따로 나오는 상 |
@@ -25524,7 +25708,7 @@ ISSUE 04 · #1320 · 2026-12-25
 - 할랄: 이 글의 국밥집과 밀면집이 할랄인지 확인한 자료는 없다. 비짓부산은 무슬림 친화 식당을 할랄 공식인증, 무슬림 자가 인증, 무슬림 프렌들리, 돼지고기 없음의 네 가지로 나눈다. 비짓부산의 다른 글은 남산동의 한국이슬람부산성원 근처에 할랄 음식을 먹을 수 있는 식당 두 곳이 있다고 소개한다. 두 곳이 지금 여는지는 확인하지 못했다
 - 코셔(유대교 음식 규정): 돼지국밥은 돼지고기 음식이라 맞지 않는다. 밀면도 보통 돼지고기를 올리고 돼지 뼈나 소뼈로 국물을 내므로 맞지 않는다고 본다(편집자 판단). 회는 확인하지 못했다. 규정에 맞는 국밥집과 밀면집은 찾지 못했다
 
-채식과 할랄은 한국 비건·할랄·종교 식이 가이드에, 맵지 않은 음식은 안 매운 한식 지도에 더 있다.
+채식과 할랄은 한국 비건·할랄·종교 식이 가이드에, 맵지 않은 음식은 안 매운 한식 고르는 법에 더 있다.
 
 ## 계산할 때 — 가격표, 카드, 신고
 
@@ -29949,7 +30133,7 @@ ISSUE 04 · #1300 · 2026-12-30
 - 「안 매워요」라는 답을 들어도 조금 먼저 맛본다(편집자 권장). 매운 정도는 사람마다 다르게 느낀다. 이 방법은 맵기에만 쓴다. 알레르기가 있으면 맛보지 않는다
 - 양념이 이미 된 음식은 바꾸기 어려울 수 있다. 그때는 다른 메뉴를 고른다(편집자 권장)
 
-맵지 않은 메뉴는 안 매운 한식 지도에 있다. 그 글의 표는 맵기만 본 표이고 알레르기 표가 아니다. 표에 있는 칼국수와 떡국에도 밀, 멸치, 쇠고기, 달걀이 들어가는 조리법이 있다.
+매운 것을 못 먹을 때 메뉴를 고르는 방법은 안 매운 한식 고르는 법에 있다. 그 글의 표는 맵기만 본 표이고 알레르기 표가 아니다. 표에 있는 칼국수와 떡국에도 밀, 멸치, 쇠고기, 달걀이 들어가는 조리법이 있다.
 
 ## 표시 읽기 — 메뉴판, 포장, 배달 앱
 
@@ -30040,7 +30224,7 @@ ISSUE 04 · #1300 · 2026-12-30
 
 - 한국에서 채식·비건으로 먹기
 - 한국 채식·할랄 가이드
-- 안 매운 한식 지도
+- 안 매운 한식 고르는 법
 - 배달 음식 시키는 법
 - 한국 편의점에서 따뜻한 한 끼 먹기
 - 한국 응급·안전 가이드
@@ -39261,7 +39445,7 @@ T-money 한 장으로 6개 관 전 노선. 권역 간 이동 15~25분.
 
 ## 왜 지하철로 전통시장인가 — 흩어진 먹거리 시장을 한 줄로
 
-서울의 전통시장은 로컬 먹거리의 심장이다 — 광장시장(빈대떡·마약김밥·육회)·남대문시장(갈치조림·호떡)·통인시장(기름떡볶이·엽전도시락)·망원시장(고로케·닭강정)·신당 서울중앙시장(떡볶이타운 인접·힙당동)·노량진수산시장(회·수산). 문제는 도심 곳곳에 흩어져 있다는 것. 하지만 전부 지하철역 도보 5분 안이라, 한 장의 T-money로 하루에 이어 돌 수 있다.
+서울의 전통시장은 로컬 먹거리의 심장이다 — 광장시장(빈대떡·꼬마김밥·육회)·남대문시장(갈치조림·호떡)·통인시장(기름떡볶이·엽전도시락)·망원시장(고로케·닭강정)·신당 서울중앙시장(떡볶이타운 인접·힙당동)·노량진수산시장(회·수산). 문제는 도심 곳곳에 흩어져 있다는 것. 하지만 전부 지하철역 도보 5분 안이라, 한 장의 T-money로 하루에 이어 돌 수 있다.
 
 이 가이드는 노선별(#1241~#1249)·허브편(#1250~#1254)과 직교하는 제3의 축이다. "여러 노선을 넘나들며 시장을 하나로 잇는다" — 어느 시장을 어느 순서로, 어느 역에서 내려 무엇을 먹는지를 테마 중심으로 엮는다. 지하철 코스 시리즈(Phase 2·테마 여정) 세 번째 편이다.
 
@@ -39269,9 +39453,9 @@ T-money 한 장으로 6개 관 전 노선. 권역 간 이동 15~25분.
 
 ## 전통시장 6곳 × 지하철 접근 — 어느 역에서 내리나
 
-### 🥞 광장시장 (Gwangjang) — 빈대떡·마약김밥·육회
+### 🥞 광장시장 (Gwangjang) — 빈대떡·꼬마김밥·육회
 - 🚇 접근: 1호선 종로5가역 8번 출구 바로 · 2·5호선 을지로4가역 도보 5분
-- ✨ 하이라이트: 빈대떡(녹두전)·마약김밥·육회 골목 · 100년 역사 · 먹거리 골목 야간 활기
+- ✨ 하이라이트: 빈대떡(녹두전)·꼬마김밥·육회 골목 · 100년 역사 · 먹거리 골목 야간 활기
 - ⏱ 소요: 1~1.5시간
 - cross-ref: #1254 종로3가 허브 · #1236 여름 야장
 
@@ -39319,7 +39503,7 @@ T-money 한 장으로 6개 관 전 노선. 권역 간 이동 15~25분.
 ## 전통시장 지하철 종주 코스 3
 
 ### 코스 1. 도심 시장 3연전 (북부 반나절)
-- 종로5가 광장시장(빈대떡·마약김밥) → 4호선 회현 남대문시장(갈치조림·호떡) → 3호선 경복궁 통인시장(엽전도시락)
+- 종로5가 광장시장(빈대떡·꼬마김밥) → 4호선 회현 남대문시장(갈치조림·호떡) → 3호선 경복궁 통인시장(엽전도시락)
 - fit: 첫 방문 최적. 시장 먹거리 핵심 반나절 종주.
 
 ### 코스 2. 로컬·힙 시장 (서·동 조합)
@@ -39834,7 +40018,7 @@ T-money 한 장으로 5개 공원 전 노선. 따릉이(자전거)도 앱 결제
 
 ### 🔵 방면 2. 1호선 — 종각·광장시장(도심·전통시장)
 - 🚇 방향: 종각(보신각·청계천·교보문고)·종로5가(광장시장)·동대문
-- 🍜 먹기: 광장시장(빈대떡·마약김밥·육회) · 우래옥(평양냉면)·아베베 베이커리 · 장수삼계탕
+- 🍜 먹기: 광장시장(빈대떡·꼬마김밥·육회) · 우래옥(평양냉면)·아베베 베이커리 · 장수삼계탕
 - 👀 놀기: 광장시장(전통시장 먹거리) · 보신각·청계천(도심 산책) · 종로 서점·귀금속거리
 - 소요: 종각 2분·종로5가 2분
 - cross-ref: #1252 DDP 허브(동대문 방면) · #1236 여름 야장
@@ -39868,7 +40052,7 @@ T-money 한 장으로 5개 공원 전 노선. 따릉이(자전거)도 앱 결제
 - fit: 궁궐·서촌·도심. 역사 산책.
 
 ### 코스 3. 전통시장·먹거리 (1호선 방면)
-- 종로3가 → 광장시장(빈대떡·마약김밥·육회) → 청계천·동대문(#1252 DDP)
+- 종로3가 → 광장시장(빈대떡·꼬마김밥·육회) → 청계천·동대문(#1252 DDP)
 - fit: 시장 먹거리·도심 산책. 저녁 광장시장.
 
 ---
@@ -39885,7 +40069,7 @@ T-money 한 장으로 5개 공원 전 노선. 따릉이(자전거)도 앱 결제
 역 1번 출구에서 익선동 한옥거리 바로. 인사동·탑골공원·종묘까지 도보 연결.
 
 ### Tip 4. 광장시장은 낮·저녁
-빈대떡·마약김밥·육회를 파는 먹자골목은 매일 09:00~23:00. 가게마다 닫는 시간은 다르다.
+빈대떡·꼬마김밥·육회를 파는 먹자골목은 매일 09:00~23:00. 가게마다 닫는 시간은 다르다.
 
 ### Tip 5. 교통카드 하나로
 T-money 한 장으로 1·3·5호선 전부. 종로3가에서 도심 어디든.
@@ -49874,7 +50058,7 @@ ISSUE 04 · #1218 · 2026-07-03
 
 2. "달고나는 그냥 사탕": 오징어게임 뽑기 챌린지 체험 포인트·시장 노점.
 
-3. "길거리 = 다 현금": 전문점은 카드·노점은 현금 준비 혼재.
+3. "길거리 = 다 현금": 가게마다 다르다. 카드가 안 되는 노점이 있을 수 있으니 먼저 묻는다.
 
 4. "유행 지났다": 탕후루·달고나는 유행 정점 후에도 관광 명물로 정착.
 
@@ -54095,7 +54279,7 @@ date: 2026-06-25
 | 물김치·동치미 (Mul/Dongchimi) | 무·배추 | 국물이 많은 김치. 시원·새콤한 국물째 먹음 |
 | 오이소박이 (Oi-sobagi) | 오이 | 오이에 양념 소를 박은 여름 김치. 아삭 |
 
-> 핵심: 김치 = "배추김치 한 종류"가 아니다. 채소·계절·지역에 따라 200종 이상. 맵지 않은 백김치·물김치도 있어 외국인 입문에 좋다.
+> 핵심: 김치 = "배추김치 한 종류"가 아니다. 채소·계절·지역에 따라 200종 이상. 맵지 않은 백김치도 있어 외국인 입문에 좋다.
 
 ---
 
@@ -54129,12 +54313,12 @@ date: 2026-06-25
 - 깍두기: 무를 깍둑깍둑 썰어 담근 김치. 설렁탕·곰탕·해장국에 빠지지 않는 단짝.
 - 총각김치: 작은 무(총각무)를 무청까지 통째로 담근다. 아삭하게 베어 무는 맛.
 - 열무김치: 어린 무(열무)로 담근 여름 김치. 시원해서 국수·비빔밥에 잘 어울린다.
-- 물김치·동치미: 국물이 많은 김치. 맵지 않고 시원·새콤한 국물을 함께 마신다. 동치미는 겨울 무로 담그는 대표 물김치.
+- 물김치·동치미: 국물이 많은 김치. 시원·새콤한 국물을 함께 마신다. 고추나 고춧가루를 쓰는 조리법도 있어 매운지 묻는다. 동치미는 겨울 무로 담그는 대표 물김치.
 - 백김치: 고춧가루를 안 써서 하얀 김치. 맵지 않아 외국인·아이에게 좋다.
 - 오이소박이: 오이에 칼집을 내고 양념 소를 박은 여름 김치. 아삭하고 상큼.
 - 갓김치: 전라도 여수 돌산 갓으로 담그는 향이 강한 김치. 지역 별미.
 
-> 외국인 팁: 매운맛이 걱정되면 백김치·물김치(동치미) 부터. 맵지 않으면서 발효의 시원·새콤함을 느낄 수 있다.
+> 외국인 팁: 매운맛이 걱정되면 백김치 부터. 맵지 않으면서 발효의 시원·새콤함을 느낄 수 있다. 물김치(동치미)는 고추가 들어가는지 묻는다.
 
 ---
 
@@ -54196,8 +54380,8 @@ date: 2026-06-25
 
 > 매운맛·발효 향에 익숙하지 않은 외국인을 위한 실전 팁.
 
-- 입문 순서: 매운 게 걱정되면 백김치 → 물김치(동치미) → 배추김치 순으로. 처음부터 푹 익은 신김치보다 갓 담근 김치가 향이 순하다.
-- 김치가 부담되면: 생김치가 어렵다면 익혀 먹는 김치 요리부터. 김치찌개·김치볶음밥·김치전은 매운맛이 부드러워지고 감칠맛이 깊어 외국인에게 인기가 많다.
+- 입문 순서: 매운 게 걱정되면 백김치 → 물김치(동치미) → 배추김치 순으로. 물김치는 고추가 들어가는지 묻는다. 처음부터 푹 익은 신김치보다 갓 담근 김치가 향이 순하다.
+- 김치가 부담되면: 생김치가 어렵다면 익혀 먹는 김치 요리부터. 김치찌개·김치볶음밥·김치전은 매운맛이 부드러워지고 감칠맛이 깊어 외국인에게 인기가 많다. 그래도 매울 수 있으니 매운지 묻는다.
 - 먹는 법: 김치는 밥·고기와 함께 먹을 때 진가가 난다. 특히 삼겹살·보쌈 같은 기름진 고기에 김치를 곁들이면 느끼함을 잡아준다.
 - 냄새 매너: 발효 향(특히 젓갈)이 강할 수 있다. 자연스러운 발효의 일부이니 당황하지 말 것. 식당에서 김치는 반찬이라 더 달라고 해도 돈을 더 받지 않는다(한국관광공사).
 - 채식 여부: 많은 김치에는 젓갈(액젓·새우젓) 이 들어가 엄격한 비건에는 맞지 않을 수 있다. 비건이라면 백김치·사찰김치(젓갈 없이 담근 김치) 를 찾거나 미리 확인하자.
@@ -54206,7 +54390,7 @@ date: 2026-06-25
 
 ## ❓ 외국인 자주 묻는 질문 (FAQ)
 
-- 김치는 다 매운가요? — 아니다. 백김치·물김치(동치미) 는 고춧가루를 안 쓰거나 거의 안 써서 맵지 않다. 매운맛이 걱정되면 이쪽부터.
+- 김치는 다 매운가요? — 아니다. 백김치 는 맵지 않다. 매운맛이 걱정되면 이쪽부터. 물김치(동치미)는 고추나 고춧가루를 쓰는 조리법이 있으니 묻는다.
 - 김치 냄새가 강한데 괜찮은 건가요? — 발효 식품의 자연스러운 향이다. 잘 익을수록 시큼한 향이 강해지는데, 이는 유산균 발효가 잘 됐다는 신호다. 상한 것과는 다르다.
 - 집에서도 김치를 담그나요? — 사 먹는 비중이 늘었지만, 여전히 늦가을 김장으로 직접 담그는 집이 많다. 김장은 가족·이웃이 함께하는 연례 행사다.
 - 김치는 채식인가요? / 한국 것인가요? — 대부분 김치엔 젓갈(액젓) 이 들어가 완전 비건은 아니다(백김치·사찰김치 중 젓갈 없는 것 확인). 종주국 논쟁은 ⑦ 참조 — 김치는 중국 파오차이와 만드는 법·맛이 다른 한국 고유 음식이다.
@@ -54889,7 +55073,7 @@ date: 2026-06-25
 | 칼국수·면 | 명동칼국수 (인사동) | 칼국수 | 인사동길 29 | 방문 23, 관광 동선 |
 | 카페 | 카페마지오 (Cafe Maggio) | 모닝커피 | 종로5길 103 | 6:30 오픈, 방문 37 |
 | 카페 | 커피앳웍스 (Coffee@Works) | 스페셜티 | 종로1길 이마빌딩 | 7:00 오픈, 방문 23 |
-| 시장(번외) | 광장시장 (Gwangjang Market) | 빈대떡·마약김밥 | 종로 창경궁로 | 100년+ 전통시장 |
+| 시장(번외) | 광장시장 (Gwangjang Market) | 빈대떡·꼬마김밥 | 종로 창경궁로 | 100년+ 전통시장 |
 
 > 표기: 한국어 (영문) 병기 — 네이버·카카오맵에서 한국어로 검색하면 가장 정확하다. 택시 기사에게는 주소를 보여주는 게 빠르다.
 
@@ -54947,7 +55131,7 @@ date: 2026-06-25
 ## 5. 번외 — 광장시장: 관광지이자 현지인의 식탁
 
 > 광장시장 (Gwangjang Market) · 종로구 창경궁로 88 · 100년+ 전통시장
-관광객 필수 코스이지만, 동시에 현지인이 진짜 먹는 곳이기도 하다. 빈대떡(녹두전)·마약김밥·육회·칼국수를 노점에서. 종로 노포 투어의 마무리로 들르기 좋다. 🔗 시장 전체는 [한국 시장 풀가이드].
+관광객 필수 코스이지만, 동시에 현지인이 진짜 먹는 곳이기도 하다. 빈대떡(녹두전)·꼬마김밥·육회·칼국수를 노점에서. 종로 노포 투어의 마무리로 들르기 좋다. 🔗 시장 전체는 [한국 시장 풀가이드].
 
 ---
 
@@ -55629,7 +55813,7 @@ date: 2026-06-25
 | 간식 | 무엇 | 계절 | 맛 |
 |---|---|---|---|
 | 떡볶이 (Tteokbokki) | 떡+어묵을 매콤달콤 소스에 | 사계절 | 매콤·달콤 |
-| 순대 (Sundae) | 당면·채소를 넣은 한국식 순대 | 사계절 | 담백·고소 |
+| 순대 (Sundae) | 돼지 창자에 당면·채소와 흔히 돼지 피를 채운 음식 | 사계절 | 담백·고소 |
 | 튀김 (Twigim) | 오징어·고구마·만두 등 튀김 | 사계절 | 바삭·고소 |
 | 어묵 (Eomuk·오뎅) | 꼬치 어묵 + 따뜻한 국물 | 사계절(겨울↑) | 따끈·시원 |
 | 붕어빵 (Bungeoppang) | 물고기 모양 + 팥/슈크림 | 겨울 | 따뜻·달콤 |
@@ -55638,13 +55822,13 @@ date: 2026-06-25
 | 계란빵/국화빵 | 통계란·팥 넣은 미니 빵 | 겨울 | 든든·달콤 |
 | 코너독/감자핫도그 | 한국식 핫도그(치즈·감자 코팅) | 사계절 | 짭짤·쫀득 |
 
-> 핵심 한 줄: 한국 노점 간식은 사계절 분식(떡·순대·튀김·어묵) 과 겨울 단짠 간식(붕어빵·호떡·군고구마) 으로 나뉜다. 가격은 대개 1,000~5,000원 안팎의 소액 현금 간식이다(가격은 매장·시기별 상이 — 확인 권장).
+> 핵심 한 줄: 한국 노점 간식은 사계절 분식(떡·순대·튀김·어묵) 과 겨울 단짠 간식(붕어빵·호떡·군고구마) 으로 나뉜다. 가격은 대개 1,000~5,000원 안팎이다. 공식 조사값은 아니고, 카드가 안 되는 노점이 있을 수 있으니 먼저 묻는다(가격은 매장·시기별 상이 — 확인 권장).
 
 ---
 
 ## ⚠️ 외국인이 자주 오해하는 3가지
 
-1. "길거리 음식 = 비위생적이고 위험하다" ❌ — 한국 길거리 노점은 회전이 빠르고 즉석에서 조리·튀기는 경우가 많아, 갓 만든 따뜻한 간식을 받는 편이다. 떡볶이 국물처럼 계속 끓고 있는 음식, 그 자리에서 튀기는 튀김은 특히 신선하다. 다만 위생 체감은 노점마다 다르니 사람이 줄 서 있고 회전 빠른 곳을 고르면 안전한 선택이다.
+1. "길거리 음식 = 비위생적이고 위험하다" ❌ — 한국 길거리 노점은 회전이 빠르고 즉석에서 조리·튀기는 경우가 많아, 갓 만든 따뜻한 간식을 받는 편이다. 떡볶이 국물처럼 계속 끓고 있는 음식, 그 자리에서 튀기는 튀김은 바로 만든 것을 받기 쉽다. 다만 위생은 노점마다 다르고, 이 글은 노점의 위생을 보증하는 공식 자료를 찾지 못했다. 사람이 줄 서 있고 회전 빠른 곳을 고르고, 뜨겁게 익혀 주는 것을 먹는다(편집자 권장).
 2. "전부 똑같은 'Korean street food'" ❌ — 노점 간식에도 계절이 있다. 붕어빵·호떡·군고구마는 겨울 한정 풍경이고(여름엔 거의 사라진다), 여름엔 빙수·아이스크림 노점이 자리를 채운다. "붕어빵 보이면 겨울 왔구나" 가 한국인에게는 자연스러운 계절 감각이다.
 3. "술 마시는 포장마차랑 같은 거 아냐?" ❌ — 포장마차(포차) 는 밤에 소주·맥주를 마시는 길거리 술집이고(→ #1173), 이 글의 노점 간식은 술 없이 걸으면서·서서 먹는 간식이다. 둘 다 '길거리'지만 목적이 다르다. 시장 전체를 둘러보는 이야기는 또 다른 주제(→ #1179).
 
@@ -55667,9 +55851,9 @@ date: 2026-06-25
 계절을 가리지 않고 일 년 내내 노점·분식집에 있는 간식이 분식(粉食) 이다. 분식은 글자 그대로 '밀가루로 만든 음식' 을 뜻하던 말에서, 지금은 떡볶이·순대·튀김류를 아우르는 저렴한 국민 간식의 대명사가 됐다.
 
 - 떡볶이 (Tteokbokki): 가래떡과 어묵을 매콤달콤한 고추장 소스에 졸여 만든다. 한국 길거리 간식의 간판 스타. 소스가 걸쭉하게 졸아붙을수록 맛있다.
-- 순대 (Sundae): 돼지 창자에 당면·채소 등을 채워 찐 한국식 순대. 떡볶이 국물에 찍어 먹는다. (서양 'blood sausage'와 비슷하지만 당면 비중이 큰 점이 다르다.)
+- 순대 (Sundae): 돼지 창자에 당면·채소와 흔히 돼지 피를 채워 찐 음식. 떡볶이 국물에 찍어 먹는다. (서양 'blood sausage'와 비슷하지만 당면 비중이 큰 점이 다르다.)
 - 튀김 (Twigim): 오징어·고구마·만두·김말이 등을 튀김옷에 입혀 튀긴 것. 떡볶이 매운 소스에 찍어 먹는 단짝.
-- 어묵 (Eomuk·오뎅): 꼬치에 꿴 어묵을 따뜻한 국물과 함께. 국물은 보통 무료 셀프로, 겨울엔 이 국물 한 컵이 최고의 핫 아이템.
+- 어묵 (Eomuk·오뎅): 꼬치에 꿴 어묵을 따뜻한 국물과 함께. 국물은 따로 떠먹게 내주는 곳도 있으니 값을 받는지 묻고, 겨울엔 이 국물 한 컵이 최고의 핫 아이템.
 
 한국인은 이 조합을 흔히 '떡·튀·순'(떡볶이·튀김·순대)이라 부른다. 떡볶이에 튀김과 순대를 곁들이는 게 가장 한국적인 길거리 간식 한 상이다.
 
@@ -55721,10 +55905,10 @@ date: 2026-06-25
 
 - 현금을 챙겨라: 노점은 소액 현금(1,000~5,000원대) 위주가 많다. 카드·간편결제가 되는 곳도 늘었지만, 소액 현금을 준비하면 가장 확실하다.
 - 위생 고르는 법: 줄이 있고 회전이 빠른 곳, 즉석에서 조리하는 곳을 고르면 실패가 적다. 떡볶이처럼 계속 끓는 음식, 갓 튀긴 튀김은 특히 안전한 편.
-- 먹는 법: 떡볶이·튀김·순대는 보통 떡볶이 국물에 찍어 먹는다. 어묵은 국물(셀프, 보통 무료) 과 함께. 붕어빵·호떡 안의 팥·시럽은 매우 뜨거우니 한 박자 식혀서.
+- 먹는 법: 떡볶이·튀김·순대는 보통 떡볶이 국물에 찍어 먹는다. 어묵은 국물과 함께. 국물 값을 받는지는 묻는다. 붕어빵·호떡 안의 팥·시럽은 매우 뜨거우니 한 박자 식혀서.
 - 양 조절: 종류가 많으니 조금씩 여러 개를 사서 나눠 먹는 게 길거리 간식의 묘미. 한 가지를 잔뜩 사기보다 떡볶이 한 컵 + 튀김 몇 개 + 어묵 하나 식으로.
 - 계절 체크: 겨울에 왔다면 붕어빵·호떡·군고구마를 꼭. 여름에 왔다면 그 자리는 빙수·아이스크림이 대신한다(겨울 간식은 기대하기 어렵다).
-- 알레르기·매운맛: 떡볶이는 매울 수 있으니 매운맛에 약하면 '덜 맵게' 또는 간장 떡볶이를 찾고, 튀김·핫도그는 밀가루·해산물 재료를 미리 확인.
+- 알레르기·매운맛: 떡볶이는 매울 수 있으니 매운맛에 약하면 간장 떡볶이가 있는지 묻는다(소고기가 들어갈 수 있다). 알레르기가 있으면 떡볶이는 밀·우유·달걀·소고기·돼지고기·생선(어묵)·새우·조개류·땅콩, 튀김은 밀가루·해산물·소고기·돼지고기·달걀·우유, 핫도그는 밀가루·돼지고기·소고기·달걀·우유가 들어가는지 미리 묻고, 답이 분명하지 않으면 먹지 않는다.
 
 ---
 
@@ -55771,8 +55955,8 @@ date: 2026-06-25
 
 - 한국 겨울 간식 가이드 — 붕어빵·군고구마 파는 곳, 호떡집 3곳·호떡골목·팥죽집 5곳, 딸기 시즌 — 겨울 K-디저트 매트릭스 (12~2월) — 붕어빵 (팥·슈크림·피자·치즈 11월~3월 길거리)·호떡 (씨앗 부산 남포·꿀·견과)·딸기 (12~5
 - #66 떡볶이 체인에서 처음 주문하기 — 맵기 이름·양·값·못 먹는 재료
-- #471 Seoul Bunsik Map — 외국인 관광객 서울 분식 (떡볶이·김밥·만두·순대·튀김) 풀 메타 가이드  — 서울 분식 매트릭스 — 5축 (떡볶이·김밥·만두·순대·튀김) — 광장시장 모녀김밥의 마약김밥·통인시장 도시락카페
-- #810 한국 분식 8종 매트릭스 — 떡볶이부터 만두까지 길거리 음식 풀세트 — 떡볶이·김밥·순대·튀김·만두·라볶이·어묵·핫도그 8종 + 지역별 시그니처
+- #471 Seoul Bunsik Map — 외국인 관광객 서울 분식 (떡볶이·김밥·만두·순대·튀김) 풀 메타 가이드  — 서울 분식 매트릭스 — 5축 (떡볶이·김밥·만두·순대·튀김) — 광장시장 모녀김밥의 꼬마김밥·통인시장 도시락카페
+- #810 한국 분식 메뉴판 읽는 법 — 이름마다 든 재료·먹지 않는 재료로 거르기·나눠 먹는 주문 순서
 
 ---
 
@@ -57217,7 +57401,7 @@ date: 2026-06-25
 
 | 시장 | 무엇으로 유명 | 한 줄 |
 |---|---|---|
-| 광장시장 | 먹거리 천국 | 1905년에 세워진 한국 첫 사설 시장 회사의 시장. 빈대떡·마약김밥·육회 |
+| 광장시장 | 먹거리 천국 | 1905년에 세워진 한국 첫 사설 시장 회사의 시장. 빈대떡·꼬마김밥·육회 |
 | 통인시장 | 엽전 도시락 | 옛 엽전(놋쇠 동전)으로 반찬을 사 모으는 DIY 도시락 체험 |
 | 남대문시장 | 만물상 | 의류·잡화·카메라까지. 흥정·현금 문화가 가장 진한 곳 |
 | 망원시장 | 동네 먹거리 | 홍대 근처 로컬 분위기. 닭강정·고로케·칼국수 |
@@ -57252,7 +57436,7 @@ date: 2026-06-25
 외국인에게 전통시장의 첫 매력은 단연 먹거리다. 특히 광장시장은 상점 200여 곳과 노점 약 250곳이 모여(2026년 4월 보도) 빈대떡·김밥·순대·육회 같은 음식을 한자리에서 맛볼 수 있는 곳으로 꼽힌다.
 
 - 빈대떡(녹두전): 녹두를 갈아 돼지고기·숙주·김치를 넣고 부친 광장시장 대표 메뉴.
-- 마약김밥: "마약(중독될 만큼 맛있다)"이라는 별명의 한 입 크기 미니 김밥. 당근·단무지·시금치만 넣은 단출한 버전.
+- 꼬마김밥: 한 입 크기 미니 김밥. 예전에는 "마약김밥"이라고도 불렀지만 마약이 들었다는 뜻이 아니고, 식품의약품안전처는 음식에 이 말을 쓰지 말라고 권고한다. 당근·단무지·시금치만 넣은 단출한 버전.
 - 육회·칼국수·떡볶이·고로케 등 시장마다 간판 메뉴가 다르다(망원시장은 닭강정·고로케·칼국수로 유명).
 
 길거리 음식은 눈앞에 보여 손가락으로 가리키면 주문이 된다. 긴 테이블에 모르는 사람과 어깨를 맞대고 앉아 막걸리를 권받는 풍경 자체가 한국 시장 문화다.
@@ -57954,396 +58138,5 @@ date: 2026-06-25
 ---
 
 자동 생성: scripts/culturecrosslinkgenerator.py (credit 0·idempotent).*
-
----
-
-## [1175] Korean Webtoon Culture — The Vertical-Scroll Comics That Conquered the World
-
-- KR: 한국 웹툰 문화 — 세로 스크롤로 세계를 사로잡은 한국식 만화
-- URL (KR): https://mgself414.github.io/keychingu-content-deploy/content/korean-webtoon-culture.html
-- URL (EN): https://mgself414.github.io/keychingu-content-deploy/content/korean-webtoon-culture.en.html
-- Slug: korean-webtoon-culture
-
----
-id: 1175
-slug: korean-webtoon-culture
-titlekr: 한국 웹툰 문화 — 세로 스크롤로 세계를 사로잡은 한국식 만화
-titleen: Korean Webtoon Culture — How Vertical-Scroll Comics from Korea Took Over the World
-category: D
-subcategory: D
-series: korean-culture
-contenttype: culture-explainer
-status: draft
-source: 한국 문화 explainer 시리즈 #43 · 리서치(웹툰 vs 망가/코믹스 형식 차이·네이버웹툰/카카오 양강·기다리면 무료 수익모델·웹툰 원작 IP 드라마/영화화·글로벌 WEBTOON 앱·★작가 노동 명암·VisitKorea/언론/산업자료) · 장소 가이드 아님 = '왜/의미/구조·명암' 각도
-hook: 문화 깊이 explainer — "한국이 만든 세로 스크롤 디지털 만화 '웹툰'은 일본 망가와 뭐가 다른가". 망가/코믹스와 헷갈리는 외국인에게 형식 혁신·플랫폼·수익모델·IP 파워·글로벌 확산, 그리고 ★글로벌 성공 뒤 작가 노동 명암까지 균형 있게 풀이. K-콘텐츠 입문 고수요 토픽.
-targetpersonas: useutourist, kdramakpopfan, culturecurious, mztraveler, animemangafan
-date: 2026-06-25
----
-
-# 한국 웹툰 문화 — 세로 스크롤로 세계를 사로잡은 한국식 만화
-
-> 웹툰·세로 스크롤·네이버웹툰·카카오·기다리면 무료·웹툰 원작 드라마 — 외국인을 위한 한국 웹툰 문화 explainer. '한국이 만든 새로운 만화 형식'을 '왜·무엇·어떻게', 그리고 ★빛과 그림자까지.
-
-넷플릭스에서 〈지옥〉, 〈이태원 클라쓰〉, 〈무빙〉을 봤다면 — 사실 당신은 이미 한국 웹툰의 세계에 발을 들였다. 이 드라마들은 모두 웹툰이 원작이다. 〈나 혼자만 레벨업〉이 애니로 전 세계에서 터졌을 때, 그 출발점도 한국 웹툰이었다.
-
-웹툰(webtoon = web + cartoon) 은 한국이 만든 세로 스크롤 디지털 만화다. 종이책으로 보는 일본 망가(manga) 도, 페이지를 넘기는 미국 코믹스(comics) 도 아니다. 스마트폰 화면에 맞춰 위에서 아래로 손가락으로 내리며 보는, 풀컬러의 완전히 새로운 형식이다. 처음부터 종이가 아니라 화면을 위해 태어난 만화 — 그래서 'digital-native(디지털 네이티브)'라 불린다. 이 글은 "어떤 작품이 재밌나"(추천 리스트)가 아니라, 웹툰이라는 형식이 왜 특별하고, 어떻게 세계를 사로잡았으며, 그 화려함 뒤에 어떤 그림자가 있는지 를 외국인 눈높이로 풀어준다. 한국 문화 explainer 시리즈 43편.
-
----
-
-## ★ 한눈에 보기 — 웹툰 vs 망가 vs 코믹스
-
-| 항목 | 웹툰 (한국) | 망가 (일본) | 코믹스 (미국) |
-|---|---|---|---|
-| 형식 | 세로 스크롤 디지털 | 종이책 (페이지) | 종이책 (페이지) |
-| 읽는 방향 | 위 → 아래 (무한 스크롤) | 오른쪽 → 왼쪽 | 왼쪽 → 오른쪽 |
-| 색 | 풀컬러 기본 | 대부분 흑백 | 풀컬러 |
-| 출발점 | 화면(모바일) 네이티브 | 종이 출판 → 후에 디지털 | 종이 출판 |
-| 본 곳 | 스마트폰 앱 | 단행본·잡지 | 단행본 |
-| 한 화 길이 | 세로로 길게 (수천~만 px) | 고정된 페이지 수 | 고정된 페이지 수 |
-
-> 핵심: '웹툰'은 국적이 아니라 형식을 가리킨다. 만화의 '출신'을 말하는 건 만화(manhwa·한국)·망가(일본)·만화(manhua·중국) 이고, 웹툰은 '어떻게 보여주는가(세로 스크롤·디지털)' 를 말한다. 대부분의 인기 웹툰은 한국 만화(manhwa)지만, 형식 자체는 한국이 발명해 세계로 퍼뜨렸다.
-
----
-
-## ⚠️ 외국인이 자주 오해하는 3가지
-
-1. "웹툰 = 디지털로 본 망가 아냐?" ❌ — 둘은 형식 자체가 다르다. 망가는 종이책을 화면에 옮긴 것(페이지를 넘김·흑백·좌우)이고, 웹툰은 처음부터 세로 스크롤·풀컬러·스마트폰을 위해 설계됐다. 칸을 끊어 넘기는 대신, 위아래로 흐르는 무한 캔버스에서 여백·속도·색을 연출 도구로 쓴다. "디지털 망가"가 아니라 새로운 매체다.
-2. "웹툰은 다 공짜잖아?" ❌ — 무료로 시작하지만 수익 모델이 정교하다. 대표적인 게 '기다리면 무료' — 일정 시간을 기다리면 다음 화가 공짜로 풀리고, 못 기다리면 소액 결제로 미리 본다. 이 모델이 웹툰 산업을 키웠다(아래 ③).
-3. "만화니까 애들용 아냐?" ❌ — 웹툰은 로맨스·스릴러·판타지·직장 드라마·호러까지 전 연령·전 장르다. 〈미생〉은 한국 직장인의 현실을, 〈지옥〉은 묵직한 사회 우화를 그렸다. 성인 독자가 주력이고, 그래서 넷플릭스·디즈니+가 앞다퉈 드라마로 만든다(아래 ④).
-
----
-
-## ① 웹툰이란 무엇인가 — '웹 + 카툰'
-
-웹툰(webtoon) 은 웹(web) 과 카툰(cartoon) 을 합친 한국식 조어다. 2000년대 초 한국의 포털(다음·네이버)이 인터넷에 만화를 연재하기 시작하면서 탄생했고, 스마트폰 시대를 만나 지금의 형태로 완성됐다.
-
-- 태생이 디지털: 종이 만화를 스캔한 게 아니라, 처음부터 화면에서 읽도록 그려진다. 그래서 'digital-native' 형식이라 불린다.
-- 세계로 수출된 한국어: 'webtoon'은 이제 영어권에서도 그대로 쓰이는 고유명사가 됐다. 일본의 'manga', 한국의 'webtoon' — 형식 자체가 한 나라의 문화 브랜드가 된 셈이다.
-
-즉 웹툰을 본다는 것은, 단순히 만화를 디지털로 보는 게 아니라 한국이 새로 설계한 만화 문법을 경험하는 일이다.
-
----
-
-## ② 세로 스크롤 — 스마트폰이 낳은 혁신
-
-웹툰의 정체성은 세로 스크롤(vertical scroll) 에 있다. 이게 망가·코믹스와 가르는 결정적 차이다.
-
-- 무한 세로 캔버스: 한 화가 세로로 수천에서 1만 픽셀 이상 길게 이어진다. 페이지라는 고정 틀이 없으니, 작가는 칸과 칸 사이 여백을 늘려 긴장감을 만들고, 화면을 길게 내려 추락·반전·점프 스케어를 연출한다. 페이지 만화로는 불가능한 '시간의 연출'이다.
-- 엄지 한 손 읽기: 출퇴근 지하철에서, 침대에서 — 한 손 엄지로 쓱 내리며 본다. 스마트폰 세로 화면에 100% 최적화돼 있다.
-- 풀컬러·연출 강화: 대부분 풀컬러이고, 일부 작품은 배경음악(BGM)·효과음·간단한 애니메이션 효과까지 입힌다. '읽는 만화'를 넘어 체험하는 만화에 가까워지고 있다.
-
-> 한 줄 요약: 망가가 '종이를 넘기는 리듬' 의 예술이라면, 웹툰은 '화면을 내리는 흐름' 의 예술이다.
-
----
-
-## ③ 플랫폼과 수익모델 — 네이버·카카오 양강, '기다리면 무료'
-
-웹툰 산업은 두 거인이 끌고 간다.
-
-| 플랫폼 | 특징 | 글로벌 |
-|---|---|---|
-| 네이버웹툰 (WEBTOON) | 무료 연재 + 광고·유료 미리보기. 현지 작가·IP 발굴('현지화') | 글로벌 WEBTOON 앱. 전 세계 월 이용자 1억 7천만+ (보고 시점별 상이, 확인 권장) |
-| 카카오 (카카오페이지·카카오웹툰) | '기다리면 무료'로 키운 유료화. K-콘텐츠 중심 공급 | 일본 픽코마(Piccoma) 가 한때 비게임 앱 매출 세계 상위권 |
-
-★ '기다리면 무료(wait-to-free)' 모델이 웹툰 비즈니스의 핵심이다.
-
-- 2014년 카카오페이지가 처음 도입. 일정 시간(예: 24시간)을 기다리면 다음 화가 공짜로 열리고, 못 기다리는 독자는 소액 결제(캐시·코인)로 미리 본다.
-- "조급함에 돈을 쓰게 하되, 기다리면 누구나 무료로 완독"할 수 있는 절묘한 균형 — 이 공식이 웹툰·웹소설 수익화의 기본 문법이 됐고, 해외에서도 'Wait Free' · 'Daily Pass'로 그대로 수출됐다.
-- 변화 중: 2025년 무렵부터 월 구독제(예: WEBTOON 프리미엄)·무료 확대 등 모델이 다시 진화하고 있다. 구체 정책·가격은 빨리 바뀌니 앱에서 직접 확인 권장.
-
----
-
-## ④ IP 파워 — 웹툰이 드라마·영화·애니가 되는 이유
-
-웹툰의 진짜 힘은 원작 IP(지식재산) 에서 나온다. 검증된 스토리·캐릭터·팬덤을 가진 웹툰은 드라마·영화·애니메이션의 '흥행 보증수표' 로 통한다.
-
-대표적인 웹툰 원작 영상화 (★ 작품·제작사는 시점별로 추가·변동 — 확인 권장):
-
-- 〈이태원 클라쓰〉 — 카카오 웹툰 원작 드라마. 작가가 드라마 각본까지 참여한 화제작.
-- 〈지옥〉 — 연상호·최규석의 웹툰 원작, 넷플릭스 시리즈로 글로벌 흥행.
-- 〈무빙〉 — 강풀 작가 웹툰 원작, 디즈니+ 드라마. 대형 제작비로 여러 나라에서 1위를 기록한 초대형 IP.
-- 〈미생〉 — 윤태호 작가의 직장 현실 웹툰, 드라마로 '직장인의 교과서'라 불림.
-- 〈나 혼자만 레벨업〉 — 글로벌 메가 히트 웹툰, 애니메이션으로 세계적 인기.
-- 그 밖에 〈김비서가 왜 그럴까〉 등 로맨스 웹툰의 드라마화도 많다.
-
-> 왜 웹툰이 IP의 보고일까? ① 이미 팬덤이 검증돼 흥행 리스크가 낮고, ② 컷·구도·대사가 거의 콘티(스토리보드) 수준이라 영상화가 쉽고, ③ 풀컬러·연출이 화려해 시각화 상상력을 자극하기 때문이다. K-드라마·K-콘텐츠 붐의 원천 광맥이 바로 웹툰이다.
-
----
-
-## ⑤ 글로벌 확산 — 한국 형식이 세계 표준이 되다
-
-웹툰은 K-팝·K-드라마에 이은 한류의 또 다른 축으로 자리 잡았다.
-
-- 글로벌 WEBTOON 앱: 네이버웹툰은 2014년 해외에 'LINE Webtoon'(현 WEBTOON)으로 진출, 전 세계 수억 명대의 이용자를 모았다(수치는 보고 시점별 상이 — 확인 권장).
-- 북미·일본·동남아 석권: 북미 웹툰 시장에서 네이버 계열이 큰 점유율을 차지하고, 카카오 픽코마는 일본 시장을 장악했다. 인도네시아·태국·인도 등으로도 빠르게 확산 중.
-- 형식의 수출: 더 놀라운 건, 한국이 만든 세로 스크롤 형식 자체가 세계 표준이 됐다는 점이다. 이제 미국·일본 창작자도 웹툰 형식으로 그리고, 'vertical-scroll comic'이라는 장르가 생겼다. 형식 발명국으로서 한국의 영향력은 압도적이다.
-
----
-
-## ⑥ ★ 빛과 그림자 — 글로벌 성공 뒤 작가들의 노동
-
-여기서 균형을 잡아야 한다. 웹툰은 한국의 자랑이지만, 그 화려한 성공은 작가들의 가혹한 노동 위에 서 있다는 어두운 면도 있다.
-
-- 살인적인 마감: 매주 정해진 분량(수십 컷)을 쏟아내야 하는 주간 연재 구조. 많은 작가가 잠을 줄여가며 장시간 노동을 한다. 페이지 만화보다 컷 수·채색 부담이 커 노동 강도가 더 세다는 지적도 있다.
-- 건강 위기: 한 실태조사에서 웹툰 작가의 우울증 유병률이 일반 인구보다 현저히 높게(약 28.7% vs 7.7%대) 나타났고, 자살 시도율 등 정신건강 지표도 심각하게 보고됐다. 장시간 앉아 작업하는 데서 오는 근골격계 질환, 마감에 쫓겨 생기는 위장·방광 질환 등 신체 피해도 흔하다.
-- 실제 비극: 〈나 혼자만 레벨업〉을 그린 작가(스튜디오 대표)가 지병과 연관된 뇌출혈로 세상을 떠난 일 등, 과로와 연결된 안타까운 사례들이 산업에 경각심을 일으켰다.
-- 불공정 계약 우려: 비밀유지 조항 탓에 계약 조건 공유가 어렵고, 신인 작가가 불리한 계약에 노출되기 쉽다는 문제도 제기돼 왔다.
-
-> 외국인 독자에게 전하고 싶은 핵심: 당신이 즐기는 한 편의 웹툰은 한 작가가 잠을 줄여 만든 결과물일 수 있다. 산업은 이 문제를 인식하고 노동·계약 개선을 논의 중이다. 웹툰을 사랑한다면, 정식 플랫폼에서 정당하게 소비하는 것이 작가를 응원하는 가장 쉬운 방법이다.
-
----
-
-## ⑦ 외국인이 웹툰 보려면 — 어디서·어떻게
-
-> 앱·서비스·번역 제공 범위는 빠르게 바뀐다 — 방문 전 앱스토어·공식 채널에서 확인 권장.
-
-- 글로벌 WEBTOON 앱 (네이버): 영어를 비롯해 여러 언어로 공식 번역 제공. 외국인 입문에 가장 무난. 앱스토어에서 'WEBTOON' 검색.
-- 그 밖의 영어 플랫폼: Tapas · Tappytoon · Manta · Lezhin Comics · Tappytoon 등 영어로 정식 번역된 한국 웹툰을 제공하는 서비스가 다양하다(작품 라인업·유무료 정책은 서비스별 상이).
-- 한국 네이버웹툰 원본: 한국 네이버웹툰 사이트·앱의 원본은 대부분 한국어 전용이라 직접 읽으려면 한국어가 필요. 브라우저 번역 확장으로 보는 방법도 있으나 공식 글로벌 WEBTOON 앱이 더 편하다.
-- 읽는 법: 세로 스크롤이므로 위에서 아래로 손가락으로 내리며 본다. 페이지 넘김 동작이 없다 — 처음엔 어색해도 금방 적응된다.
-- 입문 추천 흐름: 좋아하는 K-드라마가 있다면 그 원작 웹툰부터 보는 게 진입 장벽이 가장 낮다(이미 줄거리·캐릭터가 익숙하므로).
-
----
-
-## ❓ 외국인 자주 묻는 질문 (FAQ)
-
-- 웹툰이랑 망가, 결국 같은 거 아닌가요? — 아니다. 망가는 종이책(흑백·좌우 페이지), 웹툰은 세로 스크롤 디지털(풀컬러·모바일). 출발점부터 형식까지 다른 별개의 매체다.
-- manhwa(만화)랑 webtoon은 뭐가 다른가요? — manhwa = 한국 만화(출신), webtoon = 세로 스크롤 디지털 형식(전달 방식). 대부분의 인기 웹툰이 한국 만화(manhwa)지만, 웹툰은 형식을 가리키는 더 넓은 말이다.
-- 영어로 무료로 볼 수 있나요? — 글로벌 WEBTOON 앱에서 상당수를 무료·광고 기반으로 볼 수 있다. '기다리면 무료'식으로 일정 시간 후 다음 화가 열리거나, 미리보기는 소액 결제인 경우가 많다. 정책은 앱에서 확인.
-- 내가 본 K-드라마도 웹툰 원작인가요? — 〈이태원 클라쓰〉·〈무빙〉·〈지옥〉·〈미생〉 등 상당수 인기 드라마가 웹툰 원작이다. 작품 페이지의 'based on webtoon' 표기를 확인해 보면 의외로 많다.
-- 한국에 가면 웹툰 관련 '갈 곳'이 있나요? — 웹툰은 본질적으로 앱 안의 콘텐츠라 '장소 체험'은 아니다. 다만 한국의 만화·웹툰 관련 전시·축제가 열리기도 하니, 관심 있으면 방문 시기에 맞춰 찾아보면 좋다(이 글은 '문화 이해' 중심).
-
----
-
-## ⑧ 더 깊이 — 관련 콘텐츠
-
-이 글은 웹툰이라는 형식·산업·명암의 '왜·무엇' 을 다뤘다. 한류·K-콘텐츠 맥락은 키친구의 다른 explainer와 함께 보면 그림이 완성된다.
-
-- 🎤 같은 한류 IP 엔진 → #1161 K-아이돌 문화(아이돌·팬덤이 만드는 한류 IP 생태계)
-- 💧 K-콘텐츠의 정서적 뿌리 → #1138 '한(恨)'(웹툰·드라마가 자주 건드리는 한국 특유의 정서)
-- 🔮 (연계) 웹툰 원작 K-드라마를 즐겼다면, 한국 문화 시리즈의 다른 정서·생활 편으로 확장해 보면 좋다.
-
----
-
-## 🌐 외부 SOURCES
-
-- Webtoon (위키백과·영문): https://en.wikipedia.org/wiki/Webtoon
-- WEBTOON (글로벌 공식 플랫폼): https://www.webtoons.com/
-- 웹툰 (나무위키·형식/시장 개요): https://namu.wiki/w/웹툰
-- 웹툰 작가 노동 실태조사(KILSH·웹툰 작가 노동 환경 리포트): https://kilsh.or.kr/en/webtoon-writers-working-conditions2022/
-- Report: Webtoon creators four times as likely to be depressed (Comics Beat): https://www.comicsbeat.com/report-webtoon-creators-four-times-as-likely-to-be-depressed/
-- 작품·플랫폼·수치·번역 제공 범위는 빠르게 변함 — 최신 정보는 공식 앱/채널에서 확인 권장
-
----
-
-## 🔗 관련 콘텐츠 — '한국 문화' 시리즈
-
-> 한국 문화 explainer 시리즈: #1133 사주·운세 문화 · #1138 한(恨) · #1161 K-아이돌 문화 · #1175 웹툰 문화(이 글). 외국인에게 '왜 한국은 이런가'를 형식·역사·정서·산업의 깊이로 풀어주는 시리즈 — 장소 가이드와 달리 '의미와 맥락, 그리고 명암' 에 집중한다.
-
----
-
-## 🔗 관련 키친구 가이드 (자동 추출)
-
-본 explainer "한국 웹툰 문화 — 세로 스크롤로 세계를 사로잡은 한국식 만화"와 관련된 키친구 가이드 콘텐츠:
-
-- #445 외국인 만화 웹툰 deep dive — 외국인 만화·웹툰 12선 (#444·#138·#142 후속) — 네이버 웹툰(한국 #1 글로벌 1억+)·카카오 웹툰(한국 #2)·레진코믹스 봄툰
-- #652 외국인 한국 K-comics·웹툰·만화 풀세트 sub 12선 deep dive — 외국인 K-comics·웹툰·만화 풀세트 sub 12 (#445·#628·#636 parent sub) — 플랫폼 3(Naver Web
-
----
-
-자동 생성: scripts/culturecrosslinkgenerator.py (credit 0·idempotent).
-
----
-
-## [1174] Korean Theme Cafe Culture — From Escape Rooms to Animal Cafes
-
-- KR: 한국 이색 테마카페 문화 — 방탈출부터 동물카페까지, 왜 별별 카페가 다 있을까
-- URL (KR): https://mgself414.github.io/keychingu-content-deploy/content/korean-theme-cafe-culture.html
-- URL (EN): https://mgself414.github.io/keychingu-content-deploy/content/korean-theme-cafe-culture.en.html
-- Slug: korean-theme-cafe-culture
-
----
-id: 1174
-slug: korean-theme-cafe-culture
-titlekr: 한국 이색 테마카페 문화 — 왜 한국엔 별별 카페가 다 있나, 방탈출부터 동물카페까지
-titleen: Korea's Theme Cafe Culture — Why Korea Has a Cafe for Everything, from Escape Rooms to Animal Cafes
-category: D
-subcategory: D
-series: korean-culture
-contenttype: culture-explainer
-status: draft
-source: 한국 문화 explainer 시리즈 #42 · 리서치(방탈출 카페 2015 홍대 1호점·2019년 전국 약 400개·이머시브 테마·보드게임 카페·만화카페=만화방 진화형 라면·다락방·좌식·OTT·닌텐도·동물카페 고양이/강아지/라쿤/미어캣/양·★야생동물 카페 동물복지 논란+2023.12 야생생물법 라쿤·미어캣 전시 금지(기존 업주 2027말 유예)·생일카페(생카)·캐릭터 카페·룸카페+2023 청소년 출입 규제(투명창·가림막 금지)·배경=카페공화국 차별화 경쟁·좁은 주거·제3의 공간·SNS·MZ 체험소비) · 장소 가이드 아님 = '왜/의미/★균형' 각도 · 가격·운영 "확인 권장"
-hook: 문화 깊이 explainer — "한국엔 왜 별별 카페가 다 있나". 방탈출·보드게임·만화·동물·생일·룸카페까지, 한국 카페가 '마시는 곳'을 넘어 '체험·놀이 공간'이 된 이유를 좁은 주거·카페 공화국 경쟁·SNS·MZ 체험소비로 풀이. ★재미만이 아니라 동물카페 동물복지 논란까지 객관 균형. '어디 가라'가 아니라 '왜 이런 카페가 생겼나'.
-targetpersonas: useutourist, kdramakpopfan, culturecurious, mztraveler, soloexperienceseeker
-date: 2026-06-25
----
-
-# 한국 이색 테마카페 문화 — 왜 한국엔 별별 카페가 다 있나, 방탈출부터 동물카페까지
-
-> 방탈출·보드게임·만화·동물·생일·룸카페 — 외국인을 위한 한국 테마카페 문화 explainer. '어느 카페 가라'가 아니라 '왜 한국 카페는 마시는 곳을 넘어 체험·놀이 공간이 됐나', 그리고 ★그 빛과 그림자.
-
-한국에 와서 카페 간판을 보면 외국인은 곧 어리둥절해진다. 어떤 '카페'는 음료를 거의 팔지 않고 60분 안에 방을 탈출하라 하고, 어떤 카페는 고양이·양·라쿤이 손님 사이를 돌아다니며, 어떤 카페는 라면을 끓여 먹으며 만화책 1만 권을 보는 다락방이고, 어떤 카페는 좋아하는 아이돌 사진으로 도배돼 있다. 한국에서 '카페(cafe)'는 꼭 커피를 뜻하지 않는다. 종종 "돈 내고 시간을 보내는 실내 놀이 공간"을 가리킨다. 골목마다 카페가 있는 '카페 공화국'이라는 건 별도 이야기(→ #1158)고, 이 글의 주제는 그 다음 질문이다 — 왜 한국 카페는 '마시는 곳'을 넘어 '체험·놀이 공간'으로 갈라졌나. "어느 테마카페에 가라"(→ 장소 가이드)가 아니라, 그 뒤의 사회 구조와 의미, ★재미 이면의 논란(동물복지) 까지 외국인 눈높이로 풀어준다. 한국 문화 explainer 시리즈 42편.
-
----
-
-## ★ 한눈에 보기 — 한국 테마카페 6갈래
-
-| 갈래 | 무엇을 하나 | 한 줄 | 외국인 fit |
-|---|---|---|---|
-| 방탈출 카페 | 제한시간 안에 방 탈출 | 단서·퍼즐로 60분 미션. 팀플레이 | ★★★ (언어장벽 낮은 테마 多) |
-| 보드게임 카페 | 보드게임 골라 플레이 | 음료+수백 종 게임. 직원이 룰 설명 | ★★★ (현지인·여행자 교류) |
-| 만화카페 | 만화 보며 라면·휴식 | 만화방 진화형. 좌식·다락방·OTT | ★★ (만화 한글이 장벽) |
-| 동물카페 | 동물과 교감 | 고양이·강아지가 주류. ★야생동물은 논란 | ★★ (★윤리 확인 필요) |
-| 콘셉트 카페 | 테마 공간 체험·인증샷 | 캐릭터·생일카페(생카)·무인 등 | ★★ (덕질·SNS) |
-| 룸카페 | 분리된 방에서 시간 | 프라이빗 룸. ★청소년 출입 규제 있음 | ★ (커플·소그룹) |
-
-> 핵심: 한국 테마카페는 '커피 파는 곳'이 아니라 놀이방·게임장·휴식처·체험장이다. 카페가 워낙 많다 보니(→ #1158) 살아남으려면 차별화해야 했고, 그 경쟁이 '별별 카페'를 낳았다.
-
----
-
-## ⚠️ 외국인이 자주 오해하는 3가지
-
-1. "카페면 당연히 커피를 사야겠지" ❌ — 테마카페는 보통 입장료·이용료(시간당·1회) 가 핵심이고 음료는 부가다. 방탈출은 팀당 게임비, 만화·룸카페는 시간당 요금, 동물카페는 입장료+음료 1잔 필수인 곳이 많다. "음료만 주문하면 되겠지" 했다가 요금 체계에 당황하기 쉽다.
-2. "동물카페 = 그냥 귀여운 동물 만지는 곳" ❌ — 고양이·강아지 카페는 비교적 친숙하지만, 한국엔 한때 라쿤·미어캣·양·여우 같은 야생·이색 동물 카페도 많았다. 이건 동물복지 논란의 핵심이고, 2023년 말부터 법으로 규제가 시작됐다(아래 ⑦). 무작정 "이색 동물 체험"으로 즐기기 전에 알아둘 부분.
-3. "방탈출은 한국어 못 하면 못 하잖아" ❌ — 많은 방탈출 테마가 한글 없이 그림·숫자·기호 위주로 설계돼 외국인도 즐길 수 있고, 영어 힌트·다국어 지원 매장도 늘고 있다. 오히려 외국인 여행자에게 인기 있는 서울 실내 액티비티다.
-
----
-
-## ① 테마카페란 무엇인가 — '카페'라는 단어의 한국식 확장
-
-영어권에서 'cafe'는 커피·차를 파는 곳이다. 한국어에서도 본뜻은 같지만, 실내 유료 여가 공간 전반으로 의미가 넓어졌다. 그래서 음료가 주된 상품이 아닌데도 '○○카페'라 불리는 업종이 많다 — 방탈출 카페는 음료를 거의 안 팔고, 만화·룸·보드게임 카페의 핵심 상품은 커피가 아니라 '공간과 시간' 이다. 공통점은 "앉아서 무언가를 하며 시간을 보내는 실내 공간". 즉 한국 테마카페는 "커피 한 잔 값으로 누리는 작은 실내 놀이터" 에 가깝다. 이 감각을 알면 한국의 '별별 카페'가 한결 이해된다.
-
----
-
-## ② 방탈출·보드게임 카페 — 카페에서 '게임'을 한다
-
-방탈출 카페(room escape cafe) 는 한국 테마카페 중 외국인에게 가장 잘 통하는 갈래다.
-
-- 방식: 팀(보통 2~6명)이 잠긴 방에 들어가 제한시간(보통 60분) 안에 단서를 찾고 퍼즐을 풀어 탈출한다.
-- 역사: 한국 최초의 방탈출 카페는 2015년 서울 홍대에 문을 열었고, 빠르게 퍼져 2019년 말 기준 전국 약 400개에 이르렀다고 보고된다. 이후 배우가 직접 등장해 상호작용하는 이머시브(immersive) 테마까지 진화했다.
-- 외국인 친화: 상당수 테마가 한글에 의존하지 않는 그림·숫자·자물쇠 중심이라 언어 장벽이 낮고, 영어 힌트를 주는 매장도 있다.
-
-보드게임 카페(board game cafe) 도 인기다. 음료를 시키면 수백 종의 보드게임을 골라 즐기고 직원이 룰을 설명해 준다. 카탄·티켓투라이드 같은 글로벌 게임도 많아, 외국인에게는 현지인·여행자와 어울리는 사교 공간으로도 좋다.
-
----
-
-## ③ 만화카페 — 라면 끓여 먹으며 만화 1만 권
-
-만화카페는 옛 만화방(만화 대여점) 이 진화한 형태다. 1990년대 말 PC방(→ #1156)에, 2000년대 온라인 웹툰에 밀려 쇠퇴하던 만화방이, 복합 휴식 공간으로 재탄생했다.
-
-- 구성: 만화책 수천~수만 권 + 음료·라면·간식 + 푹신한 좌석·담요·콘센트.
-- 공간감: 신발을 벗고 올라가는 좌식(바닥 좌석), 비밀 아지트 같은 다락방 형태가 인기. 집처럼 누워서 만화를 본다.
-- 요금: 보통 시간당 요금(예: 성인 시간당 2천 원대~)에 라면·음료는 별도. "라면 먹으며 만화 보는" 조합이 만화카페의 상징.
-
-외국인에게는 만화책 대부분이 한국어라는 장벽이 있지만, 한국식 '뒹굴며 쉬는 실내 문화' 를 체험하는 공간으로는 흥미롭다. 일부 만화카페는 OTT·닌텐도·보드게임까지 갖춘 복합 여가시설이다.
-
----
-
-## ④ 동물카페 — 교감의 즐거움, 그리고 ★갈라지는 지점
-
-동물카페(animal cafe) 는 한국 테마카페 중 가장 유명하면서 가장 조심해야 할 갈래다.
-
-- 친숙한 쪽: 고양이 카페·강아지 카페가 주류. 반려동물을 키우기 어려운 도시인이 잠깐 동물과 교감하는 공간으로 사랑받는다.
-- 이색·논란의 쪽: 한때 라쿤·미어캣·양·여우·라마·이구아나 등 야생·이색 동물 카페가 'SNS 인증샷' 붐을 타고 늘었다. "여기 아니면 못 만지는 동물"이라는 점이 화제였다.
-
-바로 이 야생·이색 동물 카페가 동물복지 논란과 법 규제의 한복판에 있다. 단순히 "귀여운 체험"으로만 넘기면 안 되는 이유는 ⑦에서 따로 다룬다. 재미와 윤리가 갈라지는 지점이라, 외국인이 특히 알고 가야 할 부분이다.
-
----
-
-## ⑤ 콘셉트 카페 — 생일카페(생카)·캐릭터·무인까지
-
-테마카페의 가장 넓고 빠르게 진화하는 갈래가 콘셉트 카페다.
-
-- 생일카페(생카): 팬들이 좋아하는 아이돌·캐릭터의 생일을 기념해 카페를 빌려 사진·굿즈로 꾸미고, 한정 컵홀더·포토카드·쿠키를 나눈다. K-팝 덕질 문화(→ #1161)의 오프라인 버전으로, 주 방문층은 10~20대다. K-팝 팬인 외국인에게는 "내 최애 생카에 다녀왔다" 가 특별한 성지순례가 된다.
-- 캐릭터 카페: 인기 캐릭터·브랜드를 테마로 한 카페·팝업. 인테리어·메뉴·굿즈가 전부 캐릭터.
-- 무인 카페: 직원 없이 키오스크로 운영하는 24시간 카페. 인건비·심야 수요가 만든 한국식 모델.
-
-콘셉트 카페의 공통 동력은 SNS '인증샷' 이다. 음료 맛보다 "여기 왔다는 사진" 이 목적인 공간이 많다.
-
-> 룸카페는 분리된 프라이빗 룸에서 시간을 보내는 형태인데, 청소년 출입 규제가 있다(아래 ⑦). 커플·소그룹용 공간이지만, 일부 변종 업소가 문제가 되며 규제 대상이 됐다.
-
----
-
-## ⑥ 왜 이렇게 다양한가 — 카페 공화국의 차별화 경쟁
-
-한국에 테마카페가 유독 많은 건 우연이 아니다. 세 가지 사회 구조가 맞물린 결과다.
-
-- ① 카페 공화국의 과당 경쟁(→ #1158): 한국은 세계 최고 수준의 카페 밀도를 가졌다. 한 골목에 카페가 네다섯 개씩 있으니, 그냥 커피만 팔아선 못 버틴다. 살아남으려면 "여기서만 할 수 있는 무엇"을 줘야 했고, 그 차별화 경쟁이 방탈출·동물·만화·콘셉트로 카페를 쪼갰다.
-- ② 좁은 주거 + 제3의 공간 수요: 도심의 좁은 집, 1~2인 가구 구조에서 사람들은 집 밖에 모이고 놀 공간이 필요하다. 친구를 집에 부르기 어려우니, 돈 내고 빌리는 실내 놀이 공간(보드게임·만화·룸카페)이 그 자리를 채웠다. 카페는 집도 직장도 아닌 '제3의 공간' 이 됐다.
-- ③ SNS·MZ세대의 체험소비: MZ세대는 물건보다 '경험과 인증' 에 돈을 쓴다. "독특한 공간에 가서 사진을 남기는" 체험소비가 콘셉트·테마카페 붐을 키웠다. 카페는 콘텐츠를 생산하는 무대가 됐다.
-
-정리하면, 한국 테마카페는 "경쟁 + 좁은 집 + SNS 체험소비" 가 만든 풍경이다. 단순한 유행이 아니라 사회 구조의 산물이다.
-
----
-
-## ⑦ ★균형 — 재미 이면의 그림자: 동물복지·룸카페 규제
-
-테마카페를 '재미있는 한국 문화'로만 소개하면 절반만 말하는 것이다. 빛과 그림자가 함께 있다.
-
-동물복지 논란 (가장 중요)
-
-- 문제의 핵심: 사람에게 길들지 않은 야생동물(라쿤·미어캣 등)을 좁은 실내에 가두고 계속 사람에게 노출하는 것이 동물에게 큰 스트레스를 준다는 지적이다. 실제로 벽을 향해 반복 점프하거나 쳇바퀴를 강박적으로 돌리는 등 이상행동, 미어캣이 스스로를 물어뜯는 사례가 언론에 보도됐다.
-- 위생·감염 우려: 직접 접촉을 제공하면서 소독·인수공통감염병 관리가 허술한 곳이 지적됐다.
-- 법 규제: 2023년 12월 '야생생물 보호 및 관리에 관한 법률' 개정으로 라쿤·미어캣 등 야생동물은 동물원에서만 전시 가능하도록 바뀌어, 원칙적으로 야생동물 카페 영업이 금지됐다(기존 업주에게는 2027년 12월 말까지 유예). 만지기·먹이주기 등 과도한 스트레스를 주는 행위도 제한된다.
-- 고양이·강아지 카페도 주의: 야생동물이 아니더라도, 건강·위생 관리가 부실한 동물카페 사례가 보도됐다. 동물의 컨디션·청결을 살피는 것이 책임 있는 방문이다.
-
-룸카페 규제
-
-- 일부 룸카페가 잠금장치·가림막·내부 화장실을 갖춰 모텔처럼 변질되자, 2023년 청소년 보호 차원의 규제가 도입됐다. 통로 쪽 1면에 투명창을 두고 가림막·잠금장치가 없어야 청소년 출입을 허용한다.
-
-> 외국인을 위한 균형 잡힌 결론: 테마카페는 분명 한국의 창의적이고 재미있는 여가 문화다. 동시에 동물카페는 윤리적 판단이 필요한 영역이다. 동물 체험을 원한다면 야생·이색 동물보다 고양이·강아지 카페를, 그것도 동물의 상태·위생을 확인하고, 무리한 접촉을 강요하지 않는 곳을 고르는 것이 책임 있는 선택이다.
-
----
-
-## ⑧ 외국인 실전 가이드 — 무엇을·어떻게
-
-> 가격·운영은 2026 기준 추정이며 매장별 상이 — 방문 전 확인 권장.
-
-- 언어 부담 낮은 순: 보드게임 카페(직원이 룰 설명·영어 게임 多) → 방탈출(그림·숫자 테마 고르면 OK·영어 지원 매장) → 콘셉트/생일카페(사진 위주) 순으로 외국인이 즐기기 쉽다. 만화카페는 한국어 만화가 장벽.
-- 요금 체계 먼저 확인: 음료값이 아니라 이용료가 핵심임을 기억하자. 방탈출=팀당 게임비, 만화·룸=시간당, 동물카페=입장료+음료 1잔 형태가 흔하다.
-- 방탈출: 영어 가능 테마·힌트 여부를 예약 시 확인. 2명부터 가능하지만 4명 안팎이 재밌다.
-- 동물카페: 위 ⑦을 꼭 읽고 고양이·강아지 카페 위주로, 동물 컨디션·위생이 좋은 곳을 고른다. 야생동물 카페는 권하지 않는다(윤리·규제).
-- 생일카페: K-팝 팬이라면 덕플레이스 같은 생카 정보 플랫폼에서 최애의 생카 일정을 검색해 방문. 보통 무료 입장에 한정 굿즈는 음료 주문 시 증정.
-- 매너: 동물카페에선 자는 동물 깨우지 않기·억지로 안지 않기, 방탈출에선 스포일러 금지가 기본 에티켓.
-
----
-
-## ❓ 외국인 자주 묻는 질문 (FAQ)
-
-- 한국어 못 해도 방탈출 할 수 있나요? — 네. 많은 테마가 한글 없이 그림·숫자·자물쇠 중심이고, 영어 힌트를 주는 매장도 늘고 있습니다. 예약 시 "English theme?"을 확인하면 더 안전합니다.
-- 동물카페, 가도 괜찮은 건가요? — 고양이·강아지 카페는 일반적이지만 동물의 건강·위생을 보고 고르세요. 라쿤·미어캣 등 야생동물 카페는 동물복지 문제로 권하지 않으며, 2023년 말부터 법으로 금지되는 방향입니다(기존 업소 유예 중).
-- 만화카페에서 외국어 만화도 보나요? — 대부분 한국어 만화라 읽기는 어렵습니다. 다만 라면 먹으며 다락방에서 뒹구는 한국식 휴식 공간 자체를 체험하는 재미가 있습니다.
-- 생일카페는 누구나 들어가나요? — 보통 무료 입장이며, 팬이 아니어도 구경 가능합니다. 한정 포토카드·컵홀더는 보통 음료 주문 시 증정됩니다.
-- 테마카페는 비싼가요? — 천차만별입니다. 보드게임·만화는 시간당 비교적 저렴, 방탈출은 1인 1만 원대 후반~2만 원대, 동물카페는 입장료+음료 형태가 흔합니다(매장별 확인).
-
----
-
-## ⑨ 더 깊이 — 관련 콘텐츠
-
-이 글은 테마카페의 '왜·무엇·★균형' 을 다뤘다. 배경과 인접 문화는 키친구의 다른 가이드와 함께 보면 좋다.
-
-- ☕ 왜 한국엔 카페가 이렇게 많나(밀도·사회 구조) → #1158 한국 카페 공화국
-- 🕹 같은 '실내 유료 놀이 공간' 뿌리 → #1156 PC방·게임 문화
-- 🎤 콘셉트·생일카페의 동력인 덕질·팬덤 → #1161 아이돌·연습생 문화
-- 🐶 동물복지·반려문화의 더 넓은 맥락 → #1164 반려동물 문화
-
----
-
-## 🌐 외부 SOURCES
-
-- 방탈출 카페 (나무위키 — 역사·2015 홍대 1호점·2019 약 400개·이머시브): https://namu.wiki/w/방탈출%20카페
-- Boardgame Cafe Culture in Seoul (Korea Web Magazine): https://www.kr-webmagazine.com/boardgame-cafe-culture-in-seoul-a-playful-escape/
-- 만화방 (위키백과 — 만화카페 진화·PC방/웹툰 영향): https://ko.wikipedia.org/wiki/만화방
-- 이화여대 — 야생동물카페 동물복지 실태(라쿤·미어캣 이상행동): https://inews.ewha.ac.kr/news/articleView.html?idxno=30358
-- 뉴데일리 — 라쿤·미어캣 카페 금지(2023.12 야생생물법·2027말 유예): https://biz.newdaily.co.kr/site/data/html/2023/12/14/2023121400184.html
-- 대한민국 정책브리핑 — 룸카페 청소년 출입 규제(투명창·가림막 금지, 2023): https://www.korea.kr/news/policyNewsView.do?newsId=148915577
-- 생일카페 (나무위키 — 생카·덕질·MZ): https://namu.wiki/w/생일카페
-- 가격·운영·법 시행 세부는 시점·매장별로 다를 수 있음 — 방문 전 공식/예약 채널 및 최신 규정 확인 권장
-
----
-
-## 🔗 관련 콘텐츠 — '한국 문화' 시리즈
-
-> 한국 문화 explainer 시리즈: …#1156 PC방 · #1158 카페 공화국 · #1161 아이돌·연습생 · #1164 반려동물 · #1174 이색 테마카페 문화(이 글). 카페 공화국(왜 많나)에서 한 걸음 더 — '카페가 어떻게 체험·놀이 공간으로 갈라졌나, 그 빛과 그림자' 를 외국인에게 풀어주는 깊이 콘텐츠.
 
 ---
