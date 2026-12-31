@@ -96,6 +96,12 @@
 </section>
 
 <section class="axis-section">
+  <h2>🚆 ソウル近郊の日帰り <span style="font-size:12px;opacity:.55" id="daytrips-count"></span></h2>
+  <p style="font-size:13px;opacity:.75;margin:-4px 0 12px">ソウルから電車・バス1本で行ける街 — 街ごとの見どころ5か所と食事処、値には出典を表示。 · <a href="seoul-daytrips.html" style="font-weight:700">コーナーのハブ ↗</a></p>
+  <div class="meta-grid" id="daytrips-grid"></div>
+</section>
+
+<section class="axis-section">
   <h2>🍚 地元の人のおすすめ <span style="font-size:12px;opacity:.55" id="localpicks-count"></span></h2>
   <p style="font-size:13px;opacity:.75;margin:-4px 0 12px">韓国の視聴者がコメントでおすすめした地方の飲食店を、地域ごとに1本のガイドにまとめました。実在・住所・業種はNaverで確認済みで、評価はつけていません。営業時間と料金は訪問当日に確認してください。 · <a href="local-picks.html" style="font-weight:700">特集ページへ ↗</a></p>
   <div class="meta-grid" id="localpicks-grid"></div>
@@ -139,6 +145,7 @@
       .catch(function() {});
   }
   render('regional-grid', 'regional-count', 'regional');
+  render('daytrips-grid', 'daytrips-count', 'seoul-day-trips');
   render('localpicks-grid', 'localpicks-count', 'local-picks');
   render('seoulwide-grid', 'seoulwide-count', 'seoul-wide');
 })();

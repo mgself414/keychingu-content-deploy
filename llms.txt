@@ -1,11 +1,11 @@
 # KeyChinGu — Korea Travel Guides for Foreign Tourists
 
-> Comprehensive curated Korea travel guides for foreign MZ travelers, covering 1,200+ topics across 60+ cities (Seoul·Busan·Jeju·Gyeongju·Andong·Jeonju·etc), 4 languages (KR·EN·CN·JP), covering food, culture, K-content, shopping, seasons, transport, sports and practical essentials for solo, couple, family and budget travelers. Updated 2026-12-30.
+> Comprehensive curated Korea travel guides for foreign MZ travelers, covering 1,200+ topics across 60+ cities (Seoul·Busan·Jeju·Gyeongju·Andong·Jeonju·etc), 4 languages (KR·EN·CN·JP), covering food, culture, K-content, shopping, seasons, transport, sports and practical essentials for solo, couple, family and budget travelers. Updated 2026-12-31.
 
-> Total guides: **1002** | EN: 1002 | CN: 1002 | JP: 1002 | og:image: 1,029 | sitemap URLs: 3,902
+> Total guides: **1007** | EN: 1007 | CN: 1007 | JP: 1007 | og:image: 1,034 | sitemap URLs: 3,926
 
 
-## A (297)
+## A (302)
 
 - [Gangnam Cafe Phase 2 Guide](https://mgself414.github.io/keychingu-content-deploy/content/gangnam-cafe-phase2.en.html): Gangnam Phase 2 cafes — specialty coffee, desserts & atmosphere. (Korean: https://mgself414.github.io/keychingu-content-deploy/content/gangnam-cafe-phase2.html)
 - [Seongsu Pop-Up Deep Dive](https://mgself414.github.io/keychingu-content-deploy/content/seongsu.en.html): How to find pop-ups in Seongsu, a district of converted factories, using Instagram, with five-plus-one must-visit spots, a three-hour route, (Korean: https://mgself414.github.io/keychingu-content-deploy/content/seongsu.html)
@@ -37,7 +37,7 @@
 - [A Winter Half-Day in Nowon and Dobong — Three Walks That Skip the Summit, the Buramsan Deck Trail, Dobong Old Road and the Forest Path to Hwarangdae, Plus Indoor Options for Snowy Days (checked December 2026)](https://mgself414.github.io/keychingu-content-deploy/content/nowon-dobong-hiking.en.html): Three winter half-day walks in northeast Seoul that skip the summit: the 2.1 km Buramsan Deck Trail, the 3.1 km Dobong Old Road and the 6.9  (Korean: https://mgself414.github.io/keychingu-content-deploy/content/nowon-dobong-hiking.html)
 - [Gwangjin Konkuk Ttukseom Guide](https://mgself414.github.io/keychingu-content-deploy/content/gwangjin-konkuk.en.html): Gwangjin, Konkuk and Ttukseom on official values checked Oct 8, 2026: Seoul Forest open 24 hours and free (ecological forest 05:30–21:30, in (Korean: https://mgself414.github.io/keychingu-content-deploy/content/gwangjin-konkuk.html)
 - [Nowon's Train Cafe and Free Exhibitions: A Winter Half-Day by Subway (Checked December 2026)](https://mgself414.github.io/keychingu-content-deploy/content/nowon-cafe-life.en.html): A winter half-day in Nowon, linking a cafe where a miniature train brings your drinks with a free museum and art museum by subway. Choose by (Korean: https://mgself414.github.io/keychingu-content-deploy/content/nowon-cafe-life.html)
-  - ... and 267 more
+  - ... and 272 more
 
 ## D (175)
 
@@ -287,7 +287,7 @@
 
 ## Metadata
 
-- **Coverage**: 1002 curated guides as of 2026-12-30
+- **Coverage**: 1007 curated guides as of 2026-12-31
 - **Languages**: KR (full), EN (full), CN (full), JP (full)
 - **Update frequency**: Weekly
 - **Data sources**: Korea Tourism Organization (VisitKorea), Seoul Tourism Foundation (Visit Seoul), Cultural Heritage Administration, UNESCO World Heritage, Korea Open Government License (KOGL), Naver Maps, Reddit r/koreatravel + user curation

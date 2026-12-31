@@ -96,6 +96,12 @@
 </section>
 
 <section class="axis-section">
+  <h2>🚆 首尔近郊一日游 <span style="font-size:12px;opacity:.55" id="daytrips-count"></span></h2>
+  <p style="font-size:13px;opacity:.75;margin:-4px 0 12px">从首尔搭一趟地铁或公交就能到的城市 — 每座城市5处景点和餐厅,每项数值都注明出处。 · <a href="seoul-daytrips.html" style="font-weight:700">专栏首页 ↗</a></p>
+  <div class="meta-grid" id="daytrips-grid"></div>
+</section>
+
+<section class="axis-section">
   <h2>🍚 本地人推荐 <span style="font-size:12px;opacity:.55" id="localpicks-count"></span></h2>
   <p style="font-size:13px;opacity:.75;margin:-4px 0 12px">韩国观众在评论中推荐的各地餐馆,每个地区一篇指南——仅在 Naver 上核实了店铺是否存在、地址和类别,不做评分。请在出发当天确认营业时间和价格。 · <a href="local-picks.html" style="font-weight:700">专题合集 ↗</a></p>
   <div class="meta-grid" id="localpicks-grid"></div>
@@ -139,6 +145,7 @@
       .catch(function() {});
   }
   render('regional-grid', 'regional-count', 'regional');
+  render('daytrips-grid', 'daytrips-count', 'seoul-day-trips');
   render('localpicks-grid', 'localpicks-count', 'local-picks');
   render('seoulwide-grid', 'seoulwide-count', 'seoul-wide');
 })();

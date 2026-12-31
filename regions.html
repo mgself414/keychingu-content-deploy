@@ -66,7 +66,7 @@
   <nav class="site-nav">
     <a href="index.html">홈</a>
     <a href="meta-guides.html">📚 메타 210편 🎉</a>
-    <a href="deep-dives.html">🔍 Deep Dive 1002편</a>
+    <a href="deep-dives.html">🔍 Deep Dive 1007편</a>
     <a href="culture.html">🎭 문화</a>
     <a href="seasons.html">🍂 시즌</a>
     <a href="howto.html">🧭 처음 한국</a>
@@ -93,6 +93,12 @@
 <section class="axis-section">
   <h2>🚄 지방 도시 가이드 <span style="font-size:12px;opacity:.55" id="regional-count"></span></h2>
   <div class="meta-grid" id="regional-grid" tabindex="-1"></div>
+</section>
+
+<section class="axis-section">
+  <h2>🚆 서울 근교 당일치기 <span style="font-size:12px;opacity:.55" id="daytrips-count"></span></h2>
+  <p style="font-size:13px;opacity:.75;margin:-4px 0 12px">서울에서 전철·버스 한 번으로 다녀오는 도시 — 도시별 갈 곳 5곳과 먹을 곳, 값마다 출처 표시. · <a href="seoul-daytrips.html" style="font-weight:700">코너 허브 ↗</a></p>
+  <div class="meta-grid" id="daytrips-grid"></div>
 </section>
 
 <section class="axis-section">
@@ -138,6 +144,7 @@
       .catch(function() {});
   }
   render('regional-grid', 'regional-count', 'regional');
+  render('daytrips-grid', 'daytrips-count', 'seoul-day-trips');
   render('localpicks-grid', 'localpicks-count', 'local-picks');
   render('seoulwide-grid', 'seoulwide-count', 'seoul-wide');
 })();
