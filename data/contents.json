@@ -21332,12 +21332,12 @@
     "series": "korea-first-timer",
     "content_type": "howto-manual",
     "date_published": "2026-08-15",
-    "title_ja": "韓国の市内バスの乗り方、パニックゼロマニュアル — 電光掲示板から降車ベルまで",
-    "title_zh": "韩国市内公交车零慌张手册 — 从电子显示屏到下车铃",
-    "summary_ja": "停留所の電光掲示板の読み方・乗車→タッチ→降車ベル→後方ドアタッチの流れ・タッチ2回をしないと損する仕組み・幹線/支線/広域の色分け・現金なしバスのプランB",
-    "summary_zh": "公交站电子屏读法 · 上车-刷卡-下车铃-后门刷卡流程 · 不刷两次卡就吃亏的原因 · 干线/支线/广域颜色体系 · 无现金公交应对方案",
-    "title_kr": "한국 시내버스 타는 법, 당황 제로 매뉴얼 — 태그 두 번, 뒷문 하차",
-    "title_en": "How to Ride the City Bus in Seoul: Tap Twice, Exit by the Rear Door",
+    "title_ja": "韓国の市内バスの乗り方 — 自分のカードで乗れる都市、降りるときにタッチしないとどうなるか、持って乗れる荷物とカップ (2026年12月確認)",
+    "title_zh": "韩国市内公交乘坐方法 — 我的卡在哪些城市能用、下车不刷卡会怎样、哪些行李和杯装饮料能带上车 (2026年12月确认)",
+    "summary_ja": "現金と海外カードは都市別に、降りるときのタッチと飲み物はソウルの基準で、荷物は国土交通部の基準でまとめた市内バスの案内です(2026-12-30確認) — 海外カードをバスの端末に直接タッチできるのは、今は済州(제주)の市内バスだけです。確認できたのはVisaです · コンビニでT-money(티머니)カードを買うときとチャージするときは現金だけです · 仁川(인천、一部路線を除く)・大邱(대구)・光州(광주)圏・大田(대전)・済州の市内バスは現金が使えません。釜山(부산)と蔚山(울산)は2027年1月1日からで、蔚山は3月31日まで案内期間です · ソウルのバスに1回だけ乗ると基本料金で、降りるときにタッチしないと乗り換え割引が切れます · 同じ番号のバスにもう一度乗ると乗り換え割引はありません · ソウルのバスは、使い捨てカップの飲み物を持つ人の乗車を断ることがあります · 荷物は50×40×20cm以下が基準で、地域によって違うことがあります",
+    "summary_zh": "市内公交指南：现金和境外卡按城市整理，下车刷卡和饮料按首尔标准，行李按国土交通部标准(2026-12-30确认) — 境外卡直接在公交读卡器上刷，目前只有济州(제주)市内公交可以，已确认的是Visa · 在便利店买T-money(티머니)卡和充值只收现金 · 仁川(인천，部分线路除外)、大邱(대구)、光州(광주)一带、大田(대전)、济州的市内公交不收现金。釜山(부산)和蔚山(울산)从2027年1月1日起不收，蔚山到3月31日为引导期 · 首尔公交只坐一次时只付起步价，下车不刷卡，换乘优惠就会中断 · 再坐同一号码的公交车没有换乘优惠 · 首尔公交可能拒绝拿着一次性杯装饮料的乘客上车 · 行李标准是50×40×20cm以下，各地可能不同",
+    "title_kr": "한국 시내버스 타는 법 — 내 카드로 탈 수 있는 도시, 내릴 때 카드를 안 대면 생기는 일, 들고 탈 수 있는 짐과 컵 (2026년 12월 확인)",
+    "title_en": "How to Ride City Buses in Korea: Cities Where Your Card Works, What Happens If You Skip the Exit Tap, and What Bags and Cups You Can Bring (checked December 2026)",
     "category": "H",
     "tags": [
       "foreign-tourist",
@@ -21346,8 +21346,8 @@
       "bus",
       "transport"
     ],
-    "summary_kr": "정류장 전광판 읽는 법 · 승차-태그-하차벨-뒷문 태그 플로우 · 태그 2번 안 하면 손해인 이유 · 간선/지선/광역 색 체계 · 현금 없는 버스 플랜B",
-    "summary_en": "Reading the stop display, the board-tap-bell-tap flow, why skipping the exit tap costs you money, the bus color system, and what to do on cashless buses.",
+    "summary_kr": "현금과 해외 카드는 도시별로, 내릴 때 카드 대기와 음료는 서울 기준으로, 짐은 국토교통부 기준으로 정리한 시내버스 안내다(2026-12-30 확인) — 해외 카드를 버스 단말기에 바로 대는 것은 지금은 제주 시내버스에서만 된다. 확인된 것은 비자다 · 편의점에서 티머니 카드를 사고 충전할 때는 현금만 된다 · 인천(일부 노선 제외)·대구·광주권·대전·제주의 시내버스는 현금을 받지 않는다. 부산과 울산은 2027년 1월 1일부터이고, 울산은 3월 31일까지 계도 기간이다 · 서울 버스를 한 번만 타면 기본요금이고, 내릴 때 카드를 안 대면 환승 할인이 끊긴다 · 같은 번호 버스를 다시 타면 환승 할인이 없다 · 서울 버스는 일회용 컵에 담긴 음료를 든 사람을 태우지 않을 수 있다 · 짐은 50×40×20cm 이하가 기준이고 지역마다 다를 수 있다",
+    "summary_en": "A city bus guide: cash and foreign cards by city, the exit tap and drinks by Seoul rules, and luggage by the Ministry of Land, Infrastructure and Transport guideline (checked 2026-12-30) — For now you can tap a foreign card only on Jeju (제주) city buses, and only Visa is confirmed · Buying and topping up a T-money (티머니) card at a convenience store is cash only · City buses in Incheon (인천, except some routes), Daegu (대구), the Gwangju (광주) area, Daejeon (대전) and Jeju do not take cash. Busan (부산) and Ulsan (울산) stop on January 1, 2027, with a guidance period in Ulsan until March 31 · A single ride on a Seoul bus costs the base fare, and skipping the exit tap ends your transfer discount · There is no transfer discount if you board the same bus number again · Seoul buses may refuse a passenger carrying a drink in a disposable cup · The luggage guideline is 50×40×20 cm or smaller and can differ by region",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
@@ -24449,8 +24449,8 @@
       "manners",
       "etiquette"
     ],
-    "summary_kr": "문이 닫힌 뒤 내릴 때까지의 행동만 다룬다. 임산부 배려석·교통약자석, 백팩과 통화·소리, 뚜껑 없는 음료 반입 제한, 하차 벨과 에스컬레이터 관행, 생존 단어 12개와 당황 시나리오 3개.",
-    "summary_en": "Onboard etiquette for Korean subways and buses: priority seats, backpacks, phone calls, the open-cup rule on buses, stop bells, escalator customs, 12 survival words and 3 panic scenarios.",
+    "summary_kr": "문이 닫힌 뒤 내릴 때까지의 행동만 다룬다. 임산부 배려석·교통약자석, 백팩과 통화·소리, 버스의 일회용 컵 음료 제한, 하차 벨과 에스컬레이터 관행, 생존 단어 12개와 당황 시나리오 3개.",
+    "summary_en": "Onboard etiquette for Korean subways and buses: priority seats, backpacks, phone calls, the disposable-cup rule on buses, stop bells, escalator customs, 12 survival words and 3 panic scenarios.",
     "date_published": "2026-09-17",
     "en_available": true,
     "cn_available": true,
@@ -24460,8 +24460,8 @@
     "content_type": "howto-manual",
     "title_zh": "韩国地铁·公交车内，零慌张手册 — 该坐哪、该拿什么上车",
     "title_ja": "韓国の地下鉄・バス車内、パニックゼロマニュアル — どこに座り、何を持って乗るか",
-    "summary_zh": "韩国地铁和公交上车后的行为指南:孕妇关爱座与老弱座、背包、通话与声音、公交禁带无盖饮料、下车铃、扶梯习惯,另有12个生存词汇和3个慌张情景。",
-    "summary_ja": "韓国の地下鉄・バスで乗車後に気をつけること。妊婦配慮席と優先席、リュック、通話と音、バスのふたなし飲み物の制限、降車ボタン、エスカレーターの慣習、サバイバル単語12個と困った場面3つ。"
+    "summary_zh": "韩国地铁和公交上车后的行为指南:孕妇关爱座与老弱座、背包、通话与声音、公交的一次性杯装饮料限制、下车铃、扶梯习惯,另有12个生存词汇和3个慌张情景。",
+    "summary_ja": "韓国の地下鉄・バスで乗車後に気をつけること。妊婦配慮席と優先席、リュック、通話と音、バスの使い捨てカップ飲み物の制限、降車ボタン、エスカレーターの慣習、サバイバル単語12個と困った場面3つ。"
   },
   {
     "id": "1380",
