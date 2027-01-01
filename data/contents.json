@@ -20277,8 +20277,8 @@
       "kakao-t",
       "practical"
     ],
-    "summary_kr": "구글맵이 안 통하는 한국의 필수 앱 셋업 · 네이버지도·카카오T·파파고·지하철·코레일톡 · 도착 전 설치·해외카드",
-    "summary_en": "Essential apps for a country where Google Maps fails · Naver Map·Kakao T·Papago·subway·Korail · pre-arrival setup",
+    "summary_kr": "구글맵으로 걷는 길을 찾을 수 없는 한국(2026년 12월 기준)의 필수 앱 셋업 · 네이버지도·카카오T·파파고·지하철·코레일톡 · 도착 전 설치·해외카드",
+    "summary_en": "Essential apps for Korea, where Google Maps has no walking directions as of December 2026 · Naver Map·Kakao T·Papago·subway·Korail · pre-arrival setup",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
@@ -20286,8 +20286,8 @@
     "date_published": "2026-07-04",
     "title_ja": "韓国旅行必須アプリガイド",
     "title_zh": "韩国旅行必备App",
-    "summary_ja": "Googleマップが使えない韓国で必須のアプリ設定。NAVERマップ、Kakao T、Papago、地下鉄、KORAILトークを到着前にインストールし、海外カードも準備しよう。",
-    "summary_zh": "韩国Google地图不适用，必备应用包括Naver地图、Kakao T、Papago、地铁和Korail Talk。建议抵达前安装并准备好海外信用卡。"
+    "summary_ja": "Googleマップで徒歩ルートを検索できない韓国（2026年12月時点）で必須のアプリ設定。NAVERマップ、Kakao T、Papago、地下鉄、KORAILトークを到着前にインストールし、海外カードも準備しよう。",
+    "summary_zh": "截至2026年12月，Google地图在韩国不能查步行路线，必备应用包括Naver地图、Kakao T、Papago、地铁和Korail Talk。建议抵达前安装并准备好海外信用卡。"
   },
   {
     "id": "1231",
@@ -21980,12 +21980,12 @@
     "series": "korea-first-timer",
     "content_type": "howto-manual",
     "date_published": "2026-08-16",
-    "title_ja": "韓国NAVER地図ルート検索、パニックゼロマニュアル — 画面通りに実践",
-    "title_zh": "韩国Naver地图路线查询，零慌张流程手册 — 照着屏幕操作",
-    "summary_ja": "英語設定・検索のコツ(ハングルが打てなくてもOK)・ルート検索4モードと結果画面の読み方(出口番号・待ち時間)・階段回避モード(エレベーター表示)・Googleマップと違う時",
-    "summary_zh": "英文设置 · 搜索技巧(不会打韩文也行) · 路线4模式与结果画面读法(出口号·等待时间) · 避开楼梯模式(显示电梯) · 和谷歌地图不一致时",
-    "title_kr": "네이버지도 길찾기, 당황 제로 매뉴얼 — 출구 번호가 답이다",
-    "title_en": "Naver Map Directions: The No-Panic Manual — the Exit Number Is the Answer",
+    "title_ja": "韓国で地図アプリを使って道を探す — ハングルの名前を貼り付けて検索し、行き先の方面と出口番号を見て、階段を避けるルートを選び、道に迷ったら自分の位置を伝える方法（2026年12月確認）",
+    "title_zh": "在韩国用地图App找路 — 粘贴韩文名称搜索，看清列车方向和出口编号，选择避开楼梯的路线，迷路时说出自己的位置（2026年12月确认）",
+    "summary_ja": "出発前にNAVERマップ（네이버지도）かKakaoMap（카카오맵）を入れます。どちらも徒歩と公共交通のルートを検索できます（韓国観光公社） · Googleマップは2026年12月時点で、韓国では徒歩ルート検索ができず、公共交通は一部の経路だけ表示されます。2027年初めに変わるという報道があります · NAVERマップは韓国語・英語・中国語・日本語で表示されます。スマホの言語かアプリの言語設定に従います（NAVER） · 目的地はハングルの名前をコピーして貼り付けます · 駅では出口番号を見ます · 大きな荷物やベビーカーがあれば、NAVERマップの階段を避ける機能（계단 회피）を使います。階段がまったくないという意味でも、車いすで通れるという意味でもありません · アプリで終電のルートを調べても、時刻は駅でもう一度確認します · 急病やけがは119、犯罪は112に電話し、道路名板（도로명판）や建物番号板（건물번호판）の道路名と番号を伝えます",
+    "summary_zh": "出发前先安装Naver地图（네이버지도）或Kakao地图（카카오맵）。两个App都能查步行路线和公共交通路线（韩国旅游发展局） · 截至2026年12月，谷歌地图在韩国不能查步行路线，公共交通只显示部分路线。有报道称2027年初会有变化 · Naver地图有韩文、英文、中文、日文，按照手机语言或App内的语言设置显示（Naver） · 复制并粘贴目的地的韩文名称 · 在地铁站看出口编号 · 带大行李或婴儿车时，使用Naver地图避开楼梯的选项（계단 회피）。这不表示完全没有楼梯，也不表示轮椅可以通行 · 即使用App查到了末班车路线，也要在车站再确认时间 · 紧急情况拨打119，遇到犯罪拨打112，并说出路名牌（도로명판）或建筑物号码牌（건물번호판）上的路名和号码",
+    "title_kr": "한국에서 지도 앱으로 길 찾기 — 한글 이름을 붙여 넣어 찾고, 방면과 출구 번호를 보고, 계단을 피하는 길을 고르고, 길을 잃었을 때 내 위치를 말하는 법 (2026년 12월 확인)",
+    "title_en": "Finding Your Way in Korea with a Map App — Paste the Korean Name, Check the Train Direction and Exit Number, Choose a Route That Avoids Stairs, and Say Where You Are When Lost (Checked December 2026)",
     "category": "H",
     "tags": [
       "foreign-tourist",
@@ -21994,8 +21994,8 @@
       "naver-map",
       "transport"
     ],
-    "summary_kr": "영어 설정 · 검색 요령(한글 못 쳐도 OK) · 길찾기 4모드와 결과 화면 읽는 법(출구 번호·대기 시간) · 계단 회피 모드(엘리베이터 표시 — 캐리어·고연령) · 구글맵과 다를 때",
-    "summary_en": "English setup, search tricks when you can't type Korean, reading the four direction modes (exit numbers, wait times), the stair-avoidance mode that shows elevators, and what to do when Google Maps disagrees.",
+    "summary_kr": "네이버지도나 카카오맵을 미리 받는다. 두 앱은 걷는 길과 대중교통 길을 모두 찾아 준다(한국관광공사) · 구글 지도는 2026년 12월 기준 한국에서 걷는 길찾기가 안 되고, 대중교통은 일부 경로만 나온다. 2027년 초에 바뀐다는 보도가 있다 · 네이버지도는 한국어·영어·중국어·일본어로 나온다. 휴대폰 언어나 앱의 언어 설정을 따른다(네이버) · 목적지는 한글 이름을 복사해 붙여 넣는다 · 역에서는 출구 번호를 본다 · 큰 가방이나 유모차가 있으면 네이버지도의 「계단 회피」를 고른다. 계단이 하나도 없다거나 휠체어로 갈 수 있다는 뜻은 아니다 · 앱으로 막차 길을 찾았어도 시각은 역에서 다시 확인한다 · 급하면 119, 범죄는 112에 전화하고 도로명판이나 건물번호판의 길 이름과 번호를 말한다",
+    "summary_en": "Install Naver Map (네이버지도) or KakaoMap (카카오맵) before you travel. Both give walking and public transit directions (Korea Tourism Organization) · As of December 2026, Google Maps has no walking directions in Korea and shows only some transit routes. Media reports say this will change in early 2027 · Naver Map comes in Korean, English, Chinese and Japanese. It follows your phone language or the language setting in the app (Naver) · Copy and paste the Korean name of your destination · At the station, look at the exit number · With a big suitcase or a stroller, use Naver Map's option for avoiding stairs (계단 회피). It does not mean the route is completely step-free or wheelchair accessible · Even if the app finds you a last-train route, confirm the time at the station · In an emergency call 119, for a crime call 112, and read out the road name and numbers on a street name sign (도로명판) or a building number plate (건물번호판)",
     "en_available": true,
     "cn_available": true,
     "jp_available": true,
